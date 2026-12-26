@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TEMPLATE — IELTS Writing Task 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f8fb; --card: #ffffff; --text: #1e293b; --muted: #64748b;
+    --border: #dbe3ee; --accent: #0f766e; --accent-soft: #e6f6f4;
+    --ta-bg: #dbeafe; --ta-fg: #1e40af;
+    --cc-bg: #f3e8ff; --cc-fg: #6b21a8;
+    --lr-bg: #fef3c7; --lr-fg: #92400e;
+    --gra-bg: #ffe4e6; --gra-fg: #9f1239;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Lexend', sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+  .topbar {
+    position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--border);
+    padding: 10px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .tag { font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 6px; background: #eef2f6; color: #334155; }
+  .btn { font-family: inherit; font-size: 13px; font-weight: 600; border: 1px solid var(--border); background: #fff; padding: 6px 12px; border-radius: 8px; cursor: pointer; }
+  .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .container { max-width: 980px; margin: 18px auto 48px; padding: 0 16px; }
+  .prompt-card { background: #fff; border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 12px; padding: 16px 20px; margin-bottom: 16px; }
+  .chart-slot {
+    margin-top: 12px; border: 1.5px dashed #94a3b8; border-radius: 10px; padding: 24px;
+    text-align: center; color: var(--muted); background: #f8fafc; font-size: 13.5px;
+  }
+  .step-tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+  .step-tab { flex: 1; min-width: 180px; text-align: left; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-family: inherit; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+  .step-tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  .card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .vocab-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+  .vocab-list li { padding: 6px 10px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 13.5px; }
+  .vocab-term { font-weight: 700; color: var(--accent); }
+  textarea { width: 100%; font-family: inherit; font-size: 14px; padding: 9px 11px; border: 1px solid #cbd5e1; border-radius: 8px; resize: vertical; }
+  .ol-table { width: 100%; border-collapse: collapse; }
+  .ol-table td { border: 1px solid var(--border); padding: 10px; vertical-align: top; }
+  .ol-sec { width: 35%; background: #f8fafc; font-size: 13px; }
+  .pill { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 6px; }
+  .pill-ta { background: var(--ta-bg); color: var(--ta-fg); }
+  .pill-cc { background: var(--cc-bg); color: var(--cc-fg); }
+  .pill-lr { background: var(--lr-bg); color: var(--lr-fg); }
+  .pill-gra { background: var(--gra-bg); color: var(--gra-fg); }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div>
+    <a class="back-link" href="../index.html" style="color:#0f766e;font-weight:600;text-decoration:none;margin-right:8px;">← Danh sách đề</a>
+    <span class="tag">IELTS Writing Task 1</span>
+    <span class="tag">__CHART_TYPE__</span>
+    <span class="tag">__TOPIC_TITLE__</span>
+  </div>
+  <div><strong>20:00</strong> • Tối thiểu 150 từ</div>
+</div>
+<div class="container">
+  <div class="prompt-card">
+    <p style="margin:0; font-weight:600; font-size:15.5px;">__PROMPT_TEXT__</p>
+    <div class="chart-slot">__CHART_IMAGE_OR_TABLE__</div>
+  </div>
+  <div class="step-tabs">
+    <button class="step-tab active" data-step="1">Bước 1: Viết câu mô tả</button>
+    <button class="step-tab" data-step="2">Bước 2: Tóm tắt Outline số liệu</button>
+    <button class="step-tab" data-step="3">Bước 3: Viết bài &amp; Rà lỗi 4 tiêu chí</button>
+  </div>
+  <section class="panel active" id="step-1">
+    <div class="card">
+      <h2 style="font-size:16px; margin-top:0;">Từ vựng gợi ý</h2>
+      <ul class="vocab-list">
+        <li><span class="vocab-term">illustrate / depict</span> — minh họa</li>
+        <li><span class="vocab-term">increase significantly</span> — tăng đáng kể</li>
+        <li><span class="vocab-term">decline steadily</span> — giảm đều đặn</li>
+        <li><span class="vocab-term">fluctuate around</span> — dao động quanh mức</li>
+        <li><span class="vocab-term">remain stable at</span> — duy trì ổn định ở mức</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 style="font-size:16px; margin-top:0;">Viết câu theo cấu trúc</h2>
+      <textarea rows="3" placeholder="1. Paraphrase đề bài..."></textarea>
+      <textarea rows="3" style="margin-top:8px;" placeholder="2. Overview (2 điểm nổi bật nhất)..."></textarea>
+      <textarea rows="3" style="margin-top:8px;" placeholder="3. Mô tả số liệu tăng / giảm / dao động / so sánh..."></textarea>
+    </div>
+  </section>
+  <section class="panel" id="step-2">
+    <div class="card">
+      <h2 style="font-size:16px; margin-top:0;">Bảng tóm tắt Outline số liệu</h2>
+      <table class="ol-table">
+        <tr><td class="ol-sec"><strong>Introduction</strong></td><td><textarea rows="2" placeholder="Paraphrase chủ thể, đơn vị, khoảng thời gian..."></textarea></td></tr>
+        <tr><td class="ol-sec"><strong>Overview</strong></td><td><textarea rows="2" placeholder="Xu hướng chung + đối tượng cao/thấp nhất..."></textarea></td></tr>
+        <tr><td class="ol-sec"><strong>Body 1</strong></td><td><textarea rows="2" placeholder="Nhóm số liệu 1 (mốc đầu → biến động → mốc cuối)..."></textarea></td></tr>
+        <tr><td class="ol-sec"><strong>Body 2</strong></td><td><textarea rows="2" placeholder="Nhóm số liệu 2 + so sánh đối chiếu..."></textarea></td></tr>
+      </table>
+    </div>
+  </section>
+  <section class="panel" id="step-3">
+    <div class="card">
+      <h2 style="font-size:16px; margin-top:0;">Viết bài hoàn chỉnh (≥ 150 từ)</h2>
+      <textarea rows="12" placeholder="Nhập bài viết Task 1 tại đây..."></textarea>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">
+        <span class="pill pill-ta">TA — Task Achievement</span>
+        <span class="pill pill-cc">CC — Coherence &amp; Cohesion</span>
+        <span class="pill pill-lr">LR — Lexical Resource</span>
+        <span class="pill pill-gra">GRA — Grammatical Range &amp; Accuracy</span>
+      </div>
+    </div>
+  </section>
+</div>
+<script>
+document.querySelectorAll('.step-tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.step-tab').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('step-' + btn.dataset.step).classList.add('active');
+  });
+});
+</script>
+</body>
+</html>

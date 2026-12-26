@@ -1,0 +1,1919 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speaking Question Bank — Luyện tập Speaking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Lexend', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              200: '#99f6e4',
+              300: '#5eead4',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+              800: '#115e59',
+              900: '#134e4a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Lexend', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      margin: 0;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    /* Custom slim scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+    /* Grammar highlight spans */
+    .gr-err {
+      border-bottom: 2px wavy #e11d48;
+      background-color: rgba(244, 63, 94, 0.10);
+      border-radius: 3px;
+      padding: 0 2px;
+      cursor: pointer;
+      transition: background-color 0.15s;
+    }
+    .gr-err:hover, .gr-err.active { background-color: rgba(244, 63, 94, 0.24); }
+    .gr-spell {
+      border-bottom: 2px wavy #d97706;
+      background-color: rgba(245, 158, 11, 0.12);
+      border-radius: 3px;
+      padding: 0 2px;
+      cursor: pointer;
+      transition: background-color 0.15s;
+    }
+    .gr-spell:hover, .gr-spell.active { background-color: rgba(245, 158, 11, 0.26); }
+    .gr-style {
+      border-bottom: 2px dotted #0284c7;
+      background-color: rgba(14, 165, 233, 0.10);
+      border-radius: 3px;
+      padding: 0 2px;
+      cursor: pointer;
+      transition: background-color 0.15s;
+    }
+    .gr-style:hover, .gr-style.active { background-color: rgba(14, 165, 233, 0.24); }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+    .rec-dot { animation: pulseDot 1.1s infinite ease-in-out; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Compact App Header (No Hero Banner) -->
+  <header class="sticky top-0 z-30 h-14 bg-white border-b border-slate-200 px-3 sm:px-5 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <button id="btnMobileMenu" type="button" aria-label="Mở danh sách chủ đề"
+        class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="w-8 h-8 rounded-lg bg-brand-700 text-white flex items-center justify-center shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"/>
+          </svg>
+        </span>
+        <span class="font-semibold text-slate-900 text-sm sm:text-base truncate">Speaking Question Bank</span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+      <a href="../index.html" title="4 Skills" aria-label="4 Skills" class="inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:text-indigo-700 hover:bg-indigo-50 transition-colors">← 4 Skills</a>
+          <a href="../listening/index.html" title="IELTS Listening" aria-label="IELTS Listening"
+        class="inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-brand-200 bg-brand-50 text-brand-800 hover:bg-brand-100 transition">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/>
+        </svg>
+        <span class="hidden md:inline">IELTS Listening</span>
+      </a>
+      <a href="../reading/index.html" title="Reading Library" aria-label="Reading Library"
+        class="inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-sky-200 bg-sky-50 text-sky-800 hover:bg-sky-100 transition">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+        </svg>
+        <span class="hidden md:inline">Reading Library</span>
+      </a>
+      <a href="../writing/index.html" title="Writing Bank" aria-label="Writing Bank"
+        class="inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-violet-200 bg-violet-50 text-violet-800 hover:bg-violet-100 transition">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10"/>
+        </svg>
+        <span class="hidden md:inline">Writing Bank</span>
+      </a>
+      <button id="btnRandomTopic" type="button" title="Ngẫu nhiên" aria-label="Ngẫu nhiên"
+        class="inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 hover:border-slate-300 transition">
+        <svg class="w-4 h-4 shrink-0 text-brand-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 12c0-1.232-.046-2.453-.138-3.662a4.006 4.006 0 00-3.7-3.7 48.678 48.678 0 00-7.324 0 4.006 4.006 0 00-3.7 3.7c-.017.22-.032.441-.046.662M19.5 12l3-3m-3 3l-3-3m-12 3c0 1.232.046 2.453.138 3.662a4.006 4.006 0 003.7 3.7 48.656 48.656 0 007.324 0 4.006 4.006 0 003.7-3.7c.017-.22.032-.441.046-.662M4.5 12l3 3m-3-3l-3 3"/>
+        </svg>
+        <span class="hidden sm:inline">Ngẫu nhiên</span>
+      </button>
+      <button id="btnMockTest" type="button"
+        class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-brand-700 text-white hover:bg-brand-800 transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z"/>
+        </svg>
+        <span>Đề thi thử</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <div class="flex-1 flex min-h-0 relative">
+
+    <!-- Mobile Backdrop -->
+    <div id="sidebarBackdrop" class="fixed inset-0 bg-slate-900/40 z-30 hidden lg:hidden"></div>
+
+    <!-- Left Sidebar: Topic Browser -->
+    <aside id="sidebar"
+      class="fixed lg:sticky top-14 left-0 z-40 w-80 max-w-[85vw] h-[calc(100vh-3.5rem)] bg-white border-r border-slate-200 flex flex-col transform -translate-x-full lg:translate-x-0 transition-transform duration-200 shrink-0">
+
+      <!-- Part Switcher -->
+      <div class="p-3 border-b border-slate-200 space-y-2.5">
+        <div class="grid grid-cols-2 gap-1 p-1 bg-slate-100 rounded-lg">
+          <button id="tabPart1" type="button"
+            class="py-1.5 text-xs font-semibold rounded-md transition bg-white text-brand-700 shadow-sm">
+            Part 1
+          </button>
+          <button id="tabPart23" type="button"
+            class="py-1.5 text-xs font-semibold rounded-md transition text-slate-600 hover:text-slate-900">
+            Part 2 &amp; 3
+          </button>
+        </div>
+
+        <!-- Search Box -->
+        <div class="relative">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/>
+          </svg>
+          <input id="searchInput" type="text" placeholder="Tìm chủ đề hoặc câu hỏi..."
+            class="w-full pl-9 pr-8 py-1.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-600 focus:bg-white" />
+          <button id="btnClearSearch" type="button" aria-label="Xóa tìm kiếm"
+            class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-0.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Filter Pills -->
+        <div id="filterBar" class="flex flex-wrap gap-1.5">
+          <button data-filter="all" type="button" class="filter-pill px-2.5 py-1 rounded-full text-xs font-medium bg-brand-700 text-white">Tất cả</button>
+          <button data-filter="unpracticed" type="button" class="filter-pill px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">Chưa luyện</button>
+          <button data-filter="practiced" type="button" class="filter-pill px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">Đã luyện</button>
+          <button data-filter="bookmarked" type="button" class="filter-pill px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">Đánh dấu</button>
+        </div>
+      </div>
+
+      <!-- Topic List -->
+      <div id="topicList" class="flex-1 overflow-y-auto divide-y divide-slate-100"></div>
+    </aside>
+
+    <!-- Right Main Panel -->
+    <main class="flex-1 min-w-0 p-4 sm:p-6 max-w-5xl mx-auto w-full space-y-5">
+
+      <!-- Mock Test Bar (hidden by default) -->
+      <section id="mockTestBar" class="hidden bg-brand-50 border border-brand-200 rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold uppercase tracking-wider text-brand-800">Đề thi thử:</span>
+          <div id="mockTestSlots" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="btnRefreshMock" type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg bg-white border border-brand-200 text-brand-800 hover:bg-brand-100">Đổi bộ đề</button>
+          <button id="btnCloseMock" type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg text-slate-600 hover:bg-white/80">Thoát</button>
+        </div>
+      </section>
+
+      <!-- Topic Header & Questions Card -->
+      <section class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+        <!-- Topic Header -->
+        <div class="px-5 py-4 border-b border-slate-100 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span id="topicPartBadge" class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-brand-50 text-brand-800 border border-brand-200 shrink-0">Part 1</span>
+            <h1 id="topicTitle" class="text-lg sm:text-xl font-semibold text-slate-900 truncate">Work</h1>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button id="btnToggleBookmark" type="button" title="Đánh dấu chủ đề"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 text-slate-600 hover:bg-slate-50 transition">
+              <svg id="iconBookmark" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"/>
+              </svg>
+              <span>Đánh dấu</span>
+            </button>
+            <button id="btnTogglePracticed" type="button" title="Đánh dấu đã luyện"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 text-slate-600 hover:bg-slate-50 transition">
+              <svg id="iconPracticed" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>Đã luyện</span>
+            </button>
+            <div class="flex items-center border border-slate-200 rounded-lg overflow-hidden ml-1">
+              <button id="btnPrevTopic" type="button" title="Chủ đề trước"
+                class="p-1.5 text-slate-600 hover:bg-slate-100 border-r border-slate-200">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/>
+                </svg>
+              </button>
+              <button id="btnNextTopic" type="button" title="Chủ đề tiếp theo"
+                class="p-1.5 text-slate-600 hover:bg-slate-100">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Questions Container -->
+        <div id="questionsContainer" class="p-5 space-y-4"></div>
+      </section>
+
+      <!-- Practice Studio Grid: Timer + Recorder/STT -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+
+        <!-- Timer Card -->
+        <section class="lg:col-span-5 bg-white border border-slate-200 rounded-2xl shadow-sm p-5 flex flex-col justify-between gap-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-sm font-semibold text-slate-800 flex items-center gap-2">
+                <svg class="w-4 h-4 text-brand-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <span>Đồng hồ đếm giờ</span>
+              </h2>
+              <button id="btnMuteChime" type="button" title="Bật/tắt âm báo hết giờ"
+                class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 hover:text-slate-800 transition">
+                <svg id="iconSoundOn" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/>
+                </svg>
+                <svg id="iconSoundOff" class="w-4 h-4 hidden text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.531V19.94a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.506-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.395C2.806 8.757 3.63 8.25 4.51 8.25H6.75z"/>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Preset Buttons -->
+            <div id="timerPresets" class="flex flex-wrap gap-1.5">
+              <button data-preset="45" data-mode="down" type="button" class="timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 text-brand-800 border border-brand-200">Part 1 (0:45)</button>
+              <button data-preset="60" data-mode="down" type="button" class="timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">Chuẩn bị (1:00)</button>
+              <button data-preset="120" data-mode="down" type="button" class="timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">Part 2 (2:00)</button>
+              <button data-preset="60" data-mode="down" data-label="p3" type="button" class="timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">Part 3 (1:00)</button>
+              <button data-preset="0" data-mode="up" type="button" class="timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">Đếm lên</button>
+              <button data-preset="custom" data-mode="down" type="button" class="timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200">Tùy chỉnh</button>
+            </div>
+
+            <!-- Custom Time Row -->
+            <div id="customTimerRow" class="hidden flex items-center gap-2 pt-1">
+              <label class="text-xs text-slate-600">Phút:</label>
+              <input id="customMin" type="number" min="0" max="59" value="1" class="w-16 px-2 py-1 text-xs border border-slate-200 rounded-md tabular-nums" />
+              <label class="text-xs text-slate-600">Giây:</label>
+              <input id="customSec" type="number" min="0" max="59" value="30" class="w-16 px-2 py-1 text-xs border border-slate-200 rounded-md tabular-nums" />
+              <button id="btnApplyCustom" type="button" class="px-2.5 py-1 text-xs font-medium bg-slate-800 text-white rounded-md hover:bg-slate-900">Đặt</button>
+            </div>
+
+            <!-- Time Display -->
+            <div class="py-3 text-center">
+              <div id="timerDisplay" class="text-5xl font-bold tracking-tight text-slate-900 tabular-nums">00:45</div>
+              <div class="mt-3 h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+                <div id="timerProgress" class="h-full bg-brand-600 transition-all duration-300 rounded-full" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex items-center gap-2">
+              <button id="btnTimerToggle" type="button"
+                class="flex-1 py-2 px-4 rounded-xl text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800 transition">
+                Bắt đầu
+              </button>
+              <button id="btnTimerReset" type="button"
+                class="py-2 px-4 rounded-xl text-sm font-medium border border-slate-200 text-slate-700 hover:bg-slate-50 transition">
+                Đặt lại
+              </button>
+            </div>
+            <label class="flex items-center gap-2 text-xs text-slate-600 cursor-pointer select-none">
+              <input id="chkAutoTimer" type="checkbox" checked class="rounded border-slate-300 text-brand-700 focus:ring-brand-500" />
+              <span>Tự động chạy đồng hồ khi bấm Ghi âm</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Recorder & Speech-to-Text Card -->
+        <section class="lg:col-span-7 bg-white border border-slate-200 rounded-2xl shadow-sm p-5 flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-sm font-semibold text-slate-800 flex items-center gap-2">
+              <svg class="w-4 h-4 text-brand-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"/>
+              </svg>
+              <span>Ghi âm &amp; Speech-to-Text</span>
+            </h2>
+            <div class="flex items-center gap-2">
+              <label for="sttLang" class="text-xs text-slate-500">Giọng nhận diện:</label>
+              <select id="sttLang" class="text-xs border border-slate-200 rounded-lg px-2 py-1 bg-slate-50 text-slate-700 focus:outline-none focus:border-brand-600">
+                <option value="en-US">English (US)</option>
+                <option value="en-GB">English (UK)</option>
+                <option value="en-AU">English (AU)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Record Controls & Live Waveform -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <button id="btnRecordToggle" type="button"
+              class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-rose-600 text-white hover:bg-rose-700 transition shrink-0">
+              <span id="recIndicator" class="w-2.5 h-2.5 rounded-full bg-white"></span>
+              <span id="recButtonLabel">Bắt đầu ghi âm &amp; STT</span>
+            </button>
+            <div class="flex-1 h-11 bg-slate-50 border border-slate-200 rounded-xl px-2 flex items-center overflow-hidden">
+              <canvas id="waveformCanvas" width="360" height="36" class="w-full h-9 block"></canvas>
+            </div>
+          </div>
+
+          <!-- Status / Browser Notice -->
+          <div id="sttStatusNotice" class="hidden text-xs px-3 py-2 rounded-lg bg-amber-50 border border-amber-200 text-amber-800"></div>
+
+          <!-- Live Interim Text -->
+          <div id="interimBox" class="hidden text-xs text-slate-500 italic bg-slate-50 border border-dashed border-slate-200 rounded-lg px-3 py-2"></div>
+
+          <!-- Editable Transcript -->
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between text-xs text-slate-500">
+              <span>Văn bản câu trả lời (có thể tự gõ hoặc chỉnh sửa)</span>
+              <div class="flex items-center gap-3 tabular-nums">
+                <span id="wordCountDisplay">0 từ</span>
+                <span id="wpmDisplay" class="hidden">0 từ/phút</span>
+              </div>
+            </div>
+            <textarea id="transcriptInput" rows="5"
+              placeholder="Bấm 'Bắt đầu ghi âm & STT' rồi nói tiếng Anh, hoặc nhập trực tiếp câu trả lời của bạn tại đây để kiểm tra ngữ pháp..."
+              class="w-full p-3 text-sm leading-relaxed text-slate-800 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-600 focus:bg-white resize-y"></textarea>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+              <div class="flex items-center gap-2">
+                <button id="btnCopyTranscript" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 text-slate-600 hover:bg-slate-50">Sao chép</button>
+                <button id="btnClearTranscript" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 text-slate-600 hover:bg-slate-50">Xóa văn bản</button>
+              </div>
+              <button id="btnCheckGrammar" type="button"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-brand-700 text-white hover:bg-brand-800 transition">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <span>Kiểm tra ngữ pháp</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Recorded Clips List -->
+          <div id="recordingsSection" class="hidden border-t border-slate-100 pt-3 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-700">Bản ghi âm đã lưu trong phiên</span>
+              <button id="btnClearRecordings" type="button" class="text-xs text-slate-400 hover:text-rose-600">Xóa tất cả</button>
+            </div>
+            <div id="recordingsList" class="space-y-2 max-h-48 overflow-y-auto pr-1"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Grammar Checker Results Panel -->
+      <section id="grammarPanel" class="hidden bg-white border border-slate-200 rounded-2xl shadow-sm p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <div class="flex items-center gap-2.5">
+            <h2 class="text-sm font-semibold text-slate-800">Kết quả kiểm tra ngữ pháp</h2>
+            <span id="grammarEngineBadge" class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-600"></span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="btnApplyAllFixes" type="button" class="hidden px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-700 text-white hover:bg-brand-800 transition">
+              Áp dụng tất cả gợi ý
+            </button>
+          </div>
+        </div>
+
+        <!-- Legend & Highlighted Text -->
+        <div class="space-y-2">
+          <div class="flex flex-wrap items-center gap-3 text-[11px] text-slate-500">
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-0.5 bg-rose-600 inline-block"></span>Ngữ pháp</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-0.5 bg-amber-600 inline-block"></span>Chính tả</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-3 h-0.5 bg-sky-600 inline-block"></span>Diễn đạt / Từ đệm</span>
+          </div>
+          <div id="grammarHighlightedText" class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm leading-7 text-slate-800 whitespace-pre-wrap break-words"></div>
+        </div>
+
+        <!-- Issue Cards -->
+        <div id="grammarIssuesList" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm shadow-lg transition"></div>
+
+  <!-- Embedded Complete Speaking Bank Dataset -->
+  <script id="speaking-data" type="application/json">
+{"part1": [{"num": 1, "title": "Work", "questions": ["What do you do?", "What are your responsibilities?", "Why did you choose to do that type of work (or that job)?", "Is there some other kind of work you would rather do?", "What do you like about your job?", "What do you dislike about your job?", "Do you miss being a student?"]}, {"num": 2, "title": "Family and friends", "questions": ["Do you have a large family or a small family?", "How much time do you manage to spend with members of your family?", "Do you have many friends? Why/ Why not?", "Do you prefer to be alone or be with your friends?"]}, {"num": 3, "title": "Weather", "questions": ["What’s the weather like where you live?", "Do you prefer cold or hot weather?", "Do you prefer dry or wet weather?", "Are you in the habit of checking the weather forecast?"]}, {"num": 4, "title": "Writing", "questions": ["Did you like writing when you were a child? Why/Why not?", "What kinds of things do you write during a typical day?", "Do you think the kinds of things you write will change in the future? Why/Why not?", "Do you prefer typing or writing things by hand? Why?"]}, {"num": 5, "title": "Puzzle", "questions": ["Did you do puzzles in your childhood?", "Do you like doing word puzzles or number puzzles? Which is more difficult for you?", "When do you do puzzles, during your trip or when you feel bored?", "Do you think it is good for old people to do puzzles?"]}, {"num": 6, "title": "Names", "questions": ["Does your name have a special meaning?", "How do you choose names for your next generation?", "Are there any differences between how Vietnamese name their children now and in the past?"]}, {"num": 7, "title": "Happy", "questions": ["What made you happy when you were little?", "What do you think will make you feel happy in the future?", "What kind of things make you feel happy nowadays?", "Do you think people can be happy without spending much money?"]}, {"num": 8, "title": "Library", "questions": ["Do you often go to the library?", "Did you go to the library when you were a kid?", "Do Vietnamese kids often go to a library?"]}, {"num": 9, "title": "Morning Time", "questions": ["Do you get up early in the morning?", "Do you have the same morning routine every day?", "Do you usually eat breakfast at home?", "Are there any differences between what you do in the morning now and what you did in the past?"]}, {"num": 10, "title": "Tidy", "questions": ["Are you a tidy person?", "Do you think people should be tidy all the time?", "Are you tidier at work or at home?", "How do you usually keep your place tidy?"]}, {"num": 11, "title": "Arts", "questions": ["What forms of visual art are popular in your country?", "Are there any differences between the art in your country and the art in western countries?", "Do you want to be an artist?"]}, {"num": 12, "title": "Geography", "questions": ["Do you like geography?", "Are you good at reading maps?", "Would you visit a country because of its geographical location?", "Do you like studying geography at school? Why?", "Did you study geography at school?", "Would you like to explore the geography of other countries?"]}, {"num": 13, "title": "Traveling on public transport", "questions": ["Do you often travel on public transport? Why/Why not?", "Did you use public transport when you were a child? Why/Why not?", "Do many people use public transport in your country? Why/Why not?", "Will you use public transport more in the future? Why/ Why not?"]}, {"num": 14, "title": "Housework and Cooking", "questions": ["Do you do some cooking/help your family cook at home now?", "Did you do some house cleaning when you were young?", "Do you have breakfast at home every day?", "Do you want to learn how to cook well?"]}, {"num": 15, "title": "Noise", "questions": ["Which do you think is louder, in the city or in the countryside?", "What noise do we have in cities?", "What kind of noise do cars make?", "Do you mind noise?", "Do you think there’s too much noise in today’s world?", "What type of noise do you come across in your daily life?", "Is there any noise that you like?"]}, {"num": 16, "title": "Music", "questions": ["Do you like music? Why / Why not?", "What type of music do you like to listen to when you are alone? Why?", "Has the music that you listen to changed since you were young?", "Do you think older and younger generations prefer different types of music?"]}, {"num": 17, "title": "Staying up late", "questions": ["Do you go to sleep early or stay up late?", "What do you do when you stay up late?", "How do you feel when you have stayed up late the night before?"]}, {"num": 18, "title": "Weekends", "questions": ["Do you like weekends?", "What did you do last weekend?", "What do you usually do on weekends?", "Do you usually study or work on weekends?", "Do you make plans for your weekends?"]}, {"num": 19, "title": "Singing", "questions": ["Do you like singing? Why?", "Have you ever learned how to sing?", "Who do you want to sing for?", "Do you think singing can bring happiness to people?"]}, {"num": 20, "title": "Technology", "questions": ["What technology do you often use, computers or mobile phones?", "What electronic devices have you bought lately?", "Are there any technological devices you want to buy?", "What are the benefits of technology?"]}, {"num": 21, "title": "Neighbors", "questions": ["Do you think neighbors are important?", "How can we get along with our neighbors?", "Do you think it’s important to have a good relationship with one’s neighbours?"]}, {"num": 22, "title": "Chocolate", "questions": ["Do you like eating chocolate?", "Did you give chocolate to someone as a gift?", "Did you like chocolate when you were a child?", "When was the first time you ate chocolate?", "Why do you think it’s so popular?", "Do you think people use chocolate differently now than in the past?", "Is chocolate good for our health?"]}, {"num": 23, "title": "Jewelry", "questions": ["Do you often wear jewelry?", "What type of jewelry do you like to buy?", "Why do you think some people wear a piece of jewelry for a long time?"]}, {"num": 24, "title": "Birthday", "questions": ["What do you usually do on your birthday?", "What did you do on your birthday when you were young?", "Do you think it is important for you to celebrate your birthday?", "Whose birthday do you think is the most important to celebrate in Vietnam?"]}, {"num": 25, "title": "Social Media", "questions": ["Do you like to use social media?", "Do you think your friends use too much social media?", "Do you want to work in social media? Why?", "What’s the most popular social media platform in Vietnam? Why?"]}, {"num": 26, "title": "Snacks", "questions": ["What snacks did you eat when you were young?", "When do you usually eat snacks now?", "Do you think it is healthy for you to eat snacks?"]}, {"num": 27, "title": "Small businesses", "questions": ["Are there many small businesses in the place where you live?", "Do you prefer to buy things from a small business or large company?", "Have you ever thought about starting your own small business?", "What kinds of small businesses are most common in your neighbourhood?"]}, {"num": 28, "title": "Outer space and stars", "questions": ["Have you ever learnt about outer space and stars?", "Are you interested in films about outer space and stars?", "Do you want to go into outer space in the future?"]}, {"num": 29, "title": "Rain", "questions": ["Do you prefer rainy or sunny days?", "What do you do on rainy days?", "What do you usually do when it starts to rain outside?", "Do you ever think that rain is good?", "How does rain affect your life in your country?", "Is there any part of the country where it doesn’t rain much?"]}, {"num": 30, "title": "Teachers", "questions": ["Would you ever like to be a teacher?", "Do you think you could be a teacher?", "Did you have a favourite teacher at school?", "Would you say that you were a good student at school?", "Have you ever had a teacher that you didn’t like?"]}, {"num": 31, "title": "Wild animals", "questions": ["What’s your favourite wild animal?", "Are there many wild animals in your country?", "Have you ever seen wild animals?", "Where can you see wild animals in your area?", "Do you like seeing animals in the zoo?"]}, {"num": 32, "title": "Bags", "questions": ["Do you like bags?", "Do you have different bags for different occasions?", "Do you usually carry a bag when you go out?", "What do you put in your bag?", "When you are buying a new bag, what factors do you consider?"]}, {"num": 33, "title": "Keeping healthy", "questions": ["In what ways do you try to stay healthy?", "What do you think is more important, eating healthy or doing exercise?", "What part of your lifestyle would you most like to make healthier?"]}, {"num": 34, "title": "Learning Languages", "questions": ["What foreign languages have you studied?", "Would you like to learn any new languages?", "Did you study a foreign language when you were at school?", "Do you find it difficult to learn new languages?"]}, {"num": 35, "title": "Dreams", "questions": ["Do you remember your dream when you wake up?", "Do you like hearing about others’ dreams?", "Have you told others about your dreams?"]}, {"num": 36, "title": "Ambitions", "questions": ["What are your career ambitions or goals?", "Is it important to have ambitions?", "What were your ambitions when you were a child?"]}, {"num": 37, "title": "Ice cream", "questions": ["Do you like ice cream?", "How often do you eat ice cream?", "What flavour of ice cream is your favourite?", "Why do you think so many people like ice cream?", "Did you like ice cream when you were younger?"]}, {"num": 38, "title": "Concentration", "questions": ["Do you find it difficult to stay focused?", "What can you do to improve your concentration?", "When do you find it hard to concentrate on something?", "In what situations do you need to concentrate?"]}, {"num": 39, "title": "Friends", "questions": ["What do you do together with your friends?", "Do you prefer to have a big or small group of friends?", "What kinds of people do you like to have as friends?", "Do you prefer to spend time alone or with friends?"]}, {"num": 40, "title": "Favorite day", "questions": ["Which day is your favorite day?", "How do you usually spend your time on your favorite day?", "What do you want to do on your next favorite day?"]}, {"num": 41, "title": "Days off", "questions": ["What do you do on your day off?", "Do you prefer to spend your days off with your parents or with your friends?", "Do you want to have more days off?"]}, {"num": 42, "title": "Fixing things", "questions": ["Do you often fix things in your home?", "What kinds of things do you have to fix?", "Who taught you how to fix things?", "Do you often break things in your home?"]}, {"num": 43, "title": "Riding a bike", "questions": ["Did you have a bike when you were young?", "Did you ride a bike to school?", "How old were you when you learned how to ride a bike?", "Do you ride a bike now?", "Are bikes popular in your country?"]}, {"num": 44, "title": "Fishing", "questions": ["Is fishing a good hobby?", "Do you like eating fish?", "Have you ever been to a place where there are lots of fish around you?", "Is fishing popular in your country?", "Why do people like keeping fish as pets?"]}, {"num": 45, "title": "Robots", "questions": ["Are robots important?", "How can robots affect people’s lives?", "Are you interested in robots?", "Would you like robots to work in your home?", "Would you like to use a car driven by a robot?"]}, {"num": 46, "title": "Gifts", "questions": ["What kinds of gifts are popular in your country?", "What’s the best gift you’ve ever received?", "Are you good at choosing gifts for other people?", "Do you like giving expensive gifts?"]}, {"num": 47, "title": "Running", "questions": ["Do you like running?", "How often do you go for a run?", "Where do you usually go running?", "Do you think running is a good way to stay healthy?"]}, {"num": 48, "title": "Films", "questions": ["What kind of films do you like?", "Do you often go to the cinema?", "Do you prefer to watch films alone or with friends?", "Would you want to make a film someday?"]}, {"num": 49, "title": "Tea and coffee", "questions": ["Are tea and coffee popular in your country?", "Do you often drink tea or coffee with your friends?", "Do you prefer drinking tea or coffee? Why?", "When visitors come to your home, do you usually offer them tea or coffee?"]}, {"num": 50, "title": "Musical instruments", "questions": ["Have you ever learned to play a musical instrument?", "What musical instruments do you enjoy listening to the most?", "Do you think children should learn to play an instrument at school?", "Do you think music education is important for children?"]}, {"num": 51, "title": "Maps", "questions": ["When was the first time you used a map?", "Did you learn how to use a map when you were a child?", "Are you good at reading maps?", "Do you prefer electronic or paper maps?"]}, {"num": 52, "title": "Chatting", "questions": ["Do you like chatting with friends?", "What do you usually chat about with friends?", "Do you prefer to chat with a group of people or with only one friend?", "Do you prefer to communicate face-to-face or via social media?", "Have you ever argued with your friends?"]}, {"num": 53, "title": "Clothes", "questions": ["What kind of clothes do you like to wear?", "What kind of clothes do you never wear?", "Do you wear the same style of clothes on weekdays and weekends?", "Do you prefer to wear comfortable and casual clothes or smart clothes?", "Do you spend a lot of time choosing clothes?"]}, {"num": 54, "title": "Feeling bored", "questions": ["Do you often feel bored?", "When would you feel bored?", "What do you do when you feel bored?", "Do you think childhood is boring or adulthood is boring?"]}, {"num": 55, "title": "Computers and tablets", "questions": ["Would you like to use a computer or tablet?", "In what conditions would you use a computer or tablet?", "When was the first time you used a computer or tablet?", "What would your life be like without computers or tablets?", "In what conditions would it be difficult for you to use a computer or tablet?"]}, {"num": 56, "title": "Collecting things", "questions": ["Do you collect things?", "Are there any things you have kept from your childhood?", "Would you keep old things for a long time? Why?", "Where do you usually keep things you need?"]}, {"num": 57, "title": "Lost and found", "questions": ["What will you do if you find something lost by others?", "Do you report it to the police when finding something lost by others? Why?", "Have you ever lost things?", "Will you post on social media if you lose your item?", "Have you ever lost your keys?"]}, {"num": 58, "title": "Street market", "questions": ["What do people usually buy at a street market?", "Do you prefer to go shopping in the shopping mall or at a street market?", "When was the last time you went to a street market?", "Are there many street markets in Vietnam?"]}, {"num": 59, "title": "Opportunities", "questions": ["Did you have any opportunities to take part in new activities as a child?", "Should people try as many different things as they can?", "What new skill or activity would you like to have the opportunity to try?", "Do you prefer to wait for opportunities or create them yourself?"]}, {"num": 60, "title": "Secondary school", "questions": ["Do you remember your first day at secondary school?", "Were there any subjects that you found difficult at secondary school?", "What was your favourite subject at secondary school?", "Is there anything you miss about your secondary school?"]}, {"num": 61, "title": "Paper", "questions": ["Have you made any crafts with paper?", "Do you still write physical letters?", "Do people still keep handwritten letters today?", "Do you carry paper and pens with you when you go out?", "What did you like to do with paper as a child?"]}, {"num": 62, "title": "Fruit and vegetables", "questions": ["How often do you eat fruit and vegetables?", "Where do you usually buy fruit and vegetables?", "What kind of fruits and vegetables do you dislike?", "Were there any kinds of fruits and vegetables you disliked as a child?"]}, {"num": 63, "title": "Politeness", "questions": ["How did you learn to be polite as a child?", "Do you think being polite is very important?", "Who taught you the most about being polite?", "Has the way people show politeness changed in your country?"]}, {"num": 64, "title": "Tiredness", "questions": ["Do you often feel tired?", "When would you feel tired?", "What do you do when you feel tired?"]}, {"num": 65, "title": "Rubbish and recycling", "questions": ["What do you do when you see rubbish on the street?", "How do you recycle things like paper and plastic?", "Why do you think some people still throw rubbish in public places?", "Do you think recycling is taken seriously enough where you live?"]}, {"num": 66, "title": "Travelling", "questions": ["Do you prefer to sit by the window when travelling?", "Did you have a long journey with your family as a child?", "Do you prefer travelling alone or with other people?", "What kind of places do you usually enjoy visiting on holiday?"]}, {"num": 67, "title": "Advertisement", "questions": ["Do you often see advertisements when you are on your phone or computer?", "Is there an advertisement that made an impression on you when you were a child?", "Do you see a lot of advertising on trains or other transport?", "Do you like advertisements?", "What kind of advertising do you like?"]}, {"num": 68, "title": "Shoes", "questions": ["Do you like buying shoes? How often?", "Have you ever bought shoes online?", "How much money do you usually spend on shoes?", "Which do you prefer, fashionable shoes or comfortable shoes?"]}, {"num": 69, "title": "Watch", "questions": ["Do you wear a watch?", "Have you ever got a watch as a gift?", "Why do some people wear expensive watches?", "Do you think it is important to wear a watch? Why?"]}, {"num": 70, "title": "Cars", "questions": ["Do you think car colours are important?", "Did you enjoy traveling by car when you were a kid?", "What types of cars do you like?", "Do you prefer to be a driver or a passenger?", "What do you usually do when there is a traffic jam?"]}, {"num": 71, "title": "Websites", "questions": ["What kinds of websites do you often visit?", "What is your favourite website?", "Are there any changes to the websites you often visit?", "What kinds of websites are popular in your country?"]}, {"num": 72, "title": "Mirrors", "questions": ["Do you like looking at yourself in the mirror? How often?", "Have you ever bought mirrors?", "Do you usually take a mirror with you?", "Would you use mirrors to decorate your room?"]}, {"num": 73, "title": "Public gardens and parks", "questions": ["Did you like going to parks as a child?", "Do you still like going to parks now?", "Would you like to see more parks in your city?", "Are there any parks you want to go to in the future?", "Would you prefer to play in a personal garden or public garden?", "How are the parks today different from those you visited as a kid?", "What do you like to do when visiting a park?"]}, {"num": 74, "title": "Shopping", "questions": ["How often do you go shopping?", "Do you prefer online shopping or in-store shopping?", "Have you ever returned anything you bought online?", "Do you like shopping?"]}, {"num": 75, "title": "Evening time", "questions": ["What do you hate doing in the evening?", "Do you like the morning or evening?", "What do you usually do in the evening?", "What did you do in the evening when you were little? Why?", "Are there any differences between what you do in the evening now and what you did in the past?", "Do you spend your evenings doing the same things on both weekends and weekdays? Why?"]}, {"num": 76, "title": "Old buildings", "questions": ["Have you ever seen old buildings in the city?", "Do you think we should preserve old buildings in cities?", "Do you prefer living in an old building or a modern house?", "Are there any old buildings you want to see in the future? Why?"]}, {"num": 77, "title": "Sports programs", "questions": ["Do you like watching sports programs on TV?", "Do you like to watch live sports games?", "Who do you like to watch sports games with?", "What kinds of games do you expect to watch in the future?", "Do you prefer to watch sports games alone or with a group of friends?", "Have you ever watched a sports game in a stadium?"]}, {"num": 78, "title": "Science", "questions": ["Do you like science?", "When did you start to learn about science?", "Which science subject is interesting to you?", "What kinds of interesting things have you done with science?", "Do you like watching science TV programs?", "Do Vietnamese people often visit science museums?"]}, {"num": 79, "title": "Headphones", "questions": ["Do you use headphones?", "What type of headphones do you use?", "When would you use headphones?", "In what conditions would you not use headphones?"]}, {"num": 80, "title": "Jokes and Comedies", "questions": ["Are you good at telling jokes?", "Do your friends like to tell jokes?", "Do you like to watch comedies?", "Have you ever watched a live comedy show?"]}, {"num": 81, "title": "History", "questions": ["Did you like history when you were young?", "When was the last time you read about history?", "Do you like history?", "Have you ever been to historical museums?"]}, {"num": 82, "title": "Home and Accommodation", "questions": ["Who do you live with?", "Do you live in an apartment or a house?", "What part of your home do you like the most?", "What kind of house or apartment do you want to live in in the future?", "What room does your family spend most of the time in?", "Do you prefer living in a house or an apartment?", "What makes you feel pleasant in your home?"]}, {"num": 83, "title": "Hometown", "questions": ["Is your hometown a big city or a small place?", "What do you like most about your hometown?", "Is there anything you dislike about it?", "What is your hometown famous for?", "Did you learn about the history of your hometown at school?", "Is your hometown a good place for young people to pursue their careers?"]}, {"num": 84, "title": "The city you live in", "questions": ["What city do you live in?", "Do you like this city? Why?", "How long have you lived in this city?", "Are there big changes in this city?", "Are the people friendly in the city?", "Is the city friendly to children and old people?", "Would you recommend your city to others?"]}, {"num": 85, "title": "The area you live in", "questions": ["Do you live in a noisy or a quiet area?", "Are the people in your neighborhood nice and friendly?", "Do you like the area that you live in?", "Where do you like to go in that area?", "What are some changes in the area recently?", "Do you know any of your neighbours?"]}], "part23": [{"num": 1, "title": "A childhood friend", "cueCards": [{"prompt": "Describe a friend from childhood who you remember very well", "bullets": ["Who he/she is", "Where you met each other", "What you often did together"], "closing": "And explain what made you like him/her"}], "part3": ["Do you still keep in touch with your friends from childhood? Why or why not?", "Do you think online social media will replace face-to-face communication?", "What do you think of online social media?", "How important is childhood friendship to children?"]}, {"num": 2, "title": "A shopping problem", "cueCards": [{"prompt": "Describe a problem you had while shopping online or in a store", "bullets": ["When it happened", "What you bought", "What problems you had while shopping online"], "closing": "And explain how you felt about it"}], "part3": ["What kind of service do you think is good?", "What are the differences between shopping online and in stores?", "What problems do customers often have while shopping?", "What do you think customers should do when there are problems with the products they bought online?"]}, {"num": 3, "title": "A place for sport", "cueCards": [{"prompt": "Describe a popular place for sports (e.g. a stadium or something)", "bullets": ["Where it is", "When you went there", "What you did there"], "closing": "And explain how you felt about this place"}], "part3": ["Do young people like to do sports?", "What are the benefits of sports for children?", "Is it necessary to build public sports spaces?", "What do you think of companies donating sports venues for poor children?"]}, {"num": 4, "title": "Money as a gift", "cueCards": [{"prompt": "Describe a time when you received money as a gift (birthday, wedding)", "bullets": ["When it happened", "Who gave you money", "Why he/she gave you money"], "closing": "And explain how you felt about it"}], "part3": ["Why do people rarely use cash now?", "When do children begin to comprehend the value of money?", "Should parents reward children with money?", "Is it good and necessary to teach children to save money?"]}, {"num": 5, "title": "An outdoor activity", "cueCards": [{"prompt": "Describe an outdoor activity you did in a new place recently", "bullets": ["What the activity was", "Who invited you to participate in it", "Whether you asked for help in the activity"], "closing": "And explain what change you had in the activity"}], "part3": ["What outdoor activities do people in your country usually do?", "Why do some people not like doing outdoor activities?", "Do you think that outdoor activities are more beneficial than indoor activities?", "Why do some people like doing extreme sports?"]}, {"num": 6, "title": "A routine", "cueCards": [{"prompt": "Describe a routine you have in your life that you enjoy", "bullets": ["What it is", "How often do you do it", "Is it easy to stick to that routine"], "closing": "And explain how you feel about it"}], "part3": ["What routines do people have at home?", "What routines do the elderly have?", "What are the benefits of having a routine for kids at school?"]}, {"num": 7, "title": "A complaint", "cueCards": [{"prompt": "Describe a time you made a complaint about something", "bullets": ["When it happened", "Who you complained to", "What you complained about"], "closing": "And explain why you made that complaint"}], "part3": ["What products or services do people in your country like to complain about?", "Would you buy things in a shop where you have made complaints before?", "Which is better? To complain online in writing or in the shop by talking?", "Do you think customers’ complaints improve products or services?"]}, {"num": 8, "title": "A person to work/study with", "cueCards": [{"prompt": "Describe a person you have met who you want to work/study with", "bullets": ["Who this person is", "How you met this person", "How long you have known him/her"], "closing": "And explain why you want to work/study with him/her"}], "part3": ["Why should children be kind to their classmates?", "What matters most about a colleague’s personality?", "Are good colleagues important at work?", "What kind of people are popular at work?"]}, {"num": 9, "title": "A festival / national holiday", "cueCards": [{"prompt": "Describe a festival or national holiday in your country", "bullets": ["When the festival or national holiday occurs", "What you did during it", "What you like or dislike about it"], "closing": "And explain why this festival or national holiday is important"}], "part3": ["How do people in Vietnam value traditional festivals?", "What’s the difference between the ways festivals are celebrated now and in the past?", "Do you think traditional festivals are becoming too commercialised nowadays?", "Why is it important for young people to learn about the history behind national holidays?"]}, {"num": 10, "title": "A period in history", "cueCards": [{"prompt": "Describe a period in history you would like to know more about.", "bullets": ["When it was", "What you are interested in", "What you have learnt already"], "closing": "And explain why you would like to know more."}], "part3": ["Should everyone know about history?", "In what ways can children learn about history?", "Is it hard to protect historical buildings?", "How do museums teach people about history?"]}, {"num": 11, "title": "Teamwork", "cueCards": [{"prompt": "Describe something that you did with one or more people", "bullets": ["What it was", "Who you did it with", "How long it took you to do this"], "closing": "And explain why you did it with one or more people"}], "part3": ["What kinds of jobs need people to work in a team?", "How can you get along with your neighbors?", "What can parents do with their children to make them happy?", "How can children improve their social skills?"]}, {"num": 12, "title": "A programme", "cueCards": [{"prompt": "Describe a programme that you enjoyed very much (e.g. on TV or the internet)", "bullets": ["What the programme was about", "Where you watched this programme", "Who you watched it with"], "closing": "And explain why you enjoyed this programme so much"}], "part3": ["What programs do people like to watch in your country?", "Do people in your country like to watch foreign TV programs?", "What’s the benefit of letting kids watch animal videos rather than visiting zoos?", "Do you think game shows and chat shows are a waste of time?"]}, {"num": 13, "title": "A photo", "cueCards": [{"prompt": "Describe a photo you took that you are proud of", "bullets": ["Who/What did you take photo of", "When did you take this photo", "What is the photo about"], "closing": "And explain why you feel proud of the photo"}], "part3": ["Why do some people like to record important things with photos?", "What can people learn from historical photographs?", "Is taking photos the best way to remember something?", "Which is better, taking photos or keeping a diary?"]}, {"num": 14, "title": "A movie", "cueCards": [{"prompt": "Describe a movie you watched recently and would like to watch again", "bullets": ["What it was about", "Where you watched it", "Why you like it"], "closing": "And explain why you would like to watch it again"}], "part3": ["Where do people normally watch movies?", "What are the differences between watching movies at home and in a cinema?", "Are actors or actresses important to movies? Why?"]}, {"num": 15, "title": "Accommodation", "cueCards": [{"prompt": "Describe the home of someone you know well and that you often visit", "bullets": ["Whose home it is", "How often you go there", "What it is like"], "closing": "And explain how you feel about the home"}], "part3": ["What are the differences between houses or buildings in the city and in the countryside?", "Do you prefer to live in the city or in the countryside?", "What safety risks are there in residential buildings in cities?", "Is it expensive to decorate a house or an apartment in the place where you live?"]}, {"num": 16, "title": "Plastic waste", "cueCards": [{"prompt": "Describe a time when you saw a lot of plastic waste (e.g. in a park, on a beach etc.)", "bullets": ["Where and when you saw the plastic waste", "Why there was a lot of plastic waste", "What you did after you saw them"], "closing": "And explain what your thoughts were about this"}], "part3": ["Do you think we should use plastic products?", "How can we reduce our use of plastic?", "What kinds of plastic waste are often seen in your country?", "Why do people like to use plastic products?"]}, {"num": 17, "title": "Information", "cueCards": [{"prompt": "Describe a time when you needed to search for information", "bullets": ["What information you needed to search for", "When you searched for it", "Where you searched for it"], "closing": "And explain why you needed to search for it"}], "part3": ["How can people search for information now?", "What information can people get from television?", "With the development of the Internet, is the library still important?", "Does the development of the Internet have any impact on some disadvantaged people?"]}, {"num": 18, "title": "A website", "cueCards": [{"prompt": "Describe a website you often visit", "bullets": ["How you found it", "What it is about", "How often you visit it"], "closing": "And explain why you often visit it"}], "part3": ["What are the most popular and least popular apps in Vietnam?", "What’s the difference between the Internet and television?", "Why do people like to read the news on the Internet instead of on TV?", "Is the library still necessary? Why?", "What kinds of people would still go to the library to read and study?"]}, {"num": 19, "title": "Technology", "cueCards": [{"prompt": "Describe a piece of technology that you find difficult to use", "bullets": ["When you got it", "What you got it for", "How often you use it"], "closing": "And explain how you feel about it"}], "part3": ["What technology do people currently use?", "Why do big companies introduce new products frequently?", "Why are people so keen on buying iPhones even though they haven’t changed much from one to the next?"]}, {"num": 20, "title": "A place", "cueCards": [{"prompt": "Describe a place you would like to visit for a short time", "bullets": ["Where is that place", "Whom you will go there with", "What you will do there"], "closing": "And explain why you would like to visit for a short time"}], "part3": ["Do people prefer planned travel?", "Why do places with historical attractions develop tourism more aggressively?", "Why do you think people usually travel?", "Why does living in tourist cities experience more noise?"]}, {"num": 21, "title": "An unusual meal", "cueCards": [{"prompt": "Describe an unusual meal you had", "bullets": ["When you had it", "Where you had it", "Whom you had it with"], "closing": "And explain why it was unusual"}], "part3": ["What are the advantages and disadvantages of eating in restaurants?", "Do you think having dinner at home is a good idea?", "Do young people like to spend time with their families or friends?", "What do you think are the benefits of having dinner together?", "Do you think people are less willing to cook meals by themselves these days, compared to the past?"]}, {"num": 22, "title": "First day at school", "cueCards": [{"prompt": "Describe the first day you went to school that you remember", "bullets": ["When it happened", "Where the school is", "How you felt about the experience"], "closing": "And explain why you still remember the experience"}], "part3": ["What would parents prepare for their kids when they first go to school?", "How do children socialise with each other?", "Is socialisation important for children?"]}, {"num": 23, "title": "Being late", "cueCards": [{"prompt": "Describe a time when you missed or were late for a meeting", "bullets": ["What happened", "When it happened", "Why you missed/were late for it"], "closing": "And explain what happened later and how you felt about it"}], "part3": ["Are you a punctual person?", "Do you think it is important to be on time?", "Do you always avoid being late?", "Why are people often late for meetings or appointments?", "Why do people miss important events?", "Are people in your country often late for meetings?"]}, {"num": 24, "title": "Object", "cueCards": [{"prompt": "Describe an object that you think is beautiful", "bullets": ["What it is", "Where you saw it", "What it looks like"], "closing": "And explain why you think it is beautiful"}], "part3": ["Do you think there are more beautiful things now than in the past? Why?", "What beautiful scenery spots are there in your country?", "Where do you think people usually come into contact with beautiful things?", "Why do you think people create beautiful things?", "Does Vietnam have many places of natural beauty?", "What are the benefits for people when going to places of natural beauty in Vietnam?"]}, {"num": 25, "title": "Sharing", "cueCards": [{"prompt": "Describe something you had to share with others", "bullets": ["What it was", "Who you shared it with", "Why you had to share it with others"], "closing": "And explain how you felt about it"}], "part3": ["Do you think kids like to share? Why?", "How can parents teach their children to share?", "What do you think is the benefit of sharing for children?", "Is there anything that parents would persuade children to share with others?"]}, {"num": 26, "title": "Story", "cueCards": [{"prompt": "Describe a story or novel you have read that you found interesting", "bullets": ["When you read it", "What the story or novel was about", "Who wrote it"], "closing": "And explain why you read it"}], "part3": ["How does technology help people tell stories?", "Do you prefer to read e-books or paper books?", "Why are mystery novels so popular nowadays?", "What kinds of novels are suitable for film adaptation?"]}, {"num": 27, "title": "Place in your country", "cueCards": [{"prompt": "Describe a place in your country that you would like to recommend to visitors/travelers", "bullets": ["What it is", "Where it is", "What people can do there"], "closing": "And explain why you would like to recommend it to visitors/travelers"}], "part3": ["Is it important to take photos while traveling?", "Can you trust other people’s travel journals on the Internet?", "What factors affect how people feel about travel?"]}, {"num": 28, "title": "A person who loves plants", "cueCards": [{"prompt": "Describe a person you know who loves to grow plants (e.g. vegetables/fruits/flowers etc.)", "bullets": ["Who this person is", "What he/she grows", "Where he/she grows them"], "closing": "And explain why he/she enjoys growing plants"}], "part3": ["What do you think of the job as a farmer?", "Are there many people growing their own vegetables now?", "Do you think it’s good to let kids learn how to plant?", "What are the differences between traditional and modern agriculture?"]}, {"num": 29, "title": "An occasion", "cueCards": [{"prompt": "Describe a time when you forgot/missed an appointment", "bullets": ["What the appointment was for", "Who you made it with", "Why you forgot it"], "closing": "And explain how you felt about the experience"}], "part3": ["How do people who are busy remember things they need to do?", "Do you think people should remember family history?", "What do you think of people using calendars to remind themselves of things?"]}, {"num": 30, "title": "A person at a party", "cueCards": [{"prompt": "Describe a person you met at a party who you enjoyed talking with", "bullets": ["What party it was", "How you met this person", "What you talked about"], "closing": "And explain why you enjoyed talking with him/her"}], "part3": ["Under what circumstances do people meet new people?", "Where do people usually go to meet new people?", "Do you think it is difficult for foreigners to communicate with Vietnamese people?"]}, {"num": 31, "title": "Favorite place", "cueCards": [{"prompt": "Describe your favorite place in your house where you can relax", "bullets": ["Where it is", "What it is like", "What you enjoy doing there"], "closing": "And explain why you feel relaxed at this place"}], "part3": ["Why is it difficult for some people to relax?", "What are the benefits of doing exercise?", "Do people in your country exercise after work?", "What is the place where people spend most of their time in their home?"]}, {"num": 32, "title": "A TV character", "cueCards": [{"prompt": "Describe a character in a film or TV show", "bullets": ["What character it is", "Who acted the character", "When you saw the film"], "closing": "And explain whether you like this character"}], "part3": ["Is it interesting to be an actor/actress?", "What can children learn from acting?", "Why do children like special costumes?", "What are the differences between actors/actresses who earn much and those who earn little?", "What are the differences between acting in a theatre and in a film?"]}, {"num": 33, "title": "Teaching a friend or a relative", "cueCards": [{"prompt": "Describe a time when you taught a friend/relative something", "bullets": ["Who you taught", "What you taught", "How the result was"], "closing": "And explain how you felt about the experience"}], "part3": ["What practical skills can young people teach old people?", "What skills can young people teach old people besides technology?", "How can young people teach old people skills?", "How can we know what to do when we want to learn something new?"]}, {"num": 34, "title": "News", "cueCards": [{"prompt": "Describe a piece of good news that you heard about someone you are familiar with", "bullets": ["What it was", "When you heard it", "How you knew it"], "closing": "And explain how you felt about it"}], "part3": ["Is it good to share something on social media?", "Should the media only publish good news?", "How does social media help people access information?", "What kind of good news do people often share in the community?", "Do people like to hear good news from their friends?"]}, {"num": 35, "title": "A polluted place", "cueCards": [{"prompt": "Describe a place you visited that has been affected by air pollution (or not clean)", "bullets": ["Where it is", "When you visited this place", "What kinds of pollution you saw there"], "closing": "And explain how this place was affected"}], "part3": ["How much air pollution is there in your country?", "What is the difference between pollution in the countryside and in the city? Why?", "How can the government encourage people to keep their city clean?"]}, {"num": 36, "title": "A difficult task", "cueCards": [{"label": "Cue Card 1", "prompt": "Describe a time when you succeeded in doing something that was difficult", "bullets": ["What the difficult task was", "When you succeeded", "How you overcame the difficulties"], "closing": "And explain how you felt when you succeeded"}, {"label": "Cue Card 2", "prompt": "Describe a difficult task that you completed at work/study that you felt proud of", "bullets": ["What the task was", "How you completed it", "Why the task was difficult"], "closing": "And explain why you were proud of the completion of the task"}], "part3": ["Is it easy to become a successful person?", "Would you do charity when you succeed?", "Is there a lot of competition with others trying to achieve the same goals?", "Do young people today face a lot of difficult decisions?", "What factors influence people’s choices about difficult decisions?", "How do people make difficult decisions?", "What are the things that make people feel proud?", "Do people often feel proud of themselves when they complete a difficult task?", "What challenges do young people face today?", "How do young people handle difficult or challenging tasks?", "What kinds of rewards do people receive from work?", "What are the most difficult jobs that people do?"]}, {"num": 37, "title": "An inspirational person", "cueCards": [{"prompt": "Describe a person who inspired you to do something interesting", "bullets": ["Who it was", "When he/she inspired you", "What she could do to inspire you"], "closing": "And explain why he/she inspired you"}], "part3": ["Which types of people become role models in your society?", "Do you agree that famous people have more responsibilities than ordinary people?", "What happens when young people lack good role models?", "What standards of behavior should teachers set?"]}, {"num": 38, "title": "A decision to wait", "cueCards": [{"prompt": "Describe a time you made a decision to wait for something", "bullets": ["When it happened", "Who you were with", "What you were waiting for"], "closing": "And explain how you felt about the decision"}], "part3": ["Do people in your country like to take public transportation?", "Why do some people like a slow-paced life?", "Is being patient good for people? Why?", "Are people less patient now than people in the past? Why?"]}, {"num": 39, "title": "A person from a different culture", "cueCards": [{"prompt": "Describe a person you know who is from a different cultural background", "bullets": ["Who he/she is", "Where he/she is from", "How you knew him/her"], "closing": "And explain how you feel about him/her"}], "part3": ["Where and how can we get to know people of different cultures better?", "What are the advantages and disadvantages of cultural diversity?", "How can traditional culture and other cultures coexist?"]}, {"num": 40, "title": "A disagreement", "cueCards": [{"prompt": "Describe a disagreement you had with someone", "bullets": ["Who you had the disagreement with", "What the disagreement was", "What happened"], "closing": "And explain how you felt about it"}], "part3": ["What would you do if you disagreed with someone?", "How do we stop an argument from escalating into a fight?", "Who do you think should teach children to respect their teacher?", "What disagreements do parents and children usually have?"]}, {"num": 41, "title": "A person who dresses well", "cueCards": [{"prompt": "Describe a person you know who enjoys dressing well", "bullets": ["Who the person is", "What job/studies the person does", "What sort of clothes the person wears"], "closing": "And explain why you think this person enjoys dressing well"}], "part3": ["Do you think online shopping will replace in-store shopping in the future? Why?", "Are you a person who likes to follow fashion?", "Are older people as fashionable as young people? Why?", "Are women more fashionable than men? Why?"]}, {"num": 42, "title": "Learning", "cueCards": [{"prompt": "Describe something important that you learned (not in school or college)", "bullets": ["What you learned", "How easy/difficult it was to learn", "How you learned it"], "closing": "And explain why learning this was important to you"}], "part3": ["What can children learn from parents?", "Do you think some children are well-behaved because they are influenced by their parents?", "Is it necessary for adults to learn new things?", "How can people learn new things?"]}, {"num": 43, "title": "An old person", "cueCards": [{"prompt": "Describe an interesting old person you met", "bullets": ["Who this person is", "Where/when you met this person", "What you did"], "closing": "And explain why you think this person is interesting"}], "part3": ["Do you think old people and young people can share interests?", "What can old people teach young people?", "Are there benefits when one person is interested in another person? Why?"]}, {"num": 44, "title": "A gift", "cueCards": [{"prompt": "Describe a time someone gave you a gift that you really wanted", "bullets": ["What it is", "How you got it", "What you did"], "closing": "And explain how you felt about it"}], "part3": ["Should employees have their own goals?", "How should bosses reward employees?", "What kinds of gifts do young people like to receive as rewards?"]}, {"num": 45, "title": "Pride", "cueCards": [{"prompt": "Describe something you did that made you feel proud", "bullets": ["What it was", "How you did it", "How difficult it was"], "closing": "And explain why you felt proud of it"}], "part3": ["Which is more important, personal goals or work goals?", "Have your life goals changed since your childhood?", "Does everyone set goals for themselves?", "Do you think material rewards are more important than other rewards at work?"]}, {"num": 46, "title": "A new development", "cueCards": [{"prompt": "Describe a new development in the area where you live (e.g. shopping mall, park, etc.)", "bullets": ["What the development is", "When/where you noticed it", "How long it took to complete it"], "closing": "And explain how you feel about it"}], "part3": ["What transportation do you use the most?", "Is public transportation popular in Vietnam?", "What can be improved in public transport services?", "What leisure facilities can be used by people of all ages?"]}, {"num": 47, "title": "A noisy place", "cueCards": [{"prompt": "Describe a noisy place you have been to", "bullets": ["What it is", "When you went there", "What you did there"], "closing": "And explain why you feel it’s a noisy place"}], "part3": ["Do you think it is good for children to make noise?", "Should children not be allowed to make noise under any circumstances?", "What are the main sources of noise pollution in big cities today?", "How can governments or local authorities reduce noise levels in residential areas?"]}, {"num": 48, "title": "Advertisement", "cueCards": [{"prompt": "Describe an advertisement you don’t like", "bullets": ["What type of advertisement it is", "What product or service it advertises", "Where and when you first saw it"], "closing": "And explain why you don’t like it"}], "part3": ["What kinds of advertisement are the most popular in your country?", "Which one is more effective: newspaper advertising or online advertising?", "Do you think advertisements have too much influence on children and young people?", "Should governments place stricter regulations on what companies can claim in advertisements?"]}, {"num": 49, "title": "Someone who helps others", "cueCards": [{"prompt": "Describe a person who often helps others", "bullets": ["Who the person is", "How you know him/her", "What he/she does to help people"], "closing": "And explain how you feel about this person"}], "part3": ["What motivates people to volunteer and help others in their community?", "What are the benefits of volunteering for both the individual and the community?", "How can volunteering and helping others be integrated into schools and workplaces?", "In what ways can volunteering and helping others be encouraged in society?", "Do you think it is the responsibility of individuals or governments to provide support to those in need?", "What skills can be gained from volunteering and helping others, and how can they be useful in personal and professional development?"]}, {"num": 50, "title": "A future adventure", "cueCards": [{"prompt": "Describe an adventure you would like to go on", "bullets": ["What the adventure is", "Where you would go", "Who you would like to go with"], "closing": "And explain why it would be an interesting experience"}], "part3": ["Do you think adventures are important in life? Why or why not?", "What do you think are the benefits of going on an adventure?", "Would you prefer to go on an adventure alone or with a group? Why?", "Are there any risks associated with going on an adventure? If yes, what are they?", "What advice would you give to someone who is planning an adventure for the first time?"]}, {"num": 51, "title": "Time spent with a child", "cueCards": [{"prompt": "Describe an occasion when you spent time with a child", "bullets": ["When and where it was", "Who the child was", "What you did together"], "closing": "And explain how you felt about it"}], "part3": ["Do you think that parents should make all decisions for their children?", "At what age do you think children can be trusted to make their own decisions?", "What are some of the biggest challenges that parents face when raising children?", "Do you think that parents today face different challenges than parents did in the past? Why or why not?", "What do you think are some of the most important things that parents can do to help their children grow up to be responsible and successful adults?", "In your opinion, what are some of the most effective discipline techniques for children?"]}, {"num": 52, "title": "A popular person", "cueCards": [{"prompt": "Describe a popular person", "bullets": ["Who the person is", "What he/she does", "How you know him/her"], "closing": "And explain why he/she is popular"}], "part3": ["What factors do you think contribute to a person’s popularity?", "Is it possible to become popular overnight? Why or why not?", "How has social media influenced the concept of popularity in recent years?", "In your opinion, is it better to be popular or to have a close-knit group of friends? Why?", "What are the advantages and disadvantages of being popular in school?", "Do you think celebrities are inherently more popular than ordinary people? Why or why not?"]}, {"num": 53, "title": "A new shop/store", "cueCards": [{"prompt": "Describe a new shop that recently opened in your city/area", "bullets": ["Where it is", "What it sells", "Whether you think it will be successful"], "closing": "And explain if you would shop there or not"}], "part3": ["Do you think shopping centers and malls are still popular these days? Why or why not?", "How often do you go shopping for clothes? Why?", "What is your opinion about online shopping? Do you think it is better than going to the store? Why or why not?", "Do you think shopping can be addictive? Why or why not?", "How do you think shopping habits have changed in recent years?", "Do you think shopping can be a waste of time and money? Why or why not?"]}, {"num": 54, "title": "A disappointing movie", "cueCards": [{"prompt": "Describe a movie you watched that made you feel disappointed", "bullets": ["What it was", "When you watched it", "Who you watched it with"], "closing": "And explain why you felt disappointed"}], "part3": ["Do you believe in movie reviews?", "What movies do people in your country like to watch?", "Are historical films popular in your country? Why?", "Do you think films with famous actors or actresses are more popular?"]}, {"num": 55, "title": "A childhood game", "cueCards": [{"prompt": "Describe a game you enjoyed playing when you were younger", "bullets": ["What it was", "Where and when you played it", "How you played it"], "closing": "And explain why you enjoyed playing it"}], "part3": ["Are games important for children’s development? Why or why not?", "What is the most popular game in your country? Why do you think it is so popular?", "Do you think games can help people relax and relieve stress? Why or why not?", "Have you ever played a video game that you became obsessed with? What was it and why did you like it?", "Do you think playing games is a waste of time, or do you think there are benefits to playing them?", "Have you ever learned anything from playing a game, such as a new skill or knowledge about a particular subject?"]}, {"num": 56, "title": "A favorite book", "cueCards": [{"prompt": "Describe a book you have read many times", "bullets": ["What the book is and what it is about", "Who it was written by", "How often you read it"], "closing": "And explain why you enjoy reading it"}], "part3": ["Do you think it’s important for children to read books? Why or why not?", "Do you think reading books is better than watching movies? Why or why not?", "What benefits do you think reading books has for individuals?", "Do you think reading books can help people learn more about different cultures? Why or why not?", "Do you think people should read books that are difficult or challenging to understand? Why or why not?"]}, {"num": 57, "title": "An interesting talk/speech", "cueCards": [{"prompt": "Describe an interesting talk or speech", "bullets": ["When you heard it", "Where you heard it", "What it was about"], "closing": "And explain why you think it was interesting"}], "part3": ["What are the benefits of communication on the Internet?", "Which one is better, being a communicator or a listener?", "Will Vietnamese people feel nervous when it comes to public speaking?"]}, {"num": 58, "title": "A car journey", "cueCards": [{"prompt": "Describe a car journey that you went on", "bullets": ["Where you went", "What you did there", "Who you went on the journey with"], "closing": "And explain how you felt about the journey"}], "part3": ["What is the most common mode of transport in your city, and why do people prefer it?", "Do you think people should be encouraged to use public transport more? Why or why not?", "Have you ever experienced a serious traffic jam? How did it affect your mood and daily routine?", "What do you think are the pros and cons of driving a car instead of using public transport?", "Would you consider buying an electric car in the future? Why or why not?", "Are there any traffic laws in your country that you think should be changed or improved? If so, which ones and why?", "Do you think that the government should invest more in public transport systems?"]}, {"num": 59, "title": "Someone who brought a positive influence", "cueCards": [{"prompt": "Describe a person who just moved into your community and brought positive changes", "bullets": ["Who this person is", "When and where this person moved to your community", "How you know this person"], "closing": "And explain how you feel about this person"}], "part3": ["Is it easy for newcomers to fit into a new community?", "What kinds of people can bring positive changes to a community?", "How can neighbors help each other in daily life?", "Do you think people today have closer relationships with their neighbors than in the past?", "What can local governments do to build a stronger sense of community?"]}, {"num": 60, "title": "An enjoyable childhood experience", "cueCards": [{"prompt": "Describe a childhood experience that you enjoyed", "bullets": ["Where it was", "What you did", "Who you were with"], "closing": "And explain why you enjoyed it"}], "part3": ["How good is your memory? Can you remember things easily?", "What kinds of things do you usually forget?", "What are some techniques people can use to help remember important information?", "Do you think people can trust their memories?", "How do you think technology has affected our ability to remember things?"]}, {"num": 61, "title": "A place to visit with family and friends", "cueCards": [{"prompt": "Describe a place you want to visit with your friends or family in the future", "bullets": ["Where do you want to go in the future", "How you feel about it", "What to do in that place"], "closing": "And explain why you want to go"}], "part3": ["What are the differences between travelling today and in the past?", "What do you think has led to the growth in the tourism industry?", "What are some popular places to visit in Vietnam?", "Where do you think people want to go most during the holidays?"]}, {"num": 62, "title": "Incorrect information", "cueCards": [{"prompt": "Describe an occasion when you received incorrect information", "bullets": ["When it happened", "What the information was", "How you learned the information was incorrect"], "closing": "And explain how you felt about the experience"}], "part3": ["Do you think that people are more likely to believe true or false information these days? Why or why not?", "Have you ever come across a piece of information that you later found out to be false? How did you feel about it?", "In your opinion, what are some of the consequences of misinformation in society?", "How do you verify the accuracy of information that you come across online?", "Are there any news sources that you trust more than others? Why or why not?", "Do you think that schools should teach critical thinking skills to help students better evaluate information? Why or why not?"]}, {"num": 63, "title": "A favorite piece of clothing", "cueCards": [{"prompt": "Describe a piece of clothing you wear often", "bullets": ["What it is", "What it looks like", "How you got it"], "closing": "And explain why you wear it so often"}], "part3": ["Do you think that fashion trends are important? Why or why not?", "Do you think you can tell about someone’s personality based on their fashion choices?", "Have you ever worn an outfit that you later regretted? What was it and why did you regret it?", "What kind of clothing do you think is appropriate for different occasions, like job interviews or weddings?", "Do you think that people dress more formally nowadays compared to the past?", "Do you think that people should be judged based on their clothing choices? Why or why not?"]}, {"num": 64, "title": "An occasion when you got lost", "cueCards": [{"prompt": "Describe an occasion when you got lost and needed help", "bullets": ["When and where it was", "What happened", "How you felt"], "closing": "And explain how you found your way"}], "part3": ["Do you think it’s easy or difficult to find your way in a new city? Why?", "Why do some people not like to ask others for directions?", "Do you prefer using maps or asking locals for directions when you are lost?", "Have you ever used a navigation app or GPS to find your way in a new place? Did it work well?", "How do you think technology has changed the way we navigate and find directions?"]}, {"num": 65, "title": "A place to visit in the future", "cueCards": [{"prompt": "Describe a place you would like to visit in the future", "bullets": ["Where it is", "What it is like", "How you would travel there"], "closing": "And explain why you want to visit that place"}], "part3": ["What kind of places are popular to visit in your country?", "Do you prefer to travel alone or with others? Why?", "Have you ever experienced any problems when traveling? What happened?", "Do you think it’s important to learn about the culture of the places you visit? Why or why not?", "How do you think technology has changed the way people travel?", "Why do you think so many younger people travel these days?"]}, {"num": 66, "title": "An ideal house", "cueCards": [{"prompt": "Describe an ideal house or apartment", "bullets": ["What kind of accommodation it is", "Where it is", "What it would look like"], "closing": "And explain why it would be ideal"}], "part3": ["What are the most important features of an ideal accommodation for you?", "What are the advantages and disadvantages of living in the city center versus living in the suburbs?", "How do you think technology will change the way we find and rent/buy accommodation in the future?", "What are some of the benefits and drawbacks of living in a shared house or apartment?", "How do you think the current state of the housing market affects young people looking for accommodation?", "Do you think it’s important to decorate your living space? Why or why not?"]}, {"num": 67, "title": "A crowded place", "cueCards": [{"prompt": "Describe a crowded place you have been to", "bullets": ["Where the place was", "When you went there", "How many people were there"], "closing": "And explain how you felt about the experience"}], "part3": ["Are you comfortable being in crowded places?", "What are some crowded places in your city that you avoid going to?", "Do you think crowded places are becoming more common in modern society? Why or why not?", "What are some potential dangers of being in crowded places?", "What measures do you think can be taken to make crowded places safer and more comfortable for people?", "Do you think cities should limit the number of people who can visit popular tourist attractions or shopping areas to avoid overcrowding? Why or why not?"]}, {"num": 68, "title": "A water sport", "cueCards": [{"prompt": "Describe a water sport you would like to try", "bullets": ["What the sport is", "Where you would do it", "Who you would like to do it with"], "closing": "And explain what you think it would be like"}], "part3": ["What do you think are the benefits of participating in water sports?", "Do you think water sports are safe? Why or why not?", "What types of water sports are popular in your country? Why do you think they are popular?", "Would you like to try an extreme water sport like skydiving or bungee jumping into water? Why or why not?", "How do you think climate change will affect water sports in the future?"]}, {"num": 69, "title": "An expensive gift", "cueCards": [{"prompt": "Describe an expensive gift you would like to buy", "bullets": ["What the gift is", "Who you would buy it for", "Where you would buy it"], "closing": "And explain why you would like to buy it"}], "part3": ["What is your opinion about the role of money in people’s lives?", "Do you think it is more important to save or to spend money? Why?", "In your country, what is the most popular way people save their money?", "Do you think money can buy happiness?", "What are some ways people waste their money?", "How do you think people’s attitudes towards money have changed over the years?"]}, {"num": 70, "title": "An important decision", "cueCards": [{"prompt": "Describe an important decision you made", "bullets": ["What the decision was", "Where you were", "How you made the decision"], "closing": "And explain why it was difficult to make"}], "part3": ["How do you usually make important decisions in your life?", "Do you think it’s important to listen to other people’s opinions before making a decision? Why or why not?", "Do you think it’s better to make decisions based on logic or emotions? Why?", "What factors do you consider when making a big purchase decision, such as buying a car or a house?", "Have you ever regretted a decision you made? Can you describe what happened and why you regretted it?", "In your opinion, what are some of the most important things to consider when making a decision that will affect other people, such as a family or a team?"]}, {"num": 71, "title": "An interesting job", "cueCards": [{"prompt": "Describe an interesting job that you would like to do in the future", "bullets": ["What the job is", "How you learned about this job", "What skills this job requires"], "closing": "And explain why you would like to do this job"}], "part3": ["What kind of job do you think will be popular in the future? Why?", "What do you think are the benefits of having a steady job?", "Do you think it’s better to work for a big company or a small company? Why?", "What do you think are the most important skills for getting a good job?", "Do you think it’s important to have a job that you love or a job that pays well? Why?", "Do you think it’s better to work in the private sector or the public sector? Why?"]}, {"num": 72, "title": "A traditional festival", "cueCards": [{"prompt": "Describe a traditional festival in your country", "bullets": ["What the festival is", "When and where it is held", "What happens at the festival"], "closing": "And explain if you enjoy the festival"}], "part3": ["Do you think that festivals and traditions have an important role in society? Why or why not?", "What is a traditional food or drink that people typically enjoy during festivals in your country?", "How have festivals and traditions changed over the years in your country?", "Do you think they will continue to evolve in the future?", "Do you think that festivals and traditions are becoming less important in modern society?"]}, {"num": 73, "title": "A park or a garden in your city", "cueCards": [{"prompt": "Describe a park or a garden in your city", "bullets": ["Where it is and how often you go there", "Who you often go there with", "What it is like"], "closing": "And explain why you like to visit it"}], "part3": ["Do young people like to go to parks?", "What do old people like to do in parks?", "What benefits can parks bring to a city?", "What are the benefits of going to the park for young people and old people?", "Why do some people like planting flowers?", "Would you say people should help maintain public gardens and parks?"]}, {"num": 74, "title": "A beautiful city", "cueCards": [{"prompt": "Describe a beautiful city", "bullets": ["Where the city is", "How you know about the city", "What it is famous for"], "closing": "And explain why you think this city is beautiful"}], "part3": ["What are the differences between modern towns and modern cities?", "Why do some people like to visit historical sites?", "How can people preserve historic cities and historic buildings?", "Is it the government’s responsibility to preserve historic cities and historic buildings?", "Does historic preservation contradict economic development?", "What do you think will happen to historic buildings and places in the future? Why?"]}, {"num": 75, "title": "An interesting place in your country", "cueCards": [{"prompt": "Describe a place in your country that you think is interesting", "bullets": ["Where it is", "How you know it", "What special features it has"], "closing": "And explain why you think it is interesting"}], "part3": ["How can people access travel information?", "Do people have different personalities in different regions of your country?", "What causes the differences between different regions of your country?", "Is it just youngsters who like to try new things, or do people of your parents’ age also like to try new things?", "Is a great tourist destination also a good place to live?"]}, {"num": 76, "title": "A positive change in life", "cueCards": [{"prompt": "Describe a time that something changed your life in good ways", "bullets": ["When and where it happened", "What happened", "How you felt about it"], "closing": "And explain how it changed your life in good ways"}], "part3": ["Why do some people quit and change jobs?", "Who can adapt better to changes, children or adults?", "When things like getting married or moving home happen, what kinds of things would you consider?", "What are the disadvantages when people keep making changes?"]}, {"num": 77, "title": "A computer problem", "cueCards": [{"prompt": "Describe a time when you had a problem with using the computer", "bullets": ["When it happened", "Where it happened", "What the problem was"], "closing": "And explain how you solved the problem at last"}], "part3": ["Why do people often have problems when using new products?", "How do people use digital devices to help them with their studies?", "Do people spend too much time looking at digital screens? Why?", "Do you think that parents should limit the time that their children spend using mobile phones?", "What do people do with mobile phones?"]}, {"num": 78, "title": "An activity that made you feel tired", "cueCards": [{"prompt": "Describe an activity that made you feel tired", "bullets": ["When and where it took place", "Why you took part in it", "What the activity was"], "closing": "And explain why it made you feel tired"}], "part3": ["Does studying and learning make people tired today?", "When do people usually feel tired?", "Do people have fewer holidays now than in the past?", "What are the differences between feeling tired after studying and after exercising?", "How can people solve the problem that old people easily get tired?"]}, {"num": 79, "title": "Wait for a nice thing", "cueCards": [{"prompt": "Describe an occasion when you waited a long time for a nice thing", "bullets": ["When it happened and what the nice thing was", "How long you waited", "Why you waited for a long time"], "closing": "And explain how you felt about the experience"}], "part3": ["On what occasions do people have to wait for a long time?", "Are most people patient while waiting?", "Why do most children have difficulties waiting for a long time?", "Do people queue consciously while waiting for the subway train?"]}, {"num": 80, "title": "A party that you enjoyed", "cueCards": [{"prompt": "Describe a party that you enjoyed", "bullets": ["When and where the party was held", "What kind of party it was", "What you did in the party"], "closing": "And explain why you enjoyed this party"}], "part3": ["Why do people like parties?", "Why do some people not like going to parties?", "Do you think those who tend to stay at home are less healthy than those who often attend parties?", "Do you think music and dancing are a must at a party?", "What would you do if you were disturbed by a neighbour’s party?", "What are the differences between holding a party at home and in a public place?"]}, {"num": 81, "title": "Bad service", "cueCards": [{"prompt": "Describe bad service you received in a restaurant/shop", "bullets": ["When and where it happened", "What happened", "How it was solved"], "closing": "And explain how you felt about the experience"}], "part3": ["How do most people respond to bad service?", "Do you think services are better now than in the past?", "Why do some people choose to remain silent when they receive bad service?", "Who should be responsible for bad service?", "If you were a manager, what would you do to prevent bad service?"]}, {"num": 82, "title": "A good advertisement", "cueCards": [{"prompt": "Describe a good advertisement that you think is useful", "bullets": ["Where you can see it", "What it shows", "Why you think it is useful"], "closing": "And explain how you feel about it"}], "part3": ["Are there any great online advertisements?", "What do people usually buy?", "Why does buying new things make people happy?", "Do people watch useless advertisements in this day and age?", "Do you think there is too much advertising in our daily lives?"]}, {"num": 83, "title": "An important rule", "cueCards": [{"prompt": "Describe a rule that is important in your school or at work", "bullets": ["What the rule is about", "What happens when people break the rule", "Why you think it is an important rule"], "closing": "And explain how you feel about the rule"}], "part3": ["What rules should children follow at home in your country?", "On what occasions can children be forgiven if they don’t follow some rules?", "What rules should people follow when using public transport?", "What kinds of rules do people need to follow in public places?", "What are the reasons that cause people to break the rules?", "When people break rules, how would they be punished in your country?"]}, {"num": 84, "title": "Photo", "cueCards": [{"prompt": "Describe a photo that makes you feel happy", "bullets": ["When and where you took the photo", "What the photo is like", "How often you look at the photo"], "closing": "And explain why it makes you feel happy"}], "part3": ["Do you think people are taking too many photos these days?", "What kinds of photos do people like to take?", "Do you think people take more photos now than in the past?", "Do you think equipment is important for photography?", "Do you think being a professional photographer is a good job? Why?", "Why do some people like to post their photos on social media?"]}, {"num": 85, "title": "Advice", "cueCards": [{"prompt": "Describe a piece of good advice that you gave to someone", "bullets": ["Who you gave the advice to", "What the advice was", "Why you gave the advice"], "closing": "And explain how he/she followed your advice"}], "part3": ["Do you think parents should give their children advice?", "Should teachers give students advice?", "Do you think it is necessary for us to listen to friends’ advice?", "How do people give young people and old people advice?", "Who is more willing to listen to advice? And who is less willing?", "Have you ever received any advice from professional people, like a doctor, a lawyer or a teacher?"]}, {"num": 86, "title": "Drawing / Painting", "cueCards": [{"prompt": "Describe a drawing/painting that you like", "bullets": ["When you first saw this painting", "What the painting is about", "Who drew/painted it"], "closing": "And explain why you like this drawing/painting"}], "part3": ["What are the differences between painting and drawing?", "Why do some people keep a painting for a long time?", "How does building style affect people’s lives?", "Should children learn to draw and paint? Why?", "How do young people share arts with others?", "Do you think the objects we use in our daily lives should be beautifully designed?"]}, {"num": 87, "title": "Science", "cueCards": [{"prompt": "Describe an area of science (biology, robotics, etc.) that you are interested in and would like to learn more about", "bullets": ["Which area it is", "When and where you came to know this area", "How you get information about this area"], "closing": "And explain why you are interested in this area"}], "part3": ["Why do some children not like learning science at school?", "Is it important to study science at school?", "Which science subject is the most important for children to learn?", "Should people continue to study science after graduating from school?", "How do you get to know about scientific news?", "Should scientists explain the research process to the public?"]}, {"num": 88, "title": "Sportsperson", "cueCards": [{"prompt": "Describe a sportsperson you admire", "bullets": ["Who he/she is", "What you know about him/her", "What sports achievement he/she has made"], "closing": "And explain why you admire him/her"}], "part3": ["Should students have physical education and do sports at school?", "What qualities should an athlete have?", "Is talent important in sports?", "Is it easy to identify children’s talents?", "What is the most popular sport in your country?", "Why are there so few top athletes?"]}, {"num": 89, "title": "Success and Business", "cueCards": [{"prompt": "Describe a successful businessperson you know (e.g. running a family business)", "bullets": ["Who this person is", "How you knew him/her", "What business he/she does"], "closing": "And explain why he/she is successful"}], "part3": ["What factors lead to success?", "What do people need to sacrifice for success?", "Which is more likely to be successful, family businesses or large corporations?", "Is it easy for a business to be successful without affecting the environment?", "Can you provide some examples of family businesses in your country?", "What qualities should be considered when recruiting employees?"]}, {"num": 90, "title": "Ideas and Opinions", "cueCards": [{"prompt": "Describe a person who always has interesting ideas or opinions", "bullets": ["Who this person is", "What this person does", "How you knew him/her"], "closing": "And explain why you think his/her ideas or opinions are interesting"}], "part3": ["When do you think children start to have their own opinions?", "Are children’s opinions influenced by their parents?", "Who are smart children likely to be influenced by?", "How do inventors or philosophers come up with new ideas?", "What kind of people have lots of great ideas in your country?"]}, {"num": 91, "title": "An interesting person", "cueCards": [{"prompt": "Describe an interesting person that you have not met in person and would like to know more about", "bullets": ["Who this person is", "How you knew him/her", "What interesting things he/she has done"], "closing": "And explain what you would like to know more about him/her"}], "part3": ["Can clothing tell and reveal a person’s personality?", "Why do individuals from the same family have different personalities?", "How does society influence a person’s personality?"]}, {"num": 92, "title": "A person who loves cooking", "cueCards": [{"prompt": "Describe a person who enjoys cooking for others", "bullets": ["Who this person is and how you know him/her", "What he/she likes to cook", "Who he/she cooks for"], "closing": "And explain why he/she enjoys cooking"}], "part3": ["What do we need to prepare when we need to cook?", "Do you agree that food is an important part of Vietnamese festivals and ceremonies?", "Which dishes are a must at festivals in Vietnam?", "Should students learn to cook at school?", "Do you think cooking should be a compulsory or an elective course? Why?", "Are there any differences between cooking today and in the past?"]}, {"num": 93, "title": "Language learning", "cueCards": [{"prompt": "Describe a foreigner who speaks Vietnamese very well", "bullets": ["Who this person is", "Where he/she is from", "How he/she learns Vietnamese"], "closing": "And explain why he/she can speak Vietnamese well"}], "part3": ["What foreign languages do Vietnamese children learn?", "Why do Vietnamese children learn English?", "How can you help children learn English?", "Do you think the way people learn English today is the same as in the past?", "What are the benefits of the Internet for people’s language learning?"]}, {"num": 94, "title": "A way to save time", "cueCards": [{"prompt": "Describe a way/change that helps you save a lot of time", "bullets": ["What it is", "How you implement it", "How difficult it is"], "closing": "And explain how you feel about the way/change"}], "part3": ["Is it necessary for children to learn time management?", "What can schools do to help students learn time management?", "What can people do to save time?", "Does technology help people save time? How and why?", "Do you think parents should be responsible for teaching children to save time?", "Do people who can manage time well become successful more easily?"]}, {"num": 95, "title": "Losing something in public", "cueCards": [{"prompt": "Describe an occasion when you lost something in public", "bullets": ["What you lost", "When and where you lost it", "What you did to find it"], "closing": "And explain how you felt about it"}], "part3": ["What kinds of things do people usually lose?", "What will people do when losing things?", "Is it effective to offer rewards to find lost things?", "What kinds of people may lose things often?", "What can we do to reduce the possibility of losing things?", "What do people often feel after losing things?"]}, {"num": 96, "title": "A person you met once recently", "cueCards": [{"prompt": "Describe a person you only met once recently and want to know more about", "bullets": ["Who he/she is", "When you met him/her", "Why you want to know more about him/her"], "closing": "And explain how you feel about him/her"}], "part3": ["What can we do to leave a good impression on people we meet for the first time?", "What should we not talk about when we meet a person for the first time?", "How do people make friends in Vietnam?", "On what occasions do people like to make friends?", "Is it important to have the same hobbies and interests when making friends?", "What qualities make true friends?"]}, {"num": 97, "title": "An impressive course", "cueCards": [{"prompt": "Describe a course that impressed you a lot", "bullets": ["What the course was about", "Where you took the course", "What you did during the course"], "closing": "And explain why it impressed you a lot"}], "part3": ["What kinds of courses are most popular among young people in your country?", "Do you think practical courses are more useful than theoretical ones? Why?", "What makes a good teacher or instructor in a course?", "Do you think online courses will replace traditional classroom courses in the future?", "Why do some adults choose to take extra courses after finishing university?"]}, {"num": 98, "title": "A gift for a friend", "cueCards": [{"prompt": "Describe a gift you would like to buy for your friend", "bullets": ["How you knew your friend", "How long you have known him/her", "How you would choose a gift for him/her"], "closing": "And explain why you would choose that gift for him/her"}], "part3": ["When do people normally send gifts to others?", "Is it hard to choose a gift?", "Will people feel happy when receiving an expensive gift?", "Which do people give on traditional festivals, red envelopes or other kinds of gifts?", "What do people usually consider when buying gifts?", "Are there any unlucky things that people should not buy as gifts in your country?"]}, {"num": 99, "title": "A book that made you happy", "cueCards": [{"prompt": "Describe a book you read that made you happy", "bullets": ["What kind of book it was", "What it was about", "Why you read it"], "closing": "And explain why it made you happy"}], "part3": ["What kinds of books are popular in Vietnam?", "Do you think people should read the original book before watching the movie?", "Are success books useful to everyone?"]}, {"num": 100, "title": "Helping someone improve health and fitness", "cueCards": [{"prompt": "Describe a person whose health and fitness you have helped to improve", "bullets": ["Who this person was", "Why you helped him/her", "How you helped him/her"], "closing": "And explain whether it was easy or difficult"}], "part3": ["Which group pays more attention to health, young people or old people?", "What effect does stress have on health?", "How can schools and workplaces encourage people to live a healthier lifestyle?", "Do you think fitness apps and wearable devices really help people stay healthy in the long term?"]}, {"num": 101, "title": "A place near nature", "cueCards": [{"prompt": "Describe somewhere near a natural place that you have been to", "bullets": ["Where this place is", "Who you went there with", "Why you went there"], "closing": "And explain how you feel about the place"}], "part3": ["Are there any natural attractions that are great to visit?", "Do you think it is necessary to include natural spaces in a city?", "Do you think people who live in natural places are more likely to protect it?"]}, {"num": 102, "title": "Your least favourite movie", "cueCards": [{"prompt": "Describe your least favourite movie", "bullets": ["When you watched it", "Where you watched it", "What it was about"], "closing": "And explain why it's your least favourite movie"}], "part3": ["What kinds of movies are the most popular in Vietnam?", "What are the differences between watching movies at home and in a cinema?", "Are movies more likely to help people become more creative than books?", "Can movies help people better understand the cultural background of a country?"]}, {"num": 103, "title": "A party for a special event", "cueCards": [{"prompt": "Describe a party for a special event that impressed you a lot", "bullets": ["When and where it was held", "What the party was held for", "How many people attended it"], "closing": "And explain why it impressed you a lot"}], "part3": ["When do people like to hold a party?", "Do most people prefer to hold a party in a public place or a private place?", "Do most people prefer to hold a party in a restaurant or in a pub?", "What special events are celebrated in your country?"]}, {"num": 104, "title": "A public building you enjoy visiting", "cueCards": [{"prompt": "Describe a public building you enjoy visiting (e.g. a library, a shopping mall, etc.)", "bullets": ["Where it is", "How you knew it", "What it looks like"], "closing": "And explain why you enjoy visiting it"}], "part3": ["Do you think old buildings are valuable?", "Do you think all old buildings should be demolished?", "Is it better to live in an apartment than in a house?"]}, {"num": 105, "title": "A person who taught you a new skill", "cueCards": [{"prompt": "Describe a person who taught you a new skill", "bullets": ["Who this person was", "What the skill was", "How you learned it"], "closing": "And explain how you felt about this person"}], "part3": ["Why should children learn new skills?", "Where can children learn new skills?", "How can parents and teachers teach children new skills?", "How do adults learn a new skill?", "What are the differences between learning from a teacher and learning by oneself?", "Why is self-discipline important when learning a new skill?"]}, {"num": 106, "title": "A person who loves history", "cueCards": [{"prompt": "Describe a person who loves learning about history", "bullets": ["Who this person is", "How he/she learns history", "Why he/she loves history"], "closing": "And explain how you feel about him/her"}], "part3": ["Do you think children should begin learning history from an early age?", "At what age do you think people should begin to learn history?", "How do children learn history before they attend school?", "Is it important to learn how people in the past lived their lives?", "Do you think people should learn ancient history before learning modern history?", "Besides big historical events, what else is important when learning history?"]}, {"num": 107, "title": "An enjoyable evening with friends", "cueCards": [{"prompt": "Describe an enjoyable evening you had with your friends", "bullets": ["When and where it was", "What you did", "Who you spent the evening with"], "closing": "And explain why it was enjoyable"}], "part3": ["How do people get along in a big family?", "Why do people enjoy spending evenings with friends?", "How has the way friends spend time together changed in recent years?"]}, {"num": 108, "title": "A person good at making things by hand", "cueCards": [{"prompt": "Describe a person who is good at making things by hand", "bullets": ["Who this person is", "What he/she makes", "What materials or technologies he/she uses"], "closing": "And why you think this person is good at making things by hand"}], "part3": ["Do you think art classes are important for children?", "Why do some children enjoy making things by hand?", "Do children these days still like doing arts and crafts?", "What impact can artistic buildings have on society?", "Is it good to have creative people in a team?", "Does art, like music or theater, have an impact on society?"]}, {"num": 109, "title": "Listening to an uninteresting talk", "cueCards": [{"prompt": "Describe a time when someone talked about something you were not interested in but you kept listening", "bullets": ["Who the person was", "What he/she talked about", "Why you kept listening"], "closing": "And explain how you felt about the experience"}], "part3": ["What kind of topics do young people like to talk about today?", "What would happen if the listener didn't listen carefully?", "How can we tell if a listener is listening carefully?"]}, {"num": 110, "title": "A person who loves taking photos", "cueCards": [{"prompt": "Describe a person you know who really likes taking photos", "bullets": ["Who the person is", "When and how you got to know him/her", "Where he/she takes photos"], "closing": "And explain how you feel about him/her"}], "part3": ["Why are some people keen on taking photos?", "What kind of photos do people often take?", "Do you think it's ok to take photos everywhere?", "Why do tourists like taking photos while they are travelling?", "Some people don't mind others walking into their shot when they're taking photos. What do you think?"]}, {"num": 111, "title": "A new skill learned in childhood", "cueCards": [{"prompt": "Describe a new skill you learned when you were a child", "bullets": ["What the skill was", "Who taught you this skill", "How you learned it"], "closing": "And explain how you felt about learning the skill"}], "part3": ["What skills should children learn before they go to school?", "What are the differences between learning in a group and learning by yourself?", "What are the differences between the way adults learn and the way children learn?", "Do you think it is easier for children to learn new skills than for adults?", "Can a child learn skills from another child?", "Is it important for everyone to have a specialized skill?"]}]}
+</script>
+
+  <script>
+  (function () {
+    'use strict';
+
+    // =========================================================================
+    // 1. DATA & PERSISTENT STATE
+    // =========================================================================
+    const DATA = JSON.parse(document.getElementById('speaking-data').textContent);
+
+    const STORAGE_KEY = 'speaking_question_bank_state_v1';
+    let userState = {
+      practiced: {},   // { "p1_1": true, "p23_5": true }
+      bookmarked: {},  // { "p1_1": true }
+      notes: {}        // { "p23_1": "..." }
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            userState.practiced = parsed.practiced || {};
+            userState.bookmarked = parsed.bookmarked || {};
+            userState.notes = parsed.notes || {};
+          }
+        }
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(userState));
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    }
+
+    loadState();
+
+    // App runtime state
+    let currentPart = 'part1'; // 'part1' | 'part23'
+    let currentTopicNum = 1;
+    let currentFilter = 'all'; // 'all' | 'unpracticed' | 'practiced' | 'bookmarked'
+    let searchQuery = '';
+    let focusedQuestionKey = null; // e.g. 'p1_1_q0' or 'p23_1_q2'
+    let mockTestSet = null; // { p1: [topic1, topic2, topic3], p23: topic }
+
+    // Timer state
+    let timerMode = 'down'; // 'down' | 'up'
+    let timerTotalSec = 45;
+    let timerRemainingSec = 45;
+    let timerElapsedSec = 0;
+    let timerInterval = null;
+    let timerRunning = false;
+    let chimeMuted = false;
+
+    // Recording & STT state
+    let isRecording = false;
+    let mediaRecorder = null;
+    let mediaStream = null;
+    let audioChunks = [];
+    let audioContext = null;
+    let analyserNode = null;
+    let waveAnimId = null;
+    let recordStartTime = 0;
+    let recordings = []; // [{ id, url, blob, mimeExt, label, timeStr, durationSec }]
+    let speechRec = null;
+    let sttSupported = !!(window.SpeechRecognition || window.webkitSpeechRecognition);
+    let sttBaseTranscript = '';
+    let sttFinalBuffer = '';
+    let sttFatalError = false;
+
+    // Grammar state
+    let currentGrammarMatches = [];
+    let currentGrammarText = '';
+    let grammarReqId = 0;
+
+    // =========================================================================
+    // 2. DOM REFERENCES
+    // =========================================================================
+    const elSidebar = document.getElementById('sidebar');
+    const elBackdrop = document.getElementById('sidebarBackdrop');
+    const elTabPart1 = document.getElementById('tabPart1');
+    const elTabPart23 = document.getElementById('tabPart23');
+    const elSearchInput = document.getElementById('searchInput');
+    const elBtnClearSearch = document.getElementById('btnClearSearch');
+    const elTopicList = document.getElementById('topicList');
+    const elTopicPartBadge = document.getElementById('topicPartBadge');
+    const elTopicTitle = document.getElementById('topicTitle');
+    const elQuestionsContainer = document.getElementById('questionsContainer');
+    const elBtnBookmark = document.getElementById('btnToggleBookmark');
+    const elIconBookmark = document.getElementById('iconBookmark');
+    const elBtnPracticed = document.getElementById('btnTogglePracticed');
+    const elIconPracticed = document.getElementById('iconPracticed');
+    const elMockBar = document.getElementById('mockTestBar');
+    const elMockSlots = document.getElementById('mockTestSlots');
+
+    // Timer DOM
+    const elTimerDisplay = document.getElementById('timerDisplay');
+    const elTimerProgress = document.getElementById('timerProgress');
+    const elBtnTimerToggle = document.getElementById('btnTimerToggle');
+    const elBtnTimerReset = document.getElementById('btnTimerReset');
+    const elChkAutoTimer = document.getElementById('chkAutoTimer');
+    const elCustomTimerRow = document.getElementById('customTimerRow');
+    const elCustomMin = document.getElementById('customMin');
+    const elCustomSec = document.getElementById('customSec');
+    const elIconSoundOn = document.getElementById('iconSoundOn');
+    const elIconSoundOff = document.getElementById('iconSoundOff');
+
+    // Recorder & STT DOM
+    const elBtnRecord = document.getElementById('btnRecordToggle');
+    const elRecIndicator = document.getElementById('recIndicator');
+    const elRecLabel = document.getElementById('recButtonLabel');
+    const elWaveCanvas = document.getElementById('waveformCanvas');
+    const elSttLang = document.getElementById('sttLang');
+    const elSttNotice = document.getElementById('sttStatusNotice');
+    const elInterimBox = document.getElementById('interimBox');
+    const elTranscript = document.getElementById('transcriptInput');
+    const elWordCount = document.getElementById('wordCountDisplay');
+    const elWpmDisplay = document.getElementById('wpmDisplay');
+    const elRecordingsSection = document.getElementById('recordingsSection');
+    const elRecordingsList = document.getElementById('recordingsList');
+
+    // Grammar DOM
+    const elGrammarPanel = document.getElementById('grammarPanel');
+    const elGrammarBadge = document.getElementById('grammarEngineBadge');
+    const elGrammarHighlighted = document.getElementById('grammarHighlightedText');
+    const elGrammarIssues = document.getElementById('grammarIssuesList');
+    const elBtnApplyAll = document.getElementById('btnApplyAllFixes');
+    const elBtnCheckGrammar = document.getElementById('btnCheckGrammar');
+
+    // Toast
+    const elToast = document.getElementById('toast');
+    let toastTimer = null;
+
+    function showToast(msg) {
+      elToast.textContent = msg;
+      elToast.classList.remove('hidden');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => elToast.classList.add('hidden'), 2600);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function topicKey(part, num) {
+      return (part === 'part1' ? 'p1_' : 'p23_') + num;
+    }
+
+    function padNum(part, num) {
+      return part === 'part1' ? String(num).padStart(2, '0') : String(num).padStart(3, '0');
+    }
+
+    function getTopicList(part) {
+      return part === 'part1' ? DATA.part1 : DATA.part23;
+    }
+
+    function getCurrentTopic() {
+      const list = getTopicList(currentPart);
+      return list.find(t => t.num === currentTopicNum) || list[0];
+    }
+
+    // =========================================================================
+    // 3. SIDEBAR & TOPIC RENDERING
+    // =========================================================================
+    function openMobileSidebar() {
+      elSidebar.classList.remove('-translate-x-full');
+      elBackdrop.classList.remove('hidden');
+    }
+
+    function closeMobileSidebar() {
+      elSidebar.classList.add('-translate-x-full');
+      elBackdrop.classList.add('hidden');
+    }
+
+    function getFilteredTopics() {
+      const list = getTopicList(currentPart);
+      const q = searchQuery.trim().toLowerCase();
+      return list.filter(t => {
+        const key = topicKey(currentPart, t.num);
+        if (currentFilter === 'practiced' && !userState.practiced[key]) return false;
+        if (currentFilter === 'unpracticed' && userState.practiced[key]) return false;
+        if (currentFilter === 'bookmarked' && !userState.bookmarked[key]) return false;
+        if (!q) return true;
+        if (t.title.toLowerCase().includes(q) || String(t.num).includes(q)) return true;
+        if (currentPart === 'part1') {
+          return t.questions.some(qs => qs.toLowerCase().includes(q));
+        } else {
+          const inCue = t.cueCards.some(cc =>
+            cc.prompt.toLowerCase().includes(q) ||
+            (cc.bullets || []).some(b => b.toLowerCase().includes(q))
+          );
+          const inP3 = (t.part3 || []).some(qs => qs.toLowerCase().includes(q));
+          return inCue || inP3;
+        }
+      });
+    }
+
+    function renderSidebar() {
+      const items = getFilteredTopics();
+      if (items.length === 0) {
+        elTopicList.innerHTML = '<div class="p-6 text-center text-xs text-slate-400">Không tìm thấy chủ đề phù hợp.</div>';
+        return;
+      }
+
+      const html = items.map(t => {
+        const key = topicKey(currentPart, t.num);
+        const isActive = t.num === currentTopicNum;
+        const isPrac = !!userState.practiced[key];
+        const isBook = !!userState.bookmarked[key];
+        const numStr = padNum(currentPart, t.num);
+
+        return `
+          <button type="button" data-num="${t.num}"
+            class="topic-row w-full text-left px-3.5 py-2.5 flex items-center justify-between gap-2 transition ${
+              isActive
+                ? 'bg-brand-50 text-brand-900 border-l-4 border-brand-700 font-medium'
+                : 'hover:bg-slate-50 text-slate-700'
+            }">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="text-xs font-mono tabular-nums ${isActive ? 'text-brand-700 font-semibold' : 'text-slate-400'}">${numStr}</span>
+              <span class="text-sm truncate">${escapeHtml(t.title)}</span>
+            </div>
+            <div class="flex items-center gap-1 shrink-0">
+              ${isBook ? '<svg class="w-3.5 h-3.5 text-amber-500" fill="currentColor" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"/></svg>' : ''}
+              ${isPrac ? '<svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z" clip-rule="evenodd"/></svg>' : ''}
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      elTopicList.innerHTML = html;
+      elTopicList.querySelectorAll('.topic-row').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectTopic(currentPart, Number(btn.dataset.num));
+          closeMobileSidebar();
+        });
+      });
+    }
+
+    function renderTopicHeader(topic) {
+      const key = topicKey(currentPart, topic.num);
+      const isBook = !!userState.bookmarked[key];
+      const isPrac = !!userState.practiced[key];
+
+      elTopicPartBadge.textContent = (currentPart === 'part1' ? 'Part 1 • #' : 'Part 2 & 3 • #') + padNum(currentPart, topic.num);
+      elTopicTitle.textContent = topic.title;
+
+      // Bookmark button state
+      if (isBook) {
+        elBtnBookmark.className = 'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-amber-300 bg-amber-50 text-amber-800 transition';
+        elIconBookmark.setAttribute('fill', 'currentColor');
+      } else {
+        elBtnBookmark.className = 'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 text-slate-600 hover:bg-slate-50 transition';
+        elIconBookmark.setAttribute('fill', 'none');
+      }
+
+      // Practiced button state
+      if (isPrac) {
+        elBtnPracticed.className = 'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-emerald-300 bg-emerald-50 text-emerald-800 transition';
+        elIconPracticed.setAttribute('fill', 'currentColor');
+      } else {
+        elBtnPracticed.className = 'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 text-slate-600 hover:bg-slate-50 transition';
+        elIconPracticed.setAttribute('fill', 'none');
+      }
+    }
+
+    function renderQuestions(topic) {
+      if (currentPart === 'part1') {
+        const itemsHtml = topic.questions.map((q, idx) => {
+          const qKey = `p1_${topic.num}_q${idx}`;
+          const isFocused = focusedQuestionKey === qKey;
+          return `
+            <button type="button" data-qkey="${qKey}"
+              class="q-item w-full text-left p-3.5 rounded-xl border transition flex items-start gap-3 ${
+                isFocused
+                  ? 'border-brand-600 bg-brand-50/60 ring-2 ring-brand-500/20'
+                  : 'border-slate-200 bg-slate-50/50 hover:bg-slate-50 hover:border-slate-300'
+              }">
+              <span class="w-6 h-6 rounded-full text-xs font-semibold flex items-center justify-center shrink-0 mt-0.5 ${
+                isFocused ? 'bg-brand-700 text-white' : 'bg-white border border-slate-200 text-slate-600'
+              }">${idx + 1}</span>
+              <span class="text-sm sm:text-[15px] leading-relaxed text-slate-800 flex-1">${escapeHtml(q)}</span>
+              ${isFocused ? '<span class="text-[11px] font-medium text-brand-700 bg-white px-2 py-0.5 rounded-full border border-brand-200 shrink-0">Đang chọn</span>' : ''}
+            </button>
+          `;
+        }).join('');
+
+        elQuestionsContainer.innerHTML = `
+          <div class="flex items-center justify-between">
+            <p class="text-xs text-slate-500">Bấm vào từng câu hỏi để tập trung luyện câu đó</p>
+          </div>
+          <div class="space-y-2.5">${itemsHtml}</div>
+        `;
+      } else {
+        // Part 2 Cue Cards
+        const cueCardsHtml = topic.cueCards.map((cc, cIdx) => {
+          const bulletsHtml = (cc.bullets || []).map(b =>
+            `<li class="text-sm text-slate-700 leading-relaxed">${escapeHtml(b)}</li>`
+          ).join('');
+          const labelBadge = cc.label
+            ? `<span class="inline-block mb-1.5 px-2 py-0.5 rounded text-[11px] font-semibold bg-brand-100 text-brand-800">${escapeHtml(cc.label)}</span>`
+            : `<span class="inline-block mb-1.5 px-2 py-0.5 rounded text-[11px] font-semibold bg-brand-100 text-brand-800">Part 2 — Cue Card</span>`;
+          return `
+            <div class="p-4 sm:p-5 rounded-xl bg-slate-50 border border-slate-200 border-l-4 border-l-brand-700 space-y-2.5">
+              <div>${labelBadge}</div>
+              <p class="text-base font-semibold text-slate-900 leading-snug">${escapeHtml(cc.prompt)}</p>
+              ${bulletsHtml ? `<div class="pt-1"><p class="text-xs font-medium text-slate-500 mb-1.5">You should say:</p><ul class="list-disc pl-5 space-y-1">${bulletsHtml}</ul></div>` : ''}
+              ${cc.closing ? `<p class="text-sm font-medium text-slate-800 pt-1">${escapeHtml(cc.closing)}</p>` : ''}
+            </div>
+          `;
+        }).join('');
+
+        // Collapsible Prep Notes for Part 2
+        const noteKey = topicKey('part23', topic.num);
+        const savedNote = userState.notes[noteKey] || '';
+
+        const prepNotesHtml = `
+          <div class="border border-slate-200 rounded-xl overflow-hidden">
+            <div class="px-4 py-2.5 bg-slate-50 flex flex-wrap items-center justify-between gap-2">
+              <button id="btnTogglePrepNote" type="button" class="text-xs font-semibold text-slate-700 flex items-center gap-1.5 hover:text-brand-700">
+                <svg class="w-4 h-4 text-brand-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z"/>
+                </svg>
+                <span>Ghi chú chuẩn bị 1 phút (Part 2)</span>
+              </button>
+              <div class="flex items-center gap-2">
+                <button id="btnQuickPrepTimer" type="button" class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-white border border-slate-200 text-slate-700 hover:bg-brand-50 hover:border-brand-300 hover:text-brand-800">
+                  Bấm giờ chuẩn bị 1:00
+                </button>
+                <button id="btnQuickSpeakTimer" type="button" class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-brand-700 text-white hover:bg-brand-800">
+                  Bấm giờ nói 2:00
+                </button>
+              </div>
+            </div>
+            <div id="prepNoteBody" class="${savedNote ? '' : 'hidden'} p-3 bg-white border-t border-slate-100">
+              <textarea id="prepNoteInput" rows="3" placeholder="Ghi nhanh từ khóa, ý chính (Who, Where, When, Why)..."
+                class="w-full p-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-brand-600 focus:bg-white">${escapeHtml(savedNote)}</textarea>
+            </div>
+          </div>
+        `;
+
+        // Part 3 Questions
+        let part3Html = '';
+        if (topic.part3 && topic.part3.length > 0) {
+          const p3Items = topic.part3.map((q, idx) => {
+            const qKey = `p23_${topic.num}_q${idx}`;
+            const isFocused = focusedQuestionKey === qKey;
+            return `
+              <button type="button" data-qkey="${qKey}"
+                class="q-item w-full text-left p-3.5 rounded-xl border transition flex items-start gap-3 ${
+                  isFocused
+                    ? 'border-brand-600 bg-brand-50/60 ring-2 ring-brand-500/20'
+                    : 'border-slate-200 bg-slate-50/50 hover:bg-slate-50 hover:border-slate-300'
+                }">
+                <span class="w-6 h-6 rounded-full text-xs font-semibold flex items-center justify-center shrink-0 mt-0.5 ${
+                  isFocused ? 'bg-brand-700 text-white' : 'bg-white border border-slate-200 text-slate-600'
+                }">${idx + 1}</span>
+                <span class="text-sm sm:text-[15px] leading-relaxed text-slate-800 flex-1">${escapeHtml(q)}</span>
+                ${isFocused ? '<span class="text-[11px] font-medium text-brand-700 bg-white px-2 py-0.5 rounded-full border border-brand-200 shrink-0">Đang chọn</span>' : ''}
+              </button>
+            `;
+          }).join('');
+
+          part3Html = `
+            <div class="pt-2 space-y-2.5">
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500">Part 3 — Câu hỏi thảo luận</h3>
+              <div class="space-y-2">${p3Items}</div>
+            </div>
+          `;
+        }
+
+        elQuestionsContainer.innerHTML = cueCardsHtml + prepNotesHtml + part3Html;
+
+        // Bind Part 2 prep notes handlers
+        const btnToggleNote = document.getElementById('btnTogglePrepNote');
+        const noteBody = document.getElementById('prepNoteBody');
+        const noteInput = document.getElementById('prepNoteInput');
+        if (btnToggleNote && noteBody) {
+          btnToggleNote.addEventListener('click', () => {
+            noteBody.classList.toggle('hidden');
+            if (!noteBody.classList.contains('hidden') && noteInput) noteInput.focus();
+          });
+        }
+        if (noteInput) {
+          noteInput.addEventListener('input', () => {
+            userState.notes[noteKey] = noteInput.value;
+            saveState();
+          });
+        }
+        const btnQuickPrep = document.getElementById('btnQuickPrepTimer');
+        if (btnQuickPrep) {
+          btnQuickPrep.addEventListener('click', () => {
+            setTimerPreset(60, 'down');
+            startTimer();
+            showToast('Đang đếm 1 phút chuẩn bị Part 2');
+          });
+        }
+        const btnQuickSpeak = document.getElementById('btnQuickSpeakTimer');
+        if (btnQuickSpeak) {
+          btnQuickSpeak.addEventListener('click', () => {
+            setTimerPreset(120, 'down');
+            startTimer();
+            showToast('Đang đếm 2 phút nói Part 2');
+          });
+        }
+      }
+
+      // Bind clickable focus questions
+      elQuestionsContainer.querySelectorAll('.q-item').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const qk = btn.dataset.qkey;
+          focusedQuestionKey = (focusedQuestionKey === qk) ? null : qk;
+          renderQuestions(topic);
+        });
+      });
+    }
+
+    function selectTopic(part, num) {
+      currentPart = part;
+      currentTopicNum = num;
+      focusedQuestionKey = null;
+
+      // Update part tabs
+      if (part === 'part1') {
+        elTabPart1.className = 'py-1.5 text-xs font-semibold rounded-md transition bg-white text-brand-700 shadow-sm';
+        elTabPart23.className = 'py-1.5 text-xs font-semibold rounded-md transition text-slate-600 hover:text-slate-900';
+      } else {
+        elTabPart23.className = 'py-1.5 text-xs font-semibold rounded-md transition bg-white text-brand-700 shadow-sm';
+        elTabPart1.className = 'py-1.5 text-xs font-semibold rounded-md transition text-slate-600 hover:text-slate-900';
+      }
+
+      const topic = getCurrentTopic();
+      renderTopicHeader(topic);
+      renderQuestions(topic);
+      renderSidebar();
+      if (mockTestSet) renderMockTestBar();
+
+      // Auto-suggest appropriate timer when not running
+      if (!timerRunning) {
+        if (part === 'part1') setTimerPreset(45, 'down', true);
+        else setTimerPreset(120, 'down', true);
+      }
+    }
+
+    // =========================================================================
+    // 4. MOCK TEST GENERATOR
+    // =========================================================================
+    function generateMockTest() {
+      const p1Pool = [...DATA.part1];
+      const chosenP1 = [];
+      for (let i = 0; i < 3 && p1Pool.length > 0; i++) {
+        const idx = Math.floor(Math.random() * p1Pool.length);
+        chosenP1.push(p1Pool.splice(idx, 1)[0]);
+      }
+      const chosenP23 = DATA.part23[Math.floor(Math.random() * DATA.part23.length)];
+      mockTestSet = { p1: chosenP1, p23: chosenP23 };
+      elMockBar.classList.remove('hidden');
+      selectTopic('part1', chosenP1[0].num);
+      showToast('Đã tạo bộ đề thi thử gồm 3 chủ đề Part 1 và 1 chủ đề Part 2 & 3');
+    }
+
+    function renderMockTestBar() {
+      if (!mockTestSet) return;
+      const pills = [
+        ...mockTestSet.p1.map((t, i) => ({
+          part: 'part1',
+          num: t.num,
+          label: `P1.${i + 1}: ${t.title}`
+        })),
+        {
+          part: 'part23',
+          num: mockTestSet.p23.num,
+          label: `P2&3: ${mockTestSet.p23.title}`
+        }
+      ];
+
+      elMockSlots.innerHTML = pills.map(p => {
+        const active = (currentPart === p.part && currentTopicNum === p.num);
+        return `
+          <button type="button" data-part="${p.part}" data-num="${p.num}"
+            class="mock-pill px-2.5 py-1 rounded-lg text-xs font-medium transition ${
+              active
+                ? 'bg-brand-700 text-white shadow-sm'
+                : 'bg-white text-slate-700 border border-brand-200 hover:bg-brand-100'
+            }">
+            ${escapeHtml(p.label)}
+          </button>
+        `;
+      }).join('');
+
+      elMockSlots.querySelectorAll('.mock-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectTopic(btn.dataset.part, Number(btn.dataset.num));
+        });
+      });
+    }
+
+    // =========================================================================
+    // 5. TIMER & WEB AUDIO CHIME
+    // =========================================================================
+    function formatSeconds(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+    }
+
+    function playChime() {
+      if (chimeMuted) return;
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const now = ctx.currentTime;
+        [523.25, 659.25, 783.99].forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now + idx * 0.14);
+          gain.gain.setValueAtTime(0.001, now + idx * 0.14);
+          gain.gain.exponentialRampToValueAtTime(0.18, now + idx * 0.14 + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.14 + 0.45);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + idx * 0.14);
+          osc.stop(now + idx * 0.14 + 0.48);
+        });
+        setTimeout(() => { try { ctx.close(); } catch (e) {} }, 1200);
+      } catch (e) {
+        // Ignore audio errors
+      }
+    }
+
+    function updateTimerUI() {
+      if (timerMode === 'down') {
+        elTimerDisplay.textContent = formatSeconds(timerRemainingSec);
+        const pct = timerTotalSec > 0 ? Math.max(0, (timerRemainingSec / timerTotalSec) * 100) : 0;
+        elTimerProgress.style.width = pct + '%';
+
+        elTimerDisplay.classList.remove('text-slate-900', 'text-amber-600', 'text-rose-600');
+        elTimerProgress.classList.remove('bg-brand-600', 'bg-amber-500', 'bg-rose-600');
+
+        if (timerRemainingSec === 0) {
+          elTimerDisplay.classList.add('text-rose-600');
+          elTimerProgress.classList.add('bg-rose-600');
+        } else if (timerRemainingSec <= 15) {
+          elTimerDisplay.classList.add('text-amber-600');
+          elTimerProgress.classList.add('bg-amber-500');
+        } else {
+          elTimerDisplay.classList.add('text-slate-900');
+          elTimerProgress.classList.add('bg-brand-600');
+        }
+      } else {
+        elTimerDisplay.textContent = formatSeconds(timerElapsedSec);
+        elTimerDisplay.className = 'text-5xl font-bold tracking-tight text-slate-900 tabular-nums';
+        elTimerProgress.className = 'h-full bg-brand-600 transition-all duration-300 rounded-full';
+        elTimerProgress.style.width = ((timerElapsedSec % 60) / 60 * 100) + '%';
+      }
+
+      elBtnTimerToggle.textContent = timerRunning ? 'Tạm dừng' : 'Bắt đầu';
+    }
+
+    function setTimerPreset(seconds, mode, highlightButton = true, label = '') {
+      stopTimer();
+      timerMode = mode;
+      timerTotalSec = seconds;
+      timerRemainingSec = seconds;
+      timerElapsedSec = 0;
+
+      if (highlightButton) {
+        document.querySelectorAll('.timer-preset').forEach(b => {
+          const btnLabel = b.dataset.label || '';
+          const match = (b.dataset.mode === mode && Number(b.dataset.preset) === seconds && btnLabel === label);
+          b.className = match
+            ? 'timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 text-brand-800 border border-brand-200'
+            : 'timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200';
+        });
+      }
+      updateTimerUI();
+    }
+
+    function startTimer() {
+      if (timerRunning) return;
+      if (timerMode === 'down' && timerRemainingSec <= 0) {
+        timerRemainingSec = timerTotalSec;
+      }
+      timerRunning = true;
+      updateTimerUI();
+      timerInterval = setInterval(() => {
+        if (timerMode === 'down') {
+          timerRemainingSec -= 1;
+          timerElapsedSec += 1;
+          if (timerRemainingSec <= 0) {
+            timerRemainingSec = 0;
+            stopTimer();
+            playChime();
+            showToast('Hết giờ!');
+          }
+        } else {
+          timerElapsedSec += 1;
+        }
+        updateTimerUI();
+        updateWordStats();
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+      timerRunning = false;
+      updateTimerUI();
+    }
+
+    function resetTimer() {
+      stopTimer();
+      timerRemainingSec = timerTotalSec;
+      timerElapsedSec = 0;
+      updateTimerUI();
+      updateWordStats();
+    }
+
+    // =========================================================================
+    // 6. AUDIO RECORDING, WAVEFORM & SPEECH-TO-TEXT
+    // =========================================================================
+    function drawIdleWave() {
+      const ctx = elWaveCanvas.getContext('2d');
+      const w = elWaveCanvas.width;
+      const h = elWaveCanvas.height;
+      ctx.clearRect(0, 0, w, h);
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(0, h / 2);
+      ctx.lineTo(w, h / 2);
+      ctx.stroke();
+    }
+
+    function startWaveLoop() {
+      if (!analyserNode) return;
+      const ctx = elWaveCanvas.getContext('2d');
+      const bufferLen = analyserNode.frequencyBinCount;
+      const dataArr = new Uint8Array(bufferLen);
+
+      function renderFrame() {
+        waveAnimId = requestAnimationFrame(renderFrame);
+        analyserNode.getByteFrequencyData(dataArr);
+        const w = elWaveCanvas.width;
+        const h = elWaveCanvas.height;
+        ctx.clearRect(0, 0, w, h);
+
+        const bars = 36;
+        const step = Math.floor(bufferLen / bars);
+        const barW = (w / bars) - 3;
+        for (let i = 0; i < bars; i++) {
+          const val = dataArr[i * step] / 255;
+          const barH = Math.max(4, val * (h - 6));
+          const x = i * (barW + 3);
+          const y = (h - barH) / 2;
+          ctx.fillStyle = val > 0.55 ? '#e11d48' : '#0d9488';
+          ctx.beginPath();
+          ctx.roundRect ? ctx.roundRect(x, y, barW, barH, 2) : ctx.rect(x, y, barW, barH);
+          ctx.fill();
+        }
+      }
+      renderFrame();
+    }
+
+    function stopWaveLoop() {
+      if (waveAnimId) {
+        cancelAnimationFrame(waveAnimId);
+        waveAnimId = null;
+      }
+      if (audioContext) {
+        try { audioContext.close(); } catch (e) {}
+        audioContext = null;
+        analyserNode = null;
+      }
+      drawIdleWave();
+    }
+
+    function startSpeechRecognition() {
+      if (!sttSupported) {
+        elSttNotice.textContent = 'Trình duyệt hiện tại không hỗ trợ Speech-to-Text tự động. Hệ thống vẫn ghi âm bình thường; bạn có thể nhập văn bản thủ công hoặc dùng Chrome/Edge.';
+        elSttNotice.classList.remove('hidden');
+        return;
+      }
+      elSttNotice.classList.add('hidden');
+      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      speechRec = new SpeechRec();
+      speechRec.continuous = true;
+      speechRec.interimResults = true;
+      speechRec.lang = elSttLang.value || 'en-US';
+
+      sttBaseTranscript = elTranscript.value.trim();
+      sttFinalBuffer = '';
+      sttFatalError = false;
+
+      speechRec.onresult = (event) => {
+        let interim = '';
+        for (let i = event.resultIndex; i < event.results.length; i++) {
+          const res = event.results[i];
+          if (res.isFinal) {
+            sttFinalBuffer += (sttFinalBuffer ? ' ' : '') + res[0].transcript.trim();
+          } else {
+            interim += res[0].transcript;
+          }
+        }
+        const combined = [sttBaseTranscript, sttFinalBuffer].filter(Boolean).join(' ');
+        elTranscript.value = combined;
+        updateWordStats();
+
+        if (interim.trim()) {
+          elInterimBox.textContent = 'Đang nghe: ' + interim.trim();
+          elInterimBox.classList.remove('hidden');
+        } else {
+          elInterimBox.classList.add('hidden');
+        }
+      };
+
+      speechRec.onerror = (event) => {
+        if (event.error === 'not-allowed' || event.error === 'service-not-allowed') {
+          sttFatalError = true;
+          elSttNotice.textContent = 'Quyền micro bị từ chối cho nhận diện giọng nói. Vui lòng cấp quyền micro trong trình duyệt.';
+          elSttNotice.classList.remove('hidden');
+        } else if (event.error === 'network' || event.error === 'audio-capture') {
+          sttFatalError = true;
+          elSttNotice.textContent = event.error === 'network'
+            ? 'Lỗi kết nối mạng khi nhận diện giọng nói. Vui lòng kiểm tra Internet hoặc nhập văn bản thủ công.'
+            : 'Không thể thu âm từ micro cho nhận diện giọng nói. Vui lòng kiểm tra thiết bị micro.';
+          elSttNotice.classList.remove('hidden');
+        }
+      };
+
+      speechRec.onend = () => {
+        // Auto-restart if user is still recording (Chrome stops after silence)
+        if (isRecording && speechRec && !sttFatalError) {
+          sttBaseTranscript = elTranscript.value.trim();
+          sttFinalBuffer = '';
+          try { speechRec.start(); } catch (e) {}
+        } else {
+          elInterimBox.classList.add('hidden');
+        }
+      };
+
+      try {
+        speechRec.start();
+      } catch (e) {
+        // Ignore duplicate start
+      }
+    }
+
+    function stopSpeechRecognition() {
+      if (speechRec) {
+        const ref = speechRec;
+        speechRec = null;
+        try { ref.stop(); } catch (e) {}
+      }
+      elInterimBox.classList.add('hidden');
+    }
+
+    async function startRecording() {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        elSttNotice.textContent = 'Trình duyệt không hỗ trợ ghi âm micro (getUserMedia). Bạn vẫn có thể nhập văn bản để kiểm tra ngữ pháp.';
+        elSttNotice.classList.remove('hidden');
+        return;
+      }
+
+      try {
+        mediaStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      } catch (err) {
+        elSttNotice.textContent = 'Không thể truy cập micro. Vui lòng cho phép trình duyệt sử dụng micro rồi thử lại.';
+        elSttNotice.classList.remove('hidden');
+        return;
+      }
+
+      elSttNotice.classList.add('hidden');
+      isRecording = true;
+      audioChunks = [];
+      recordStartTime = Date.now();
+
+      // Setup waveform visualizer
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        audioContext = new AudioCtx();
+        const src = audioContext.createMediaStreamSource(mediaStream);
+        analyserNode = audioContext.createAnalyser();
+        analyserNode.fftSize = 256;
+        src.connect(analyserNode);
+        startWaveLoop();
+      } catch (e) {}
+
+      // Setup MediaRecorder
+      let mimeType = '';
+      if (window.MediaRecorder && MediaRecorder.isTypeSupported) {
+        if (MediaRecorder.isTypeSupported('audio/webm;codecs=opus')) mimeType = 'audio/webm;codecs=opus';
+        else if (MediaRecorder.isTypeSupported('audio/webm')) mimeType = 'audio/webm';
+        else if (MediaRecorder.isTypeSupported('audio/mp4')) mimeType = 'audio/mp4';
+        else if (MediaRecorder.isTypeSupported('audio/ogg')) mimeType = 'audio/ogg';
+      }
+
+      try {
+        mediaRecorder = mimeType ? new MediaRecorder(mediaStream, { mimeType }) : new MediaRecorder(mediaStream);
+      } catch (e) {
+        try {
+          mediaRecorder = new MediaRecorder(mediaStream);
+        } catch (fallbackErr) {
+          isRecording = false;
+          stopWaveLoop();
+          if (mediaStream) {
+            mediaStream.getTracks().forEach(t => t.stop());
+            mediaStream = null;
+          }
+          if (audioContext && typeof audioContext.close === 'function') {
+            audioContext.close().catch(() => {});
+            audioContext = null;
+          }
+          analyserNode = null;
+          mediaRecorder = null;
+          elSttNotice.textContent = 'Không thể khởi tạo bộ ghi âm (MediaRecorder) trên trình duyệt này. Bạn vẫn có thể nhập văn bản để kiểm tra ngữ pháp.';
+          elSttNotice.classList.remove('hidden');
+          return;
+        }
+      }
+
+      mediaRecorder.ondataavailable = (e) => {
+        if (e.data && e.data.size > 0) audioChunks.push(e.data);
+      };
+
+      mediaRecorder.onstop = () => {
+        const durationSec = Math.max(1, Math.round((Date.now() - recordStartTime) / 1000));
+        const type = (mediaRecorder && mediaRecorder.mimeType) || 'audio/webm';
+        const ext = type.includes('ogg') ? 'ogg' : (type.includes('mp4') ? 'm4a' : 'webm');
+        const blob = new Blob(audioChunks, { type });
+        const url = URL.createObjectURL(blob);
+        const topic = getCurrentTopic();
+        const now = new Date();
+        const timeStr = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
+
+        recordings.unshift({
+          id: 'rec_' + Date.now(),
+          url,
+          ext,
+          label: `${currentPart === 'part1' ? 'P1' : 'P2&3'} #${padNum(currentPart, topic.num)} — ${topic.title}`,
+          timeStr,
+          durationSec
+        });
+        renderRecordings();
+      };
+
+      mediaRecorder.start(250);
+      startSpeechRecognition();
+
+      if (elChkAutoTimer.checked && !timerRunning) {
+        startTimer();
+      }
+
+      elBtnRecord.className = 'inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800 transition shrink-0';
+      elRecIndicator.className = 'w-2.5 h-2.5 rounded-full bg-rose-500 rec-dot';
+      elRecLabel.textContent = 'Dừng ghi âm';
+    }
+
+    function stopRecording() {
+      isRecording = false;
+      stopSpeechRecognition();
+      stopWaveLoop();
+
+      if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+        try { mediaRecorder.stop(); } catch (e) {}
+      }
+      if (mediaStream) {
+        mediaStream.getTracks().forEach(t => t.stop());
+        mediaStream = null;
+      }
+
+      elBtnRecord.className = 'inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-rose-600 text-white hover:bg-rose-700 transition shrink-0';
+      elRecIndicator.className = 'w-2.5 h-2.5 rounded-full bg-white';
+      elRecLabel.textContent = 'Bắt đầu ghi âm & STT';
+    }
+
+    function renderRecordings() {
+      if (recordings.length === 0) {
+        elRecordingsSection.classList.add('hidden');
+        return;
+      }
+      elRecordingsSection.classList.remove('hidden');
+      elRecordingsList.innerHTML = recordings.map(rec => `
+        <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-2 text-xs">
+            <span class="font-medium text-slate-700 truncate">${escapeHtml(rec.label)}</span>
+            <div class="flex items-center gap-2 shrink-0 text-slate-400">
+              <span class="tabular-nums">${rec.timeStr} • ${formatSeconds(rec.durationSec)}</span>
+              <a href="${rec.url}" download="${rec.id}.${rec.ext}" class="text-brand-700 hover:underline font-medium">Tải về</a>
+              <button type="button" data-del="${rec.id}" class="del-rec text-slate-400 hover:text-rose-600">Xóa</button>
+            </div>
+          </div>
+          <audio controls src="${rec.url}" class="w-full h-8"></audio>
+        </div>
+      `).join('');
+
+      elRecordingsList.querySelectorAll('.del-rec').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.del;
+          const idx = recordings.findIndex(r => r.id === id);
+          if (idx >= 0) {
+            URL.revokeObjectURL(recordings[idx].url);
+            recordings.splice(idx, 1);
+            renderRecordings();
+          }
+        });
+      });
+    }
+
+    function updateWordStats() {
+      const text = elTranscript.value.trim();
+      const words = text ? text.split(/\s+/).filter(Boolean).length : 0;
+      elWordCount.textContent = `${words} từ`;
+      if (words > 0 && timerElapsedSec >= 5) {
+        const wpm = Math.round((words / timerElapsedSec) * 60);
+        elWpmDisplay.textContent = `${wpm} từ/phút`;
+        elWpmDisplay.classList.remove('hidden');
+      } else {
+        elWpmDisplay.classList.add('hidden');
+      }
+    }
+
+    // =========================================================================
+    // 7. GRAMMAR CHECKER (LANGUAGETOOL API + LOCAL ESL FALLBACK ENGINE)
+    // =========================================================================
+    function translateLtCategory(catId, issueType) {
+      const id = (catId || '').toUpperCase();
+      const it = (issueType || '').toLowerCase();
+      if (id.includes('TYPO') || it === 'misspelling') return 'spell';
+      if (id.includes('STYLE') || id.includes('REDUNDANCY') || id.includes('COLLOQUIAL') || it === 'style') return 'style';
+      return 'grammar';
+    }
+
+    function runLocalGrammarEngine(text) {
+      const matches = [];
+      function addMatch(offset, length, category, message, replacements) {
+        // Avoid overlapping matches
+        const end = offset + length;
+        const overlaps = matches.some(m => !(end <= m.offset || offset >= m.offset + m.length));
+        if (!overlaps && length > 0) {
+          matches.push({ offset, length, category, message, replacements });
+        }
+      }
+
+      const rules = [
+        // Common ESL / Vietnamese-learner errors
+        { re: /\bI very like\b/gi, cat: 'grammar', msg: 'Không dùng "very" trước động từ "like". Hãy dùng "really like".', rep: ['I really like'] },
+        { re: /\b(I am|I'm|he is|she is|they are|we are)\s+agree\b/gi, cat: 'grammar', msg: '"Agree" là động từ thường, không cần động từ to-be phía trước.', rep: (m) => { const subj = m.replace(/\s*(?:am|is|are|'m)\s+agree$/i, '').trim(); const verb = /^(he|she)$/i.test(subj) ? 'agrees' : 'agree'; return [`${subj} ${verb}`]; } },
+        { re: /\bdepend\s+of\b/gi, cat: 'grammar', msg: 'Động từ "depend" đi với giới từ "on", không dùng "of".', rep: ['depend on'] },
+        { re: /\bdepends\s+of\b/gi, cat: 'grammar', msg: 'Động từ "depends" đi với giới từ "on", không dùng "of".', rep: ['depends on'] },
+        { re: /\bdiscuss\s+about\b/gi, cat: 'grammar', msg: '"Discuss" là ngoại động từ, không dùng "about" phía sau.', rep: ['discuss'] },
+        { re: /\bdiscussed\s+about\b/gi, cat: 'grammar', msg: '"Discussed" không đi kèm giới từ "about".', rep: ['discussed'] },
+        { re: /\bexplain\s+me\b/gi, cat: 'grammar', msg: 'Cấu trúc đúng là "explain to me".', rep: ['explain to me'] },
+        { re: /\blisten\s+music\b/gi, cat: 'grammar', msg: 'Thiếu giới từ "to" sau động từ "listen".', rep: ['listen to music'] },
+        { re: /\bgo\s+to\s+home\b/gi, cat: 'grammar', msg: 'Không dùng "to" trước "home".', rep: ['go home'] },
+        { re: /\bgo\s+to\s+abroad\b/gi, cat: 'grammar', msg: 'Không dùng "to" trước "abroad".', rep: ['go abroad'] },
+        { re: /\bmore\s+(better|worse|easier|cheaper|faster|bigger|smaller|older|younger|happier)\b/gi, cat: 'grammar', msg: 'Lỗi so sánh hơn kép — bỏ "more" trước tính từ đã chia so sánh hơn.', rep: (m) => [m.replace(/^more\s+/i, '')] },
+        { re: /\bdespite\s+of\b/gi, cat: 'grammar', msg: 'Dùng "despite" (không có "of") hoặc "in spite of".', rep: ['despite', 'in spite of'] },
+        { re: /\bmarry\s+with\b/gi, cat: 'grammar', msg: '"Marry" không đi với "with" (dùng "marry someone" hoặc "get married to").', rep: ['marry'] },
+        { re: /\bmake\s+(my|your|his|her|their|our)?\s*homework\b/gi, cat: 'grammar', msg: 'Cụm từ tự nhiên là "do homework", không dùng "make".', rep: (m) => [m.replace(/^make/i, 'do')] },
+        { re: /\bdo\s+a\s+mistake\b/gi, cat: 'grammar', msg: 'Cụm từ tự nhiên là "make a mistake".', rep: ['make a mistake'] },
+        { re: /\bmake\s+a\s+photo\b/gi, cat: 'grammar', msg: 'Cụm từ tự nhiên là "take a photo".', rep: ['take a photo'] },
+        { re: /\baccording\s+to\s+me\b/gi, cat: 'style', msg: 'Không nên dùng "according to me". Hãy dùng "in my opinion" hoặc "from my perspective".', rep: ['in my opinion', 'from my perspective'] },
+        { re: /\bin\s+the\s+internet\b/gi, cat: 'grammar', msg: 'Giới từ đúng là "on the internet".', rep: ['on the internet'] },
+        // Uncountable / irregular plurals
+        { re: /\b(informations|advices|equipments|furnitures|homeworks|knowledges|luggages|traffics|researches)\b/gi, cat: 'grammar', msg: 'Danh từ không đếm được, không thêm "-s".', rep: (m) => [m.slice(0, -1)] },
+        { re: /\b(childrens|peoples|mens|womens)\b/gi, cat: 'grammar', msg: 'Danh từ số nhiều bất quy tắc, không thêm "-s".', rep: (m) => [m.slice(0, -1)] },
+        // Subject-verb agreement
+        { re: /\b(he|she|it)\s+don't\b/gi, cat: 'grammar', msg: 'Chủ ngữ ngôi thứ ba số ít đi với "doesn\'t".', rep: (m) => [m.replace(/don't/i, "doesn't")] },
+        { re: /\b(he|she|it)\s+have\b/gi, cat: 'grammar', msg: 'Chủ ngữ ngôi thứ ba số ít đi với "has".', rep: (m) => [m.replace(/have/i, 'has')] },
+        { re: /\bI\s+is\b/gi, cat: 'grammar', msg: 'Chủ ngữ "I" đi với "am".', rep: ['I am'] },
+        { re: /\b(they|we|you)\s+is\b/gi, cat: 'grammar', msg: 'Chủ ngữ số nhiều đi với "are".', rep: (m) => [m.replace(/is/i, 'are')] },
+        { re: /\b(they|we|you)\s+was\b/gi, cat: 'grammar', msg: 'Chủ ngữ số nhiều ở quá khứ đi với "were".', rep: (m) => [m.replace(/was/i, 'were')] },
+        { re: /\bpeople\s+is\b/gi, cat: 'grammar', msg: '"People" là danh từ số nhiều, đi với "are".', rep: ['people are'] },
+        { re: /\b(everyone|everybody|someone|somebody)\s+are\b/gi, cat: 'grammar', msg: 'Đại từ bất định này chia động từ số ít ("is").', rep: (m) => [m.replace(/are/i, 'is')] },
+        { re: /\bthere\s+is\s+(many|a lot of|several|two|three|four|five|some)\s+[a-z]+s\b/gi, cat: 'grammar', msg: 'Danh từ số nhiều phía sau nên dùng "there are".', rep: (m) => [m.replace(/^there\s+is/i, 'there are')] },
+        // Articles a / an
+        { re: /\ba\s+(apple|orange|umbrella|hour|honest|interesting|important|expensive|easy|old|idea|exam|example|area|animal|activity|opportunity|experience)\b/gi, cat: 'grammar', msg: 'Dùng mạo từ "an" trước âm nguyên âm.', rep: (m) => [m.replace(/^a\s+/i, 'an ')] },
+        { re: /\ban\s+(book|car|house|university|user|useful|unique|friend|job|place|person|student|teacher|city|country|problem)\b/gi, cat: 'grammar', msg: 'Dùng mạo từ "a" trước âm phụ âm.', rep: (m) => [m.replace(/^an\s+/i, 'a ')] },
+        // Standalone lowercase i
+        { re: /(^|\s)i(\s|[.,!?']|$)/g, cat: 'spell', msg: 'Đại từ "I" luôn phải viết hoa.', rep: (m) => [m.replace('i', 'I')] },
+        // Repeated words
+        { re: /\b([a-zA-Z]+)\s+\1\b/gi, cat: 'spell', msg: 'Lặp từ liên tiếp.', rep: (m) => [m.split(/\s+/)[0]] },
+        // Spoken filler words
+        { re: /\b(um|uh|uhm|umm|er|err)\b/gi, cat: 'style', msg: 'Từ đệm khi nói — hãy thử tạm dừng ngắn thay vì dùng âm đệm.', rep: [''] },
+        // Common typos
+        { re: /\b(becuase|becouse|beacuse)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "because".', rep: ['because'] },
+        { re: /\b(definately|definitly)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "definitely".', rep: ['definitely'] },
+        { re: /\b(enviroment)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "environment".', rep: ['environment'] },
+        { re: /\b(goverment)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "government".', rep: ['government'] },
+        { re: /\b(recieve)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "receive".', rep: ['receive'] },
+        { re: /\b(seperate)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "separate".', rep: ['separate'] },
+        { re: /\b(untill)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "until".', rep: ['until'] },
+        { re: /\b(wich)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "which".', rep: ['which'] },
+        { re: /\b(thier)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "their".', rep: ['their'] },
+        { re: /\b(freind)\b/gi, cat: 'spell', msg: 'Lỗi chính tả của "friend".', rep: ['friend'] },
+        { re: /\b(alot)\b/gi, cat: 'spell', msg: 'Viết tách thành "a lot".', rep: ['a lot'] }
+      ];
+
+      rules.forEach(rule => {
+        let m;
+        rule.re.lastIndex = 0;
+        while ((m = rule.re.exec(text)) !== null) {
+          let offset = m.index;
+          let matchedStr = m[0];
+          // For standalone 'i' rule, trim surrounding spaces
+          if (rule.re.source === '(^|\\s)i(\\s|[.,!?\']|$)') {
+            const leadSpace = m[1] ? m[1].length : 0;
+            offset += leadSpace;
+            matchedStr = 'i';
+            addMatch(offset, 1, rule.cat, rule.msg, ['I']);
+            continue;
+          }
+          const reps = typeof rule.rep === 'function' ? rule.rep(matchedStr) : rule.rep;
+          addMatch(offset, matchedStr.length, rule.cat, rule.msg, reps);
+        }
+      });
+
+      // Sentence capitalization check
+      const sentRe = /(^|[.!?]\s+)([a-z])/g;
+      let sm;
+      while ((sm = sentRe.exec(text)) !== null) {
+        const idx = sm.index + sm[1].length;
+        addMatch(idx, 1, 'spell', 'Chữ cái đầu câu nên viết hoa.', [sm[2].toUpperCase()]);
+      }
+
+      matches.sort((a, b) => a.offset - b.offset);
+      return matches;
+    }
+
+    function invalidateGrammarResults() {
+      grammarReqId += 1;
+      currentGrammarMatches = [];
+      currentGrammarText = '';
+      elGrammarPanel.classList.add('hidden');
+      if (elBtnApplyAll) elBtnApplyAll.classList.add('hidden');
+    }
+
+    async function checkGrammar() {
+      const text = elTranscript.value.trim();
+      if (!text) {
+        showToast('Hãy ghi âm hoặc nhập câu trả lời tiếng Anh trước khi kiểm tra.');
+        return;
+      }
+
+      const reqId = ++grammarReqId;
+      elBtnCheckGrammar.disabled = true;
+      elBtnCheckGrammar.classList.add('opacity-60');
+      const prevBtnHtml = elBtnCheckGrammar.innerHTML;
+      elBtnCheckGrammar.textContent = 'Đang kiểm tra...';
+
+      let matches = [];
+      let engineLabel = 'LanguageTool Online';
+
+      try {
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 7000);
+        const body = new URLSearchParams({
+          text: text,
+          language: elSttLang.value || 'en-US'
+        });
+
+        const resp = await fetch('https://api.languagetool.org/v2/check', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: body.toString(),
+          signal: controller.signal
+        });
+        clearTimeout(timeoutId);
+
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const data = await resp.json();
+        matches = (data.matches || []).map(m => ({
+          offset: m.offset,
+          length: m.length,
+          category: translateLtCategory(m.rule && m.rule.category && m.rule.category.id, m.rule && m.rule.issueType),
+          message: m.message || m.shortMessage || 'Gợi ý chỉnh sửa',
+          replacements: (m.replacements || []).slice(0, 4).map(r => r.value)
+        }));
+      } catch (err) {
+        engineLabel = 'Bộ kiểm tra nội bộ';
+        matches = runLocalGrammarEngine(text);
+      } finally {
+        if (reqId === grammarReqId) {
+          elBtnCheckGrammar.disabled = false;
+          elBtnCheckGrammar.classList.remove('opacity-60');
+          elBtnCheckGrammar.innerHTML = prevBtnHtml;
+        }
+      }
+
+      if (reqId !== grammarReqId || elTranscript.value.trim() !== text) {
+        return;
+      }
+
+      currentGrammarText = text;
+      currentGrammarMatches = matches.filter(m => m.length > 0).sort((a, b) => a.offset - b.offset);
+      renderGrammarResults(engineLabel);
+    }
+
+    function renderGrammarResults(engineLabel) {
+      elGrammarPanel.classList.remove('hidden');
+      if (engineLabel) elGrammarBadge.textContent = engineLabel;
+
+      const text = currentGrammarText;
+      const matches = currentGrammarMatches;
+
+      // Build highlighted text
+      let html = '';
+      let cursor = 0;
+      matches.forEach((m, idx) => {
+        if (m.offset < cursor) return;
+        html += escapeHtml(text.slice(cursor, m.offset));
+        const cls = m.category === 'spell' ? 'gr-spell' : (m.category === 'style' ? 'gr-style' : 'gr-err');
+        html += `<span class="${cls}" data-midx="${idx}" title="${escapeHtml(m.message)}">${escapeHtml(text.slice(m.offset, m.offset + m.length))}</span>`;
+        cursor = m.offset + m.length;
+      });
+      html += escapeHtml(text.slice(cursor));
+      elGrammarHighlighted.innerHTML = html;
+
+      if (matches.length === 0) {
+        elBtnApplyAll.classList.add('hidden');
+        elGrammarIssues.innerHTML = `
+          <div class="md:col-span-2 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm flex items-center gap-2.5">
+            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+              <path fill-rule="evenodd" d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z" clip-rule="evenodd"/>
+            </svg>
+            <span>Không phát hiện lỗi ngữ pháp hay chính tả nào trong đoạn văn bản hiện tại.</span>
+          </div>
+        `;
+        return;
+      }
+
+      const hasAnyRep = matches.some(m => m.replacements && m.replacements.length > 0);
+      elBtnApplyAll.classList.toggle('hidden', !hasAnyRep);
+
+      elGrammarIssues.innerHTML = matches.map((m, idx) => {
+        const original = text.slice(m.offset, m.offset + m.length);
+        const catMeta = m.category === 'spell'
+          ? { label: 'Chính tả', badge: 'bg-amber-100 text-amber-800' }
+          : m.category === 'style'
+            ? { label: 'Diễn đạt', badge: 'bg-sky-100 text-sky-800' }
+            : { label: 'Ngữ pháp', badge: 'bg-rose-100 text-rose-800' };
+
+        const repButtons = (m.replacements || []).map((rep, rIdx) => `
+          <button type="button" data-midx="${idx}" data-ridx="${rIdx}"
+            class="apply-fix px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 text-brand-800 border border-brand-200 hover:bg-brand-700 hover:text-white transition">
+            ${rep === '' ? 'Xóa bỏ' : escapeHtml(rep)}
+          </button>
+        `).join('');
+
+        return `
+          <div id="issueCard_${idx}" class="p-3.5 rounded-xl border border-slate-200 bg-white space-y-2 transition">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded text-[11px] font-semibold ${catMeta.badge}">${catMeta.label}</span>
+              <button type="button" data-ignore="${idx}" class="ignore-fix text-[11px] text-slate-400 hover:text-slate-600">Bỏ qua</button>
+            </div>
+            <div class="text-xs">
+              <span class="line-through text-rose-600 font-medium">${escapeHtml(original)}</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">${escapeHtml(m.message)}</p>
+            ${repButtons ? `<div class="flex flex-wrap gap-1.5 pt-1">${repButtons}</div>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      // Click highlighted span to focus card
+      elGrammarHighlighted.querySelectorAll('[data-midx]').forEach(sp => {
+        sp.addEventListener('click', () => {
+          const card = document.getElementById('issueCard_' + sp.dataset.midx);
+          if (card) {
+            card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            card.classList.add('ring-2', 'ring-brand-500');
+            setTimeout(() => card.classList.remove('ring-2', 'ring-brand-500'), 1400);
+          }
+        });
+      });
+
+      // Apply single fix
+      elGrammarIssues.querySelectorAll('.apply-fix').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const mIdx = Number(btn.dataset.midx);
+          const rIdx = Number(btn.dataset.ridx);
+          applyGrammarFix(mIdx, rIdx);
+        });
+      });
+
+      // Ignore single issue
+      elGrammarIssues.querySelectorAll('.ignore-fix').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const mIdx = Number(btn.dataset.ignore);
+          currentGrammarMatches.splice(mIdx, 1);
+          renderGrammarResults();
+        });
+      });
+
+      elGrammarPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function applySingleReplacement(text, offset, length, rep) {
+      const before = text.slice(0, offset);
+      const after = text.slice(offset + length);
+      let combined = before + rep + after;
+      let delta = rep.length - length;
+
+      if (rep === '') {
+        if (before.endsWith(' ') && after.startsWith(' ')) {
+          combined = before + after.slice(1);
+          delta -= 1;
+        } else if (before.endsWith(' ') && /^[,.;:!?)]/.test(after)) {
+          combined = before.slice(0, -1) + after;
+          delta -= 1;
+        } else if (before.length === 0 && after.startsWith(' ')) {
+          combined = after.slice(1);
+          delta -= 1;
+        } else if (after.length === 0 && before.endsWith(' ')) {
+          combined = before.slice(0, -1);
+          delta -= 1;
+        }
+      }
+      return { text: combined, delta };
+    }
+
+    function applyGrammarFix(mIdx, rIdx) {
+      const m = currentGrammarMatches[mIdx];
+      if (!m) return;
+      const rep = m.replacements[rIdx];
+      const mStart = m.offset;
+      const mEnd = m.offset + m.length;
+      const { text: combined, delta } = applySingleReplacement(currentGrammarText, mStart, m.length, rep);
+
+      currentGrammarText = combined;
+
+      // Remove fixed match and any overlapping matches; shift subsequent matches
+      currentGrammarMatches = currentGrammarMatches
+        .filter((other, idx) => {
+          if (idx === mIdx) return false;
+          const oEnd = other.offset + other.length;
+          return (oEnd <= mStart || other.offset >= mEnd);
+        })
+        .map(other => (other.offset >= mEnd ? { ...other, offset: other.offset + delta } : other));
+
+      // Keep textarea & highlight offsets in sync
+      elTranscript.value = currentGrammarText;
+      updateWordStats();
+      renderGrammarResults();
+    }
+
+    function applyAllGrammarFixes() {
+      // Sort ascending so reverse iteration applies right-to-left cleanly without index drift
+      currentGrammarMatches.sort((a, b) => a.offset - b.offset || a.length - b.length);
+      let lastAppliedStart = Infinity;
+      for (let i = currentGrammarMatches.length - 1; i >= 0; i--) {
+        const m = currentGrammarMatches[i];
+        if (!m || !m.replacements || m.replacements.length === 0) continue;
+        const mStart = m.offset;
+        const mEnd = m.offset + m.length;
+        if (mEnd > lastAppliedStart) {
+          // Overlaps an already-applied fix further right; drop stale match
+          currentGrammarMatches.splice(i, 1);
+          continue;
+        }
+        const rep = m.replacements[0];
+        const { text: nextText, delta } = applySingleReplacement(currentGrammarText, mStart, m.length, rep);
+        currentGrammarText = nextText;
+        lastAppliedStart = mStart;
+        currentGrammarMatches.splice(i, 1);
+
+        // Shift all remaining matches located after this edit (and drop any overlapping unfixed match)
+        for (let j = currentGrammarMatches.length - 1; j >= 0; j--) {
+          const other = currentGrammarMatches[j];
+          const oEnd = other.offset + other.length;
+          if (other.offset >= mEnd) {
+            other.offset += delta;
+          } else if (!(oEnd <= mStart)) {
+            currentGrammarMatches.splice(j, 1);
+            if (j < i) i--;
+          }
+        }
+      }
+      elTranscript.value = currentGrammarText;
+      updateWordStats();
+      renderGrammarResults();
+      showToast('Đã áp dụng tất cả gợi ý chỉnh sửa.');
+    }
+
+    // =========================================================================
+    // 8. EVENT BINDINGS & INIT
+    // =========================================================================
+    document.getElementById('btnMobileMenu').addEventListener('click', openMobileSidebar);
+    elBackdrop.addEventListener('click', closeMobileSidebar);
+
+    elTabPart1.addEventListener('click', () => {
+      if (currentPart !== 'part1') selectTopic('part1', 1);
+    });
+    elTabPart23.addEventListener('click', () => {
+      if (currentPart !== 'part23') selectTopic('part23', 1);
+    });
+
+    elSearchInput.addEventListener('input', () => {
+      searchQuery = elSearchInput.value;
+      elBtnClearSearch.classList.toggle('hidden', !searchQuery);
+      renderSidebar();
+    });
+
+    elBtnClearSearch.addEventListener('click', () => {
+      elSearchInput.value = '';
+      searchQuery = '';
+      elBtnClearSearch.classList.add('hidden');
+      renderSidebar();
+      elSearchInput.focus();
+    });
+
+    document.querySelectorAll('.filter-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-pill').forEach(b => {
+          b.className = b === btn
+            ? 'filter-pill px-2.5 py-1 rounded-full text-xs font-medium bg-brand-700 text-white'
+            : 'filter-pill px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200';
+        });
+        renderSidebar();
+      });
+    });
+
+    elBtnBookmark.addEventListener('click', () => {
+      const key = topicKey(currentPart, currentTopicNum);
+      userState.bookmarked[key] = !userState.bookmarked[key];
+      saveState();
+      renderTopicHeader(getCurrentTopic());
+      renderSidebar();
+    });
+
+    elBtnPracticed.addEventListener('click', () => {
+      const key = topicKey(currentPart, currentTopicNum);
+      userState.practiced[key] = !userState.practiced[key];
+      saveState();
+      renderTopicHeader(getCurrentTopic());
+      renderSidebar();
+    });
+
+    document.getElementById('btnPrevTopic').addEventListener('click', () => {
+      const list = getTopicList(currentPart);
+      const idx = list.findIndex(t => t.num === currentTopicNum);
+      const prevIdx = idx > 0 ? idx - 1 : list.length - 1;
+      selectTopic(currentPart, list[prevIdx].num);
+    });
+
+    document.getElementById('btnNextTopic').addEventListener('click', () => {
+      const list = getTopicList(currentPart);
+      const idx = list.findIndex(t => t.num === currentTopicNum);
+      const nextIdx = (idx + 1) % list.length;
+      selectTopic(currentPart, list[nextIdx].num);
+    });
+
+    document.getElementById('btnRandomTopic').addEventListener('click', () => {
+      const list = getFilteredTopics();
+      const pool = list.length > 0 ? list : getTopicList(currentPart);
+      const picked = pool[Math.floor(Math.random() * pool.length)];
+      selectTopic(currentPart, picked.num);
+      showToast(`Chủ đề ngẫu nhiên: ${picked.title}`);
+    });
+
+    document.getElementById('btnMockTest').addEventListener('click', generateMockTest);
+    document.getElementById('btnRefreshMock').addEventListener('click', generateMockTest);
+    document.getElementById('btnCloseMock').addEventListener('click', () => {
+      mockTestSet = null;
+      elMockBar.classList.add('hidden');
+    });
+
+    // Timer events
+    document.querySelectorAll('.timer-preset').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.preset === 'custom') {
+          elCustomTimerRow.classList.remove('hidden');
+          document.querySelectorAll('.timer-preset').forEach(b => {
+            b.className = b === btn
+              ? 'timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 text-brand-800 border border-brand-200'
+              : 'timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200';
+          });
+          return;
+        }
+        elCustomTimerRow.classList.add('hidden');
+        setTimerPreset(Number(btn.dataset.preset), btn.dataset.mode, false);
+        document.querySelectorAll('.timer-preset').forEach(b => {
+          b.className = b === btn
+            ? 'timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 text-brand-800 border border-brand-200'
+            : 'timer-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200';
+        });
+      });
+    });
+
+    document.getElementById('btnApplyCustom').addEventListener('click', () => {
+      const mins = Math.max(0, Math.min(59, parseInt(elCustomMin.value, 10) || 0));
+      const secs = Math.max(0, Math.min(59, parseInt(elCustomSec.value, 10) || 0));
+      const total = mins * 60 + secs;
+      if (total <= 0) {
+        showToast('Vui lòng nhập thời gian lớn hơn 0 giây.');
+        return;
+      }
+      setTimerPreset(total, 'down', false);
+      showToast(`Đã đặt đồng hồ ${formatSeconds(total)}`);
+    });
+
+    elBtnTimerToggle.addEventListener('click', () => {
+      if (timerRunning) stopTimer();
+      else startTimer();
+    });
+    elBtnTimerReset.addEventListener('click', resetTimer);
+
+    document.getElementById('btnMuteChime').addEventListener('click', () => {
+      chimeMuted = !chimeMuted;
+      elIconSoundOn.classList.toggle('hidden', chimeMuted);
+      elIconSoundOff.classList.toggle('hidden', !chimeMuted);
+      showToast(chimeMuted ? 'Đã tắt âm báo hết giờ' : 'Đã bật âm báo hết giờ');
+    });
+
+    // Recorder & Transcript events
+    elBtnRecord.addEventListener('click', () => {
+      if (isRecording) stopRecording();
+      else startRecording();
+    });
+
+    elTranscript.addEventListener('input', () => {
+      updateWordStats();
+      invalidateGrammarResults();
+    });
+
+    document.getElementById('btnCopyTranscript').addEventListener('click', async () => {
+      const text = elTranscript.value.trim();
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast('Đã sao chép văn bản.');
+      } catch (e) {
+        elTranscript.select();
+        document.execCommand('copy');
+        showToast('Đã sao chép văn bản.');
+      }
+    });
+
+    document.getElementById('btnClearTranscript').addEventListener('click', () => {
+      elTranscript.value = '';
+      updateWordStats();
+      invalidateGrammarResults();
+    });
+
+    document.getElementById('btnClearRecordings').addEventListener('click', () => {
+      recordings.forEach(r => URL.revokeObjectURL(r.url));
+      recordings = [];
+      renderRecordings();
+    });
+
+    elBtnCheckGrammar.addEventListener('click', checkGrammar);
+    elBtnApplyAll.addEventListener('click', applyAllGrammarFixes);
+
+    // Initial render
+    drawIdleWave();
+    selectTopic('part1', 1);
+    updateTimerUI();
+    updateWordStats();
+  })();
+  </script>
+</body>
+</html>

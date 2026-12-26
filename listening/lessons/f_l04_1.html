@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOUNDATION • Test 1: Working as a makeup trainee  (Questions 11–20)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.clip-status { font-size: 12px; font-weight: 600; color: var(--accent); min-width: 110px; }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+.q-content th { background: #f8fafc; }
+.q-sub { margin: 0 0 8px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.clip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
+.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.spk { color: var(--ink); }
+.clip-chip {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #bfdbfe;
+  background: #fff;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.clip-chip:hover { background: var(--accent); color: #fff; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #f8fafc;
+}
+.ev-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ev-q { font-size: 14px; }
+.ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
+.ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS FOUNDATION</span>
+    <span>L4: Part 2 (1) — Test 1: Working as a makeup trainee  (Questions 11–20)</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="f_l03_4.html">← Bài trước</a>
+    <a class="btn btn-sm" href="f_l04_2.html">Bài sau →</a>
+  </div>
+</header>
+
+<div class="audio-dock">
+  <div class="audio-inner">
+    <audio id="player" controls preload="metadata" src="../audio/foundation/f_l04_1.mp3"></audio>
+    <div class="speed-group">
+      <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+      <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+      <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+      <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+    </div>
+    <span class="clip-status" id="clipStatus"></span>
+  </div>
+</div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Nghe theo câu</h2>
+    </div>
+    <div class="q-content"><p class="q-inst">Questions 11-16</p>
+<p class="q-inst">Choose the correct letter, A, B or C.</p>
+<p class="q-line">Working as a makeup trainee</p>
+<p class="q-line">11  What should trainees always expect to get when working on low budget short films?</p>
+<p class="q-line">A   travel expenses</p>
+<p class="q-line">B   a minimum wage</p>
+<p class="q-line">C   meals</p>
+<p class="q-line">12  According to the speaker, on big budget films trainees may get experience of</p>
+<p class="q-line">A   makeup for special effects.</p>
+<p class="q-line">B   working with different ethnicities.</p>
+<p class="q-line">C   creating a variety of hair styles.</p>
+<p class="q-line">13  The speaker says a problem for makeup artists is</p>
+<p class="q-line">A   dealing with difficult directors.</p>
+<p class="q-line">B   being shouted at by their supervisor.</p>
+<p class="q-line">C   waiting around for hours doing nothing.</p>
+<p class="q-line">14  How did the speaker feel when she met famous actors for the first time?</p>
+<p class="q-line">A   very shy</p>
+<p class="q-line">B   very proud</p>
+<p class="q-line">C   very disappointed</p>
+<p class="q-line">15  What advice does the speaker give about makeup kits?</p>
+<p class="q-line">A   Always carry a basic kit with you.</p>
+<p class="q-line">B   Only buy the best products for a makeup kit.</p>
+<p class="q-line">C   Ask other makeup artists to check your kit.</p>
+<p class="q-line">16  What advice does the speaker give about creating a portfolio?</p>
+<p class="q-line">A   Keep print and digital photos.</p>
+<p class="q-line">B   Only include a small selection of photos.</p>
+<p class="q-line">C   Get permission to use photos.</p>
+<p class="q-inst">Questions 17-20</p>
+<p class="q-inst">What ability is required for each of the following duties?</p>
+<p class="q-inst">Write the correct letter, A, B, or C, next to Questions 17-20.</p>
+<p class="q-line">A   being well-organised</p>
+<p class="q-line">B   being flexible</p>
+<p class="q-line">C   working quickly</p>
+<p class="q-line">Duties</p>
+<p class="q-line">17  Prepping an actor   ……………</p>
+<p class="q-line">18  Continuity   ……………</p>
+<p class="q-line">19  General   ……………</p>
+<p class="q-line">20  Applying makeup   ……………</p></div>
+    <div class="clip-bar"><button type="button" class="btn btn-sm clip-btn" data-start="81.9" data-end="103.9" data-q="11">▶ Q11</button><button type="button" class="btn btn-sm clip-btn" data-start="112.8" data-end="134.8" data-q="12">▶ Q12</button><button type="button" class="btn btn-sm clip-btn" data-start="143.7" data-end="165.7" data-q="13">▶ Q13</button><button type="button" class="btn btn-sm clip-btn" data-start="174.6" data-end="196.6" data-q="14">▶ Q14</button><button type="button" class="btn btn-sm clip-btn" data-start="205.5" data-end="227.5" data-q="15">▶ Q15</button><button type="button" class="btn btn-sm clip-btn" data-start="236.5" data-end="258.5" data-q="16">▶ Q16</button><button type="button" class="btn btn-sm clip-btn" data-start="310.1" data-end="332.1" data-q="17">▶ Q17</button><button type="button" class="btn btn-sm clip-btn" data-start="332.9" data-end="354.9" data-q="18">▶ Q18</button><button type="button" class="btn btn-sm clip-btn" data-start="355.6" data-end="377.6" data-q="19">▶ Q19</button><button type="button" class="btn btn-sm clip-btn" data-start="378.4" data-end="400.4" data-q="20">▶ Q20</button></div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="11">
+          <label class="ans-q" for="in-11">Q11</label>
+          <input type="text" id="in-11" class="ans-input" data-q="11" placeholder="Question 11 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="81.9" data-end="103.9" data-q="11">▶</button>
+          <span class="ans-fb" id="fb-11"></span>
+        </div>
+        <div class="ans-row" data-q="12">
+          <label class="ans-q" for="in-12">Q12</label>
+          <input type="text" id="in-12" class="ans-input" data-q="12" placeholder="Question 12 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="112.8" data-end="134.8" data-q="12">▶</button>
+          <span class="ans-fb" id="fb-12"></span>
+        </div>
+        <div class="ans-row" data-q="13">
+          <label class="ans-q" for="in-13">Q13</label>
+          <input type="text" id="in-13" class="ans-input" data-q="13" placeholder="Question 13 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="143.7" data-end="165.7" data-q="13">▶</button>
+          <span class="ans-fb" id="fb-13"></span>
+        </div>
+        <div class="ans-row" data-q="14">
+          <label class="ans-q" for="in-14">Q14</label>
+          <input type="text" id="in-14" class="ans-input" data-q="14" placeholder="Question 14 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="174.6" data-end="196.6" data-q="14">▶</button>
+          <span class="ans-fb" id="fb-14"></span>
+        </div>
+        <div class="ans-row" data-q="15">
+          <label class="ans-q" for="in-15">Q15</label>
+          <input type="text" id="in-15" class="ans-input" data-q="15" placeholder="Question 15 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="205.5" data-end="227.5" data-q="15">▶</button>
+          <span class="ans-fb" id="fb-15"></span>
+        </div>
+        <div class="ans-row" data-q="16">
+          <label class="ans-q" for="in-16">Q16</label>
+          <input type="text" id="in-16" class="ans-input" data-q="16" placeholder="Question 16 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="236.5" data-end="258.5" data-q="16">▶</button>
+          <span class="ans-fb" id="fb-16"></span>
+        </div>
+        <div class="ans-row" data-q="17">
+          <label class="ans-q" for="in-17">Q17</label>
+          <input type="text" id="in-17" class="ans-input" data-q="17" placeholder="Question 17 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="310.1" data-end="332.1" data-q="17">▶</button>
+          <span class="ans-fb" id="fb-17"></span>
+        </div>
+        <div class="ans-row" data-q="18">
+          <label class="ans-q" for="in-18">Q18</label>
+          <input type="text" id="in-18" class="ans-input" data-q="18" placeholder="Question 18 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="332.9" data-end="354.9" data-q="18">▶</button>
+          <span class="ans-fb" id="fb-18"></span>
+        </div>
+        <div class="ans-row" data-q="19">
+          <label class="ans-q" for="in-19">Q19</label>
+          <input type="text" id="in-19" class="ans-input" data-q="19" placeholder="Question 19 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="355.6" data-end="377.6" data-q="19">▶</button>
+          <span class="ans-fb" id="fb-19"></span>
+        </div>
+        <div class="ans-row" data-q="20">
+          <label class="ans-q" for="in-20">Q20</label>
+          <input type="text" id="in-20" class="ans-input" data-q="20" placeholder="Question 20 (Chọn chữ cái A–H)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="378.4" data-end="400.4" data-q="20">▶</button>
+          <span class="ans-fb" id="fb-20"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Hiện Transcript</button>
+    </div>
+    <div class="tr-body hidden" id="trBody">
+      
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 11: <strong>A</strong></span>
+                <button type="button" class="clip-chip" data-start="81.9" data-end="103.9" data-q="11">▶ Nghe đoạn Q11</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 12: <strong>B</strong></span>
+                <button type="button" class="clip-chip" data-start="112.8" data-end="134.8" data-q="12">▶ Nghe đoạn Q12</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 13: <strong>A</strong></span>
+                <button type="button" class="clip-chip" data-start="143.7" data-end="165.7" data-q="13">▶ Nghe đoạn Q13</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 14: <strong>A</strong></span>
+                <button type="button" class="clip-chip" data-start="174.6" data-end="196.6" data-q="14">▶ Nghe đoạn Q14</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 15: <strong>A</strong></span>
+                <button type="button" class="clip-chip" data-start="205.5" data-end="227.5" data-q="15">▶ Nghe đoạn Q15</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 16: <strong>C</strong></span>
+                <button type="button" class="clip-chip" data-start="236.5" data-end="258.5" data-q="16">▶ Nghe đoạn Q16</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 17: <strong>C</strong></span>
+                <button type="button" class="clip-chip" data-start="310.1" data-end="332.1" data-q="17">▶ Nghe đoạn Q17</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 18: <strong>A</strong></span>
+                <button type="button" class="clip-chip" data-start="332.9" data-end="354.9" data-q="18">▶ Nghe đoạn Q18</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 19: <strong>B</strong></span>
+                <button type="button" class="clip-chip" data-start="355.6" data-end="377.6" data-q="19">▶ Nghe đoạn Q19</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 20: <strong>C</strong></span>
+                <button type="button" class="clip-chip" data-start="378.4" data-end="400.4" data-q="20">▶ Nghe đoạn Q20</button>
+              </div>
+            </div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"11": "A", "12": "B", "13": "A", "14": "A", "15": "A", "16": "C", "17": "C", "18": "A", "19": "B", "20": "C"};
+const player = document.getElementById('player');
+const clipStatus = document.getElementById('clipStatus');
+let activeEnd = null;
+
+function skip(sec) {
+  activeEnd = null;
+  clipStatus.textContent = '';
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+function playClip(start, end, q) {
+  activeEnd = parseFloat(end);
+  clipStatus.textContent = 'Đang phát Q' + q;
+  const doSeek = () => {
+    player.currentTime = parseFloat(start);
+    player.play().catch(() => {});
+  };
+  if (player.readyState >= 1) doSeek();
+  else player.addEventListener('loadedmetadata', doSeek, { once: true });
+}
+
+player.addEventListener('timeupdate', () => {
+  if (activeEnd !== null && player.currentTime >= activeEnd) {
+    player.pause();
+    activeEnd = null;
+    clipStatus.textContent = '';
+  }
+});
+
+document.querySelectorAll('.clip-btn, .clip-chip').forEach(btn => {
+  btn.addEventListener('click', () => playClip(btn.dataset.start, btn.dataset.end, btn.dataset.q));
+});
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addWithParens = (p) => {
+    out.add(norm(p.replace(/[()]/g, '')));
+    out.add(norm(p.replace(/\([^)]*\)/g, '')));
+  };
+  parts.forEach(addWithParens);
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  // Support paired Choose-TWO questions sharing identical "X / Y" answer keys
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

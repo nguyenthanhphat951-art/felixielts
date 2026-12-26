@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PREP 1 • Part 1 — Children&#x27;s Engineering Workshops</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.clip-status { font-size: 12px; font-weight: 600; color: var(--accent); min-width: 110px; }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+.q-content th { background: #f8fafc; }
+.q-sub { margin: 0 0 8px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.clip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
+.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.spk { color: var(--ink); }
+.clip-chip {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #bfdbfe;
+  background: #fff;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.clip-chip:hover { background: var(--accent); color: #fff; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #f8fafc;
+}
+.ev-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ev-q { font-size: 14px; }
+.ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
+.ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS PREP 1</span>
+    <span>L1: Workshops — Part 1 — Children&#x27;s Engineering Workshops</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    
+    <a class="btn btn-sm" href="l01_2.html">Bài sau →</a>
+  </div>
+</header>
+
+<div class="audio-dock">
+  <div class="audio-inner">
+    <audio id="player" controls preload="metadata" src="../audio/prep1/l01_1.mp3"></audio>
+    <div class="speed-group">
+      <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+      <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+      <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+      <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+    </div>
+    <span class="clip-status" id="clipStatus"></span>
+  </div>
+</div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Nghe theo câu</h2>
+    </div>
+    <div class="q-content"><h4 class="q-sub">Part 1 — Children&#x27;s Engineering Workshops</h4>
+<p class="q-inst">Questions 1 - 10</p>
+<p class="q-inst">Complete the notes below.</p>
+<p class="q-inst">Write ONE WORD AND/OR A NUMBER for each answer.</p>
+<h4 class="q-sub">Children’s Engineering Workshops</h4>
+<h4 class="q-sub">Tiny Engineers (ages 4-5)</h4>
+<h4 class="q-sub">Activities</h4>
+<p class="q-line">● Create a cover for an 1 ………………… so they can drop it from a height</p>
+<p class="q-line">without breaking it.</p>
+<p class="q-line">● Take part in a competition to build the tallest 2 ………………… .</p>
+<p class="q-line">● Make a 3 ………………… powered by a balloon.</p>
+<h4 class="q-sub">Junior Engineers (ages 6-8)</h4>
+<h4 class="q-sub">Activities:</h4>
+<p class="q-line">● Build model cars, trucks and 4 ………………… and learn how to program</p>
+<p class="q-line">them so they can move.</p>
+<p class="q-line">● Take part in a competition to build the longest 5 ………………… using card</p>
+<p class="q-line">and wood.</p>
+<p class="q-line">● Create a short 6 ………………… with special software.</p>
+<p class="q-line">● Build, 7 ………………… and program a humanoid robot.</p>
+<p class="q-line">Cost for a five-week block: £50</p>
+<p class="q-line">Held on 8 ………………… from 10 am to 11 am</p>
+<h4 class="q-sub">Location</h4>
+<p class="q-line">Building 10A, 9 ………………… Industrial Estate, Grasford</p>
+<p class="q-line">Plenty of 10 ………………… is available.</p></div>
+    <div class="clip-bar"><button type="button" class="btn btn-sm clip-btn" data-start="113.0" data-end="130.0" data-q="1">▶ Q1</button><button type="button" class="btn btn-sm clip-btn" data-start="134.0" data-end="146.0" data-q="2">▶ Q2</button><button type="button" class="btn btn-sm clip-btn" data-start="147.0" data-end="165.0" data-q="3">▶ Q3</button><button type="button" class="btn btn-sm clip-btn" data-start="240.0" data-end="254.0" data-q="4">▶ Q4</button><button type="button" class="btn btn-sm clip-btn" data-start="265.0" data-end="280.0" data-q="5">▶ Q5</button><button type="button" class="btn btn-sm clip-btn" data-start="280.0" data-end="297.0" data-q="6">▶ Q6</button><button type="button" class="btn btn-sm clip-btn" data-start="315.0" data-end="323.0" data-q="7">▶ Q7</button><button type="button" class="btn btn-sm clip-btn" data-start="322.0" data-end="339.0" data-q="8">▶ Q8</button><button type="button" class="btn btn-sm clip-btn" data-start="343.0" data-end="366.0" data-q="9">▶ Q9</button><button type="button" class="btn btn-sm clip-btn" data-start="368.0" data-end="378.0" data-q="10">▶ Q10</button></div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="1">
+          <label class="ans-q" for="in-1">Q1</label>
+          <input type="text" id="in-1" class="ans-input" data-q="1" placeholder="Create a cover for an ___ (drop from height)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="113.0" data-end="130.0" data-q="1">▶</button>
+          <span class="ans-fb" id="fb-1"></span>
+        </div>
+        <div class="ans-row" data-q="2">
+          <label class="ans-q" for="in-2">Q2</label>
+          <input type="text" id="in-2" class="ans-input" data-q="2" placeholder="Build the tallest ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="134.0" data-end="146.0" data-q="2">▶</button>
+          <span class="ans-fb" id="fb-2"></span>
+        </div>
+        <div class="ans-row" data-q="3">
+          <label class="ans-q" for="in-3">Q3</label>
+          <input type="text" id="in-3" class="ans-input" data-q="3" placeholder="Make a ___ powered by a balloon" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="147.0" data-end="165.0" data-q="3">▶</button>
+          <span class="ans-fb" id="fb-3"></span>
+        </div>
+        <div class="ans-row" data-q="4">
+          <label class="ans-q" for="in-4">Q4</label>
+          <input type="text" id="in-4" class="ans-input" data-q="4" placeholder="Build model cars, trucks and ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="240.0" data-end="254.0" data-q="4">▶</button>
+          <span class="ans-fb" id="fb-4"></span>
+        </div>
+        <div class="ans-row" data-q="5">
+          <label class="ans-q" for="in-5">Q5</label>
+          <input type="text" id="in-5" class="ans-input" data-q="5" placeholder="Build the longest ___ (card &amp; wood)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="265.0" data-end="280.0" data-q="5">▶</button>
+          <span class="ans-fb" id="fb-5"></span>
+        </div>
+        <div class="ans-row" data-q="6">
+          <label class="ans-q" for="in-6">Q6</label>
+          <input type="text" id="in-6" class="ans-input" data-q="6" placeholder="Create a short ___ with special software" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="280.0" data-end="297.0" data-q="6">▶</button>
+          <span class="ans-fb" id="fb-6"></span>
+        </div>
+        <div class="ans-row" data-q="7">
+          <label class="ans-q" for="in-7">Q7</label>
+          <input type="text" id="in-7" class="ans-input" data-q="7" placeholder="Build, ___ and program a humanoid robot" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="315.0" data-end="323.0" data-q="7">▶</button>
+          <span class="ans-fb" id="fb-7"></span>
+        </div>
+        <div class="ans-row" data-q="8">
+          <label class="ans-q" for="in-8">Q8</label>
+          <input type="text" id="in-8" class="ans-input" data-q="8" placeholder="Held on ___ from 10 am to 11 am" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="322.0" data-end="339.0" data-q="8">▶</button>
+          <span class="ans-fb" id="fb-8"></span>
+        </div>
+        <div class="ans-row" data-q="9">
+          <label class="ans-q" for="in-9">Q9</label>
+          <input type="text" id="in-9" class="ans-input" data-q="9" placeholder="Building 10A, ___ Industrial Estate, Grasford" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="343.0" data-end="366.0" data-q="9">▶</button>
+          <span class="ans-fb" id="fb-9"></span>
+        </div>
+        <div class="ans-row" data-q="10">
+          <label class="ans-q" for="in-10">Q10</label>
+          <input type="text" id="in-10" class="ans-input" data-q="10" placeholder="Plenty of ___ is available" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="368.0" data-end="378.0" data-q="10">▶</button>
+          <span class="ans-fb" id="fb-10"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <div class=" tr-line" id="tr-line-0"><span><strong class="spk">WOMAN:</strong> Hello, Children&#x27;s Engineering Workshops.</span></div>
+<div class=" tr-line" id="tr-line-1"><span><strong class="spk">MAN:</strong> Oh, hello. I wanted some information about the workshops in the school holidays.</span></div>
+<div class=" tr-line" id="tr-line-2"><span><strong class="spk">WOMAN:</strong> Sure.</span></div>
+<div class=" tr-line" id="tr-line-3"><span><strong class="spk">MAN:</strong> I have two daughters who are interested. The younger one&#x27;s Lydia, she&#x27;s four. Do you take children as young as that?</span></div>
+<div class=" tr-line" id="tr-line-4"><span><strong class="spk">WOMAN:</strong> Yes, our Tiny Engineers workshop is for four- to five-year-olds.</span></div>
+<div class=" tr-line" id="tr-line-5"><span><strong class="spk">MAN:</strong> What sorts of activities do they do?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-6"><button type="button" class="clip-chip" data-start="113.0" data-end="130.0" data-q="1">▶ Q1</button><span><strong class="spk">WOMAN:</strong> All sorts. For example, they work together to design a special cover that goes round an egg, so that when it&#x27;s inside they can drop it from a height and it doesn&#x27;t break. Well, sometimes it does break, but that&#x27;s part of the fun!</span></div>
+<div class=" tr-line" id="tr-line-7"><span><strong class="spk">MAN:</strong> Right. And Lydia loves building things. Is there any opportunity for her to do that?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-8"><button type="button" class="clip-chip" data-start="134.0" data-end="146.0" data-q="2">▶ Q2</button><span><strong class="spk">WOMAN:</strong> Well, they have a competition to see who can make the highest tower. You&#x27;d be amazed how high they can go.</span></div>
+<div class=" tr-line" id="tr-line-9"><span><strong class="spk">MAN:</strong> Right.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-10"><button type="button" class="clip-chip" data-start="147.0" data-end="165.0" data-q="3">▶ Q3</button><span><strong class="spk">WOMAN:</strong> But they&#x27;re learning all the time as well as having fun. For example, one thing they do is to design and build a car that&#x27;s attached to a balloon, and the force of the air in that actually powers the car and makes it move along. They go really fast too.</span></div>
+<div class=" tr-line" id="tr-line-11"><span><strong class="spk">MAN:</strong> OK, well, all this sounds perfect.</span></div>
+<div class=" tr-line" id="tr-line-12"><span><strong class="spk">MAN:</strong> Now Carly, that&#x27;s my older daughter, has just had her seventh birthday, so presumably she&#x27;d be in a different group?</span></div>
+<div class=" tr-line" id="tr-line-13"><span><strong class="spk">WOMAN:</strong> Yes, she&#x27;d be in the Junior Engineers. That&#x27;s for children from six to eight.</span></div>
+<div class=" tr-line" id="tr-line-14"><span><strong class="spk">MAN:</strong> And do they do the same sorts of activities?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-15"><button type="button" class="clip-chip" data-start="240.0" data-end="254.0" data-q="4">▶ Q4</button><span><strong class="spk">WOMAN:</strong> Some are the same, but a bit more advanced. So they work out how to build model vehicles, things like cars and trucks, but also how to construct animals using the same sorts of material and technique, and then they learn how they can program them and make them move.</span></div>
+<div class=" tr-line" id="tr-line-16"><span><strong class="spk">MAN:</strong> So they learn a bit of coding?</span></div>
+<div class=" tr-line" id="tr-line-17"><span><strong class="spk">WOMAN:</strong> They do. They pick it up really quickly. We&#x27;re there to help if they need it, but they learn from one another too.</span></div>
+<div class=" tr-line" id="tr-line-18"><span><strong class="spk">MAN:</strong> Right. And do they have competitions too?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-19"><button type="button" class="clip-chip" data-start="265.0" data-end="280.0" data-q="5">▶ Q5</button><span><strong class="spk">WOMAN:</strong> Yes. With the Junior Engineers, it&#x27;s to use recycled materials like card and wood to build a bridge, and the longest one gets a prize.</span></div>
+<div class=" tr-line" id="tr-line-20"><span><strong class="spk">MAN:</strong> That sounds fun. I wouldn&#x27;t mind doing that myself!</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-21"><button type="button" class="clip-chip" data-start="280.0" data-end="297.0" data-q="6">▶ Q6</button><span><strong class="spk">WOMAN:</strong> Then they have something a bit different, which is to think up an idea for a five-minute movie and then film it, using special animation software. You&#x27;d be amazed what they come up with.</span></div>
+<div class=" tr-line" id="tr-line-22"><span><strong class="spk">MAN:</strong> And of course, that&#x27;s something they can put on their phone and take home to show all their friends.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-23"><button type="button" class="clip-chip" data-start="315.0" data-end="323.0" data-q="7">▶ Q7</button><span><strong class="spk">WOMAN:</strong> Exactly. And then they also build a robot in the shape of a human, and they decorate it and program it so that it can move its arms and legs.</span></div>
+<div class=" tr-line" id="tr-line-24"><span><strong class="spk">MAN:</strong> Perfect. So, is it the same price as the Tiny Engineers?</span></div>
+<div class=" tr-line" id="tr-line-25"><span><strong class="spk">WOMAN:</strong> It&#x27;s just a bit more: £50 for the five weeks.</span></div>
+<div class=" tr-line" id="tr-line-26"><span><strong class="spk">MAN:</strong> And are the classes on a Monday, too?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-27"><button type="button" class="clip-chip" data-start="322.0" data-end="339.0" data-q="8">▶ Q8</button><span><strong class="spk">WOMAN:</strong> They used to be, but we found it didn&#x27;t give our staff enough time to clear up after the first workshop, so we moved them to Wednesdays. The classes are held in the morning from ten to eleven.</span></div>
+<div class=" tr-line" id="tr-line-28"><span><strong class="spk">MAN:</strong> OK, that&#x27;s better for me actually. And what about the location? Where exactly are the workshops held?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-29"><button type="button" class="clip-chip" data-start="343.0" data-end="366.0" data-q="9">▶ Q9</button><span><strong class="spk">WOMAN:</strong> They&#x27;re in Building 10A—there&#x27;s a big sign on the door, you can&#x27;t miss it—and that&#x27;s in Fradstone Industrial Estate.</span></div>
+<div class=" tr-line" id="tr-line-30"><span><strong class="spk">MAN:</strong> Sorry?</span></div>
+<div class=" tr-line" id="tr-line-31"><span><strong class="spk">WOMAN:</strong> Fradstone—that&#x27;s F-R-A-D-S-T-O-N-E.</span></div>
+<div class=" tr-line" id="tr-line-32"><span><strong class="spk">MAN:</strong> And that&#x27;s in Grasford, isn&#x27;t it?</span></div>
+<div class=" tr-line" id="tr-line-33"><span><strong class="spk">WOMAN:</strong> Yes, up past the station.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-34"><button type="button" class="clip-chip" data-start="368.0" data-end="378.0" data-q="10">▶ Q10</button><span><strong class="spk">MAN:</strong> And will I have any parking problems there?</span></div>
+<div class=" tr-line" id="tr-line-35"><span><strong class="spk">WOMAN:</strong> No, there&#x27;s always plenty available. So would you like to enrol Lydia and Carly now?</span></div>
+<div class=" tr-line" id="tr-line-36"><span><strong class="spk">MAN:</strong> OK.</span></div>
+<div class=" tr-line" id="tr-line-37"><span><strong class="spk">WOMAN:</strong> So can I have your full name...</span></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"1": "egg", "2": "tower", "3": "car", "4": "animals", "5": "bridge", "6": "movie / film", "7": "decorate", "8": "Wednesdays", "9": "Fradstone", "10": "parking"};
+const player = document.getElementById('player');
+const clipStatus = document.getElementById('clipStatus');
+let activeEnd = null;
+
+function skip(sec) {
+  activeEnd = null;
+  clipStatus.textContent = '';
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+function playClip(start, end, q) {
+  activeEnd = parseFloat(end);
+  clipStatus.textContent = 'Đang phát Q' + q;
+  const doSeek = () => {
+    player.currentTime = parseFloat(start);
+    player.play().catch(() => {});
+  };
+  if (player.readyState >= 1) doSeek();
+  else player.addEventListener('loadedmetadata', doSeek, { once: true });
+}
+
+player.addEventListener('timeupdate', () => {
+  if (activeEnd !== null && player.currentTime >= activeEnd) {
+    player.pause();
+    activeEnd = null;
+    clipStatus.textContent = '';
+  }
+});
+
+document.querySelectorAll('.clip-btn, .clip-chip').forEach(btn => {
+  btn.addEventListener('click', () => playClip(btn.dataset.start, btn.dataset.end, btn.dataset.q));
+});
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addWithParens = (p) => {
+    out.add(norm(p.replace(/[()]/g, '')));
+    out.add(norm(p.replace(/\([^)]*\)/g, '')));
+  };
+  parts.forEach(addWithParens);
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  // Support paired Choose-TWO questions sharing identical "X / Y" answer keys
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

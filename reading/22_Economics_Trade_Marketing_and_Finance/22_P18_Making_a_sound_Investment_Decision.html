@@ -1,0 +1,2652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Making a sound Investment Decision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-soft: #f8fafc;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --primary: #1d4ed8;
+    --primary-hover: #1e40af;
+    --primary-soft: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --font-size-base: 15px;
+    --header-h: 58px;
+    --hlbar-h: 44px;
+    --footer-h: 58px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    height: 100%;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow: hidden;
+  }
+
+  /* Row 1: Top Bar */
+  .topbar {
+    height: var(--header-h);
+    background: #0f172a;
+    color: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    gap: 12px;
+    border-bottom: 1px solid #1e293b;
+    z-index: 30;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 14.5px;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
+
+  .brand-badge {
+    background: #2563eb;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 6px;
+    letter-spacing: 0.04em;
+  }
+
+  .passage-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.09);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+    max-width: 420px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .timer-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .timer-pill.low { border-color: #ef4444; color: #fca5a5; }
+
+  .icon-btn {
+    background: rgba(255, 255, 255, 0.08);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 7px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+
+  .icon-btn:hover { background: rgba(255, 255, 255, 0.18); color: #fff; }
+  .icon-btn.active { background: #eab308; color: #0f172a; border-color: #facc15; }
+
+  .submit-btn {
+    background: #16a34a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s;
+    white-space: nowrap;
+  }
+
+  .submit-btn:hover { background: #15803d; }
+
+  /* Row 2: Fixed Highlight & Auto-POS Toolbar */
+  .highlight-toolbar {
+    min-height: var(--hlbar-h);
+    background: #1e293b;
+    color: #e2e8f0;
+    border-bottom: 1px solid #334155;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 6px 16px;
+    gap: 8px 12px;
+    z-index: 25;
+  }
+
+  .hl-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .hl-sep {
+    width: 1px;
+    height: 20px;
+    background: rgba(148, 163, 184, 0.28);
+    margin: 0 2px;
+    flex-shrink: 0;
+  }
+
+  .hl-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #e2e8f0;
+    border-radius: 7px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+  }
+
+  .hl-btn:hover {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+  }
+
+  .hl-btn.click-hl-on {
+    background: rgba(59, 130, 246, 0.24);
+    border-color: #60a5fa;
+    color: #dbeafe;
+  }
+
+  .hl-btn.pos-all.active {
+    background: #f8fafc;
+    border-color: #ffffff;
+    color: #0f172a;
+  }
+
+  .hl-btn.pos-noun.active {
+    background: #dbeafe;
+    border-color: #3b82f6;
+    color: #1e3a8a;
+  }
+
+  .hl-btn.pos-verb.active {
+    background: #dcfce7;
+    border-color: #22c55e;
+    color: #14532d;
+  }
+
+  .hl-btn.pos-adj.active {
+    background: #ffedd5;
+    border-color: #f97316;
+    color: #7c2d12;
+  }
+
+  .pos-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  .pos-dot-n { background: #3b82f6; }
+  .pos-dot-v { background: #22c55e; }
+  .pos-dot-adj { background: #f97316; }
+
+  .brush-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(15, 23, 42, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    padding: 3px 8px;
+  }
+
+  .brush-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #94a3b8;
+    margin-right: 2px;
+  }
+
+  .brush-dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: transform 0.12s, box-shadow 0.12s;
+    padding: 0;
+  }
+
+  .brush-dot:hover { transform: scale(1.12); }
+  .brush-dot.active {
+    border-color: #ffffff;
+    box-shadow: 0 0 0 2px #0f172a inset;
+    transform: scale(1.12);
+  }
+
+  .brush-yellow { background: #fde047; }
+  .brush-blue   { background: #93c5fd; }
+  .brush-green  { background: #86efac; }
+  .brush-orange { background: #fdba74; }
+
+  /* Split Workspace */
+  .split-workspace {
+    display: flex;
+    height: calc(100vh - var(--header-h) - var(--hlbar-h) - var(--footer-h));
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .pane {
+    height: 100%;
+    overflow-y: auto;
+    padding: 24px 28px 40px;
+    background: var(--surface);
+  }
+
+  .pane-left {
+    width: 50%;
+    min-width: 280px;
+    border-right: 1px solid var(--border);
+    background: #ffffff;
+  }
+
+  .resizer {
+    width: 7px;
+    background: var(--border-light);
+    cursor: col-resize;
+    flex-shrink: 0;
+    position: relative;
+    transition: background 0.15s;
+  }
+
+  .resizer:hover, .resizer.dragging { background: #3b82f6; }
+
+  .resizer::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 2px;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 36px;
+    border-radius: 2px;
+    background: #94a3b8;
+  }
+
+  .pane-right {
+    flex: 1;
+    min-width: 300px;
+    background: var(--surface-soft);
+  }
+
+  /* Passage Styling */
+  .passage-header {
+    border-bottom: 2px solid var(--border-light);
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+  }
+
+  .passage-kicker {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+  }
+
+  .passage-title {
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.35;
+  }
+
+  .passage-quote {
+    margin-top: 10px;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13.5px;
+    font-style: italic;
+    color: var(--text-muted);
+    line-height: 1.6;
+    background: #f8fafc;
+    border-left: 3px solid #94a3b8;
+    padding: 8px 12px;
+    border-radius: 0 8px 8px 0;
+  }
+
+  .glossary-box {
+    margin-top: 18px;
+    padding: 12px 14px;
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--text-muted);
+  }
+
+  .glossary-box h4 {
+    font-size: 13px;
+    font-weight: 800;
+    color: #0f172a;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+  }
+
+  /* Seamless Word Tokens & Separators */
+  .w-token {
+    cursor: pointer;
+    border-radius: 4px;
+    padding: 1px 3px;
+    margin: 0;
+    transition: background-color 0.12s ease;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  body.click-hl-paused .w-token { cursor: text; }
+  .w-token:hover { background-color: rgba(148, 163, 184, 0.16); }
+  body.click-hl-paused .w-token:hover { background-color: transparent; }
+
+  .w-sep {
+    padding: 1px 0;
+    margin: 0;
+    border-radius: 0;
+    transition: background-color 0.12s ease;
+  }
+
+  .w-token.hl-join-right {
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .w-token.hl-join-left {
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  /* Auto-POS Flat Pastel Ribbons */
+  .passage-view.pos-on-n .w-token[data-pos="n"]:not(.pos-suppressed) {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+  }
+
+  .passage-view.pos-on-v .w-token[data-pos="v"]:not(.pos-suppressed) {
+    background-color: #dcfce7;
+    color: #14532d;
+  }
+
+  .passage-view.pos-on-adj .w-token[data-pos="adj"]:not(.pos-suppressed) {
+    background-color: #ffedd5;
+    color: #9a3412;
+  }
+
+  /* Manual Highlights & Seamless Bridges */
+  .w-token.hl-yellow, .w-sep.hl-yellow { background-color: #fef08a !important; color: #0f172a !important; }
+  .w-token.hl-blue,   .w-sep.hl-blue   { background-color: #dbeafe !important; color: #1e3a8a !important; }
+  .w-token.hl-green,  .w-sep.hl-green  { background-color: #dcfce7 !important; color: #14532d !important; }
+  .w-token.hl-orange, .w-sep.hl-orange { background-color: #ffedd5 !important; color: #9a3412 !important; }
+
+  /* Sentence-Level Evidence Flash */
+  .ev-sent {
+    border-radius: 4px;
+    transition: background-color 0.35s ease, box-shadow 0.35s ease;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  .ev-sent.flash {
+    background-color: #fde047 !important;
+    box-shadow: 0 0 0 3px #facc15, 0 2px 12px rgba(234, 179, 8, 0.45);
+    animation: evPulse 0.9s ease-in-out 2;
+  }
+
+  @keyframes evPulse {
+    0%, 100% { box-shadow: 0 0 0 3px #facc15, 0 2px 12px rgba(234, 179, 8, 0.45); }
+    50% { box-shadow: 0 0 0 5px #eab308, 0 4px 18px rgba(234, 179, 8, 0.7); }
+  }
+
+  .para-block {
+    margin-bottom: 18px;
+    padding: 8px 10px;
+    border-radius: 10px;
+  }
+
+  .para-text {
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: var(--font-size-base);
+    line-height: 1.85;
+    color: #1e293b;
+    text-align: left;
+  }
+
+  .sec-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 24px;
+    padding: 0 7px;
+    border-radius: 6px;
+    background: #1e293b;
+    color: #fff;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    margin-right: 8px;
+    vertical-align: 1px;
+  }
+
+  .para-summary-wrap {
+    margin-top: 10px;
+    display: none;
+  }
+
+  body.show-summaries .para-summary-wrap { display: block; }
+
+  .para-summary-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 4px;
+    display: block;
+  }
+
+  .para-summary-input {
+    width: 100%;
+    min-height: 44px;
+    resize: vertical;
+    border: 1px dashed #94a3b8;
+    border-radius: 7px;
+    padding: 7px 10px;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    background: #f8fafc;
+    color: var(--text);
+  }
+
+  .para-summary-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: #fff;
+  }
+
+  /* Questions Pane Styling */
+  .q-group {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  }
+
+  .q-group-title {
+    font-size: 15.5px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 6px;
+  }
+
+  .q-instructions {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.55;
+    margin-bottom: 14px;
+    background: #f8fafc;
+    border-left: 3px solid var(--primary);
+    padding: 8px 12px;
+    border-radius: 0 8px 8px 0;
+  }
+
+  .q-instructions strong { color: #0f172a; }
+
+  .q-item {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    margin-bottom: 10px;
+    background: #fff;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .q-item:last-child { margin-bottom: 0; }
+  .q-item.is-correct { border-color: #86efac; background: var(--success-bg); }
+  .q-item.is-wrong { border-color: #fca5a5; background: var(--danger-bg); }
+
+  .q-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .q-stem {
+    font-size: var(--font-size-base);
+    line-height: 1.55;
+    color: #0f172a;
+  }
+
+  .q-num-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 26px;
+    height: 24px;
+    padding: 0 6px;
+    border-radius: 6px;
+    background: #e2e8f0;
+    color: #0f172a;
+    font-size: 12.5px;
+    font-weight: 800;
+    margin-right: 8px;
+    flex-shrink: 0;
+  }
+
+  .flag-btn {
+    background: transparent;
+    border: 1px solid var(--border-light);
+    color: #94a3b8;
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-size: 12px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .flag-btn.flagged {
+    background: var(--warn-bg);
+    border-color: #f59e0b;
+    color: var(--warn);
+    font-weight: 700;
+  }
+
+  /* Choice pills & MCQ */
+  .tf-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-left: 34px;
+  }
+
+  .tf-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #fff;
+    transition: all 0.15s;
+  }
+
+  .tf-label:hover { border-color: var(--primary); background: var(--primary-soft); }
+  .tf-label input { accent-color: var(--primary); cursor: pointer; }
+  .tf-label.selected { border-color: var(--primary); background: var(--primary-soft); color: var(--primary); }
+
+  .mcq-options {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-left: 34px;
+  }
+
+  .mcq-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 11px;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.45;
+    cursor: pointer;
+    background: #fff;
+    transition: all 0.15s;
+  }
+
+  .mcq-label:hover { border-color: var(--primary); background: var(--primary-soft); }
+  .mcq-label.selected { border-color: var(--primary); background: var(--primary-soft); font-weight: 600; }
+  .mcq-label input { margin-top: 3px; accent-color: var(--primary); cursor: pointer; }
+
+  /* Notes, Tables, Diagrams & Inline Blanks */
+  .notes-box {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: var(--font-size-base);
+    line-height: 1.9;
+  }
+
+  .notes-box h4 {
+    font-size: 15px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 6px;
+  }
+
+  .notes-subhead {
+    font-weight: 700;
+    color: #1e293b;
+    margin-top: 10px;
+    margin-bottom: 4px;
+  }
+
+  .notes-list { padding-left: 20px; }
+  .notes-list li { margin-bottom: 8px; }
+
+  .ielts-table-wrap {
+    overflow-x: auto;
+    margin-bottom: 8px;
+  }
+
+  .ielts-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    background: #fff;
+  }
+
+  .ielts-table th, .ielts-table td {
+    border: 1px solid var(--border);
+    padding: 9px 10px;
+    text-align: left;
+    vertical-align: middle;
+    line-height: 1.45;
+  }
+
+  .ielts-table th {
+    background: #f1f5f9;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  .diagram-card {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+
+  .diagram-card svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .wordbank-box {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+  }
+
+  .wordbank-title {
+    font-size: 13px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  .wordbank-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .wb-chip {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 5px 11px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #1e293b;
+  }
+
+  .blank-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    vertical-align: baseline;
+  }
+
+  .blank-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #1e293b;
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 800;
+    min-width: 22px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 0 5px;
+  }
+
+  .blank-input {
+    width: 150px;
+    padding: 4px 9px;
+    border: 1.5px solid #94a3b8;
+    border-radius: 6px;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #0f172a;
+    background: #fff;
+  }
+
+  .blank-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  }
+
+  .blank-input.is-correct { border-color: #16a34a; background: var(--success-bg); color: var(--success); }
+  .blank-input.is-wrong { border-color: #dc2626; background: var(--danger-bg); color: var(--danger); }
+
+  .blank-select {
+    padding: 5px 10px;
+    border: 1.5px solid #94a3b8;
+    border-radius: 6px;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    background: #fff;
+    color: #0f172a;
+    cursor: pointer;
+    max-width: 100%;
+  }
+
+  .blank-select.is-correct { border-color: #16a34a; background: var(--success-bg); color: var(--success); }
+  .blank-select.is-wrong { border-color: #dc2626; background: var(--danger-bg); color: var(--danger); }
+
+  /* Matrix Table & Headings Box */
+  .matrix-wrap { overflow-x: auto; }
+
+  .matrix-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+
+  .matrix-table th, .matrix-table td {
+    border: 1px solid var(--border-light);
+    padding: 8px 6px;
+    text-align: center;
+  }
+
+  .matrix-table th {
+    background: #f1f5f9;
+    font-weight: 800;
+    color: #0f172a;
+  }
+
+  .matrix-table td.stmt-cell {
+    text-align: left;
+    padding: 9px 10px;
+    line-height: 1.45;
+  }
+
+  .matrix-table tr.is-correct td { background: var(--success-bg); }
+  .matrix-table tr.is-wrong td { background: var(--danger-bg); }
+
+  .matrix-table input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary);
+    cursor: pointer;
+  }
+
+  .people-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    gap: 8px;
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 12px;
+    font-size: 13.5px;
+  }
+
+  .headings-box {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+
+  .headings-box h4 {
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 6px;
+    color: #0f172a;
+  }
+
+  .heading-row {
+    display: flex;
+    gap: 8px;
+    padding: 2px 0;
+  }
+
+  .heading-num {
+    font-weight: 800;
+    color: var(--primary);
+    min-width: 24px;
+  }
+
+  .example-pill {
+    margin-top: 8px;
+    padding: 6px 10px;
+    background: #eff6ff;
+    border: 1px dashed #93c5fd;
+    border-radius: 7px;
+    font-size: 13px;
+    color: #1e3a8a;
+  }
+
+  .wb-item {
+    background: #fff;
+    border: 1px solid var(--border-light);
+    border-radius: 7px;
+    padding: 6px 10px;
+    font-weight: 500;
+  }
+
+  .wb-item strong { color: var(--primary); margin-right: 6px; }
+
+  /* Feedback */
+  .q-feedback {
+    display: none;
+    margin-top: 8px;
+    padding: 7px 10px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    line-height: 1.45;
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+  }
+
+  body.graded .q-feedback { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .q-feedback.fb-ok { background: #dcfce7; border-color: #86efac; color: #14532d; }
+  .q-feedback.fb-err { background: #fee2e2; border-color: #fca5a5; color: #7f1d1d; }
+
+  .locate-btn {
+    background: #fff;
+    border: 1px solid currentColor;
+    color: inherit;
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .inline-fb {
+    display: none;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 4px;
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+
+  body.graded .inline-fb { display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  .inline-fb.fb-ok { background: #dcfce7; color: #14532d; }
+  .inline-fb.fb-err { background: #fee2e2; color: #991b1b; }
+
+  /* Score Banner — Raw Score & Percentage ONLY */
+  .score-banner {
+    display: none;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  body.graded .score-banner { display: flex; }
+
+  .score-metrics { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+
+  .metric-box {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 9px;
+    padding: 8px 14px;
+    text-align: center;
+    min-width: 96px;
+  }
+
+  .metric-val { font-size: 22px; font-weight: 800; line-height: 1.1; }
+  .metric-lbl { font-size: 11px; color: #cbd5e1; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.04em; }
+
+  /* Bottom Navigator */
+  .footer-nav {
+    height: var(--footer-h);
+    background: #ffffff;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 14px;
+    gap: 10px;
+    overflow-x: auto;
+  }
+
+  .q-palette { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; }
+
+  .q-dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: #334155;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition: all 0.12s;
+  }
+
+  .q-dot:hover { border-color: var(--primary); color: var(--primary); }
+  .q-dot.answered { background: #2563eb; border-color: #2563eb; color: #fff; }
+  .q-dot.flagged::after {
+    content: "";
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #f59e0b;
+    border: 1.5px solid #fff;
+  }
+  .q-dot.dot-ok { background: #16a34a; border-color: #16a34a; color: #fff; }
+  .q-dot.dot-err { background: #dc2626; border-color: #dc2626; color: #fff; }
+
+  .progress-meta { font-size: 12.5px; font-weight: 700; color: var(--text-muted); white-space: nowrap; }
+
+  /* Vocab Modal */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    z-index: 60;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+  }
+
+  .modal-backdrop.open { display: flex; }
+
+  .modal-card {
+    background: #fff;
+    width: 100%;
+    max-width: 860px;
+    max-height: 85vh;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  }
+
+  .modal-head {
+    padding: 14px 20px;
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .modal-body { padding: 16px 20px; overflow-y: auto; flex: 1; }
+
+  .vocab-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .vocab-table th, .vocab-table td { border: 1px solid var(--border-light); padding: 6px; }
+  .vocab-table th { background: #f1f5f9; text-align: left; font-weight: 700; }
+  .vocab-table input {
+    width: 100%;
+    border: none;
+    padding: 5px 6px;
+    font-family: inherit;
+    font-size: 13px;
+    background: transparent;
+  }
+  .vocab-table input:focus { outline: 1.5px solid var(--primary); border-radius: 4px; background: #fff; }
+
+  .toast {
+    position: fixed;
+    bottom: 72px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #0f172a;
+    color: #fff;
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s;
+    z-index: 80;
+  }
+
+  .toast.show { opacity: 1; }
+
+  @media (max-width: 900px) {
+    html, body { overflow: auto; height: auto; }
+    .topbar { height: auto; flex-wrap: wrap; padding: 10px 12px; }
+    .highlight-toolbar { height: auto; padding: 8px 12px; }
+    .hl-sep { display: none; }
+    .split-workspace { flex-direction: column; height: auto; overflow: visible; }
+    .pane-left, .pane-right { width: 100% !important; height: auto; overflow: visible; padding: 18px 14px; }
+    .resizer { display: none; }
+    .footer-nav { position: sticky; bottom: 0; z-index: 40; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-badge">IELTS</span>
+    <span>Academic Reading</span>
+  </div>
+
+  <div class="passage-pill" id="topPassagePill">Reading Practice</div>
+
+  <div class="toolbar-right">
+    <div class="timer-pill" id="timerPill" title="20-minute single-passage timer">
+      <span>⏱</span>
+      <span id="timerText">20:00</span>
+      <button class="icon-btn" id="timerToggleBtn" type="button" onclick="toggleTimer()" style="padding:2px 6px;font-size:11px">Pause</button>
+    </div>
+    <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
+    <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
+    <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
+    <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
+  </div>
+</header>
+
+<!-- ROW 2: FIXED HIGHLIGHT & AUTO-POS TOOLBAR -->
+<div class="highlight-toolbar" id="highlightToolbar" role="toolbar" aria-label="Highlight and Part-of-Speech Controls">
+  <div class="hl-group">
+    <button class="hl-btn click-hl-on" id="btnClickHlToggle" type="button" onclick="toggleClickHighlight()" title="Bật hoặc tạm dừng chế độ bấm vào chữ để highlight">🖍️ Click Highlight: ON</button>
+
+    <div class="brush-group" title="Chọn màu bút khi bấm hoặc bôi đen">
+      <span class="brush-label">Bút:</span>
+      <button type="button" class="brush-dot brush-yellow active" data-brush="hl-yellow" onclick="setBrush('hl-yellow')" title="Vàng (Highlight thường)"></button>
+      <button type="button" class="brush-dot brush-blue" data-brush="hl-blue" onclick="setBrush('hl-blue')" title="Xanh dương (Danh từ)"></button>
+      <button type="button" class="brush-dot brush-green" data-brush="hl-green" onclick="setBrush('hl-green')" title="Xanh lá (Động từ)"></button>
+      <button type="button" class="brush-dot brush-orange" data-brush="hl-orange" onclick="setBrush('hl-orange')" title="Cam (Tính từ)"></button>
+    </div>
+
+    <span class="hl-sep" aria-hidden="true"></span>
+
+    <button class="hl-btn" type="button" onclick="highlightSelection()" title="Bôi đen đoạn văn ở bài đọc hoặc câu hỏi rồi nhấn để highlight">🖍️ Highlight vùng chọn</button>
+    <button class="hl-btn" type="button" onclick="clearPassageHighlights()" title="Xóa toàn bộ highlight của bài đọc và câu hỏi hiện tại">✕ Xóa Highlight</button>
+  </div>
+
+  <div class="hl-group">
+    <button class="hl-btn pos-all" id="btnPosAll" type="button" onclick="toggleAllPOS()" title="Highlight toàn bộ Danh từ, Động từ và Tính từ chính">✨ Tất cả (N/V/Adj)</button>
+    <button class="hl-btn pos-noun" id="btnPosNoun" type="button" onclick="togglePOS('n')" title="Highlight Danh từ (N)"><span class="pos-dot pos-dot-n"></span>Danh từ (N)</button>
+    <button class="hl-btn pos-verb" id="btnPosVerb" type="button" onclick="togglePOS('v')" title="Gồm động từ chính, to be, have, do, modal và bị động (passive)"><span class="pos-dot pos-dot-v"></span>Động từ (V)</button>
+    <button class="hl-btn pos-adj" id="btnPosAdj" type="button" onclick="togglePOS('adj')" title="Highlight Tính từ (Adj)"><span class="pos-dot pos-dot-adj"></span>Tính từ (Adj)</button>
+  </div>
+</div>
+
+<main class="split-workspace" id="splitWorkspace">
+  <!-- LEFT PANE: READING PASSAGE -->
+  <section class="pane pane-left" id="leftPane">
+    <article class="passage-view active" id="passage-1"></article>
+  </section>
+
+  <!-- DRAGGABLE DIVIDER -->
+  <div class="resizer" id="dragResizer" title="Kéo để chỉnh độ rộng hai bên"></div>
+
+  <!-- RIGHT PANE: QUESTIONS -->
+  <section class="pane pane-right" id="rightPane">
+    <div class="score-banner" id="scoreBanner">
+      <div>
+        <div style="font-size:17px;font-weight:800;">Kết quả bài làm IELTS Reading</div>
+        <div id="scoreSubText" style="font-size:13px;color:#cbd5e1;margin-top:3px;">Nhấn nút Locate ở từng câu để tô sáng đúng câu chứa dẫn chứng bên trái.</div>
+      </div>
+      <div class="score-metrics">
+        <div class="metric-box">
+          <div class="metric-val" id="scoreRaw">0 / 0</div>
+          <div class="metric-lbl">Số câu đúng</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val" id="scorePct">0%</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="passage-view active" id="questions-1"></div>
+  </section>
+</main>
+
+<!-- BOTTOM QUESTION PALETTE -->
+<footer class="footer-nav">
+  <div class="progress-meta" id="answeredCount">Đã làm: 0 / 0</div>
+  <div class="q-palette" id="qPalette"></div>
+</footer>
+
+<!-- VOCABULARY NOTES MODAL -->
+<div class="modal-backdrop" id="vocabModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <strong>📒 Vocabulary Notes</strong>
+      <div style="display:flex;gap:8px;">
+        <button class="icon-btn" type="button" onclick="addVocabRow()">+ Thêm dòng</button>
+        <button class="icon-btn" type="button" onclick="closeVocabModal()">✕ Đóng</button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <table class="vocab-table">
+        <thead>
+          <tr>
+            <th style="width:22%">Word / Phrase</th>
+            <th style="width:16%">Part of Speech</th>
+            <th style="width:30%">Definition / Translation</th>
+            <th style="width:32%">Example Sentence</th>
+          </tr>
+        </thead>
+        <tbody id="vocabTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+window.TEST_DATA = {"storageKey": "ielts_r_22_p18", "timerSeconds": 1200, "topPill": "File 22 · Practice 18 · Q27–40", "kicker": "22. Economics, Trade, Marketing & Finance (Kinh tế, Thương mại, Marketing & Tài chính) · Practice 18 · Questions 27–40", "title": "Making a sound Investment Decision", "note": "", "paragraphs": [{"label": "", "sentences": [{"id": "s1", "text": "As investors tire of stock market instability, the idea of owning a piece of real estate is gaining in popularity."}, {"id": "s2", "text": "Now, not everyone has what it takes to become a landlord, but if you can make a go of it, it certainly has the potential to become a good money-earner."}, {"id": "s3", "text": "Here are some tips from successful real estate mogul, Janet Anderson, on how to start building up your property portfolio."}, {"id": "s4", "text": "According to Janet, one of the best ways to identify a bargain is to hunt for foreclosures."}, {"id": "s5", "text": "Foreclosures are properties banks have repossessed because their owners were unable to meet the mortgage repayments."}, {"id": "s6", "text": "Banks want a quick sell on these places, Janet says."}, {"id": "s7", "text": "They want to cut their losses and get their money back as quickly as possible."}, {"id": "s8", "text": "Developing a network – making connections with city clerks and bank employees who know which properties are about to be sold – can be an excellent way to identify such bargains."}, {"id": "s9", "text": "And bargains they certainly can prove to be; in a recent firesale auction (‘firesale auction’ is the phrase that has been coined to describe auction-room events dedicated entirely to the disposal of repossessed assets) a house with a market value nearing $1,000,000, but with a low reserve price designed to encourage bidders and secure a quick sale, went for $450,000; that’s a whopping 55% discount."}, {"id": "s10", "text": "It’s also important to be realistic though and not stretch yourself too far financially."}, {"id": "s11", "text": "Janet says the biggest mistake you can make is to borrow too much or over-borrow."}, {"id": "s12", "text": "For first-time investors, lenders usually demand bigger down payments because you haven’t got a proven track record."}, {"id": "s13", "text": "That’s more of your money on the table and, therefore, should anything go wrong, you’re in for a big financial hit."}, {"id": "s14", "text": "Her business partner, James Nylles, is in complete agreement on this point."}, {"id": "s15", "text": "He also highlights the fact that mortgage payments and deposits are only part of the long-term cost of buying a rental property."}, {"id": "s16", "text": "There is also the cost of repairs, administration and maintenance, rental manager’s fees, insurance and so on, all of which require you to hold a significant amount of money in reserve."}, {"id": "s17", "text": "Failure to factor this in when calculating how much you can afford to part with in mortgage repayments can lead to disaster."}]}, {"label": "", "sentences": [{"id": "s18", "text": "One of the biggest traps for first-time investors, according to Nylles, is the temptation to pay over the odds to get the property you desire."}, {"id": "s19", "text": "Buyers often get carried away, especially in the auction-room setting, which can get quite competitive and even descend into a racket of one-upmanship."}, {"id": "s20", "text": "They end up paying top-dollar and landing themselves in a financial situation they can ill afford to be in."}, {"id": "s21", "text": "Remember, you are in the property game to make money, so the more money you have to pay upfront for a property, the less likely you are to recoup your investment in the long run."}, {"id": "s22", "text": "The good news, however, is that the housing market is not very hot at the moment, which means the danger of overpaying is not so great."}, {"id": "s23", "text": "Always set emotions to one side and think from a purely business perspective."}, {"id": "s24", "text": "The question of your liking or disliking the property is irrelevant."}, {"id": "s25", "text": "As Nylles points out: “you will not be living there.”"}, {"id": "s26", "text": "Business decisions are made in the cold hard light of day; your objective is to minimise your outlay and maximise your return."}, {"id": "s27", "text": "Whether you secure a huge home in pristine condition or a tiny flat with bare room to stretch in is irrelevant – if the tiny flat gets you a better return on your investment then the choice is a no-brainer."}, {"id": "s28", "text": "And last of all, do your homework."}, {"id": "s29", "text": "You’ve got to get to know the location in which you are going to invest."}, {"id": "s30", "text": "Look out for areas which are earmarked for government investment."}, {"id": "s31", "text": "Urban renewal areas are often very attractive since house and rental prices in such places are low right now but can be expected to rise in the not too distant future."}, {"id": "s32", "text": "The range of local amenities, safety and the state of the local economy are all important factors to consider, too."}, {"id": "s33", "text": "As the old saying goes, ‘location, location, location’."}, {"id": "s34", "text": "Invest in a good location and you will maximise your rental income."}]}], "questionNumbers": [27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40], "questionGroups": [{"type": "short_answer", "title": "Questions 27–33", "instructionsHtml": "Answer the questions below using NO MORE THAN THREE WORDS for each answer.", "placeholder": "Type answer...", "items": [{"q": 27, "text": "What are investors getting fed up with?"}, {"q": 28, "text": "Janet Anderson is involved in the sale of the property. What is another phrase used in paragraph 1 to describe this type of business?"}, {"q": 29, "text": "What is one of the best ways to identify a bargain in the property market?"}, {"q": 30, "text": "Failure to meet your what, can cause your home to be repossessed?"}, {"q": 31, "text": "What do banks want to get back quickly on foreclosed properties?"}, {"q": 32, "text": "Developing networks is an excellent way to find what?"}, {"q": 33, "text": "What is the biggest error of judgement first-time investors can make, according to Anderson?"}]}, {"type": "ynng", "title": "Questions 34–40", "instructionsHtml": "Do the following statements agree with the information given in Reading Passage 3?<br/>In boxes 34-40 on your answer sheet, write", "items": [{"q": 34, "text": "Banks demand larger deposits from first-time property investors."}, {"q": 35, "text": "By making a larger deposit, investors can limit their personal financial risk."}, {"q": 36, "text": "There are a lot of long-term costs to take into consideration before purchasing a rental property."}, {"q": 37, "text": "Banks require you to hold a lot of money in the reserve to meet your long-term property maintenance costs."}, {"q": 38, "text": "Many investors are tempted to pay more than they should for their investment properties."}, {"q": 39, "text": "At the moment, house prices are extremely high in general."}, {"q": 40, "text": "There are a lot of urban renewal projects that have been earmarked by the government."}]}], "answerKey": {"27": {"ans": ["stock market instability"], "sents": ["s1"], "note": "Đáp án chuẩn: stock market instability."}, "28": {"ans": ["real estate"], "sents": ["s3"], "note": "Đáp án chuẩn: real estate."}, "29": {"ans": ["hunt for foreclosures"], "sents": ["s4"], "note": "Đáp án chuẩn: hunt for foreclosures."}, "30": {"ans": ["mortgage repayments"], "sents": ["s5"], "note": "Đáp án chuẩn: mortgage repayments."}, "31": {"ans": ["their money"], "sents": ["s7"], "note": "Đáp án chuẩn: their money."}, "32": {"ans": ["bargains properties", "bargain properties"], "sents": ["s8"], "note": "Đáp án chuẩn: bargains properties."}, "33": {"ans": ["borrow too much", "over-borrow"], "sents": ["s11"], "note": "Đáp án chuẩn: borrow too much."}, "34": {"ans": ["YES"], "sents": ["s12"], "note": "Đáp án chuẩn: YES."}, "35": {"ans": ["NO"], "sents": ["s1"], "note": "Đáp án chuẩn: NO."}, "36": {"ans": ["YES"], "sents": ["s15"], "note": "Đáp án chuẩn: YES."}, "37": {"ans": ["NO"], "sents": ["s16"], "note": "Đáp án chuẩn: NO."}, "38": {"ans": ["YES"], "sents": ["s18"], "note": "Đáp án chuẩn: YES."}, "39": {"ans": ["NO"], "sents": ["s31"], "note": "Đáp án chuẩn: NO."}, "40": {"ans": ["NOT GIVEN"], "sents": ["s30"], "note": "Đáp án chuẩn: NOT GIVEN."}}};
+</script>
+<script>
+(function() {
+  var DATA = window.TEST_DATA;
+  var STORAGE_KEY = DATA.storageKey || "ielts_reading_single_v1";
+  var TIMER_SECONDS = DATA.timerSeconds || 1200;
+  var Q_NUMS = DATA.questionNumbers || Object.keys(DATA.answerKey || {}).map(function(k) { return parseInt(k, 10); }).sort(function(a, b) { return a - b; });
+  var TOTAL_Q = Q_NUMS.length;
+
+  /* =========================================================
+   * 1. CONTEXTUAL MULTI-PASS POS CLASSIFIER & TOKENIZER
+   * ========================================================= */
+  var STOP_WORDS = new Set([
+    "a","an","the","this","that","these","those","some","any","no","every","each","either","neither",
+    "all","both","half","such","what","which","whose","my","your","his","her","its","our","their",
+    "many","much","more","most","few","little","less","least","several","enough","another","other","others",
+    "own","same","none","whatever","whichever",
+    "i","me","you","he","him","she","it","we","us","they","them","myself","yourself","himself",
+    "herself","itself","ourselves","themselves","one","ones","someone","anyone","everyone","noone",
+    "something","anything","everything","nothing","who","whom","whoever",
+    "in","on","at","to","for","with","by","from","of","about","into","through","during","before",
+    "after","above","below","between","among","under","over","against","within","without","along",
+    "around","behind","beside","beyond","near","toward","towards","upon","across","off","out","up",
+    "down","onto","atop","inside","outside","throughout","since","until","till","as","than","like","per",
+    "and","or","but","nor","so","yet","while","whereas","although","though","even","if","unless",
+    "whether","because","when","where","whenever","wherever","lest","how","why",
+    "not","never","ever","always","often","sometimes","usually","normally","generally","largely","mainly",
+    "mostly","nearly","almost","quite","rather","very","really","too","also","still","already","just",
+    "only","now","then","today","nowadays","ago","here","there","well","back","away","far","long",
+    "soon","later","onwards","however","nonetheless","therefore","thus","hence","instead","indeed",
+    "perhaps","maybe","together","apart","forward","ahead","again","once","twice","elsewhere","sometime",
+    "somewhat","anywhere","actually","eventually","thankfully","recently","openly","fairly","completely",
+    "instantly","typically","innocently","relatively","subsequently","undoubtedly","gladly","widely",
+    "altogether","substantially","demonstrably","functionally","annually","clearly","successfully",
+    "readily","directly","increasingly","ultimately","probably","obviously","highly","inversely",
+    "depressingly","fantastically","truly","importantly","regularly","suddenly","rarely","personally",
+    "otherwise","firstly","finally","fully","further","right","where",
+    "zero","two","three","four","five","six","seven","eight","nine","ten","twelve","twenty","thirty",
+    "fifty","sixty","hundred","hundreds","thousand","million","millions","tenths","percent",
+    "nb","true","false","yes","given","m","cm","cms","km","us","u.s.","etc"
+  ]);
+
+  var ADVERBS_BRIDGE = new Set([
+    "not","never","ever","always","often","usually","normally","generally","largely","mainly","mostly",
+    "already","just","only","now","still","also","really","very","quite","rather","even","too","almost",
+    "nearly","completely","strictly","eventually","clearly","recently","widely","actually","directly",
+    "substantially","typically","relatively","somewhat","far","so","closely","consistently","increasingly",
+    "ultimately","probably","obviously","highly","inversely","depressingly","fantastically","truly",
+    "regularly","suddenly","rarely","personally","fully","further","longer","easily","specially",
+    "immediately","soon","frequently","continually","seriously","commonly","rapidly","successfully","firmly"
+  ]);
+
+  var VERB_AUX_MODAL = new Set([
+    "be","am","is","are","was","were","been","being",
+    "have","has","had","having",
+    "do","does","did","doing","done",
+    "can","could","may","might","must","shall","should","will","would",
+    "don't","doesn't","didn't","isn't","aren't","wasn't","weren't",
+    "haven't","hasn't","hadn't","can't","couldn't","won't","wouldn't",
+    "shouldn't","mustn't","mightn't",
+    "don’t","doesn’t","didn’t","isn’t","aren’t","wasn’t","weren’t",
+    "haven’t","hasn’t","hadn’t","can’t","couldn’t","won’t","wouldn’t",
+    "shouldn’t","mustn’t","mightn’t",
+    "'s","'re","'ve","'d","'ll","'m",
+    "’s","’re","’ve","’d","’ll","’m"
+  ]);
+
+  var BE_OR_HAVE_AUX = new Set([
+    "be","am","is","are","was","were","been","being",
+    "have","has","had","having",
+    "isn't","aren't","wasn't","weren't","haven't","hasn't","hadn't",
+    "isn’t","aren’t","wasn’t","weren’t","haven’t","hasn’t","hadn’t",
+    "'s","'re","'ve","'d","’s","’re","’ve","’d"
+  ]);
+
+  var MODAL_OR_DO_AUX = new Set([
+    "can","could","may","might","must","shall","should","will","would",
+    "do","does","did","don't","doesn't","didn't","can't","couldn't","won't","wouldn't","shouldn't","mustn't",
+    "don’t","doesn’t","didn’t","can’t","couldn’t","won’t","wouldn’t","shouldn’t","mustn’t",
+    "'ll","’ll","'d","’d","to"
+  ]);
+
+  var PAST_PARTICIPLES = new Set([
+    "built","made","known","taken","given","seen","left","found","brought","thrown","hurt","meant",
+    "kept","shown","written","broken","paid","said","told","thought","won","held","run","grown",
+    "fallen","drawn","done","been","had","gone","come","become","begun","proven","got","set","put",
+    "lost","led","heard","read","sent","spent","felt","met","sat","stood","understood","caught",
+    "spoken","cut","spread","chosen","driven","lit","burnt","hung"
+  ]);
+
+  var PRE_NOMINAL_ED_ING_ADJ = new Set([
+    "recommended","remaining","sleeping","industrialized","industrialised","fascinating","warming",
+    "cooling","unrested","windswept","living","known","unknown","overlapping","distorted","dwarfed",
+    "long-lived","surviving","surrounding","educated","respected","borrowed","unrelated","endangered",
+    "organized","shared","forgotten","dying","uneducated","spoken","following","underlying","alternating",
+    "restricted","rising","melting","existing","missing","damaging","growing","developing","burning",
+    "leading","guiding","smoking","enlightened","cropped","farmed","crowded","preventable","blessed"
+  ]);
+
+  var PURE_ING_NOUNS = new Set([
+    "napping","dating","overwintering","rotting","recording","rethinking","scattering","training",
+    "meaning","understanding","funding","clothing","heating","lighting","building","morning",
+    "farming","smoking","clearing","lending","housing","walking","driving","breathing","tunnelling","tunneling","digging","poisoning","breeding","mining"
+  ]);
+
+  var HOMOGRAPH_NV = new Set([
+    "sleep","work","light","fires","fire","drop","lack","cause","study","studies","record","records",
+    "match","matches","growth","stress","damage","support","spread","visit","threat","mark","loss",
+    "guess","alarm","alarms","buzz","response","attempt","fund","grants","house","archive","program",
+    "use","outline","place","set","nest","nests","doubt","doubts","start","answer","step",
+    "question","questions","plan","plans","need","needs","change","changes","help","order","note","notes",
+    "list","show","shows","state","states","form","forms","act","claim","claims","practice","report",
+    "smoke","risk","harm","cost","costs","fall","rise","increase","waste","pay","fuel","transport","drive","charge","charges","cut","range","point","points","move","moves","burn","burns"
+  ]);
+
+  var VERB_DICT = new Set([
+    "released","disappear","adapt","become","multiply","work","sheltered","burrow","bury","hollowed",
+    "originating","excavate","make","belong","buries","hang","dig","cut","rolled","attached","require",
+    "matched","recover","produce","prefers","works","linked","credit","base","settled","made","study",
+    "compounded","mean","used","propel","relied","repel","translated","fired","placed","designed",
+    "increase","moving","developed","stabilised","interested","using","came","built","described","serving",
+    "began","experiment","differed","encased","terminating","measuring","having","constructed","propped",
+    "fastened","allowing","inserted","lit","contaminate","exacerbate","accompanied","provided","threatens",
+    "discovered","losing","diminish","embarked","convert","vanishing","compounded","drive","doubled",
+    "increased","applied","risen","scrapped","conducted","found","followed","stopped","began","diversify",
+    "appeared","manage","reduce","eliminate","introduce","encourage","treat","leave","sound","need","grow",
+    "dislike","absorb","contribute","subsidised","growing","named","called","contains","providing","increases",
+    "developing","associated","caused","resulting","believed","represents","exhaled","causes","published",
+    "emphasized","deposited","classified","jumps","calculated","attributed","shown","leaving","breathe",
+    "suggests","experienced","based","includes","represents","damaging","adapts","compensate","states",
+    "adapting","emphasizes","competes","interferes","deliver","activate","affecting","criticize","assuming",
+    "underestimating","cite","points","means","argues","taken","maintain","establish","tries","subsidise",
+    "scrapping","offers","confront","create","affects","shapes","counting","risen","brought","achieved",
+    "aggravate","saved","puts","die","stop","rotating","move","worry","decline","diminish","grown","suited",
+    "feed","rising","growing","given","emit","makes","joined","afflicted","carried","revert","avoid","locked",
+    "transporting","adding","killed","injured","blamed","entails","surpass","expect","depend","preferred",
+    "driven","buy","waste","driving","increasing","making","argue","located","save","enhance","putting",
+    "bringing","seems","tolled","ensure","pay","geared","afford","continue","predominate"
+  ]);
+
+  var ADJ_DICT = new Set([
+    "simple","fresh","new","permanent","self-sustaining","local","obvious","large","sausage-shaped",
+    "shallowest","smaller","narrow","surface-dwelling","perfectly-shaped","maximum","overlapping","cooler",
+    "temperate-climate","temperate","slow","sub-tropical","subtropical","northern","coastal","warmer","active","longer",
+    "black","chinese","early","long","probable","basic","common","technological","incendiary","explosive",
+    "octagonal-shaped","flying","similar","small","iron","aggressive","european","far-away","indian",
+    "british","sharp","stout","conical","american","cylindrical","impressive","predictable",
+    "damaging","environmental","largest","single","chemical","intensive","high-yielding","highyielding","old","future",
+    "rich","poor","careful","cropped","annual","immense","easiest","available","dramatic","principal","bad",
+    "enlightened","friendlier","strange","existing","fossil","competitive","other",
+    "oily","main","active","small","cancer-causing","recent","scientific","fatal","medical","preventable",
+    "passive","serious","smaller","deep","highest","married","higher","second-hand","adverse","own",
+    "strong","cardiovascular","greater","harmful","red","life-giving","tiny","tobacco","previous","third",
+    "illegal","simplest","cost-effective","smoke-free","public",
+    "difficult","inescapable","harmful","natural","economic","two-fold","cleaner","efficient","vested",
+    "higher","artificial","pest-resistant","moderate","lethal","human","developing","hungry","sustainable","effective",
+    "motor","average","western","major","harmful","crowded","older","excessive","unpleasant","dangerous",
+    "heavy","personal","rapid","wider","inland","congested","polluting","old","impossible","mass","social",
+    "aggressive","external","flexible","convenient","unrealistic","private","technical","daily","global",
+    "long-term","necessary","essential","accessible","good","democratic","profound","modern","likely",
+    "low","hybrid","actual","desirable","feasible"
+  ]);
+
+  var NOUN_DICT = new Set([
+    "dung","beetles","beetle","pasture","process","handful","time","cow","pats","pat","environment","part",
+    "ecology","years","benefits","inside","predators","birds","foxes","species","soil","tunnels","tunnel",
+    "france","depth","chambers","fruit","branches","pear","tree","surface","balls","bases","plants","burial",
+    "spring","summer","autumn","farmers","variety","periods","activity","environments","state","victoria",
+    "winter","cold","generations","offspring","climate","wales","droppings","excreta","animals","cows",
+    "invention","rockets","rocket","powder","historians","technology","discovery","belief","studies",
+    "writings","notebooks","europeans","china","history","civilisation","century","ingredients","saltpetre",
+    "charcoal","sulphur","fire","arrows","arrow","type","development","projectiles","sorts","grenades",
+    "cannons","enemies","weapon","weapons","basket","leopards","tube","gunpowder","point","range","paces",
+    "sabre","crossbows","position","weight","bamboo","shaft","feathers","stability","centre","gravity",
+    "arabs","egg","tail","side","europe","possibilities","war","displays","incentive","continent","india",
+    "leaders","corps","rocketeers","captain","envelope","millimetres","diameter","points","top","stick",
+    "barrage","version","cylinder","head","metre","way","body","americans","launcher","mexicans","sticks",
+    "end","results","behaviour","flight",
+    "activities","impacts","example","land","agriculture","cause","deforestation","fertilisers","fertiliser",
+    "pesticides","pesticide","water","supplies","abandonment","fallow","erosion","spread","monoculture",
+    "varieties","crops","crop","disappearance","food","insurance","pests","diseases","productivity","countries",
+    "measurements","farmland","topsoil","rate","country","program","meadow","forest","america","government",
+    "policies","policy","damage","subsidies","subsidy","price","supports","output","value","world","bank",
+    "acre","option","inputs","denmark","period","netherlands","quantity","frequency","application","efforts",
+    "zealand","support","study","effects","decline","commodity","prices","incomes","removal","farms","union",
+    "trend","payments","ways","incentives","possibility","fuel","residues","replacement","petrol","ethanol",
+    "power","stations","biomass","fuels","carbon","dioxide","coal","oil","greenhouse","effect","harm",
+    "nicotianine","essence","nicotine","ingredient","tobacco","component","cigarette","smoke","compounds",
+    "substances","research","evidence","risk","conditions","lung","cancers","cancer","mouth","stomach",
+    "kidneys","leukemia","deaths","problems","pneumonia","bronchitis","influenza","health","report","agency",
+    "dangers","particles","lungs","basis","category","illustration","case","couple","partner","smoker",
+    "non-smoker","heart","disease","exposure","figure","spouse","packs","cases","childhood","adolescence",
+    "researchers","university","california","francisco","question","lives","person","journal","association",
+    "review","doctors","opponent","system","benefit","inhalation","element","components","monoxide","oxygen",
+    "blood","cells","ability","toxins","platelets","likelihood","clots","circulation","practice","consultants",
+    "industry","impact","scientists","findings","attacks","alcohol","action","drugs","aids","places","schools",
+    "role","governments","management","resources","exploitation","consumption","protection","bonus","economy",
+    "growth","environmentalism","politicians","courage","interest","earth","planet","area","proportion",
+    "yields","cultivation","plough","irrigation","quantities","rice","asia","treadmill","bugs","weeds",
+    "poisons","cost","people","unit","negotiations","reduction","levels","production","regions","habitat",
+    "intensity","incentive","run",
+    "vehicles","vehicle","number","distance","car","cars","users","dependence","pollution","depletion",
+    "resources","traffic","congestion","safety","emissions","city","streets","motorways","trucks","buses",
+    "taxis","fumes","concentration","air","quality","areas","moscow","list","capitals","mexico","hazard",
+    "journeys","horse","freight","rail","mobility","masses","delivery","kingdom","road","wagon","goods",
+    "cities","modes","adaptation","ring","roads","systems","lots","sprawl","life","alienation","behaviour",
+    "federation","travel","accidents","cropland","habitats","trains","mode","transit","solutions","problem",
+    "efficiency","engines","consumption","customers","purposes","improvement","solution","neighbourhoods",
+    "services","energy","community","emphasis","communities","vision","capital","changes","lifestyles",
+    "scenario","combination","highways","drivers","charges","integration","computers","technologies"
+  ]);
+
+  if (DATA.extraPos) {
+    (DATA.extraPos.n || []).forEach(function(w) { NOUN_DICT.add(w.toLowerCase()); });
+    (DATA.extraPos.v || []).forEach(function(w) { VERB_DICT.add(w.toLowerCase()); });
+    (DATA.extraPos.adj || []).forEach(function(w) { ADJ_DICT.add(w.toLowerCase()); });
+  }
+
+  var DET_OR_PREP = /^(a|an|the|his|her|its|their|our|my|your|this|that|these|those|some|no|any|every|each|what|which|such|much|many|more|most|few|in|of|for|with|from|on|at|into|about|over|under|between|during|without|within|through|beyond|against|toward|towards|as)$/;
+  var PRONOUN_CONTRACTION_RE = /^(it|there|that|here|what|who|he|she|they|we|you|i)(['’](?:s|re|ve|d|ll|m))$/i;
+
+  function classifyWordInitial(rawWord, prevWordLower, nextWordLower, isCapitalizedMidSentence) {
+    var rawLower = rawWord.toLowerCase();
+    if (VERB_AUX_MODAL.has(rawLower)) return "v";
+
+    var clean = rawWord.replace(/^['"‘’“”(\[]+|['"‘’“”.,;:!?)\]]+$/g, "");
+    if (!clean) return "other";
+
+    var cleanLower = clean.toLowerCase();
+    if (VERB_AUX_MODAL.has(cleanLower)) return "v";
+
+    if (/['’]s$/i.test(clean)) {
+      var stem = clean.replace(/['’]s$/i, "").toLowerCase();
+      if (!STOP_WORDS.has(stem)) return "n";
+    }
+
+    var base = clean.replace(/['’]s$/i, "");
+    var lower = base.toLowerCase();
+
+    if (/^[-£$]?\d+([.,–-]\d+)*s?$/.test(lower) || /^c\.\d+/.test(lower)) return "other";
+    if (STOP_WORDS.has(lower) || STOP_WORDS.has(cleanLower)) return "other";
+
+    if (lower.endsWith("ly") && lower.length > 4 && !/^(early|only|likely|unlikely|friendly|lovely|lively|daily|weekly|monthly|yearly|costly|ugly|holy|silly|chilly|elderly)$/.test(lower)) {
+      return "other";
+    }
+
+    if (PURE_ING_NOUNS.has(lower)) return "n";
+
+    if (HOMOGRAPH_NV.has(lower)) {
+      if (MODAL_OR_DO_AUX.has(prevWordLower)) return "v";
+      if (DET_OR_PREP.test(prevWordLower) || ADJ_DICT.has(prevWordLower) || /['’]s$/i.test(prevWordLower)) {
+        return "n";
+      }
+      if (VERB_DICT.has(lower) && !NOUN_DICT.has(lower)) return "v";
+      return NOUN_DICT.has(lower) ? "n" : "v";
+    }
+
+    if (PRE_NOMINAL_ED_ING_ADJ.has(lower)) {
+      var nextIsNounOrAdj = NOUN_DICT.has(nextWordLower) || ADJ_DICT.has(nextWordLower);
+      if (nextIsNounOrAdj && !BE_OR_HAVE_AUX.has(prevWordLower)) return "adj";
+      if (/^(fascinating|unrested|windswept|long-lived|endangered|uneducated|dying|interesting|damaging)$/.test(lower)) {
+        return "adj";
+      }
+    }
+
+    if (MODAL_OR_DO_AUX.has(prevWordLower) && VERB_DICT.has(lower)) return "v";
+    if (ADJ_DICT.has(lower)) return "adj";
+    if (VERB_DICT.has(lower)) {
+      if (NOUN_DICT.has(lower) && DET_OR_PREP.test(prevWordLower)) return "n";
+      return "v";
+    }
+    if (NOUN_DICT.has(lower)) return "n";
+    if (isCapitalizedMidSentence && /^[A-Z]/.test(base)) return "n";
+
+    if (/(tion|sion|ment|ness|ity|ship|ance|ence|ism|ist|ery|ory|ogy|hood|dom)$/.test(lower) && lower.length > 4) return "n";
+    if (/(ous|ive|able|ible|ful|less|al|ic|ary|ent|ant)$/.test(lower) && lower.length > 4) return "adj";
+    if (/(ize|ise|ate|ify)$/.test(lower) && lower.length > 4) return "v";
+    if (/(ed|ing)$/.test(lower) && lower.length > 4) return "v";
+
+    return lower.length >= 3 ? "n" : "other";
+  }
+
+  var POS_LABELS = { n: "Danh từ (N)", v: "Động từ (V)", adj: "Tính từ (Adj)" };
+  var SKIP_TOKENIZE_SELECTOR = ".sec-letter, .q-num-badge, .flag-btn, .q-feedback, .blank-wrap, .inline-fb, input, select, button, textarea, strong, svg";
+
+  function tokenizeElement(rootEl) {
+    if (!rootEl || rootEl.getAttribute("data-tokenized") === "1") return;
+
+    var textNodes = [];
+    function walk(node) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        if (node.nodeValue && node.nodeValue.trim().length > 0) textNodes.push(node);
+        return;
+      }
+      if (node.nodeType !== Node.ELEMENT_NODE) return;
+      if (node.matches && node.matches(SKIP_TOKENIZE_SELECTOR)) return;
+      if (node.classList && (node.classList.contains("w-token") || node.classList.contains("w-sep"))) return;
+      Array.prototype.slice.call(node.childNodes).forEach(walk);
+    }
+    walk(rootEl);
+
+    if (!textNodes.length) {
+      rootEl.setAttribute("data-tokenized", "1");
+      return;
+    }
+
+    var nodeSegments = textNodes.map(function(node) {
+      var text = node.nodeValue || "";
+      var items = [];
+      var regex = /([A-Za-z0-9]+(?:[’'\-][A-Za-z0-9]+)*)|([^A-Za-z0-9]+)/g;
+      var match;
+      while ((match = regex.exec(text)) !== null) {
+        if (match[1]) {
+          var word = match[1];
+          var cm = PRONOUN_CONTRACTION_RE.exec(word);
+          if (cm) {
+            items.push({ type: "word", text: cm[1] });
+            items.push({ type: "word", text: cm[2] });
+          } else {
+            items.push({ type: "word", text: word });
+          }
+        } else if (match[2]) {
+          items.push({ type: "sep", text: match[2] });
+        }
+      }
+      return { node: node, items: items };
+    });
+
+    var allWords = [];
+    nodeSegments.forEach(function(seg) {
+      seg.items.forEach(function(it) { if (it.type === "word") allWords.push(it); });
+    });
+
+    var wordIdx = 0;
+    var prevWordLower = "";
+    var isStartOfSentence = true;
+    var createdTokens = [];
+
+    nodeSegments.forEach(function(seg) {
+      var frag = document.createDocumentFragment();
+      seg.items.forEach(function(it) {
+        if (it.type === "word") {
+          var nextWordLower = (wordIdx + 1 < allWords.length) ? allWords[wordIdx + 1].text.toLowerCase() : "";
+          var pos = classifyWordInitial(it.text, prevWordLower, nextWordLower, !isStartOfSentence);
+          var span = document.createElement("span");
+          span.className = "w-token";
+          span.setAttribute("data-pos", pos);
+          span.textContent = it.text;
+          frag.appendChild(span);
+          createdTokens.push({ span: span, lower: it.text.toLowerCase() });
+
+          prevWordLower = it.text.toLowerCase();
+          isStartOfSentence = false;
+          wordIdx++;
+        } else {
+          var sepSpan = document.createElement("span");
+          sepSpan.className = "w-sep";
+          sepSpan.textContent = it.text;
+          frag.appendChild(sepSpan);
+          if (/[.!?]["'’”)]*\s*$/.test(it.text)) {
+            isStartOfSentence = true;
+            prevWordLower = "";
+          }
+        }
+      });
+      if (seg.node.parentNode) seg.node.parentNode.replaceChild(frag, seg.node);
+    });
+
+    // Multi-pass refinement for passive/perfect/continuous verb chains & coordinated verbs
+    for (var i = 0; i < createdTokens.length; i++) {
+      var cur = createdTokens[i];
+      var curPos = cur.span.getAttribute("data-pos");
+      var nextTok = (i + 1 < createdTokens.length) ? createdTokens[i + 1] : null;
+      var prevTok = (i > 0) ? createdTokens[i - 1] : null;
+      var isParticiple = PAST_PARTICIPLES.has(cur.lower) || (cur.lower.length > 4 && (cur.lower.endsWith("ed") || cur.lower.endsWith("ing")));
+
+      if (curPos !== "v" && isParticiple && !PURE_ING_NOUNS.has(cur.lower)) {
+        for (var back = 1; back <= 3 && i - back >= 0; back++) {
+          var backTok = createdTokens[i - back];
+          if (BE_OR_HAVE_AUX.has(backTok.lower)) {
+            if (!/^(fascinating|unrested|interesting|encouraging|remaining|damaging|crowded)$/.test(cur.lower)) {
+              cur.span.setAttribute("data-pos", "v");
+              curPos = "v";
+            }
+            break;
+          }
+          if (!ADVERBS_BRIDGE.has(backTok.lower)) break;
+        }
+      }
+
+      if (curPos !== "v" && isParticiple && nextTok && /^(by|on|in|with|at|to|from)$/.test(nextTok.lower)) {
+        if (/^(blamed|dated|produced|conducted|recorded|measured|referred|called|taken|carried|damaged|preferred|marked|identified|provided|spoken|uttered|doomed|directed|created|dispatched|reduced|immersed|founded|sponsored|released|hollowed|matched|linked|compounded|fired|placed|designed|stabilised|described|encased|constructed|propped|fastened|inserted|lit|accompanied|published|deposited|classified|attributed|based|caused|subsidised|afflicted|locked|killed|injured|located|geared)$/.test(cur.lower)) {
+          cur.span.setAttribute("data-pos", "v");
+          curPos = "v";
+        }
+      }
+
+      if (curPos !== "v" && prevTok && (prevTok.lower === "and" || prevTok.lower === "or")) {
+        if (VERB_DICT.has(cur.lower) || PAST_PARTICIPLES.has(cur.lower)) {
+          for (var vb = 2; vb <= 5 && i - vb >= 0; vb++) {
+            if (createdTokens[i - vb].span.getAttribute("data-pos") === "v") {
+              cur.span.setAttribute("data-pos", "v");
+              curPos = "v";
+              break;
+            }
+          }
+        }
+      }
+
+      var finalPos = cur.span.getAttribute("data-pos");
+      if (POS_LABELS[finalPos]) {
+        cur.span.title = POS_LABELS[finalPos] + " · Bấm để highlight / xóa";
+      }
+    }
+
+    rootEl.setAttribute("data-tokenized", "1");
+  }
+
+  function tokenizePassages() {
+    document.querySelectorAll("#leftPane .ev-sent, #leftPane .passage-title, #leftPane .passage-quote").forEach(function(el) {
+      tokenizeElement(el);
+    });
+  }
+
+  function tokenizeQuestions() {
+    var selectors = [
+      "#rightPane .q-stem",
+      "#rightPane .q-instructions",
+      "#rightPane .notes-box p",
+      "#rightPane .notes-box li",
+      "#rightPane .matrix-table td.stmt-cell > div:first-child",
+      "#rightPane .wb-item",
+      "#rightPane .mcq-label span",
+      "#rightPane .heading-row span:last-child"
+    ];
+    document.querySelectorAll(selectors.join(",")).forEach(function(el) {
+      tokenizeElement(el);
+    });
+  }
+
+  /* =========================================================
+   * 2. SEAMLESS HIGHLIGHT BRIDGING ENGINE
+   * ========================================================= */
+  var MANUAL_CLASSES = ["hl-yellow", "hl-blue", "hl-green", "hl-orange"];
+  var JOINABLE_SEP_RE = /^[\s\-]+$/;
+
+  function getEffectiveHighlightColor(tok, pState) {
+    for (var i = 0; i < MANUAL_CLASSES.length; i++) {
+      if (tok.classList.contains(MANUAL_CLASSES[i])) return MANUAL_CLASSES[i];
+    }
+    if (!tok.classList.contains("pos-suppressed")) {
+      var pos = tok.getAttribute("data-pos");
+      if (pos === "n" && pState && pState.n) return "hl-blue";
+      if (pos === "v" && pState && pState.v) return "hl-green";
+      if (pos === "adj" && pState && pState.adj) return "hl-orange";
+    }
+    return null;
+  }
+
+  function syncHighlightBridges(rootEl) {
+    if (!rootEl) return;
+    var pState = state.posActive;
+
+    rootEl.querySelectorAll(".w-token.hl-join-left, .w-token.hl-join-right").forEach(function(t) {
+      t.classList.remove("hl-join-left", "hl-join-right");
+    });
+    rootEl.querySelectorAll(".w-sep").forEach(function(s) {
+      MANUAL_CLASSES.forEach(function(c) { s.classList.remove(c); });
+    });
+
+    rootEl.querySelectorAll(".w-token").forEach(function(leftTok) {
+      var leftColor = getEffectiveHighlightColor(leftTok, pState);
+      if (!leftColor) return;
+
+      var next = leftTok.nextSibling;
+      if (next && next.nodeType === Node.ELEMENT_NODE && next.classList.contains("w-token")) {
+        if (getEffectiveHighlightColor(next, pState) === leftColor) {
+          leftTok.classList.add("hl-join-right");
+          next.classList.add("hl-join-left");
+        }
+        return;
+      }
+
+      if (next && next.nodeType === Node.ELEMENT_NODE && next.classList.contains("w-sep")) {
+        if (!JOINABLE_SEP_RE.test(next.textContent || "")) return;
+        var rightTok = next.nextSibling;
+        if (rightTok && rightTok.nodeType === Node.ELEMENT_NODE && rightTok.classList.contains("w-token")) {
+          if (getEffectiveHighlightColor(rightTok, pState) === leftColor) {
+            leftTok.classList.add("hl-join-right");
+            rightTok.classList.add("hl-join-left");
+            next.classList.add(leftColor);
+          }
+        }
+      }
+    });
+  }
+
+  function syncActivePassageBridges() {
+    syncHighlightBridges(byId("passage-1"));
+    syncHighlightBridges(byId("questions-1"));
+  }
+
+  /* =========================================================
+   * 3. STATE & STORAGE
+   * ========================================================= */
+  var state = {
+    activeBrush: "hl-yellow",
+    clickHighlightEnabled: true,
+    posActive: { n: false, v: false, adj: false },
+    answers: {},
+    flagged: {},
+    summaries: {},
+    vocabRows: [
+      { w: "", p: "", d: "", e: "" },
+      { w: "", p: "", d: "", e: "" },
+      { w: "", p: "", d: "", e: "" },
+      { w: "", p: "", d: "", e: "" },
+      { w: "", p: "", d: "", e: "" }
+    ],
+    graded: false,
+    secondsLeft: TIMER_SECONDS,
+    timerRunning: true,
+    fontStep: 1
+  };
+
+  function byId(id) { return document.getElementById(id); }
+
+  function escHtml(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function showToast(msg) {
+    var t = byId("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function() { t.classList.remove("show"); }, 2200);
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        answers: state.answers,
+        flagged: state.flagged,
+        summaries: state.summaries,
+        vocabRows: state.vocabRows,
+        secondsLeft: state.secondsLeft
+      }));
+    } catch (e) {}
+  }
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      var parsed = JSON.parse(raw);
+      if (parsed.answers) state.answers = parsed.answers;
+      if (parsed.flagged) state.flagged = parsed.flagged;
+      if (parsed.summaries) state.summaries = parsed.summaries;
+      if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+    } catch (e) {}
+  }
+
+  /* =========================================================
+   * 4. RENDER PASSAGE & ALL QUESTION TYPES
+   * ========================================================= */
+  function renderPassage() {
+    byId("topPassagePill").textContent = DATA.topPill || DATA.title;
+    var container = byId("passage-1");
+    var html = '<div class="passage-header">';
+    html += '<div class="passage-kicker">' + escHtml(DATA.kicker || "Reading Passage") + "</div>";
+    html += '<h1 class="passage-title">' + escHtml(DATA.title || "") + "</h1>";
+    if (DATA.note) {
+      html += '<p class="passage-quote">' + escHtml(DATA.note) + "</p>";
+    }
+    html += "</div>";
+
+    (DATA.paragraphs || []).forEach(function(p, idx) {
+      var pId = "para-" + (p.label ? p.label.replace(/\s+/g, "-") : (idx + 1));
+      var sumLabel = p.label ? p.label : ("Paragraph " + (idx + 1));
+      var sentsHtml = (p.sentences || []).map(function(s) {
+        return '<span class="ev-sent" id="' + escHtml(s.id) + '">' + escHtml(s.text) + "</span>";
+      }).join(" ");
+      var badge = p.label ? ('<span class="sec-letter">' + escHtml(p.label) + "</span>") : "";
+      html +=
+        '<div class="para-block" id="' + escHtml(pId) + '">' +
+          '<p class="para-text">' + badge + sentsHtml + "</p>" +
+          '<div class="para-summary-wrap">' +
+            '<label class="para-summary-label" for="sum-' + escHtml(pId) + '">Summary (' + escHtml(sumLabel) + '):</label>' +
+            '<textarea class="para-summary-input" id="sum-' + escHtml(pId) + '" placeholder="Write your summary of ' + escHtml(sumLabel) + '..."></textarea>' +
+          "</div>" +
+        "</div>";
+    });
+
+    if (DATA.glossary && DATA.glossary.length) {
+      html += '<div class="glossary-box"><h4>Glossary</h4>';
+      DATA.glossary.forEach(function(g) {
+        html += "<div>" + escHtml(g) + "</div>";
+      });
+      html += "</div>";
+    }
+
+    container.innerHTML = html;
+  }
+
+  function renderBlankControl(qNum, placeholder, wordBank) {
+    var cur = state.answers[qNum] || "";
+    if (wordBank && wordBank.length) {
+      var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
+        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+      }).join("");
+      return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
+    }
+    return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><input type="text" class="blank-input" id="input-q' + qNum + '" data-q="' + qNum + '" value="' + escHtml(cur) + '" autocomplete="off" placeholder="' + escHtml(placeholder || "Type answer...") + '" /></span>';
+  }
+
+  function renderAllQuestions() {
+    var root = byId("questions-1");
+    root.innerHTML = "";
+
+    (DATA.questionGroups || []).forEach(function(grp) {
+      var card = document.createElement("div");
+      card.className = "q-group";
+      var html = '<div class="q-group-title">' + escHtml(grp.title) + "</div>";
+      if (grp.instructionsHtml) {
+        html += '<div class="q-instructions">' + grp.instructionsHtml + "</div>";
+      }
+
+      if (grp.type === "tfng" || grp.type === "ynng") {
+        var choices = grp.type === "ynng" ? ["YES", "NO", "NOT GIVEN"] : ["TRUE", "FALSE", "NOT GIVEN"];
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var optsHtml = choices.map(function(ch) {
+            var sel = cur === ch ? " selected" : "";
+            var chk = cur === ch ? " checked" : "";
+            return '<label class="tf-label' + sel + '"><input type="radio" name="q' + item.q + '" value="' + ch + '"' + chk + ' />' + ch + "</label>";
+          }).join("");
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head">' +
+                '<div class="q-stem"><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.text) + "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div class="tf-options">' + optsHtml + "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "mcq") {
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var optsHtml = item.opts.map(function(o) {
+            var sel = cur === o.k ? " selected" : "";
+            var chk = cur === o.k ? " checked" : "";
+            return '<label class="mcq-label' + sel + '"><input type="radio" name="q' + item.q + '" value="' + escHtml(o.k) + '"' + chk + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
+          }).join("");
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head">' +
+                '<div class="q-stem"><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.text) + "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div class="mcq-options">' + optsHtml + "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "mcq_multi") {
+        var qList = grp.qNums || [];
+        var maxPick = grp.selectCount || qList.length || 2;
+        var selectedSet = [];
+        qList.forEach(function(qn) {
+          var v = (state.answers[qn] || "").trim().toUpperCase();
+          if (v && selectedSet.indexOf(v) === -1) selectedSet.push(v);
+        });
+        var optsHtml = (grp.opts || []).map(function(o) {
+          var isSel = selectedSet.indexOf(o.k) !== -1;
+          return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
+        }).join("");
+        var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
+        html +=
+          '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            '<div class="q-head">' +
+              '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
+              '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
+            "</div>" +
+            '<div class="mcq-options">' + optsHtml + "</div>" +
+            fbHtml +
+          "</div>";
+      } else if (grp.type === "matching_matrix") {
+        if (grp.boxItems && grp.boxItems.length) {
+          if (grp.boxTitle) {
+            html += '<div style="font-size:13px;font-weight:800;color:#0f172a;margin-bottom:6px">' + escHtml(grp.boxTitle) + "</div>";
+          }
+          html += '<div class="people-box">';
+          grp.boxItems.forEach(function(b) {
+            html += '<div class="wb-item"><strong>' + escHtml(b.k) + "</strong>" + escHtml(b.t) + "</div>";
+          });
+          html += "</div>";
+        }
+        html += '<div class="matrix-wrap"><table class="matrix-table"><thead><tr><th style="text-align:left">' + escHtml(grp.colHeader || "Statement") + "</th>";
+        grp.letters.forEach(function(L) { html += "<th>" + escHtml(L) + "</th>"; });
+        html += "</tr></thead><tbody>";
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var cells = grp.letters.map(function(L) {
+            var chk = cur === L ? " checked" : "";
+            return '<td><input type="radio" name="q' + item.q + '" value="' + escHtml(L) + '"' + chk + ' aria-label="Question ' + item.q + " option " + escHtml(L) + '" /></td>';
+          }).join("");
+          html +=
+            '<tr id="q-anchor-' + item.q + '">' +
+              '<td class="stmt-cell">' +
+                '<div><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.text) +
+                ' <button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '" style="float:right">⚑</button></div>' +
+                '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+              "</td>" + cells +
+            "</tr>";
+        });
+        html += "</tbody></table></div>";
+      } else if (grp.type === "headings") {
+        html += '<div class="headings-box"><h4>List of Headings</h4>';
+        grp.headings.forEach(function(h) {
+          html += '<div class="heading-row"><span class="heading-num">' + escHtml(h.k) + "</span><span>" + escHtml(h.t) + "</span></div>";
+        });
+        if (grp.example) {
+          html += '<div class="example-pill"><strong>Example:</strong> ' + escHtml(grp.example) + "</div>";
+        }
+        html += "</div>";
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var optsHtml = '<option value="">-- Choose heading --</option>' + grp.headings.map(function(h) {
+            return '<option value="' + escHtml(h.k) + '"' + (cur === h.k ? " selected" : "") + ">" + escHtml(h.k + " — " + h.t) + "</option>";
+          }).join("");
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head" style="align-items:center;margin-bottom:0">' +
+                '<div class="q-stem" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;flex:1">' +
+                  '<span><span class="q-num-badge">' + item.q + "</span><strong>" + escHtml(item.label) + "</strong></span>" +
+                  '<select class="blank-select" id="select-q' + item.q + '" data-q="' + item.q + '">' + optsHtml + "</select>" +
+                "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "table_completion") {
+        html += '<div class="ielts-table-wrap"><table class="ielts-table"><thead><tr>';
+        grp.headers.forEach(function(h) { html += "<th>" + escHtml(h) + "</th>"; });
+        html += "</tr></thead><tbody>";
+        grp.rows.forEach(function(row) {
+          html += "<tr>";
+          row.forEach(function(cell) {
+            if (cell && typeof cell === "object" && cell.q) {
+              html += "<td>" +
+                (cell.prefix ? escHtml(cell.prefix) + " " : "") +
+                renderBlankControl(cell.q, cell.placeholder || "Answer...", null) +
+                (cell.suffix ? " " + escHtml(cell.suffix) : "") +
+                '<div><span class="inline-fb" id="fb-q' + cell.q + '"></span></div>' +
+              "</td>";
+            } else {
+              html += "<td>" + escHtml(cell) + "</td>";
+            }
+          });
+          html += "</tr>";
+        });
+        html += "</tbody></table></div>";
+      } else if (grp.type === "diagram_label") {
+        if (grp.svg) {
+          html += '<div class="diagram-card">' + grp.svg + "</div>";
+        }
+        if (grp.wordBank && grp.wordBank.length) {
+          html += '<div class="wordbank-box"><div class="wordbank-title">' + escHtml(grp.wordBankTitle || "Word Bank") + '</div><div class="wordbank-chips">';
+          grp.wordBank.forEach(function(w) {
+            html += '<span class="wb-chip">' + escHtml(w) + "</span>";
+          });
+          html += "</div></div>";
+        }
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var ctrl = "";
+          if (grp.wordBank && grp.wordBank.length) {
+            var optsHtml = '<option value="">-- Choose from box --</option>' + grp.wordBank.map(function(w) {
+              return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+            }).join("");
+            ctrl = '<select class="blank-select" id="select-q' + item.q + '" data-q="' + item.q + '">' + optsHtml + "</select>";
+          } else {
+            ctrl = '<input type="text" class="blank-input" id="input-q' + item.q + '" data-q="' + item.q + '" value="' + escHtml(cur) + '" autocomplete="off" placeholder="Type label..." />';
+          }
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head" style="align-items:center;margin-bottom:0">' +
+                '<div class="q-stem" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;flex:1">' +
+                  '<span><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.label) + "</span>" +
+                  ctrl +
+                "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "rich_completion") {
+        if (grp.wordBank && grp.wordBank.length) {
+          html += '<div class="wordbank-box"><div class="wordbank-title">' + escHtml(grp.wordBankTitle || "Word Bank / Options") + '</div><div class="wordbank-chips">';
+          grp.wordBank.forEach(function(w) {
+            html += '<span class="wb-chip">' + escHtml(w) + "</span>";
+          });
+          html += "</div></div>";
+        }
+        html += '<div class="notes-box">';
+        if (grp.boxTitle) html += "<h4>" + escHtml(grp.boxTitle) + "</h4>";
+        (grp.lines || []).forEach(function(lineObj) {
+          var raw = typeof lineObj === "string" ? lineObj : (lineObj.text || "");
+          var isHead = (typeof lineObj === "object" && lineObj.isHeading);
+          if (isHead) {
+            html += '<div class="notes-subhead">' + escHtml(raw) + "</div>";
+            return;
+          }
+          var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
+            var qn = parseInt(qStr, 10);
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+              ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
+          });
+          html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
+        });
+        html += "</div>";
+      } else if (grp.type === "short_answer") {
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head">' +
+                '<div class="q-stem"><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.text) + "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div style="margin-left:34px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">' +
+                '<input type="text" class="blank-input" style="width:240px" id="input-q' + item.q + '" data-q="' + item.q + '" value="' + escHtml(cur) + '" autocomplete="off" placeholder="' + escHtml(grp.placeholder || "Type answer...") + '" />' +
+              "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "notes") {
+        html += '<div class="notes-box">';
+        if (grp.boxTitle) html += "<h4>" + escHtml(grp.boxTitle) + "</h4>";
+        (grp.sections || []).forEach(function(sec) {
+          if (sec.subhead) html += '<div class="notes-subhead">' + escHtml(sec.subhead) + "</div>";
+          html += '<ul class="notes-list">';
+          (sec.bullets || []).forEach(function(b) {
+            var line = escHtml(b.before || "") + " " + renderBlankControl(b.q, b.placeholder || "Answer...", grp.wordBank || null) +
+              ' <span class="inline-fb" id="fb-q' + b.q + '"></span> ' + escHtml(b.after || "");
+            html += "<li>" + line + "</li>";
+          });
+          html += "</ul>";
+        });
+        html += "</div>";
+      }
+
+      card.innerHTML = html;
+      root.appendChild(card);
+    });
+  }
+
+  function renderPalette() {
+    var pal = byId("qPalette");
+    pal.innerHTML = "";
+    Q_NUMS.forEach(function(q) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "q-dot";
+      btn.id = "dot-q" + q;
+      btn.textContent = String(q);
+      btn.addEventListener("click", function() { jumpToQuestion(q); });
+      pal.appendChild(btn);
+    });
+    updatePaletteUI();
+  }
+
+  function updatePaletteUI() {
+    var answeredTotal = 0;
+    Q_NUMS.forEach(function(q) {
+      var val = (state.answers[q] || "").trim();
+      if (val) answeredTotal++;
+      var dot = byId("dot-q" + q);
+      if (!dot) return;
+      dot.classList.toggle("answered", !!val && !state.graded);
+      dot.classList.toggle("flagged", !!state.flagged[q]);
+    });
+    byId("answeredCount").textContent = "Đã làm: " + answeredTotal + " / " + TOTAL_Q;
+  }
+
+  /* =========================================================
+   * 5. NAVIGATION, SENTENCE-LEVEL LOCATE & GRADING
+   * ========================================================= */
+  function jumpToQuestion(q) {
+    var anchor = byId("q-anchor-" + q);
+    if (anchor) anchor.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  var flashTimer = null;
+  function locateEvidence(sentIdsStr) {
+    if (!sentIdsStr) return;
+    var ids = sentIdsStr.split(",").map(function(s) { return s.trim(); }).filter(Boolean);
+    if (!ids.length) return;
+
+    document.querySelectorAll(".ev-sent.flash").forEach(function(el) { el.classList.remove("flash"); });
+    clearTimeout(flashTimer);
+
+    var firstEl = byId(ids[0]);
+    if (firstEl) {
+      firstEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    ids.forEach(function(id) {
+      var el = byId(id);
+      if (el) {
+        void el.offsetWidth;
+        el.classList.add("flash");
+      }
+    });
+
+    flashTimer = setTimeout(function() {
+      ids.forEach(function(id) {
+        var el = byId(id);
+        if (el) el.classList.remove("flash");
+      });
+    }, 3200);
+  }
+
+  function normalizeAns(s) {
+    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+  }
+
+  function submitTest() {
+    state.graded = true;
+    state.timerRunning = false;
+    byId("timerToggleBtn").textContent = "Resume";
+    document.body.classList.add("graded");
+    byId("submitBtn").style.display = "none";
+    byId("resetBtn").style.display = "inline-block";
+
+    var correctCount = 0;
+    var keyMap = DATA.answerKey || {};
+    var multiGroupExpected = {};
+    var multiGroupUser = {};
+    (DATA.questionGroups || []).forEach(function(g) {
+      if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
+        var exp = [];
+        var usr = [];
+        g.qNums.forEach(function(qn) {
+          var k = keyMap[String(qn)] || keyMap[qn];
+          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          var u = normalizeAns(state.answers[qn] || "");
+          if (u && usr.indexOf(u) === -1) usr.push(u);
+        });
+        g.qNums.forEach(function(qn) {
+          multiGroupExpected[qn] = exp;
+          multiGroupUser[qn] = usr;
+        });
+      }
+    });
+    var multiUsed = {};
+    Q_NUMS.forEach(function(q) {
+      var key = keyMap[String(q)] || keyMap[q];
+      if (!key) return;
+      var userRaw = (state.answers[q] || "").trim();
+      var isOk = false;
+      if (multiGroupExpected[q]) {
+        var normU = normalizeAns(userRaw);
+        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+          isOk = true;
+          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+        }
+      } else {
+        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+      }
+      if (isOk) correctCount++;
+
+      var dot = byId("dot-q" + q);
+      if (dot) {
+        dot.classList.remove("answered", "dot-ok", "dot-err");
+        dot.classList.add(isOk ? "dot-ok" : "dot-err");
+      }
+
+      var anchor = byId("q-anchor-" + q);
+      var inputEl = byId("input-q" + q);
+      var selectEl = byId("select-q" + q);
+      var fb = byId("fb-q" + q);
+
+      if (inputEl) {
+        inputEl.classList.remove("is-correct", "is-wrong");
+        inputEl.classList.add(isOk ? "is-correct" : "is-wrong");
+      }
+      if (selectEl) {
+        selectEl.classList.remove("is-correct", "is-wrong");
+        selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
+      }
+      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+        anchor.classList.remove("is-correct", "is-wrong");
+        anchor.classList.add(isOk ? "is-correct" : "is-wrong");
+      }
+
+      if (fb) {
+        var sentAttr = (key.sents || []).join(",");
+        var isInline = fb.classList.contains("inline-fb");
+        fb.classList.remove("fb-ok", "fb-err");
+        fb.classList.add(isOk ? "fb-ok" : "fb-err");
+        var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
+        if (isInline) {
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+        } else {
+          fb.innerHTML =
+            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            locHtml;
+        }
+      }
+    });
+
+    var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
+    byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
+    byId("scorePct").textContent = pct + "%";
+    byId("rightPane").scrollTop = 0;
+    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+  }
+
+  function resetTest() {
+    state.graded = false;
+    state.answers = {};
+    state.flagged = {};
+    state.secondsLeft = TIMER_SECONDS;
+    state.timerRunning = true;
+    byId("timerToggleBtn").textContent = "Pause";
+    document.body.classList.remove("graded");
+    byId("submitBtn").style.display = "inline-block";
+    byId("resetBtn").style.display = "none";
+
+    renderAllQuestions();
+    tokenizeQuestions();
+    syncActivePassageBridges();
+    Q_NUMS.forEach(function(q) {
+      var dot = byId("dot-q" + q);
+      if (dot) dot.classList.remove("dot-ok", "dot-err", "answered", "flagged");
+      var fb = byId("fb-q" + q);
+      if (fb) fb.innerHTML = "";
+    });
+    updatePaletteUI();
+    updateTimerDisplay();
+    saveState();
+    showToast("Đã làm mới toàn bộ bài tập.");
+  }
+
+  /* =========================================================
+   * 6. TOOLBAR ACTIONS, VOCAB & TIMER
+   * ========================================================= */
+  function toggleClickHighlight() {
+    state.clickHighlightEnabled = !state.clickHighlightEnabled;
+    var btn = byId("btnClickHlToggle");
+    btn.textContent = state.clickHighlightEnabled ? "🖍️ Click Highlight: ON" : "🖍️ Click Highlight: OFF";
+    btn.classList.toggle("click-hl-on", state.clickHighlightEnabled);
+    document.body.classList.toggle("click-hl-paused", !state.clickHighlightEnabled);
+    showToast(state.clickHighlightEnabled ? "Đã bật bấm chữ để highlight." : "Đã tạm dừng bấm chữ để highlight.");
+  }
+
+  function setBrush(brushClass) {
+    state.activeBrush = brushClass;
+    document.querySelectorAll(".brush-dot").forEach(function(btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-brush") === brushClass);
+    });
+  }
+
+  function syncPOSButtonsUI() {
+    var pState = state.posActive;
+    var allOn = pState.n && pState.v && pState.adj;
+    byId("btnPosAll").classList.toggle("active", allOn);
+    byId("btnPosNoun").classList.toggle("active", pState.n);
+    byId("btnPosVerb").classList.toggle("active", pState.v);
+    byId("btnPosAdj").classList.toggle("active", pState.adj);
+
+    [byId("passage-1"), byId("questions-1")].forEach(function(container) {
+      if (!container) return;
+      container.classList.toggle("pos-on-n", pState.n);
+      container.classList.toggle("pos-on-v", pState.v);
+      container.classList.toggle("pos-on-adj", pState.adj);
+    });
+    syncActivePassageBridges();
+  }
+
+  function togglePOS(posType) {
+    var nextVal = !state.posActive[posType];
+    state.posActive[posType] = nextVal;
+    if (nextVal) {
+      [byId("passage-1"), byId("questions-1")].forEach(function(container) {
+        if (!container) return;
+        container.querySelectorAll('.w-token[data-pos="' + posType + '"].pos-suppressed').forEach(function(tok) {
+          tok.classList.remove("pos-suppressed");
+        });
+      });
+    }
+    syncPOSButtonsUI();
+  }
+
+  function toggleAllPOS() {
+    var pState = state.posActive;
+    var nextVal = !(pState.n && pState.v && pState.adj);
+    pState.n = nextVal;
+    pState.v = nextVal;
+    pState.adj = nextVal;
+    if (nextVal) {
+      [byId("passage-1"), byId("questions-1")].forEach(function(container) {
+        if (!container) return;
+        container.querySelectorAll(".w-token.pos-suppressed").forEach(function(tok) {
+          tok.classList.remove("pos-suppressed");
+        });
+      });
+    }
+    syncPOSButtonsUI();
+    showToast(nextVal ? "Đã highlight toàn bộ Danh từ, Động từ, Tính từ chính." : "Đã tắt highlight tự động.");
+  }
+
+  function highlightSelection() {
+    var sel = window.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) {
+      showToast("Hãy bôi đen một đoạn chữ trong bài đọc hoặc câu hỏi trước.");
+      return;
+    }
+    var range = sel.getRangeAt(0);
+    var activeP = byId("passage-1");
+    var activeQ = byId("questions-1");
+    var targetContainer = (activeP && activeP.contains(range.commonAncestorContainer)) ? activeP :
+                          ((activeQ && activeQ.contains(range.commonAncestorContainer)) ? activeQ : null);
+
+    if (!targetContainer) {
+      showToast("Hãy bôi đen văn bản trong bài đọc hoặc câu hỏi hiện tại.");
+      return;
+    }
+
+    var count = 0;
+    targetContainer.querySelectorAll(".w-token").forEach(function(tok) {
+      var intersects = false;
+      try { intersects = range.intersectsNode(tok); } catch (e) {}
+      if (intersects) {
+        MANUAL_CLASSES.forEach(function(c) { tok.classList.remove(c); });
+        tok.classList.remove("pos-suppressed");
+        tok.classList.add(state.activeBrush);
+        count++;
+      }
+    });
+    sel.removeAllRanges();
+    if (count > 0) {
+      syncHighlightBridges(targetContainer);
+      showToast("Đã highlight " + count + " từ được chọn.");
+    }
+  }
+
+  function clearPassageHighlights() {
+    [byId("passage-1"), byId("questions-1")].forEach(function(container) {
+      if (!container) return;
+      container.querySelectorAll(".w-token").forEach(function(tok) {
+        MANUAL_CLASSES.forEach(function(c) { tok.classList.remove(c); });
+        tok.classList.remove("pos-suppressed");
+      });
+    });
+    state.posActive = { n: false, v: false, adj: false };
+    syncPOSButtonsUI();
+    showToast("Đã xóa toàn bộ highlight của bài đọc và câu hỏi hiện tại.");
+  }
+
+  function toggleSummaries() {
+    document.body.classList.toggle("show-summaries");
+    byId("summaryToggleBtn").classList.toggle("active", document.body.classList.contains("show-summaries"));
+  }
+
+  function cycleFontSize() {
+    var sizes = ["14px", "15.5px", "17.5px"];
+    state.fontStep = (state.fontStep + 1) % sizes.length;
+    document.documentElement.style.setProperty("--font-size-base", sizes[state.fontStep]);
+    showToast("Cỡ chữ: " + sizes[state.fontStep]);
+  }
+
+  function renderVocabTable() {
+    var tb = byId("vocabTableBody");
+    tb.innerHTML = "";
+    state.vocabRows.forEach(function(row, idx) {
+      var tr = document.createElement("tr");
+      tr.innerHTML =
+        '<td><input type="text" data-vidx="' + idx + '" data-vcol="w" value="' + escHtml(row.w) + '" placeholder="e.g. longevity" /></td>' +
+        '<td><input type="text" data-vidx="' + idx + '" data-vcol="p" value="' + escHtml(row.p) + '" placeholder="n / v / adj" /></td>' +
+        '<td><input type="text" data-vidx="' + idx + '" data-vcol="d" value="' + escHtml(row.d) + '" placeholder="Meaning..." /></td>' +
+        '<td><input type="text" data-vidx="' + idx + '" data-vcol="e" value="' + escHtml(row.e) + '" placeholder="Example..." /></td>';
+      tb.appendChild(tr);
+    });
+  }
+
+  function openVocabModal() { renderVocabTable(); byId("vocabModal").classList.add("open"); }
+  function closeVocabModal() { byId("vocabModal").classList.remove("open"); }
+  function addVocabRow() { state.vocabRows.push({ w: "", p: "", d: "", e: "" }); renderVocabTable(); saveState(); }
+
+  function updateTimerDisplay() {
+    var m = Math.floor(state.secondsLeft / 60);
+    var s = state.secondsLeft % 60;
+    byId("timerText").textContent = String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+    byId("timerPill").classList.toggle("low", state.secondsLeft <= 180);
+  }
+
+  function toggleTimer() {
+    state.timerRunning = !state.timerRunning;
+    byId("timerToggleBtn").textContent = state.timerRunning ? "Pause" : "Resume";
+  }
+
+  /* =========================================================
+   * 7. EVENT DELEGATION & RESIZER
+   * ========================================================= */
+  function handleTokenClick(e, containerEl) {
+    if (!state.clickHighlightEnabled) return false;
+    var tok = e.target.closest(".w-token");
+    if (!tok) return false;
+
+    var sel = window.getSelection();
+    if (sel && !sel.isCollapsed) return false;
+
+    if (tok.closest("label")) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+
+    var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
+    if (hasManual) {
+      MANUAL_CLASSES.forEach(function(c) { tok.classList.remove(c); });
+      syncHighlightBridges(containerEl);
+      return true;
+    }
+
+    var pos = tok.getAttribute("data-pos");
+    var pState = state.posActive;
+    var isAutoHighlighted = (pos === "n" || pos === "v" || pos === "adj") && pState[pos] && !tok.classList.contains("pos-suppressed");
+
+    if (isAutoHighlighted) {
+      tok.classList.add("pos-suppressed");
+    } else {
+      tok.classList.remove("pos-suppressed");
+      tok.classList.add(state.activeBrush);
+    }
+    syncHighlightBridges(containerEl);
+    return true;
+  }
+
+  byId("leftPane").addEventListener("click", function(e) {
+    handleTokenClick(e, byId("passage-1"));
+  });
+
+  byId("leftPane").addEventListener("input", function(e) {
+    if (e.target.classList.contains("para-summary-input")) {
+      state.summaries[e.target.id] = e.target.value;
+      saveState();
+    }
+  });
+
+  byId("rightPane").addEventListener("change", function(e) {
+    var t = e.target;
+    if (t.type === "radio" && t.name && t.name.startsWith("q")) {
+      var qNum = parseInt(t.name.slice(1), 10);
+      state.answers[qNum] = t.value;
+      var group = t.closest(".tf-options, .mcq-options");
+      if (group) {
+        group.querySelectorAll("label").forEach(function(lb) { lb.classList.remove("selected"); });
+        if (t.parentElement) t.parentElement.classList.add("selected");
+      }
+      updatePaletteUI();
+      saveState();
+    } else if (t.classList.contains("multi-cb")) {
+      var qList = (t.getAttribute("data-qnums") || "").split(",").map(function(x) { return parseInt(x, 10); }).filter(Boolean);
+      var maxPick = parseInt(t.getAttribute("data-max") || String(qList.length), 10);
+      var group = t.closest(".mcq-options");
+      var checked = Array.prototype.slice.call(group.querySelectorAll("input.multi-cb:checked"));
+      if (checked.length > maxPick) {
+        t.checked = false;
+        showToast("Chỉ được chọn tối đa " + maxPick + " đáp án cho nhóm câu này.");
+        return;
+      }
+      group.querySelectorAll("label").forEach(function(lb) {
+        var inp = lb.querySelector("input");
+        lb.classList.toggle("selected", !!(inp && inp.checked));
+      });
+      var vals = checked.map(function(c) { return c.value; }).sort();
+      qList.forEach(function(qn, idx) {
+        state.answers[qn] = vals[idx] || "";
+      });
+      updatePaletteUI();
+      saveState();
+    } else if (t.classList.contains("blank-select")) {
+      var qSel = parseInt(t.getAttribute("data-q"), 10);
+      state.answers[qSel] = t.value;
+      updatePaletteUI();
+      saveState();
+    }
+  });
+
+  byId("rightPane").addEventListener("input", function(e) {
+    var t = e.target;
+    if (t.classList.contains("blank-input")) {
+      var qNum = parseInt(t.getAttribute("data-q"), 10);
+      state.answers[qNum] = t.value;
+      updatePaletteUI();
+      saveState();
+    }
+  });
+
+  byId("rightPane").addEventListener("click", function(e) {
+    if (handleTokenClick(e, byId("questions-1"))) return;
+    var flagBtn = e.target.closest("[data-flag]");
+    if (flagBtn) {
+      var qNum = parseInt(flagBtn.getAttribute("data-flag"), 10);
+      state.flagged[qNum] = !state.flagged[qNum];
+      flagBtn.classList.toggle("flagged", !!state.flagged[qNum]);
+      updatePaletteUI();
+      saveState();
+      return;
+    }
+    var locBtn = e.target.closest("[data-locate]");
+    if (locBtn) {
+      locateEvidence(locBtn.getAttribute("data-locate"));
+    }
+  });
+
+  byId("vocabTableBody").addEventListener("input", function(e) {
+    var idx = e.target.getAttribute("data-vidx");
+    var col = e.target.getAttribute("data-vcol");
+    if (idx !== null && col) {
+      state.vocabRows[parseInt(idx, 10)][col] = e.target.value;
+      saveState();
+    }
+  });
+
+  byId("vocabModal").addEventListener("click", function(e) {
+    if (e.target === byId("vocabModal")) closeVocabModal();
+  });
+
+  // Draggable Resizer
+  var resizer = byId("dragResizer");
+  var leftPane = byId("leftPane");
+  var workspace = byId("splitWorkspace");
+  var isDragging = false;
+
+  resizer.addEventListener("mousedown", function() {
+    isDragging = true;
+    resizer.classList.add("dragging");
+    document.body.style.userSelect = "none";
+  });
+
+  window.addEventListener("mousemove", function(e) {
+    if (!isDragging) return;
+    var rect = workspace.getBoundingClientRect();
+    var pct = ((e.clientX - rect.left) / rect.width) * 100;
+    if (pct >= 28 && pct <= 72) leftPane.style.width = pct.toFixed(2) + "%";
+  });
+
+  window.addEventListener("mouseup", function() {
+    if (isDragging) {
+      isDragging = false;
+      resizer.classList.remove("dragging");
+      document.body.style.userSelect = "";
+    }
+  });
+
+  // Expose handlers
+  window.toggleTimer = toggleTimer;
+  window.toggleSummaries = toggleSummaries;
+  window.openVocabModal = openVocabModal;
+  window.closeVocabModal = closeVocabModal;
+  window.addVocabRow = addVocabRow;
+  window.cycleFontSize = cycleFontSize;
+  window.toggleClickHighlight = toggleClickHighlight;
+  window.setBrush = setBrush;
+  window.togglePOS = togglePOS;
+  window.toggleAllPOS = toggleAllPOS;
+  window.highlightSelection = highlightSelection;
+  window.clearPassageHighlights = clearPassageHighlights;
+  window.submitTest = submitTest;
+  window.resetTest = resetTest;
+
+  // Initialize
+  loadState();
+  renderPassage();
+  tokenizePassages();
+  renderAllQuestions();
+  tokenizeQuestions();
+  renderPalette();
+  syncPOSButtonsUI();
+  document.querySelectorAll(".para-summary-input").forEach(function(ta) {
+    if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];
+  });
+  updateTimerDisplay();
+
+  setInterval(function() {
+    if (state.timerRunning && state.secondsLeft > 0) {
+      state.secondsLeft--;
+      updateTimerDisplay();
+      if (state.secondsLeft % 15 === 0) saveState();
+      if (state.secondsLeft === 0) {
+        showToast("Hết giờ làm bài 20 phút!");
+        submitTest();
+      }
+    }
+  }, 1000);
+})();
+</script>
+</body>
+</html>

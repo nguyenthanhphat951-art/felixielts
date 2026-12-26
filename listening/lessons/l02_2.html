@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PREP 1 • Part 1 — One-day Classes at Steynford College</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.clip-status { font-size: 12px; font-weight: 600; color: var(--accent); min-width: 110px; }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+.q-content th { background: #f8fafc; }
+.q-sub { margin: 0 0 8px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.clip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
+.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.spk { color: var(--ink); }
+.clip-chip {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #bfdbfe;
+  background: #fff;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.clip-chip:hover { background: var(--accent); color: #fff; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #f8fafc;
+}
+.ev-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ev-q { font-size: 14px; }
+.ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
+.ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS PREP 1</span>
+    <span>L2: Home &amp; Life — Part 1 — One-day Classes at Steynford College</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="l02_1.html">← Bài trước</a>
+    <a class="btn btn-sm" href="l05_1.html">Bài sau →</a>
+  </div>
+</header>
+
+<div class="audio-dock">
+  <div class="audio-inner">
+    <audio id="player" controls preload="metadata" src="../audio/prep1/l02_2.mp3"></audio>
+    <div class="speed-group">
+      <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+      <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+      <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+      <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+    </div>
+    <span class="clip-status" id="clipStatus"></span>
+  </div>
+</div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Nghe theo câu</h2>
+    </div>
+    <div class="q-content"><h4 class="q-sub">Part 1 — One-day Classes at Steynford College</h4>
+<p class="q-inst">Questions 1 – 10</p>
+<p class="q-inst">Complete the table below.</p>
+<p class="q-inst">Write ONE WORD AND/OR A NUMBER for each answer.</p>
+<p class="q-line">One-day classes at Steynford College</p>
+<div class="tbl-wrap"><table class="q-tbl"><tr><th>Course</th><th>Date</th><th>Cost</th><th>Notes</th></tr><tr><td>Vietnamese<br>food</td><td>1..............</td><td>£59</td><td>It provides information on<br>the use of herbs.<br>There are no places at<br>present.</td></tr><tr><td>Bread making</td><td>20 March</td><td>2 £ ..............</td><td>There is also an extra<br>charge for ingredients.<br>Participants make white<br>bread, sourdough and<br>3.............. .</td></tr><tr><td>Face massage</td><td>23 February</td><td>£35</td><td>The teacher trained in<br>4.............. .<br>Bring a 5.............. .</td></tr><tr><td>Candle<br>making</td><td>6..............</td><td>£52</td><td>Only 7.............. ingredients<br>are used.<br>The candles can be used as<br>presents.</td></tr><tr><td>Silk painting</td><td>18 May</td><td>8 £ ..............</td><td>Bring an apron or old<br>9.............. .</td></tr><tr><td>DIY for<br>beginners</td><td>24 February</td><td>£125</td><td>Learn how to<br>• use a drill, saw and<br>10.............. .<br>• put up a shelf.</td></tr></table></div></div>
+    <div class="clip-bar"><button type="button" class="btn btn-sm clip-btn" data-start="79.8" data-end="92.8" data-q="1">▶ Q1</button><button type="button" class="btn btn-sm clip-btn" data-start="121.9" data-end="134.9" data-q="2">▶ Q2</button><button type="button" class="btn btn-sm clip-btn" data-start="148.4" data-end="161.4" data-q="3">▶ Q3</button><button type="button" class="btn btn-sm clip-btn" data-start="177.4" data-end="190.4" data-q="4">▶ Q4</button><button type="button" class="btn btn-sm clip-btn" data-start="237.4" data-end="249.4" data-q="5">▶ Q5</button><button type="button" class="btn btn-sm clip-btn" data-start="247.3" data-end="260.3" data-q="6">▶ Q6</button><button type="button" class="btn btn-sm clip-btn" data-start="261.7" data-end="274.7" data-q="7">▶ Q7</button><button type="button" class="btn btn-sm clip-btn" data-start="301.3" data-end="314.3" data-q="8">▶ Q8</button><button type="button" class="btn btn-sm clip-btn" data-start="322.3" data-end="335.3" data-q="9">▶ Q9</button><button type="button" class="btn btn-sm clip-btn" data-start="362.1" data-end="375.1" data-q="10">▶ Q10</button></div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="1">
+          <label class="ans-q" for="in-1">Q1</label>
+          <input type="text" id="in-1" class="ans-input" data-q="1" placeholder="Cooking class date: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="79.8" data-end="92.8" data-q="1">▶</button>
+          <span class="ans-fb" id="fb-1"></span>
+        </div>
+        <div class="ans-row" data-q="2">
+          <label class="ans-q" for="in-2">Q2</label>
+          <input type="text" id="in-2" class="ans-input" data-q="2" placeholder="Cooking class cost: £___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="121.9" data-end="134.9" data-q="2">▶</button>
+          <span class="ans-fb" id="fb-2"></span>
+        </div>
+        <div class="ans-row" data-q="3">
+          <label class="ans-q" for="in-3">Q3</label>
+          <input type="text" id="in-3" class="ans-input" data-q="3" placeholder="Main dish learned: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="148.4" data-end="161.4" data-q="3">▶</button>
+          <span class="ans-fb" id="fb-3"></span>
+        </div>
+        <div class="ans-row" data-q="4">
+          <label class="ans-q" for="in-4">Q4</label>
+          <input type="text" id="in-4" class="ans-input" data-q="4" placeholder="Cuisine origin: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="177.4" data-end="190.4" data-q="4">▶</button>
+          <span class="ans-fb" id="fb-4"></span>
+        </div>
+        <div class="ans-row" data-q="5">
+          <label class="ans-q" for="in-5">Q5</label>
+          <input type="text" id="in-5" class="ans-input" data-q="5" placeholder="Craft class item: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="237.4" data-end="249.4" data-q="5">▶</button>
+          <span class="ans-fb" id="fb-5"></span>
+        </div>
+        <div class="ans-row" data-q="6">
+          <label class="ans-q" for="in-6">Q6</label>
+          <input type="text" id="in-6" class="ans-input" data-q="6" placeholder="Jewellery class date: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="247.3" data-end="260.3" data-q="6">▶</button>
+          <span class="ans-fb" id="fb-6"></span>
+        </div>
+        <div class="ans-row" data-q="7">
+          <label class="ans-q" for="in-7">Q7</label>
+          <input type="text" id="in-7" class="ans-input" data-q="7" placeholder="Material type: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="261.7" data-end="274.7" data-q="7">▶</button>
+          <span class="ans-fb" id="fb-7"></span>
+        </div>
+        <div class="ans-row" data-q="8">
+          <label class="ans-q" for="in-8">Q8</label>
+          <input type="text" id="in-8" class="ans-input" data-q="8" placeholder="Jewellery class cost: £___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="301.3" data-end="314.3" data-q="8">▶</button>
+          <span class="ans-fb" id="fb-8"></span>
+        </div>
+        <div class="ans-row" data-q="9">
+          <label class="ans-q" for="in-9">Q9</label>
+          <input type="text" id="in-9" class="ans-input" data-q="9" placeholder="Sewing item: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="322.3" data-end="335.3" data-q="9">▶</button>
+          <span class="ans-fb" id="fb-9"></span>
+        </div>
+        <div class="ans-row" data-q="10">
+          <label class="ans-q" for="in-10">Q10</label>
+          <input type="text" id="in-10" class="ans-input" data-q="10" placeholder="Tool to bring: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="362.1" data-end="375.1" data-q="10">▶</button>
+          <span class="ans-fb" id="fb-10"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <div class=" tr-line" id="tr-line-0"><span><strong class="spk">MAN:</strong> Hello, Stainford College external course registration. Can I help you?</span></div>
+<div class=" tr-line" id="tr-line-1"><span><strong class="spk">WOMAN:</strong> Yeah, I&#x27;m ringing to find out about one-day classes next year. I got a leaflet about them in the post, but I lost it, and I understand some of the classes are filling up fast, so I might need to book quite soon if I want to go ahead.</span></div>
+<div class=" tr-line" id="tr-line-2"><span><strong class="spk">MAN:</strong> Sure. Can you remember which one you were considering?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-3"><button type="button" class="clip-chip" data-start="79.8" data-end="92.8" data-q="1">▶ Q1</button><span><strong class="spk">WOMAN:</strong> There were a few, actually. I remember there was one on how to make Vietnamese food that sounded good. I think that was on the 13th of January. It cost about £60.</span></div>
+<div class=" tr-line" id="tr-line-4"><span><strong class="spk">MAN:</strong> Yes, you&#x27;re right about the date, but it&#x27;s £59 actually. It&#x27;s a very popular class, and among other things, the teacher explains how Vietnamese food includes lots of different herbs. I&#x27;m afraid that all the places are taken at present, but I can put you on the waiting list if you want.</span></div>
+<div class=" tr-line" id="tr-line-5"><span><strong class="spk">WOMAN:</strong> No, that&#x27;s okay. I&#x27;m quite interested in the bread-making class. That&#x27;s in March sometime, isn&#x27;t it?</span></div>
+<div class=" tr-line" id="tr-line-6"><span><strong class="spk">MAN:</strong> Yeah, the 20th of March. Would you like to register for that?</span></div>
+<div class=" tr-line" id="tr-line-7"><span><strong class="spk">WOMAN:</strong> I&#x27;m not sure. How much is it?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-8"><button type="button" class="clip-chip" data-start="121.9" data-end="134.9" data-q="2">▶ Q2</button><span><strong class="spk">MAN:</strong> The actual cost is £48, but then there&#x27;s an extra charge as well as that for the ingredients. I&#x27;m not sure how much that is—no more than £20, I think.</span></div>
+<div class=" tr-line" id="tr-line-9"><span><strong class="spk">WOMAN:</strong> So, what sorts of things do they make in the class?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-10"><button type="button" class="clip-chip" data-start="148.4" data-end="161.4" data-q="3">▶ Q3</button><span><strong class="spk">MAN:</strong> Oh, various types of bread. I think they make white bread, and then they make sourdough—that seems to be very fashionable at present. And they learn how to make pizza, which is apparently really good.</span></div>
+<div class=" tr-line" id="tr-line-11"><span><strong class="spk">WOMAN:</strong> Well, I&#x27;d definitely be interested in that. But there were also a few other classes that sounded interesting. I think there was one on face massage. I&#x27;d love to learn how to do that.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-12"><button type="button" class="clip-chip" data-start="177.4" data-end="190.4" data-q="4">▶ Q4</button><button type="button" class="clip-chip" data-start="237.4" data-end="249.4" data-q="5">▶ Q5</button><span><strong class="spk">MAN:</strong> Yeah, that&#x27;s on the 23rd of February, and it costs just £35 for the day. The teacher&#x27;s great. The type of massage done is a traditional technique used in India, and she actually did her training there. The massage is meant to relax you and get rid of lines and wrinkles. You practise it on yourself, so you have to take a mirror to the class so you can see what you&#x27;re doing.</span></div>
+<div class=" tr-line" id="tr-line-13"><span><strong class="spk">WOMAN:</strong> Okay. And I think there was a class in candle making?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-14"><button type="button" class="clip-chip" data-start="247.3" data-end="260.3" data-q="6">▶ Q6</button><button type="button" class="clip-chip" data-start="261.7" data-end="274.7" data-q="7">▶ Q7</button><span><strong class="spk">MAN:</strong> Yes, that&#x27;s sometime in April, I think. Let me check. Er, yes, it&#x27;s on the 6th. It was on the 23rd of January, but they had to change the date. It&#x27;s just £52. That&#x27;s a popular course too. I think one reason why people like it is because the candles are all made out of natural products. It&#x27;s filling up fast, but there&#x27;s still a few places left.</span></div>
+<div class=" tr-line" id="tr-line-15"><span><strong class="spk">WOMAN:</strong> Yes, one of my friends did that class. She said the candles make really good presents. In fact, she gave me one.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-16"><button type="button" class="clip-chip" data-start="301.3" data-end="314.3" data-q="8">▶ Q8</button><span><strong class="spk">MAN:</strong> Ah. By the way, have you heard about the class on silk painting? That&#x27;s being held on the 18th of May. You learn how to create designs on silk fabric and colour them using special dyes. Apparently people can produce beautiful artworks that way, either to put on the wall as a picture, or to use for something like a scarf. It&#x27;s £67.50, which is really good value, I think. There&#x27;s a similar class I&#x27;ve seen that was £110.</span></div>
+<div class=" tr-line" id="tr-line-17"><span><strong class="spk">WOMAN:</strong> That sounds interesting. Would I need to bring the silk?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-18"><button type="button" class="clip-chip" data-start="322.3" data-end="335.3" data-q="9">▶ Q9</button><span><strong class="spk">MAN:</strong> No, the only thing is everyone has to bring something to protect their clothing, like an apron if you&#x27;ve got one, or a shirt that you don&#x27;t use anymore, because the dye can really stain your clothes.</span></div>
+<div class=" tr-line" id="tr-line-19"><span><strong class="spk">WOMAN:</strong> Right. Um, then the last class I was considering was a bit different. That was on DIY for beginners. I&#x27;d like to learn how to do household repairs. Are there any places left on that?</span></div>
+<div class=" tr-line" id="tr-line-20"><span><strong class="spk">MAN:</strong> That&#x27;s on the 24th of February. Yes, there are a few places. It&#x27;s a bit more expensive—it&#x27;s £125—but it&#x27;s a very popular class. You learn how to use an electric drill and a saw.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-21"><button type="button" class="clip-chip" data-start="362.1" data-end="375.1" data-q="10">▶ Q10</button><span><strong class="spk">WOMAN:</strong> Yeah, that would be really useful. And I even need to learn how to use a hammer, because I always end up hitting my fingers.</span></div>
+<div class=" tr-line" id="tr-line-22"><span><strong class="spk">MAN:</strong> Yes, you&#x27;ll do that too. And when you&#x27;ve learned how to use the basic tools, you do a practical job, which is fixing a shelf to a wall.</span></div>
+<div class=" tr-line" id="tr-line-23"><span><strong class="spk">WOMAN:</strong> Great, just what I need to know. Right, well, I&#x27;d like to enrol for that, and also for the candle...</span></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"1": "13 January / 13th January", "2": "48", "3": "pizza", "4": "India", "5": "mirror", "6": "6 April / 6th April", "7": "natural", "8": "67.50", "9": "shirt", "10": "hammer"};
+const player = document.getElementById('player');
+const clipStatus = document.getElementById('clipStatus');
+let activeEnd = null;
+
+function skip(sec) {
+  activeEnd = null;
+  clipStatus.textContent = '';
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+function playClip(start, end, q) {
+  activeEnd = parseFloat(end);
+  clipStatus.textContent = 'Đang phát Q' + q;
+  const doSeek = () => {
+    player.currentTime = parseFloat(start);
+    player.play().catch(() => {});
+  };
+  if (player.readyState >= 1) doSeek();
+  else player.addEventListener('loadedmetadata', doSeek, { once: true });
+}
+
+player.addEventListener('timeupdate', () => {
+  if (activeEnd !== null && player.currentTime >= activeEnd) {
+    player.pause();
+    activeEnd = null;
+    clipStatus.textContent = '';
+  }
+});
+
+document.querySelectorAll('.clip-btn, .clip-chip').forEach(btn => {
+  btn.addEventListener('click', () => playClip(btn.dataset.start, btn.dataset.end, btn.dataset.q));
+});
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/\ba\.?\s*m\.?\b/g, 'am')
+    .replace(/\bp\.?\s*m\.?\b/g, 'pm')
+    .replace(/(\d)(am|pm)\b/g, '$1 $2')
+    .replace(/(\d):(\d)/g, '$1.$2')
+    .replace(/(\d)\.(\d)/g, '$1__DOT__$2')
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/__DOT__/g, '.')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addNormalized = (v) => {
+    const n = norm(v);
+    if (!n) return;
+    out.add(n);
+    if (/^\d+\.\d*0$/.test(n)) out.add(n.replace(/\.?0+$/, ''));
+  };
+  const addWithParens = (p) => {
+    addNormalized(p.replace(/[()]/g, ''));
+    addNormalized(p.replace(/\([^)]*\)/g, ''));
+  };
+  const tailParen = parts.length > 1 ? parts[parts.length - 1].match(/\(([^)]+)\)\s*$/) : null;
+  parts.forEach(p => {
+    addWithParens(p);
+    if (tailParen && !p.includes('(')) {
+      addNormalized(p + ' ' + tailParen[1]);
+    }
+  });
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  // Support paired Choose-TWO questions sharing identical "X / Y" answer keys
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,2713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Building a Castle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --surface-soft: #f8fafc;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --primary: #1d4ed8;
+    --primary-hover: #1e40af;
+    --primary-soft: #eff6ff;
+    --accent: #0f766e;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --font-size-base: 15px;
+    --header-h: 58px;
+    --hlbar-h: 44px;
+    --footer-h: 58px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    height: 100%;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow: hidden;
+  }
+
+  /* Row 1: Top Bar */
+  .topbar {
+    height: var(--header-h);
+    background: #0f172a;
+    color: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    gap: 12px;
+    border-bottom: 1px solid #1e293b;
+    z-index: 30;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 14.5px;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
+
+  .brand-badge {
+    background: #2563eb;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 6px;
+    letter-spacing: 0.04em;
+  }
+
+  .passage-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.09);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+    max-width: 420px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .timer-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .timer-pill.low { border-color: #ef4444; color: #fca5a5; }
+
+  .icon-btn {
+    background: rgba(255, 255, 255, 0.08);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 7px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+
+  .icon-btn:hover { background: rgba(255, 255, 255, 0.18); color: #fff; }
+  .icon-btn.active { background: #eab308; color: #0f172a; border-color: #facc15; }
+
+  .submit-btn {
+    background: #16a34a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s;
+    white-space: nowrap;
+  }
+
+  .submit-btn:hover { background: #15803d; }
+
+  /* Row 2: Fixed Highlight & Auto-POS Toolbar */
+  .highlight-toolbar {
+    min-height: var(--hlbar-h);
+    background: #1e293b;
+    color: #e2e8f0;
+    border-bottom: 1px solid #334155;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 6px 16px;
+    gap: 8px 12px;
+    z-index: 25;
+  }
+
+  .hl-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .hl-sep {
+    width: 1px;
+    height: 20px;
+    background: rgba(148, 163, 184, 0.28);
+    margin: 0 2px;
+    flex-shrink: 0;
+  }
+
+  .hl-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #e2e8f0;
+    border-radius: 7px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+  }
+
+  .hl-btn:hover {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+  }
+
+  .hl-btn.click-hl-on {
+    background: rgba(59, 130, 246, 0.24);
+    border-color: #60a5fa;
+    color: #dbeafe;
+  }
+
+  .hl-btn.pos-all.active {
+    background: #f8fafc;
+    border-color: #ffffff;
+    color: #0f172a;
+  }
+
+  .hl-btn.pos-noun.active {
+    background: #dbeafe;
+    border-color: #3b82f6;
+    color: #1e3a8a;
+  }
+
+  .hl-btn.pos-verb.active {
+    background: #dcfce7;
+    border-color: #22c55e;
+    color: #14532d;
+  }
+
+  .hl-btn.pos-adj.active {
+    background: #ffedd5;
+    border-color: #f97316;
+    color: #7c2d12;
+  }
+
+  .pos-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  .pos-dot-n { background: #3b82f6; }
+  .pos-dot-v { background: #22c55e; }
+  .pos-dot-adj { background: #f97316; }
+
+  .brush-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(15, 23, 42, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    padding: 3px 8px;
+  }
+
+  .brush-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #94a3b8;
+    margin-right: 2px;
+  }
+
+  .brush-dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: transform 0.12s, box-shadow 0.12s;
+    padding: 0;
+  }
+
+  .brush-dot:hover { transform: scale(1.12); }
+  .brush-dot.active {
+    border-color: #ffffff;
+    box-shadow: 0 0 0 2px #0f172a inset;
+    transform: scale(1.12);
+  }
+
+  .brush-yellow { background: #fde047; }
+  .brush-blue   { background: #93c5fd; }
+  .brush-green  { background: #86efac; }
+  .brush-orange { background: #fdba74; }
+
+  /* Split Workspace */
+  .split-workspace {
+    display: flex;
+    height: calc(100vh - var(--header-h) - var(--hlbar-h) - var(--footer-h));
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .pane {
+    height: 100%;
+    overflow-y: auto;
+    padding: 24px 28px 40px;
+    background: var(--surface);
+  }
+
+  .pane-left {
+    width: 50%;
+    min-width: 280px;
+    border-right: 1px solid var(--border);
+    background: #ffffff;
+  }
+
+  .resizer {
+    width: 7px;
+    background: var(--border-light);
+    cursor: col-resize;
+    flex-shrink: 0;
+    position: relative;
+    transition: background 0.15s;
+  }
+
+  .resizer:hover, .resizer.dragging { background: #3b82f6; }
+
+  .resizer::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 2px;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 36px;
+    border-radius: 2px;
+    background: #94a3b8;
+  }
+
+  .pane-right {
+    flex: 1;
+    min-width: 300px;
+    background: var(--surface-soft);
+  }
+
+  /* Passage Styling */
+  .passage-header {
+    border-bottom: 2px solid var(--border-light);
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+  }
+
+  .passage-kicker {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+  }
+
+  .passage-title {
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.35;
+  }
+
+  .passage-quote {
+    margin-top: 10px;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13.5px;
+    font-style: italic;
+    color: var(--text-muted);
+    line-height: 1.6;
+    background: #f8fafc;
+    border-left: 3px solid #94a3b8;
+    padding: 8px 12px;
+    border-radius: 0 8px 8px 0;
+  }
+
+  .glossary-box {
+    margin-top: 18px;
+    padding: 12px 14px;
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--text-muted);
+  }
+
+  .glossary-box h4 {
+    font-size: 13px;
+    font-weight: 800;
+    color: #0f172a;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+  }
+
+  /* Seamless Word Tokens & Separators */
+  .w-token {
+    cursor: pointer;
+    border-radius: 4px;
+    padding: 1px 3px;
+    margin: 0;
+    transition: background-color 0.12s ease;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  body.click-hl-paused .w-token { cursor: text; }
+  .w-token:hover { background-color: rgba(148, 163, 184, 0.16); }
+  body.click-hl-paused .w-token:hover { background-color: transparent; }
+
+  .w-sep {
+    padding: 1px 0;
+    margin: 0;
+    border-radius: 0;
+    transition: background-color 0.12s ease;
+  }
+
+  .w-token.hl-join-right {
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .w-token.hl-join-left {
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  /* Auto-POS Flat Pastel Ribbons */
+  .passage-view.pos-on-n .w-token[data-pos="n"]:not(.pos-suppressed) {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+  }
+
+  .passage-view.pos-on-v .w-token[data-pos="v"]:not(.pos-suppressed) {
+    background-color: #dcfce7;
+    color: #14532d;
+  }
+
+  .passage-view.pos-on-adj .w-token[data-pos="adj"]:not(.pos-suppressed) {
+    background-color: #ffedd5;
+    color: #9a3412;
+  }
+
+  /* Manual Highlights & Seamless Bridges */
+  .w-token.hl-yellow, .w-sep.hl-yellow { background-color: #fef08a !important; color: #0f172a !important; }
+  .w-token.hl-blue,   .w-sep.hl-blue   { background-color: #dbeafe !important; color: #1e3a8a !important; }
+  .w-token.hl-green,  .w-sep.hl-green  { background-color: #dcfce7 !important; color: #14532d !important; }
+  .w-token.hl-orange, .w-sep.hl-orange { background-color: #ffedd5 !important; color: #9a3412 !important; }
+
+  /* Sentence-Level Evidence Flash */
+  .ev-sent {
+    border-radius: 4px;
+    transition: background-color 0.35s ease, box-shadow 0.35s ease;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  .ev-sent.flash {
+    background-color: #fde047 !important;
+    box-shadow: 0 0 0 3px #facc15, 0 2px 12px rgba(234, 179, 8, 0.45);
+    animation: evPulse 0.9s ease-in-out 2;
+  }
+
+  @keyframes evPulse {
+    0%, 100% { box-shadow: 0 0 0 3px #facc15, 0 2px 12px rgba(234, 179, 8, 0.45); }
+    50% { box-shadow: 0 0 0 5px #eab308, 0 4px 18px rgba(234, 179, 8, 0.7); }
+  }
+
+  .para-block {
+    margin-bottom: 18px;
+    padding: 8px 10px;
+    border-radius: 10px;
+  }
+
+  .para-text {
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: var(--font-size-base);
+    line-height: 1.85;
+    color: #1e293b;
+    text-align: left;
+  }
+
+  .sec-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 24px;
+    padding: 0 7px;
+    border-radius: 6px;
+    background: #1e293b;
+    color: #fff;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    margin-right: 8px;
+    vertical-align: 1px;
+  }
+
+  .para-summary-wrap {
+    margin-top: 10px;
+    display: none;
+  }
+
+  body.show-summaries .para-summary-wrap { display: block; }
+
+  .para-summary-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 4px;
+    display: block;
+  }
+
+  .para-summary-input {
+    width: 100%;
+    min-height: 44px;
+    resize: vertical;
+    border: 1px dashed #94a3b8;
+    border-radius: 7px;
+    padding: 7px 10px;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    background: #f8fafc;
+    color: var(--text);
+  }
+
+  .para-summary-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: #fff;
+  }
+
+  /* Questions Pane Styling */
+  .q-group {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  }
+
+  .q-group-title {
+    font-size: 15.5px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 6px;
+  }
+
+  .q-instructions {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.55;
+    margin-bottom: 14px;
+    background: #f8fafc;
+    border-left: 3px solid var(--primary);
+    padding: 8px 12px;
+    border-radius: 0 8px 8px 0;
+  }
+
+  .q-instructions strong { color: #0f172a; }
+
+  .q-item {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    margin-bottom: 10px;
+    background: #fff;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  .q-item:last-child { margin-bottom: 0; }
+  .q-item.is-correct { border-color: #86efac; background: var(--success-bg); }
+  .q-item.is-wrong { border-color: #fca5a5; background: var(--danger-bg); }
+
+  .q-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .q-stem {
+    font-size: var(--font-size-base);
+    line-height: 1.55;
+    color: #0f172a;
+  }
+
+  .q-num-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 26px;
+    height: 24px;
+    padding: 0 6px;
+    border-radius: 6px;
+    background: #e2e8f0;
+    color: #0f172a;
+    font-size: 12.5px;
+    font-weight: 800;
+    margin-right: 8px;
+    flex-shrink: 0;
+  }
+
+  .flag-btn {
+    background: transparent;
+    border: 1px solid var(--border-light);
+    color: #94a3b8;
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-size: 12px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .flag-btn.flagged {
+    background: var(--warn-bg);
+    border-color: #f59e0b;
+    color: var(--warn);
+    font-weight: 700;
+  }
+
+  /* Choice pills & MCQ */
+  .tf-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-left: 34px;
+  }
+
+  .tf-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #fff;
+    transition: all 0.15s;
+  }
+
+  .tf-label:hover { border-color: var(--primary); background: var(--primary-soft); }
+  .tf-label input { accent-color: var(--primary); cursor: pointer; }
+  .tf-label.selected { border-color: var(--primary); background: var(--primary-soft); color: var(--primary); }
+
+  .mcq-options {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-left: 34px;
+  }
+
+  .mcq-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 11px;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.45;
+    cursor: pointer;
+    background: #fff;
+    transition: all 0.15s;
+  }
+
+  .mcq-label:hover { border-color: var(--primary); background: var(--primary-soft); }
+  .mcq-label.selected { border-color: var(--primary); background: var(--primary-soft); font-weight: 600; }
+  .mcq-label input { margin-top: 3px; accent-color: var(--primary); cursor: pointer; }
+
+  /* Notes, Tables, Diagrams & Inline Blanks */
+  .notes-box {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: var(--font-size-base);
+    line-height: 1.9;
+  }
+
+  .notes-box h4 {
+    font-size: 15px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 6px;
+  }
+
+  .notes-subhead {
+    font-weight: 700;
+    color: #1e293b;
+    margin-top: 10px;
+    margin-bottom: 4px;
+  }
+
+  .notes-list { padding-left: 20px; }
+  .notes-list li { margin-bottom: 8px; }
+
+  .ielts-table-wrap {
+    overflow-x: auto;
+    margin-bottom: 8px;
+  }
+
+  .ielts-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    background: #fff;
+  }
+
+  .ielts-table th, .ielts-table td {
+    border: 1px solid var(--border);
+    padding: 9px 10px;
+    text-align: left;
+    vertical-align: middle;
+    line-height: 1.45;
+  }
+
+  .ielts-table th {
+    background: #f1f5f9;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  .diagram-card {
+    background: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+
+  .diagram-card svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .wordbank-box {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+  }
+
+  .wordbank-title {
+    font-size: 13px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  .wordbank-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .wb-chip {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 5px 11px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #1e293b;
+  }
+
+  .blank-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    vertical-align: baseline;
+  }
+
+  .blank-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #1e293b;
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 800;
+    min-width: 22px;
+    height: 20px;
+    border-radius: 5px;
+    padding: 0 5px;
+  }
+
+  .blank-input {
+    width: 150px;
+    padding: 4px 9px;
+    border: 1.5px solid #94a3b8;
+    border-radius: 6px;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #0f172a;
+    background: #fff;
+  }
+
+  .blank-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  }
+
+  .blank-input.is-correct { border-color: #16a34a; background: var(--success-bg); color: var(--success); }
+  .blank-input.is-wrong { border-color: #dc2626; background: var(--danger-bg); color: var(--danger); }
+
+  .blank-select {
+    padding: 5px 10px;
+    border: 1.5px solid #94a3b8;
+    border-radius: 6px;
+    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    background: #fff;
+    color: #0f172a;
+    cursor: pointer;
+    max-width: 100%;
+  }
+
+  .blank-select.is-correct { border-color: #16a34a; background: var(--success-bg); color: var(--success); }
+  .blank-select.is-wrong { border-color: #dc2626; background: var(--danger-bg); color: var(--danger); }
+
+  /* Matrix Table & Headings Box */
+  .matrix-wrap { overflow-x: auto; }
+
+  .matrix-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+
+  .matrix-table th, .matrix-table td {
+    border: 1px solid var(--border-light);
+    padding: 8px 6px;
+    text-align: center;
+  }
+
+  .matrix-table th {
+    background: #f1f5f9;
+    font-weight: 800;
+    color: #0f172a;
+  }
+
+  .matrix-table td.stmt-cell {
+    text-align: left;
+    padding: 9px 10px;
+    line-height: 1.45;
+  }
+
+  .matrix-table tr.is-correct td { background: var(--success-bg); }
+  .matrix-table tr.is-wrong td { background: var(--danger-bg); }
+
+  .matrix-table input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary);
+    cursor: pointer;
+  }
+
+  .people-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    gap: 8px;
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 12px;
+    font-size: 13.5px;
+  }
+
+  .headings-box {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+
+  .headings-box h4 {
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 6px;
+    color: #0f172a;
+  }
+
+  .heading-row {
+    display: flex;
+    gap: 8px;
+    padding: 2px 0;
+  }
+
+  .heading-num {
+    font-weight: 800;
+    color: var(--primary);
+    min-width: 24px;
+  }
+
+  .example-pill {
+    margin-top: 8px;
+    padding: 6px 10px;
+    background: #eff6ff;
+    border: 1px dashed #93c5fd;
+    border-radius: 7px;
+    font-size: 13px;
+    color: #1e3a8a;
+  }
+
+  .wb-item {
+    background: #fff;
+    border: 1px solid var(--border-light);
+    border-radius: 7px;
+    padding: 6px 10px;
+    font-weight: 500;
+  }
+
+  .wb-item strong { color: var(--primary); margin-right: 6px; }
+
+  /* Feedback */
+  .q-feedback {
+    display: none;
+    margin-top: 8px;
+    padding: 7px 10px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    line-height: 1.45;
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+  }
+
+  body.graded .q-feedback { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .q-feedback.fb-ok { background: #dcfce7; border-color: #86efac; color: #14532d; }
+  .q-feedback.fb-err { background: #fee2e2; border-color: #fca5a5; color: #7f1d1d; }
+
+  .locate-btn {
+    background: #fff;
+    border: 1px solid currentColor;
+    color: inherit;
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .inline-fb {
+    display: none;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 4px;
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+
+  body.graded .inline-fb { display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  .inline-fb.fb-ok { background: #dcfce7; color: #14532d; }
+  .inline-fb.fb-err { background: #fee2e2; color: #991b1b; }
+
+  /* Score Banner — Raw Score & Percentage ONLY */
+  .score-banner {
+    display: none;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #fff;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  body.graded .score-banner { display: flex; }
+
+  .score-metrics { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+
+  .metric-box {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 9px;
+    padding: 8px 14px;
+    text-align: center;
+    min-width: 96px;
+  }
+
+  .metric-val { font-size: 22px; font-weight: 800; line-height: 1.1; }
+  .metric-lbl { font-size: 11px; color: #cbd5e1; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.04em; }
+
+  /* Bottom Navigator */
+  .footer-nav {
+    height: var(--footer-h);
+    background: #ffffff;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 14px;
+    gap: 10px;
+    overflow-x: auto;
+  }
+
+  .q-palette { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; }
+
+  .q-dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: #334155;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition: all 0.12s;
+  }
+
+  .q-dot:hover { border-color: var(--primary); color: var(--primary); }
+  .q-dot.answered { background: #2563eb; border-color: #2563eb; color: #fff; }
+  .q-dot.flagged::after {
+    content: "";
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #f59e0b;
+    border: 1.5px solid #fff;
+  }
+  .q-dot.dot-ok { background: #16a34a; border-color: #16a34a; color: #fff; }
+  .q-dot.dot-err { background: #dc2626; border-color: #dc2626; color: #fff; }
+
+  .progress-meta { font-size: 12.5px; font-weight: 700; color: var(--text-muted); white-space: nowrap; }
+
+  /* Vocab Modal */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    z-index: 60;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+  }
+
+  .modal-backdrop.open { display: flex; }
+
+  .modal-card {
+    background: #fff;
+    width: 100%;
+    max-width: 860px;
+    max-height: 85vh;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  }
+
+  .modal-head {
+    padding: 14px 20px;
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .modal-body { padding: 16px 20px; overflow-y: auto; flex: 1; }
+
+  .vocab-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .vocab-table th, .vocab-table td { border: 1px solid var(--border-light); padding: 6px; }
+  .vocab-table th { background: #f1f5f9; text-align: left; font-weight: 700; }
+  .vocab-table input {
+    width: 100%;
+    border: none;
+    padding: 5px 6px;
+    font-family: inherit;
+    font-size: 13px;
+    background: transparent;
+  }
+  .vocab-table input:focus { outline: 1.5px solid var(--primary); border-radius: 4px; background: #fff; }
+
+  .toast {
+    position: fixed;
+    bottom: 72px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #0f172a;
+    color: #fff;
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s;
+    z-index: 80;
+  }
+
+  .toast.show { opacity: 1; }
+
+  @media (max-width: 900px) {
+    html, body { overflow: auto; height: auto; }
+    .topbar { height: auto; flex-wrap: wrap; padding: 10px 12px; }
+    .highlight-toolbar { height: auto; padding: 8px 12px; }
+    .hl-sep { display: none; }
+    .split-workspace { flex-direction: column; height: auto; overflow: visible; }
+    .pane-left, .pane-right { width: 100% !important; height: auto; overflow: visible; padding: 18px 14px; }
+    .resizer { display: none; }
+    .footer-nav { position: sticky; bottom: 0; z-index: 40; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-badge">IELTS</span>
+    <span>Academic Reading</span>
+  </div>
+
+  <div class="passage-pill" id="topPassagePill">Reading Practice</div>
+
+  <div class="toolbar-right">
+    <div class="timer-pill" id="timerPill" title="20-minute single-passage timer">
+      <span>⏱</span>
+      <span id="timerText">20:00</span>
+      <button class="icon-btn" id="timerToggleBtn" type="button" onclick="toggleTimer()" style="padding:2px 6px;font-size:11px">Pause</button>
+    </div>
+    <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
+    <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
+    <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
+  </div>
+</header>
+
+<!-- ROW 2: FIXED HIGHLIGHT & AUTO-POS TOOLBAR -->
+<div class="highlight-toolbar" id="highlightToolbar" role="toolbar" aria-label="Highlight and Part-of-Speech Controls">
+  <div class="hl-group">
+    <button class="hl-btn click-hl-on" id="btnClickHlToggle" type="button" onclick="toggleClickHighlight()" title="Bật hoặc tạm dừng chế độ bấm vào chữ để highlight">🖍️ Click Highlight: ON</button>
+
+    <div class="brush-group" title="Chọn màu bút khi bấm hoặc bôi đen">
+      <span class="brush-label">Bút:</span>
+      <button type="button" class="brush-dot brush-yellow active" data-brush="hl-yellow" onclick="setBrush('hl-yellow')" title="Vàng (Highlight thường)"></button>
+      <button type="button" class="brush-dot brush-blue" data-brush="hl-blue" onclick="setBrush('hl-blue')" title="Xanh dương (Danh từ)"></button>
+      <button type="button" class="brush-dot brush-green" data-brush="hl-green" onclick="setBrush('hl-green')" title="Xanh lá (Động từ)"></button>
+      <button type="button" class="brush-dot brush-orange" data-brush="hl-orange" onclick="setBrush('hl-orange')" title="Cam (Tính từ)"></button>
+    </div>
+
+    <span class="hl-sep" aria-hidden="true"></span>
+
+    <button class="hl-btn" type="button" onclick="highlightSelection()" title="Bôi đen đoạn văn ở bài đọc hoặc câu hỏi rồi nhấn để highlight">🖍️ Highlight vùng chọn</button>
+    <button class="hl-btn" type="button" onclick="clearPassageHighlights()" title="Xóa toàn bộ highlight của bài đọc và câu hỏi hiện tại">✕ Xóa Highlight</button>
+  </div>
+
+  <div class="hl-group">
+    <button class="hl-btn pos-all" id="btnPosAll" type="button" onclick="toggleAllPOS()" title="Highlight toàn bộ Danh từ, Động từ và Tính từ chính">✨ Tất cả (N/V/Adj)</button>
+    <button class="hl-btn pos-noun" id="btnPosNoun" type="button" onclick="togglePOS('n')" title="Highlight Danh từ (N)"><span class="pos-dot pos-dot-n"></span>Danh từ (N)</button>
+    <button class="hl-btn pos-verb" id="btnPosVerb" type="button" onclick="togglePOS('v')" title="Gồm động từ chính, to be, have, do, modal và bị động (passive)"><span class="pos-dot pos-dot-v"></span>Động từ (V)</button>
+    <button class="hl-btn pos-adj" id="btnPosAdj" type="button" onclick="togglePOS('adj')" title="Highlight Tính từ (Adj)"><span class="pos-dot pos-dot-adj"></span>Tính từ (Adj)</button>
+  </div>
+</div>
+
+<main class="split-workspace" id="splitWorkspace">
+  <!-- LEFT PANE: READING PASSAGE -->
+  <section class="pane pane-left" id="leftPane">
+    <article class="passage-view active" id="passage-1"></article>
+  </section>
+
+  <!-- DRAGGABLE DIVIDER -->
+  <div class="resizer" id="dragResizer" title="Kéo để chỉnh độ rộng hai bên"></div>
+
+  <!-- RIGHT PANE: QUESTIONS -->
+  <section class="pane pane-right" id="rightPane">
+    <div class="score-banner" id="scoreBanner">
+      <div>
+        <div style="font-size:17px;font-weight:800;">Kết quả bài làm IELTS Reading</div>
+        <div id="scoreSubText" style="font-size:13px;color:#cbd5e1;margin-top:3px;">Nhấn nút Locate ở từng câu để tô sáng đúng câu chứa dẫn chứng bên trái.</div>
+      </div>
+      <div class="score-metrics">
+        <div class="metric-box">
+          <div class="metric-val" id="scoreRaw">0 / 0</div>
+          <div class="metric-lbl">Số câu đã làm</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val" id="scorePct">0%</div>
+          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="passage-view active" id="questions-1"></div>
+  </section>
+</main>
+
+<!-- BOTTOM QUESTION PALETTE -->
+<footer class="footer-nav">
+  <div class="progress-meta" id="answeredCount">Đã làm: 0 / 0</div>
+  <div class="q-palette" id="qPalette"></div>
+</footer>
+
+<!-- VOCABULARY NOTES MODAL -->
+<div class="modal-backdrop" id="vocabModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <strong>📒 Vocabulary Notes</strong>
+      <div style="display:flex;gap:8px;">
+        <button class="icon-btn" type="button" onclick="addVocabRow()">+ Thêm dòng</button>
+        <button class="icon-btn" type="button" onclick="closeVocabModal()">✕ Đóng</button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <table class="vocab-table">
+        <thead>
+          <tr>
+            <th style="width:22%">Word / Phrase</th>
+            <th style="width:16%">Part of Speech</th>
+            <th style="width:30%">Definition / Translation</th>
+            <th style="width:32%">Example Sentence</th>
+          </tr>
+        </thead>
+        <tbody id="vocabTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+window.TEST_DATA = {"storageKey": "ielts_r_12_p04", "practiceMode": true, "timerSeconds": 1200, "topPill": "File 12 · Practice 4 · Q1–13 · Luyện đọc tự do", "kicker": "12. Architecture, Buildings & Urban Planning (Kiến trúc, Công trình & Đô thị) · Practice 4 · Questions 1–13 · Đáp án chờ cập nhật", "title": "Building a Castle", "note": "", "paragraphs": [{"label": "", "sentences": [{"id": "s1", "text": "Guédelon is no ordinary building site."}, {"id": "s2", "text": "There is no rumble of diggers or shriek of circular saws."}, {"id": "s3", "text": "All is peaceful and quiet, save for the continual tapping of the small army of stonemasons, the quacking of the ducks or the occasional crow of the cockerel."}, {"id": "s4", "text": "Slowly but surely, a brand new medieval castle is rising from the woods of Guédelon, Yonne, home to the Burgundy vineyards in the heart of France."}, {"id": "s5", "text": "The year is 1229—that is, for the purposes of this project: to build a prince’s château fort using only the techniques and tools of the 13th century."}]}, {"label": "", "sentences": [{"id": "s6", "text": "“The project has four main aims,” explains Maryline Martin, managing director for Guédelon."}, {"id": "s7", "text": "“The first is experimental archaeology—to try and verify all the theories, based on documents of the time."}, {"id": "s8", "text": "There’s also a social aim, because this region is very poor, with high unemployment: so it provides jobs."}, {"id": "s9", "text": "Then there’s tourism: the project couldn’t work without visitors because a lot of money is needed to pay people working here and to run the site."}, {"id": "s10", "text": "And finally, we want to open experimental archaeology to everybody—because in France, history and architecture are still very much oriented to academics.”"}]}, {"label": "", "sentences": [{"id": "s11", "text": "The idea for the project emerged about five years ago."}, {"id": "s12", "text": "It was the brainchild of Michel Guyot, who bought and renovated the nearby castle of Saint-Fargeau, which was built and rebuilt between the 10th and 18th centuries."}, {"id": "s13", "text": "Beneath his castle were the original foundations of the 13th-century building."}, {"id": "s14", "text": "Guyot thought it would be fun to construct a château to the same plans, but this proved too big to attempt."}, {"id": "s15", "text": "So Jacques Moulin, managing director for the local historical monuments, drew up plans for a smaller castle that would still be ambitious, but realistic."}, {"id": "s16", "text": "Five months later, having managed to get together 600,000 euros in funding, they began looking for a site that would provide all the materials they needed: stone, water, sand, wood, iron and clay."}, {"id": "s17", "text": "They found it at Guédelon."}]}, {"label": "", "sentences": [{"id": "s18", "text": "The only major cheat so far was early on when a mechanical earthmover was brought in to raise the castle floor."}, {"id": "s19", "text": "Archaeologists know how it was done in the 13th century: by backbreaking, tedious work."}, {"id": "s20", "text": "“To do it by hand would have added ten years to the project,” says Franck, one of the site’s guides."}, {"id": "s21", "text": "It’s still a long, painstaking task."}, {"id": "s22", "text": "Next to the beginnings of the east wall is the quarry, where masons extract the ferruginous limestone to build the thick castle walls."}, {"id": "s23", "text": "They bore lines of holes into the rocks and then hammer metal wedges into them until the rock splits along the line."}, {"id": "s24", "text": "It is then hewn into bricks, and cemented together with a mortar of chalk, sand and quicklime."}, {"id": "s25", "text": "Quicklime is made by heating limestone to 800°C—done off-site because of the poisonous gases that come from the process."}, {"id": "s26", "text": "Little wonder that 13th-century lime-burners had a life expectancy of only 25–30 years."}, {"id": "s27", "text": "“The bricks are laid horizontally for the first metre of the wall, and vertically thereafter,” says Franck, “because if there was a shock from, say, a catapult, and the stones were all laid in the same way, the shockwave would shatter the wall.”"}]}, {"label": "", "sentences": [{"id": "s28", "text": "The scientists and craftspeople alike are learning on the job, as they don’t know exactly why or how things were done as the historical evidence suggests."}, {"id": "s29", "text": "One such discovery was the significance of the marks that masons carved into each finished stone."}, {"id": "s30", "text": "It was thought that these probably had superstitious meaning, but experience and archaeological research reveals three very practical uses: to establish how much each mason should be paid; to keep track of who made what, in case of any problems; and to specify where the stone should be placed in the castle reconstruction."}]}, {"label": "", "sentences": [{"id": "s31", "text": "Guédelon has a scientific committee of archaeologists that discusses ideas and problems as they emerge, and will approve works and practices only when its members are sure that they are true to the 13th century."}, {"id": "s32", "text": "Reaching unanimity is not always easy."}, {"id": "s33", "text": "“All the big plans for the castle itself are done but the details aren’t settled,” says Martin."}, {"id": "s34", "text": "“So, during the winter, the site manager and I visit other castles in the region."}, {"id": "s35", "text": "When we see something we want to do here, we draw a sketch, make plans and show this to the committee.”"}]}, {"label": "", "sentences": [{"id": "s36", "text": "The castle will take at least a decade longer to build than it would have in the 13th century."}, {"id": "s37", "text": "“With the same number of workers it would have taken 15 years then,” says Franck."}, {"id": "s38", "text": "“But we could do this too if we had only professional workers, if the site wasn’t open to the public and if we worked harder—today it’s illegal to work more than 8 hours a day, as they did at the time.”"}]}, {"label": "", "sentences": [{"id": "s39", "text": "Workers come and go but at any one time about 40 people are working on the site."}, {"id": "s40", "text": "Some are students, others have ‘downshifted’ from other careers, others are local unemployed people learning skills they might use elsewhere—say, in château restorations around France."}, {"id": "s41", "text": "They are trained on the site as the need arises, and in the winter they may be trained in modern techniques as part of Guédelon’s social remit."}]}, {"label": "", "sentences": [{"id": "s42", "text": "So, indeed, what will happen when Guédelon’s magical-looking castle is complete?"}, {"id": "s43", "text": "They might build houses around it; perhaps villages may develop, testing out 13th-century agricultural techniques."}, {"id": "s44", "text": "If they can build this castle, anything seems possible."}]}], "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "questionGroups": [{"type": "tfng", "title": "Questions 1–4", "instructionsHtml": "Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–4 on your answer sheet, write:", "items": [{"q": 1, "text": "One of the reasons for building the castle is to make history more accessible to the general public."}, {"q": 2, "text": "Guyot was reluctant to abandon his original idea in favour of a more realistic project."}, {"q": 3, "text": "The lime-burners did not live long because their bodies were damaged by the extreme heat."}, {"q": 4, "text": "The bricks used to be laid in different ways to lessen the impact of an attack."}]}, {"type": "mcq_multi", "title": "Questions 5–7", "instructionsHtml": "Choose THREE letters, A–H.<br/>Write the correct letters in boxes 5–7 on your answer sheet.", "qNums": [5, 6, 7], "selectCount": 3, "stem": "The list below gives reasons why the castle may be taking a long time to build. Which THREE reasons are mentioned by the writer of the text?", "opts": [{"k": "A", "t": "the reluctance of workers to commit themselves to the project"}, {"k": "B", "t": "the lengthy training programmes the workers have to do"}, {"k": "C", "t": "having to abide by modern employment regulations"}, {"k": "D", "t": "the inability of committee members to reach any decisions"}, {"k": "E", "t": "tourists who come and visit the site"}, {"k": "F", "t": "the number of unskilled workers employed"}, {"k": "G", "t": "having to do everything by hand"}, {"k": "H", "t": "the difficulty of finding authentic raw materials"}]}, {"type": "rich_completion", "title": "Questions 8–13", "instructionsHtml": "Complete the flow-chart below.<br/>Choose NO MORE THAN TWO WORDS from the passage for each answer.<br/>Write your answers in boxes 8–13 on your answer sheet.<div class=\"diagram-card\" style=\"margin-top:12px;padding:10px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;text-align:center;\"><img src=\"data:image/jpeg;base64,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NMqzEqFdo7l4uPqOBKQ2nim2tpO4/IJO1jb2cpPGU5yAqQCb1+matPUK0G6PW6MzVWHW/wBvOONFsPlgtrYI083zskRJM8ljApAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfMYAfMYCP6PfS1q5/UYf4bgsAj+j30tauf1GH+G4LAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACNa1SWIeqek0iS80wy3UJhrccWSUpLi2+cz3EKYV5W1gv8Awho/XWviHDvTTa1NREw03RR26kUI1mwS3XEcXt42vmKLOdlPP6Bl+TTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEMVyadJuh8frUj8wOTTpN0Pj9akfmANr4Z210ho/XWviDwztrpDR+utfEJcrSDQBFwO265S6O3V2iSpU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\" alt=\"IELTS Diagram\" style=\"max-width:100%;height:auto;display:block;margin:6px auto;border-radius:6px;border:1px solid #e2e8f0;\" /></div>", "placeholder": "Type answer...", "lines": [{"text": "Diagram / Chart item 8 (refer to original figure): {{Q8}}", "isHeading": false}, {"text": "Diagram / Chart item 9 (refer to original figure): {{Q9}}", "isHeading": false}, {"text": "Diagram / Chart item 10 (refer to original figure): {{Q10}}", "isHeading": false}, {"text": "Diagram / Chart item 11 (refer to original figure): {{Q11}}", "isHeading": false}, {"text": "Diagram / Chart item 12 (refer to original figure): {{Q12}}", "isHeading": false}, {"text": "Diagram / Chart item 13 (refer to original figure): {{Q13}}", "isHeading": false}]}], "answerKey": {"1": {"ans": [], "sents": ["s13"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "2": {"ans": [], "sents": ["s11"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "3": {"ans": [], "sents": ["s26"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "4": {"ans": [], "sents": ["s27"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "5": {"ans": [], "sents": ["s22"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "6": {"ans": [], "sents": ["s22"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "7": {"ans": [], "sents": ["s22"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "8": {"ans": [], "sents": ["s1"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "9": {"ans": [], "sents": ["s1"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "10": {"ans": [], "sents": ["s1"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "11": {"ans": [], "sents": ["s1"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "12": {"ans": [], "sents": ["s1"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}, "13": {"ans": [], "sents": ["s1"], "note": "Chế độ luyện đọc tự do — đáp án chuẩn đang chờ cập nhật."}}};
+</script>
+<script>
+(function() {
+  var DATA = window.TEST_DATA;
+  var STORAGE_KEY = DATA.storageKey || "ielts_reading_single_v1";
+  var TIMER_SECONDS = DATA.timerSeconds || 1200;
+  var Q_NUMS = DATA.questionNumbers || Object.keys(DATA.answerKey || {}).map(function(k) { return parseInt(k, 10); }).sort(function(a, b) { return a - b; });
+  var TOTAL_Q = Q_NUMS.length;
+
+  /* =========================================================
+   * 1. CONTEXTUAL MULTI-PASS POS CLASSIFIER & TOKENIZER
+   * ========================================================= */
+  var STOP_WORDS = new Set([
+    "a","an","the","this","that","these","those","some","any","no","every","each","either","neither",
+    "all","both","half","such","what","which","whose","my","your","his","her","its","our","their",
+    "many","much","more","most","few","little","less","least","several","enough","another","other","others",
+    "own","same","none","whatever","whichever",
+    "i","me","you","he","him","she","it","we","us","they","them","myself","yourself","himself",
+    "herself","itself","ourselves","themselves","one","ones","someone","anyone","everyone","noone",
+    "something","anything","everything","nothing","who","whom","whoever",
+    "in","on","at","to","for","with","by","from","of","about","into","through","during","before",
+    "after","above","below","between","among","under","over","against","within","without","along",
+    "around","behind","beside","beyond","near","toward","towards","upon","across","off","out","up",
+    "down","onto","atop","inside","outside","throughout","since","until","till","as","than","like","per",
+    "and","or","but","nor","so","yet","while","whereas","although","though","even","if","unless",
+    "whether","because","when","where","whenever","wherever","lest","how","why",
+    "not","never","ever","always","often","sometimes","usually","normally","generally","largely","mainly",
+    "mostly","nearly","almost","quite","rather","very","really","too","also","still","already","just",
+    "only","now","then","today","nowadays","ago","here","there","well","back","away","far","long",
+    "soon","later","onwards","however","nonetheless","therefore","thus","hence","instead","indeed",
+    "perhaps","maybe","together","apart","forward","ahead","again","once","twice","elsewhere","sometime",
+    "somewhat","anywhere","actually","eventually","thankfully","recently","openly","fairly","completely",
+    "instantly","typically","innocently","relatively","subsequently","undoubtedly","gladly","widely",
+    "altogether","substantially","demonstrably","functionally","annually","clearly","successfully",
+    "readily","directly","increasingly","ultimately","probably","obviously","highly","inversely",
+    "depressingly","fantastically","truly","importantly","regularly","suddenly","rarely","personally",
+    "otherwise","firstly","finally","fully","further","right","where",
+    "zero","two","three","four","five","six","seven","eight","nine","ten","twelve","twenty","thirty",
+    "fifty","sixty","hundred","hundreds","thousand","million","millions","tenths","percent",
+    "nb","true","false","yes","given","m","cm","cms","km","us","u.s.","etc"
+  ]);
+
+  var ADVERBS_BRIDGE = new Set([
+    "not","never","ever","always","often","usually","normally","generally","largely","mainly","mostly",
+    "already","just","only","now","still","also","really","very","quite","rather","even","too","almost",
+    "nearly","completely","strictly","eventually","clearly","recently","widely","actually","directly",
+    "substantially","typically","relatively","somewhat","far","so","closely","consistently","increasingly",
+    "ultimately","probably","obviously","highly","inversely","depressingly","fantastically","truly",
+    "regularly","suddenly","rarely","personally","fully","further","longer","easily","specially",
+    "immediately","soon","frequently","continually","seriously","commonly","rapidly","successfully","firmly"
+  ]);
+
+  var VERB_AUX_MODAL = new Set([
+    "be","am","is","are","was","were","been","being",
+    "have","has","had","having",
+    "do","does","did","doing","done",
+    "can","could","may","might","must","shall","should","will","would",
+    "don't","doesn't","didn't","isn't","aren't","wasn't","weren't",
+    "haven't","hasn't","hadn't","can't","couldn't","won't","wouldn't",
+    "shouldn't","mustn't","mightn't",
+    "don’t","doesn’t","didn’t","isn’t","aren’t","wasn’t","weren’t",
+    "haven’t","hasn’t","hadn’t","can’t","couldn’t","won’t","wouldn’t",
+    "shouldn’t","mustn’t","mightn’t",
+    "'s","'re","'ve","'d","'ll","'m",
+    "’s","’re","’ve","’d","’ll","’m"
+  ]);
+
+  var BE_OR_HAVE_AUX = new Set([
+    "be","am","is","are","was","were","been","being",
+    "have","has","had","having",
+    "isn't","aren't","wasn't","weren't","haven't","hasn't","hadn't",
+    "isn’t","aren’t","wasn’t","weren’t","haven’t","hasn’t","hadn’t",
+    "'s","'re","'ve","'d","’s","’re","’ve","’d"
+  ]);
+
+  var MODAL_OR_DO_AUX = new Set([
+    "can","could","may","might","must","shall","should","will","would",
+    "do","does","did","don't","doesn't","didn't","can't","couldn't","won't","wouldn't","shouldn't","mustn't",
+    "don’t","doesn’t","didn’t","can’t","couldn’t","won’t","wouldn’t","shouldn’t","mustn’t",
+    "'ll","’ll","'d","’d","to"
+  ]);
+
+  var PAST_PARTICIPLES = new Set([
+    "built","made","known","taken","given","seen","left","found","brought","thrown","hurt","meant",
+    "kept","shown","written","broken","paid","said","told","thought","won","held","run","grown",
+    "fallen","drawn","done","been","had","gone","come","become","begun","proven","got","set","put",
+    "lost","led","heard","read","sent","spent","felt","met","sat","stood","understood","caught",
+    "spoken","cut","spread","chosen","driven","lit","burnt","hung"
+  ]);
+
+  var PRE_NOMINAL_ED_ING_ADJ = new Set([
+    "recommended","remaining","sleeping","industrialized","industrialised","fascinating","warming",
+    "cooling","unrested","windswept","living","known","unknown","overlapping","distorted","dwarfed",
+    "long-lived","surviving","surrounding","educated","respected","borrowed","unrelated","endangered",
+    "organized","shared","forgotten","dying","uneducated","spoken","following","underlying","alternating",
+    "restricted","rising","melting","existing","missing","damaging","growing","developing","burning",
+    "leading","guiding","smoking","enlightened","cropped","farmed","crowded","preventable","blessed"
+  ]);
+
+  var PURE_ING_NOUNS = new Set([
+    "napping","dating","overwintering","rotting","recording","rethinking","scattering","training",
+    "meaning","understanding","funding","clothing","heating","lighting","building","morning",
+    "farming","smoking","clearing","lending","housing","walking","driving","breathing","tunnelling","tunneling","digging","poisoning","breeding","mining"
+  ]);
+
+  var HOMOGRAPH_NV = new Set([
+    "sleep","work","light","fires","fire","drop","lack","cause","study","studies","record","records",
+    "match","matches","growth","stress","damage","support","spread","visit","threat","mark","loss",
+    "guess","alarm","alarms","buzz","response","attempt","fund","grants","house","archive","program",
+    "use","outline","place","set","nest","nests","doubt","doubts","start","answer","step",
+    "question","questions","plan","plans","need","needs","change","changes","help","order","note","notes",
+    "list","show","shows","state","states","form","forms","act","claim","claims","practice","report",
+    "smoke","risk","harm","cost","costs","fall","rise","increase","waste","pay","fuel","transport","drive","charge","charges","cut","range","point","points","move","moves","burn","burns"
+  ]);
+
+  var VERB_DICT = new Set([
+    "released","disappear","adapt","become","multiply","work","sheltered","burrow","bury","hollowed",
+    "originating","excavate","make","belong","buries","hang","dig","cut","rolled","attached","require",
+    "matched","recover","produce","prefers","works","linked","credit","base","settled","made","study",
+    "compounded","mean","used","propel","relied","repel","translated","fired","placed","designed",
+    "increase","moving","developed","stabilised","interested","using","came","built","described","serving",
+    "began","experiment","differed","encased","terminating","measuring","having","constructed","propped",
+    "fastened","allowing","inserted","lit","contaminate","exacerbate","accompanied","provided","threatens",
+    "discovered","losing","diminish","embarked","convert","vanishing","compounded","drive","doubled",
+    "increased","applied","risen","scrapped","conducted","found","followed","stopped","began","diversify",
+    "appeared","manage","reduce","eliminate","introduce","encourage","treat","leave","sound","need","grow",
+    "dislike","absorb","contribute","subsidised","growing","named","called","contains","providing","increases",
+    "developing","associated","caused","resulting","believed","represents","exhaled","causes","published",
+    "emphasized","deposited","classified","jumps","calculated","attributed","shown","leaving","breathe",
+    "suggests","experienced","based","includes","represents","damaging","adapts","compensate","states",
+    "adapting","emphasizes","competes","interferes","deliver","activate","affecting","criticize","assuming",
+    "underestimating","cite","points","means","argues","taken","maintain","establish","tries","subsidise",
+    "scrapping","offers","confront","create","affects","shapes","counting","risen","brought","achieved",
+    "aggravate","saved","puts","die","stop","rotating","move","worry","decline","diminish","grown","suited",
+    "feed","rising","growing","given","emit","makes","joined","afflicted","carried","revert","avoid","locked",
+    "transporting","adding","killed","injured","blamed","entails","surpass","expect","depend","preferred",
+    "driven","buy","waste","driving","increasing","making","argue","located","save","enhance","putting",
+    "bringing","seems","tolled","ensure","pay","geared","afford","continue","predominate"
+  ]);
+
+  var ADJ_DICT = new Set([
+    "simple","fresh","new","permanent","self-sustaining","local","obvious","large","sausage-shaped",
+    "shallowest","smaller","narrow","surface-dwelling","perfectly-shaped","maximum","overlapping","cooler",
+    "temperate-climate","temperate","slow","sub-tropical","subtropical","northern","coastal","warmer","active","longer",
+    "black","chinese","early","long","probable","basic","common","technological","incendiary","explosive",
+    "octagonal-shaped","flying","similar","small","iron","aggressive","european","far-away","indian",
+    "british","sharp","stout","conical","american","cylindrical","impressive","predictable",
+    "damaging","environmental","largest","single","chemical","intensive","high-yielding","highyielding","old","future",
+    "rich","poor","careful","cropped","annual","immense","easiest","available","dramatic","principal","bad",
+    "enlightened","friendlier","strange","existing","fossil","competitive","other",
+    "oily","main","active","small","cancer-causing","recent","scientific","fatal","medical","preventable",
+    "passive","serious","smaller","deep","highest","married","higher","second-hand","adverse","own",
+    "strong","cardiovascular","greater","harmful","red","life-giving","tiny","tobacco","previous","third",
+    "illegal","simplest","cost-effective","smoke-free","public",
+    "difficult","inescapable","harmful","natural","economic","two-fold","cleaner","efficient","vested",
+    "higher","artificial","pest-resistant","moderate","lethal","human","developing","hungry","sustainable","effective",
+    "motor","average","western","major","harmful","crowded","older","excessive","unpleasant","dangerous",
+    "heavy","personal","rapid","wider","inland","congested","polluting","old","impossible","mass","social",
+    "aggressive","external","flexible","convenient","unrealistic","private","technical","daily","global",
+    "long-term","necessary","essential","accessible","good","democratic","profound","modern","likely",
+    "low","hybrid","actual","desirable","feasible"
+  ]);
+
+  var NOUN_DICT = new Set([
+    "dung","beetles","beetle","pasture","process","handful","time","cow","pats","pat","environment","part",
+    "ecology","years","benefits","inside","predators","birds","foxes","species","soil","tunnels","tunnel",
+    "france","depth","chambers","fruit","branches","pear","tree","surface","balls","bases","plants","burial",
+    "spring","summer","autumn","farmers","variety","periods","activity","environments","state","victoria",
+    "winter","cold","generations","offspring","climate","wales","droppings","excreta","animals","cows",
+    "invention","rockets","rocket","powder","historians","technology","discovery","belief","studies",
+    "writings","notebooks","europeans","china","history","civilisation","century","ingredients","saltpetre",
+    "charcoal","sulphur","fire","arrows","arrow","type","development","projectiles","sorts","grenades",
+    "cannons","enemies","weapon","weapons","basket","leopards","tube","gunpowder","point","range","paces",
+    "sabre","crossbows","position","weight","bamboo","shaft","feathers","stability","centre","gravity",
+    "arabs","egg","tail","side","europe","possibilities","war","displays","incentive","continent","india",
+    "leaders","corps","rocketeers","captain","envelope","millimetres","diameter","points","top","stick",
+    "barrage","version","cylinder","head","metre","way","body","americans","launcher","mexicans","sticks",
+    "end","results","behaviour","flight",
+    "activities","impacts","example","land","agriculture","cause","deforestation","fertilisers","fertiliser",
+    "pesticides","pesticide","water","supplies","abandonment","fallow","erosion","spread","monoculture",
+    "varieties","crops","crop","disappearance","food","insurance","pests","diseases","productivity","countries",
+    "measurements","farmland","topsoil","rate","country","program","meadow","forest","america","government",
+    "policies","policy","damage","subsidies","subsidy","price","supports","output","value","world","bank",
+    "acre","option","inputs","denmark","period","netherlands","quantity","frequency","application","efforts",
+    "zealand","support","study","effects","decline","commodity","prices","incomes","removal","farms","union",
+    "trend","payments","ways","incentives","possibility","fuel","residues","replacement","petrol","ethanol",
+    "power","stations","biomass","fuels","carbon","dioxide","coal","oil","greenhouse","effect","harm",
+    "nicotianine","essence","nicotine","ingredient","tobacco","component","cigarette","smoke","compounds",
+    "substances","research","evidence","risk","conditions","lung","cancers","cancer","mouth","stomach",
+    "kidneys","leukemia","deaths","problems","pneumonia","bronchitis","influenza","health","report","agency",
+    "dangers","particles","lungs","basis","category","illustration","case","couple","partner","smoker",
+    "non-smoker","heart","disease","exposure","figure","spouse","packs","cases","childhood","adolescence",
+    "researchers","university","california","francisco","question","lives","person","journal","association",
+    "review","doctors","opponent","system","benefit","inhalation","element","components","monoxide","oxygen",
+    "blood","cells","ability","toxins","platelets","likelihood","clots","circulation","practice","consultants",
+    "industry","impact","scientists","findings","attacks","alcohol","action","drugs","aids","places","schools",
+    "role","governments","management","resources","exploitation","consumption","protection","bonus","economy",
+    "growth","environmentalism","politicians","courage","interest","earth","planet","area","proportion",
+    "yields","cultivation","plough","irrigation","quantities","rice","asia","treadmill","bugs","weeds",
+    "poisons","cost","people","unit","negotiations","reduction","levels","production","regions","habitat",
+    "intensity","incentive","run",
+    "vehicles","vehicle","number","distance","car","cars","users","dependence","pollution","depletion",
+    "resources","traffic","congestion","safety","emissions","city","streets","motorways","trucks","buses",
+    "taxis","fumes","concentration","air","quality","areas","moscow","list","capitals","mexico","hazard",
+    "journeys","horse","freight","rail","mobility","masses","delivery","kingdom","road","wagon","goods",
+    "cities","modes","adaptation","ring","roads","systems","lots","sprawl","life","alienation","behaviour",
+    "federation","travel","accidents","cropland","habitats","trains","mode","transit","solutions","problem",
+    "efficiency","engines","consumption","customers","purposes","improvement","solution","neighbourhoods",
+    "services","energy","community","emphasis","communities","vision","capital","changes","lifestyles",
+    "scenario","combination","highways","drivers","charges","integration","computers","technologies"
+  ]);
+
+  if (DATA.extraPos) {
+    (DATA.extraPos.n || []).forEach(function(w) { NOUN_DICT.add(w.toLowerCase()); });
+    (DATA.extraPos.v || []).forEach(function(w) { VERB_DICT.add(w.toLowerCase()); });
+    (DATA.extraPos.adj || []).forEach(function(w) { ADJ_DICT.add(w.toLowerCase()); });
+  }
+
+  var DET_OR_PREP = /^(a|an|the|his|her|its|their|our|my|your|this|that|these|those|some|no|any|every|each|what|which|such|much|many|more|most|few|in|of|for|with|from|on|at|into|about|over|under|between|during|without|within|through|beyond|against|toward|towards|as)$/;
+  var PRONOUN_CONTRACTION_RE = /^(it|there|that|here|what|who|he|she|they|we|you|i)(['’](?:s|re|ve|d|ll|m))$/i;
+
+  function classifyWordInitial(rawWord, prevWordLower, nextWordLower, isCapitalizedMidSentence) {
+    var rawLower = rawWord.toLowerCase();
+    if (VERB_AUX_MODAL.has(rawLower)) return "v";
+
+    var clean = rawWord.replace(/^['"‘’“”(\[]+|['"‘’“”.,;:!?)\]]+$/g, "");
+    if (!clean) return "other";
+
+    var cleanLower = clean.toLowerCase();
+    if (VERB_AUX_MODAL.has(cleanLower)) return "v";
+
+    if (/['’]s$/i.test(clean)) {
+      var stem = clean.replace(/['’]s$/i, "").toLowerCase();
+      if (!STOP_WORDS.has(stem)) return "n";
+    }
+
+    var base = clean.replace(/['’]s$/i, "");
+    var lower = base.toLowerCase();
+
+    if (/^[-£$]?\d+([.,–-]\d+)*s?$/.test(lower) || /^c\.\d+/.test(lower)) return "other";
+    if (STOP_WORDS.has(lower) || STOP_WORDS.has(cleanLower)) return "other";
+
+    if (lower.endsWith("ly") && lower.length > 4 && !/^(early|only|likely|unlikely|friendly|lovely|lively|daily|weekly|monthly|yearly|costly|ugly|holy|silly|chilly|elderly)$/.test(lower)) {
+      return "other";
+    }
+
+    if (PURE_ING_NOUNS.has(lower)) return "n";
+
+    if (HOMOGRAPH_NV.has(lower)) {
+      if (MODAL_OR_DO_AUX.has(prevWordLower)) return "v";
+      if (DET_OR_PREP.test(prevWordLower) || ADJ_DICT.has(prevWordLower) || /['’]s$/i.test(prevWordLower)) {
+        return "n";
+      }
+      if (VERB_DICT.has(lower) && !NOUN_DICT.has(lower)) return "v";
+      return NOUN_DICT.has(lower) ? "n" : "v";
+    }
+
+    if (PRE_NOMINAL_ED_ING_ADJ.has(lower)) {
+      var nextIsNounOrAdj = NOUN_DICT.has(nextWordLower) || ADJ_DICT.has(nextWordLower);
+      if (nextIsNounOrAdj && !BE_OR_HAVE_AUX.has(prevWordLower)) return "adj";
+      if (/^(fascinating|unrested|windswept|long-lived|endangered|uneducated|dying|interesting|damaging)$/.test(lower)) {
+        return "adj";
+      }
+    }
+
+    if (MODAL_OR_DO_AUX.has(prevWordLower) && VERB_DICT.has(lower)) return "v";
+    if (ADJ_DICT.has(lower)) return "adj";
+    if (VERB_DICT.has(lower)) {
+      if (NOUN_DICT.has(lower) && DET_OR_PREP.test(prevWordLower)) return "n";
+      return "v";
+    }
+    if (NOUN_DICT.has(lower)) return "n";
+    if (isCapitalizedMidSentence && /^[A-Z]/.test(base)) return "n";
+
+    if (/(tion|sion|ment|ness|ity|ship|ance|ence|ism|ist|ery|ory|ogy|hood|dom)$/.test(lower) && lower.length > 4) return "n";
+    if (/(ous|ive|able|ible|ful|less|al|ic|ary|ent|ant)$/.test(lower) && lower.length > 4) return "adj";
+    if (/(ize|ise|ate|ify)$/.test(lower) && lower.length > 4) return "v";
+    if (/(ed|ing)$/.test(lower) && lower.length > 4) return "v";
+
+    return lower.length >= 3 ? "n" : "other";
+  }
+
+  var POS_LABELS = { n: "Danh từ (N)", v: "Động từ (V)", adj: "Tính từ (Adj)" };
+  var SKIP_TOKENIZE_SELECTOR = ".sec-letter, .q-num-badge, .flag-btn, .q-feedback, .blank-wrap, .inline-fb, input, select, button, textarea, strong, svg";
+
+  function tokenizeElement(rootEl) {
+    if (!rootEl || rootEl.getAttribute("data-tokenized") === "1") return;
+
+    var textNodes = [];
+    function walk(node) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        if (node.nodeValue && node.nodeValue.trim().length > 0) textNodes.push(node);
+        return;
+      }
+      if (node.nodeType !== Node.ELEMENT_NODE) return;
+      if (node.matches && node.matches(SKIP_TOKENIZE_SELECTOR)) return;
+      if (node.classList && (node.classList.contains("w-token") || node.classList.contains("w-sep"))) return;
+      Array.prototype.slice.call(node.childNodes).forEach(walk);
+    }
+    walk(rootEl);
+
+    if (!textNodes.length) {
+      rootEl.setAttribute("data-tokenized", "1");
+      return;
+    }
+
+    var nodeSegments = textNodes.map(function(node) {
+      var text = node.nodeValue || "";
+      var items = [];
+      var regex = /([A-Za-z0-9]+(?:[’'\-][A-Za-z0-9]+)*)|([^A-Za-z0-9]+)/g;
+      var match;
+      while ((match = regex.exec(text)) !== null) {
+        if (match[1]) {
+          var word = match[1];
+          var cm = PRONOUN_CONTRACTION_RE.exec(word);
+          if (cm) {
+            items.push({ type: "word", text: cm[1] });
+            items.push({ type: "word", text: cm[2] });
+          } else {
+            items.push({ type: "word", text: word });
+          }
+        } else if (match[2]) {
+          items.push({ type: "sep", text: match[2] });
+        }
+      }
+      return { node: node, items: items };
+    });
+
+    var allWords = [];
+    nodeSegments.forEach(function(seg) {
+      seg.items.forEach(function(it) { if (it.type === "word") allWords.push(it); });
+    });
+
+    var wordIdx = 0;
+    var prevWordLower = "";
+    var isStartOfSentence = true;
+    var createdTokens = [];
+
+    nodeSegments.forEach(function(seg) {
+      var frag = document.createDocumentFragment();
+      seg.items.forEach(function(it) {
+        if (it.type === "word") {
+          var nextWordLower = (wordIdx + 1 < allWords.length) ? allWords[wordIdx + 1].text.toLowerCase() : "";
+          var pos = classifyWordInitial(it.text, prevWordLower, nextWordLower, !isStartOfSentence);
+          var span = document.createElement("span");
+          span.className = "w-token";
+          span.setAttribute("data-pos", pos);
+          span.textContent = it.text;
+          frag.appendChild(span);
+          createdTokens.push({ span: span, lower: it.text.toLowerCase() });
+
+          prevWordLower = it.text.toLowerCase();
+          isStartOfSentence = false;
+          wordIdx++;
+        } else {
+          var sepSpan = document.createElement("span");
+          sepSpan.className = "w-sep";
+          sepSpan.textContent = it.text;
+          frag.appendChild(sepSpan);
+          if (/[.!?]["'’”)]*\s*$/.test(it.text)) {
+            isStartOfSentence = true;
+            prevWordLower = "";
+          }
+        }
+      });
+      if (seg.node.parentNode) seg.node.parentNode.replaceChild(frag, seg.node);
+    });
+
+    // Multi-pass refinement for passive/perfect/continuous verb chains & coordinated verbs
+    for (var i = 0; i < createdTokens.length; i++) {
+      var cur = createdTokens[i];
+      var curPos = cur.span.getAttribute("data-pos");
+      var nextTok = (i + 1 < createdTokens.length) ? createdTokens[i + 1] : null;
+      var prevTok = (i > 0) ? createdTokens[i - 1] : null;
+      var isParticiple = PAST_PARTICIPLES.has(cur.lower) || (cur.lower.length > 4 && (cur.lower.endsWith("ed") || cur.lower.endsWith("ing")));
+
+      if (curPos !== "v" && isParticiple && !PURE_ING_NOUNS.has(cur.lower)) {
+        for (var back = 1; back <= 3 && i - back >= 0; back++) {
+          var backTok = createdTokens[i - back];
+          if (BE_OR_HAVE_AUX.has(backTok.lower)) {
+            if (!/^(fascinating|unrested|interesting|encouraging|remaining|damaging|crowded)$/.test(cur.lower)) {
+              cur.span.setAttribute("data-pos", "v");
+              curPos = "v";
+            }
+            break;
+          }
+          if (!ADVERBS_BRIDGE.has(backTok.lower)) break;
+        }
+      }
+
+      if (curPos !== "v" && isParticiple && nextTok && /^(by|on|in|with|at|to|from)$/.test(nextTok.lower)) {
+        if (/^(blamed|dated|produced|conducted|recorded|measured|referred|called|taken|carried|damaged|preferred|marked|identified|provided|spoken|uttered|doomed|directed|created|dispatched|reduced|immersed|founded|sponsored|released|hollowed|matched|linked|compounded|fired|placed|designed|stabilised|described|encased|constructed|propped|fastened|inserted|lit|accompanied|published|deposited|classified|attributed|based|caused|subsidised|afflicted|locked|killed|injured|located|geared)$/.test(cur.lower)) {
+          cur.span.setAttribute("data-pos", "v");
+          curPos = "v";
+        }
+      }
+
+      if (curPos !== "v" && prevTok && (prevTok.lower === "and" || prevTok.lower === "or")) {
+        if (VERB_DICT.has(cur.lower) || PAST_PARTICIPLES.has(cur.lower)) {
+          for (var vb = 2; vb <= 5 && i - vb >= 0; vb++) {
+            if (createdTokens[i - vb].span.getAttribute("data-pos") === "v") {
+              cur.span.setAttribute("data-pos", "v");
+              curPos = "v";
+              break;
+            }
+          }
+        }
+      }
+
+      var finalPos = cur.span.getAttribute("data-pos");
+      if (POS_LABELS[finalPos]) {
+        cur.span.title = POS_LABELS[finalPos] + " · Bấm để highlight / xóa";
+      }
+    }
+
+    rootEl.setAttribute("data-tokenized", "1");
+  }
+
+  function tokenizePassages() {
+    document.querySelectorAll("#leftPane .ev-sent, #leftPane .passage-title, #leftPane .passage-quote").forEach(function(el) {
+      tokenizeElement(el);
+    });
+  }
+
+  function tokenizeQuestions() {
+    var selectors = [
+      "#rightPane .q-stem",
+      "#rightPane .q-instructions",
+      "#rightPane .notes-box p",
+      "#rightPane .notes-box li",
+      "#rightPane .matrix-table td.stmt-cell > div:first-child",
+      "#rightPane .wb-item",
+      "#rightPane .mcq-label span",
+      "#rightPane .heading-row span:last-child"
+    ];
+    document.querySelectorAll(selectors.join(",")).forEach(function(el) {
+      tokenizeElement(el);
+    });
+  }
+
+  /* =========================================================
+   * 2. SEAMLESS HIGHLIGHT BRIDGING ENGINE
+   * ========================================================= */
+  var MANUAL_CLASSES = ["hl-yellow", "hl-blue", "hl-green", "hl-orange"];
+  var JOINABLE_SEP_RE = /^[\s\-]+$/;
+
+  function getEffectiveHighlightColor(tok, pState) {
+    for (var i = 0; i < MANUAL_CLASSES.length; i++) {
+      if (tok.classList.contains(MANUAL_CLASSES[i])) return MANUAL_CLASSES[i];
+    }
+    if (!tok.classList.contains("pos-suppressed")) {
+      var pos = tok.getAttribute("data-pos");
+      if (pos === "n" && pState && pState.n) return "hl-blue";
+      if (pos === "v" && pState && pState.v) return "hl-green";
+      if (pos === "adj" && pState && pState.adj) return "hl-orange";
+    }
+    return null;
+  }
+
+  function syncHighlightBridges(rootEl) {
+    if (!rootEl) return;
+    var pState = state.posActive;
+
+    rootEl.querySelectorAll(".w-token.hl-join-left, .w-token.hl-join-right").forEach(function(t) {
+      t.classList.remove("hl-join-left", "hl-join-right");
+    });
+    rootEl.querySelectorAll(".w-sep").forEach(function(s) {
+      MANUAL_CLASSES.forEach(function(c) { s.classList.remove(c); });
+    });
+
+    rootEl.querySelectorAll(".w-token").forEach(function(leftTok) {
+      var leftColor = getEffectiveHighlightColor(leftTok, pState);
+      if (!leftColor) return;
+
+      var next = leftTok.nextSibling;
+      if (next && next.nodeType === Node.ELEMENT_NODE && next.classList.contains("w-token")) {
+        if (getEffectiveHighlightColor(next, pState) === leftColor) {
+          leftTok.classList.add("hl-join-right");
+          next.classList.add("hl-join-left");
+        }
+        return;
+      }
+
+      if (next && next.nodeType === Node.ELEMENT_NODE && next.classList.contains("w-sep")) {
+        if (!JOINABLE_SEP_RE.test(next.textContent || "")) return;
+        var rightTok = next.nextSibling;
+        if (rightTok && rightTok.nodeType === Node.ELEMENT_NODE && rightTok.classList.contains("w-token")) {
+          if (getEffectiveHighlightColor(rightTok, pState) === leftColor) {
+            leftTok.classList.add("hl-join-right");
+            rightTok.classList.add("hl-join-left");
+            next.classList.add(leftColor);
+          }
+        }
+      }
+    });
+  }
+
+  function syncActivePassageBridges() {
+    syncHighlightBridges(byId("passage-1"));
+    syncHighlightBridges(byId("questions-1"));
+  }
+
+  /* =========================================================
+   * 3. STATE & STORAGE
+   * ========================================================= */
+  var state = {
+    activeBrush: "hl-yellow",
+    clickHighlightEnabled: true,
+    posActive: { n: false, v: false, adj: false },
+    answers: {},
+    flagged: {},
+    summaries: {},
+    vocabRows: [
+      { w: "", p: "", d: "", e: "" },
+      { w: "", p: "", d: "", e: "" },
+      { w: "", p: "", d: "", e: "" },
+      { w: "", p: "", d: "", e: "" },
+      { w: "", p: "", d: "", e: "" }
+    ],
+    graded: false,
+    secondsLeft: TIMER_SECONDS,
+    timerRunning: true,
+    fontStep: 1
+  };
+
+  function byId(id) { return document.getElementById(id); }
+
+  function escHtml(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function showToast(msg) {
+    var t = byId("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function() { t.classList.remove("show"); }, 2200);
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        answers: state.answers,
+        flagged: state.flagged,
+        summaries: state.summaries,
+        vocabRows: state.vocabRows,
+        secondsLeft: state.secondsLeft
+      }));
+    } catch (e) {}
+  }
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      var parsed = JSON.parse(raw);
+      if (parsed.answers) state.answers = parsed.answers;
+      if (parsed.flagged) state.flagged = parsed.flagged;
+      if (parsed.summaries) state.summaries = parsed.summaries;
+      if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+    } catch (e) {}
+  }
+
+  /* =========================================================
+   * 4. RENDER PASSAGE & ALL QUESTION TYPES
+   * ========================================================= */
+  function renderPassage() {
+    byId("topPassagePill").textContent = DATA.topPill || DATA.title;
+    var container = byId("passage-1");
+    var html = '<div class="passage-header">';
+    html += '<div class="passage-kicker">' + escHtml(DATA.kicker || "Reading Passage") + "</div>";
+    html += '<h1 class="passage-title">' + escHtml(DATA.title || "") + "</h1>";
+    if (DATA.note) {
+      html += '<p class="passage-quote">' + escHtml(DATA.note) + "</p>";
+    }
+    html += "</div>";
+
+    (DATA.paragraphs || []).forEach(function(p, idx) {
+      var pId = "para-" + (p.label ? p.label.replace(/\s+/g, "-") : (idx + 1));
+      var sumLabel = p.label ? p.label : ("Paragraph " + (idx + 1));
+      var sentsHtml = (p.sentences || []).map(function(s) {
+        return '<span class="ev-sent" id="' + escHtml(s.id) + '">' + escHtml(s.text) + "</span>";
+      }).join(" ");
+      var badge = p.label ? ('<span class="sec-letter">' + escHtml(p.label) + "</span>") : "";
+      html +=
+        '<div class="para-block" id="' + escHtml(pId) + '">' +
+          '<p class="para-text">' + badge + sentsHtml + "</p>" +
+          '<div class="para-summary-wrap">' +
+            '<label class="para-summary-label" for="sum-' + escHtml(pId) + '">Summary (' + escHtml(sumLabel) + '):</label>' +
+            '<textarea class="para-summary-input" id="sum-' + escHtml(pId) + '" placeholder="Write your summary of ' + escHtml(sumLabel) + '..."></textarea>' +
+          "</div>" +
+        "</div>";
+    });
+
+    if (DATA.glossary && DATA.glossary.length) {
+      html += '<div class="glossary-box"><h4>Glossary</h4>';
+      DATA.glossary.forEach(function(g) {
+        html += "<div>" + escHtml(g) + "</div>";
+      });
+      html += "</div>";
+    }
+
+    container.innerHTML = html;
+  }
+
+  function renderBlankControl(qNum, placeholder, wordBank) {
+    var cur = state.answers[qNum] || "";
+    if (wordBank && wordBank.length) {
+      var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
+        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+      }).join("");
+      return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
+    }
+    return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><input type="text" class="blank-input" id="input-q' + qNum + '" data-q="' + qNum + '" value="' + escHtml(cur) + '" autocomplete="off" placeholder="' + escHtml(placeholder || "Type answer...") + '" /></span>';
+  }
+
+  function renderAllQuestions() {
+    var root = byId("questions-1");
+    root.innerHTML = "";
+
+    (DATA.questionGroups || []).forEach(function(grp) {
+      var card = document.createElement("div");
+      card.className = "q-group";
+      var html = '<div class="q-group-title">' + escHtml(grp.title) + "</div>";
+      if (grp.instructionsHtml) {
+        html += '<div class="q-instructions">' + grp.instructionsHtml + "</div>";
+      }
+
+      if (grp.type === "tfng" || grp.type === "ynng") {
+        var choices = grp.type === "ynng" ? ["YES", "NO", "NOT GIVEN"] : ["TRUE", "FALSE", "NOT GIVEN"];
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var optsHtml = choices.map(function(ch) {
+            var sel = cur === ch ? " selected" : "";
+            var chk = cur === ch ? " checked" : "";
+            return '<label class="tf-label' + sel + '"><input type="radio" name="q' + item.q + '" value="' + ch + '"' + chk + ' />' + ch + "</label>";
+          }).join("");
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head">' +
+                '<div class="q-stem"><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.text) + "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div class="tf-options">' + optsHtml + "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "mcq") {
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var optsHtml = item.opts.map(function(o) {
+            var sel = cur === o.k ? " selected" : "";
+            var chk = cur === o.k ? " checked" : "";
+            return '<label class="mcq-label' + sel + '"><input type="radio" name="q' + item.q + '" value="' + escHtml(o.k) + '"' + chk + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
+          }).join("");
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head">' +
+                '<div class="q-stem"><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.text) + "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div class="mcq-options">' + optsHtml + "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "mcq_multi") {
+        var qList = grp.qNums || [];
+        var maxPick = grp.selectCount || qList.length || 2;
+        var selectedSet = [];
+        qList.forEach(function(qn) {
+          var v = (state.answers[qn] || "").trim().toUpperCase();
+          if (v && selectedSet.indexOf(v) === -1) selectedSet.push(v);
+        });
+        var optsHtml = (grp.opts || []).map(function(o) {
+          var isSel = selectedSet.indexOf(o.k) !== -1;
+          return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
+        }).join("");
+        var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
+        html +=
+          '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            '<div class="q-head">' +
+              '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
+              '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
+            "</div>" +
+            '<div class="mcq-options">' + optsHtml + "</div>" +
+            fbHtml +
+          "</div>";
+      } else if (grp.type === "matching_matrix") {
+        if (grp.boxItems && grp.boxItems.length) {
+          if (grp.boxTitle) {
+            html += '<div style="font-size:13px;font-weight:800;color:#0f172a;margin-bottom:6px">' + escHtml(grp.boxTitle) + "</div>";
+          }
+          html += '<div class="people-box">';
+          grp.boxItems.forEach(function(b) {
+            html += '<div class="wb-item"><strong>' + escHtml(b.k) + "</strong>" + escHtml(b.t) + "</div>";
+          });
+          html += "</div>";
+        }
+        html += '<div class="matrix-wrap"><table class="matrix-table"><thead><tr><th style="text-align:left">' + escHtml(grp.colHeader || "Statement") + "</th>";
+        grp.letters.forEach(function(L) { html += "<th>" + escHtml(L) + "</th>"; });
+        html += "</tr></thead><tbody>";
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var cells = grp.letters.map(function(L) {
+            var chk = cur === L ? " checked" : "";
+            return '<td><input type="radio" name="q' + item.q + '" value="' + escHtml(L) + '"' + chk + ' aria-label="Question ' + item.q + " option " + escHtml(L) + '" /></td>';
+          }).join("");
+          html +=
+            '<tr id="q-anchor-' + item.q + '">' +
+              '<td class="stmt-cell">' +
+                '<div><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.text) +
+                ' <button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '" style="float:right">⚑</button></div>' +
+                '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+              "</td>" + cells +
+            "</tr>";
+        });
+        html += "</tbody></table></div>";
+      } else if (grp.type === "headings") {
+        html += '<div class="headings-box"><h4>List of Headings</h4>';
+        grp.headings.forEach(function(h) {
+          html += '<div class="heading-row"><span class="heading-num">' + escHtml(h.k) + "</span><span>" + escHtml(h.t) + "</span></div>";
+        });
+        if (grp.example) {
+          html += '<div class="example-pill"><strong>Example:</strong> ' + escHtml(grp.example) + "</div>";
+        }
+        html += "</div>";
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var optsHtml = '<option value="">-- Choose heading --</option>' + grp.headings.map(function(h) {
+            return '<option value="' + escHtml(h.k) + '"' + (cur === h.k ? " selected" : "") + ">" + escHtml(h.k + " — " + h.t) + "</option>";
+          }).join("");
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head" style="align-items:center;margin-bottom:0">' +
+                '<div class="q-stem" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;flex:1">' +
+                  '<span><span class="q-num-badge">' + item.q + "</span><strong>" + escHtml(item.label) + "</strong></span>" +
+                  '<select class="blank-select" id="select-q' + item.q + '" data-q="' + item.q + '">' + optsHtml + "</select>" +
+                "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "table_completion") {
+        html += '<div class="ielts-table-wrap"><table class="ielts-table"><thead><tr>';
+        grp.headers.forEach(function(h) { html += "<th>" + escHtml(h) + "</th>"; });
+        html += "</tr></thead><tbody>";
+        grp.rows.forEach(function(row) {
+          html += "<tr>";
+          row.forEach(function(cell) {
+            if (cell && typeof cell === "object" && cell.q) {
+              html += "<td>" +
+                (cell.prefix ? escHtml(cell.prefix) + " " : "") +
+                renderBlankControl(cell.q, cell.placeholder || "Answer...", null) +
+                (cell.suffix ? " " + escHtml(cell.suffix) : "") +
+                '<div><span class="inline-fb" id="fb-q' + cell.q + '"></span></div>' +
+              "</td>";
+            } else {
+              html += "<td>" + escHtml(cell) + "</td>";
+            }
+          });
+          html += "</tr>";
+        });
+        html += "</tbody></table></div>";
+      } else if (grp.type === "diagram_label") {
+        if (grp.svg) {
+          html += '<div class="diagram-card">' + grp.svg + "</div>";
+        }
+        if (grp.wordBank && grp.wordBank.length) {
+          html += '<div class="wordbank-box"><div class="wordbank-title">' + escHtml(grp.wordBankTitle || "Word Bank") + '</div><div class="wordbank-chips">';
+          grp.wordBank.forEach(function(w) {
+            html += '<span class="wb-chip">' + escHtml(w) + "</span>";
+          });
+          html += "</div></div>";
+        }
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          var ctrl = "";
+          if (grp.wordBank && grp.wordBank.length) {
+            var optsHtml = '<option value="">-- Choose from box --</option>' + grp.wordBank.map(function(w) {
+              return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+            }).join("");
+            ctrl = '<select class="blank-select" id="select-q' + item.q + '" data-q="' + item.q + '">' + optsHtml + "</select>";
+          } else {
+            ctrl = '<input type="text" class="blank-input" id="input-q' + item.q + '" data-q="' + item.q + '" value="' + escHtml(cur) + '" autocomplete="off" placeholder="Type label..." />';
+          }
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head" style="align-items:center;margin-bottom:0">' +
+                '<div class="q-stem" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;flex:1">' +
+                  '<span><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.label) + "</span>" +
+                  ctrl +
+                "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "rich_completion") {
+        if (grp.wordBank && grp.wordBank.length) {
+          html += '<div class="wordbank-box"><div class="wordbank-title">' + escHtml(grp.wordBankTitle || "Word Bank / Options") + '</div><div class="wordbank-chips">';
+          grp.wordBank.forEach(function(w) {
+            html += '<span class="wb-chip">' + escHtml(w) + "</span>";
+          });
+          html += "</div></div>";
+        }
+        html += '<div class="notes-box">';
+        if (grp.boxTitle) html += "<h4>" + escHtml(grp.boxTitle) + "</h4>";
+        (grp.lines || []).forEach(function(lineObj) {
+          var raw = typeof lineObj === "string" ? lineObj : (lineObj.text || "");
+          var isHead = (typeof lineObj === "object" && lineObj.isHeading);
+          if (isHead) {
+            html += '<div class="notes-subhead">' + escHtml(raw) + "</div>";
+            return;
+          }
+          var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
+            var qn = parseInt(qStr, 10);
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+              ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
+          });
+          html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
+        });
+        html += "</div>";
+      } else if (grp.type === "short_answer") {
+        grp.items.forEach(function(item) {
+          var cur = state.answers[item.q] || "";
+          html +=
+            '<div class="q-item" id="q-anchor-' + item.q + '">' +
+              '<div class="q-head">' +
+                '<div class="q-stem"><span class="q-num-badge">' + item.q + "</span>" + escHtml(item.text) + "</div>" +
+                '<button type="button" class="flag-btn' + (state.flagged[item.q] ? " flagged" : "") + '" data-flag="' + item.q + '">⚑</button>' +
+              "</div>" +
+              '<div style="margin-left:34px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">' +
+                '<input type="text" class="blank-input" style="width:240px" id="input-q' + item.q + '" data-q="' + item.q + '" value="' + escHtml(cur) + '" autocomplete="off" placeholder="' + escHtml(grp.placeholder || "Type answer...") + '" />' +
+              "</div>" +
+              '<div class="q-feedback" id="fb-q' + item.q + '"></div>' +
+            "</div>";
+        });
+      } else if (grp.type === "notes") {
+        html += '<div class="notes-box">';
+        if (grp.boxTitle) html += "<h4>" + escHtml(grp.boxTitle) + "</h4>";
+        (grp.sections || []).forEach(function(sec) {
+          if (sec.subhead) html += '<div class="notes-subhead">' + escHtml(sec.subhead) + "</div>";
+          html += '<ul class="notes-list">';
+          (sec.bullets || []).forEach(function(b) {
+            var line = escHtml(b.before || "") + " " + renderBlankControl(b.q, b.placeholder || "Answer...", grp.wordBank || null) +
+              ' <span class="inline-fb" id="fb-q' + b.q + '"></span> ' + escHtml(b.after || "");
+            html += "<li>" + line + "</li>";
+          });
+          html += "</ul>";
+        });
+        html += "</div>";
+      }
+
+      card.innerHTML = html;
+      root.appendChild(card);
+    });
+  }
+
+  function renderPalette() {
+    var pal = byId("qPalette");
+    pal.innerHTML = "";
+    Q_NUMS.forEach(function(q) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "q-dot";
+      btn.id = "dot-q" + q;
+      btn.textContent = String(q);
+      btn.addEventListener("click", function() { jumpToQuestion(q); });
+      pal.appendChild(btn);
+    });
+    updatePaletteUI();
+  }
+
+  function updatePaletteUI() {
+    var answeredTotal = 0;
+    Q_NUMS.forEach(function(q) {
+      var val = (state.answers[q] || "").trim();
+      if (val) answeredTotal++;
+      var dot = byId("dot-q" + q);
+      if (!dot) return;
+      dot.classList.toggle("answered", !!val && !state.graded);
+      dot.classList.toggle("flagged", !!state.flagged[q]);
+    });
+    byId("answeredCount").textContent = "Đã làm: " + answeredTotal + " / " + TOTAL_Q;
+  }
+
+  /* =========================================================
+   * 5. NAVIGATION, SENTENCE-LEVEL LOCATE & GRADING
+   * ========================================================= */
+  function jumpToQuestion(q) {
+    var anchor = byId("q-anchor-" + q);
+    if (anchor) anchor.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  var flashTimer = null;
+  function locateEvidence(sentIdsStr) {
+    if (!sentIdsStr) return;
+    var ids = sentIdsStr.split(",").map(function(s) { return s.trim(); }).filter(Boolean);
+    if (!ids.length) return;
+
+    document.querySelectorAll(".ev-sent.flash").forEach(function(el) { el.classList.remove("flash"); });
+    clearTimeout(flashTimer);
+
+    var firstEl = byId(ids[0]);
+    if (firstEl) {
+      firstEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    ids.forEach(function(id) {
+      var el = byId(id);
+      if (el) {
+        void el.offsetWidth;
+        el.classList.add("flash");
+      }
+    });
+
+    flashTimer = setTimeout(function() {
+      ids.forEach(function(id) {
+        var el = byId(id);
+        if (el) el.classList.remove("flash");
+      });
+    }, 3200);
+  }
+
+  function normalizeAns(s) {
+    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+  }
+
+  function copyPracticeAnswers() {
+    var lines = [DATA.title + " (" + DATA.topPill + ")"];
+    Q_NUMS.forEach(function(q) {
+      var v = (state.answers[q] || "").trim() || "(chưa điền)";
+      lines.push("Q" + q + ": " + v);
+    });
+    var text = lines.join("\n");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function() {
+        showToast("Đã sao chép toàn bộ câu trả lời!");
+      });
+    } else {
+      window.prompt("Sao chép câu trả lời:", text);
+    }
+  }
+
+  function submitTest() {
+    if (DATA.practiceMode) {
+      state.graded = true;
+      state.timerRunning = false;
+      byId("timerToggleBtn").textContent = "Resume";
+      document.body.classList.add("graded");
+      byId("submitBtn").style.display = "none";
+      byId("resetBtn").style.display = "inline-block";
+      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
+
+      var answeredCount = 0;
+      var keyMap = DATA.answerKey || {};
+      Q_NUMS.forEach(function(q) {
+        var userRaw = (state.answers[q] || "").trim();
+        var hasAns = userRaw.length > 0;
+        if (hasAns) answeredCount++;
+        var dot = byId("dot-q" + q);
+        if (dot) {
+          dot.classList.remove("dot-ok", "dot-err");
+          if (hasAns) dot.classList.add("answered");
+        }
+        var fb = byId("fb-q" + q);
+        if (fb) {
+          var key = keyMap[String(q)] || keyMap[q] || {};
+          var sentAttr = (key.sents || []).join(",");
+          var isInline = fb.classList.contains("inline-fb");
+          fb.classList.remove("fb-ok", "fb-err");
+          fb.classList.add("fb-ok");
+          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
+          if (isInline) {
+            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
+          } else {
+            fb.innerHTML =
+              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
+              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
+          }
+        }
+      });
+      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
+      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
+      byId("scorePct").textContent = pct + "%";
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
+      return;
+    }
+
+    state.graded = true;
+    state.timerRunning = false;
+    byId("timerToggleBtn").textContent = "Resume";
+    document.body.classList.add("graded");
+    byId("submitBtn").style.display = "none";
+    byId("resetBtn").style.display = "inline-block";
+
+    var correctCount = 0;
+    var keyMap = DATA.answerKey || {};
+    var multiGroupExpected = {};
+    var multiGroupUser = {};
+    (DATA.questionGroups || []).forEach(function(g) {
+      if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
+        var exp = [];
+        var usr = [];
+        g.qNums.forEach(function(qn) {
+          var k = keyMap[String(qn)] || keyMap[qn];
+          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          var u = normalizeAns(state.answers[qn] || "");
+          if (u && usr.indexOf(u) === -1) usr.push(u);
+        });
+        g.qNums.forEach(function(qn) {
+          multiGroupExpected[qn] = exp;
+          multiGroupUser[qn] = usr;
+        });
+      }
+    });
+    var multiUsed = {};
+    Q_NUMS.forEach(function(q) {
+      var key = keyMap[String(q)] || keyMap[q];
+      if (!key) return;
+      var userRaw = (state.answers[q] || "").trim();
+      var isOk = false;
+      if (multiGroupExpected[q]) {
+        var normU = normalizeAns(userRaw);
+        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+          isOk = true;
+          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+        }
+      } else {
+        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+      }
+      if (isOk) correctCount++;
+
+      var dot = byId("dot-q" + q);
+      if (dot) {
+        dot.classList.remove("answered", "dot-ok", "dot-err");
+        dot.classList.add(isOk ? "dot-ok" : "dot-err");
+      }
+
+      var anchor = byId("q-anchor-" + q);
+      var inputEl = byId("input-q" + q);
+      var selectEl = byId("select-q" + q);
+      var fb = byId("fb-q" + q);
+
+      if (inputEl) {
+        inputEl.classList.remove("is-correct", "is-wrong");
+        inputEl.classList.add(isOk ? "is-correct" : "is-wrong");
+      }
+      if (selectEl) {
+        selectEl.classList.remove("is-correct", "is-wrong");
+        selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
+      }
+      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+        anchor.classList.remove("is-correct", "is-wrong");
+        anchor.classList.add(isOk ? "is-correct" : "is-wrong");
+      }
+
+      if (fb) {
+        var sentAttr = (key.sents || []).join(",");
+        var isInline = fb.classList.contains("inline-fb");
+        fb.classList.remove("fb-ok", "fb-err");
+        fb.classList.add(isOk ? "fb-ok" : "fb-err");
+        var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
+        if (isInline) {
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+        } else {
+          fb.innerHTML =
+            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            locHtml;
+        }
+      }
+    });
+
+    var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
+    byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
+    byId("scorePct").textContent = pct + "%";
+    byId("rightPane").scrollTop = 0;
+    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+  }
+
+  function resetTest() {
+    state.graded = false;
+    state.answers = {};
+    state.flagged = {};
+    state.secondsLeft = TIMER_SECONDS;
+    state.timerRunning = true;
+    byId("timerToggleBtn").textContent = "Pause";
+    document.body.classList.remove("graded");
+    byId("submitBtn").style.display = "inline-block";
+    byId("resetBtn").style.display = "none"; if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "none";
+
+    renderAllQuestions();
+    tokenizeQuestions();
+    syncActivePassageBridges();
+    Q_NUMS.forEach(function(q) {
+      var dot = byId("dot-q" + q);
+      if (dot) dot.classList.remove("dot-ok", "dot-err", "answered", "flagged");
+      var fb = byId("fb-q" + q);
+      if (fb) fb.innerHTML = "";
+    });
+    updatePaletteUI();
+    updateTimerDisplay();
+    saveState();
+    showToast("Đã làm mới toàn bộ bài tập.");
+  }
+
+  /* =========================================================
+   * 6. TOOLBAR ACTIONS, VOCAB & TIMER
+   * ========================================================= */
+  function toggleClickHighlight() {
+    state.clickHighlightEnabled = !state.clickHighlightEnabled;
+    var btn = byId("btnClickHlToggle");
+    btn.textContent = state.clickHighlightEnabled ? "🖍️ Click Highlight: ON" : "🖍️ Click Highlight: OFF";
+    btn.classList.toggle("click-hl-on", state.clickHighlightEnabled);
+    document.body.classList.toggle("click-hl-paused", !state.clickHighlightEnabled);
+    showToast(state.clickHighlightEnabled ? "Đã bật bấm chữ để highlight." : "Đã tạm dừng bấm chữ để highlight.");
+  }
+
+  function setBrush(brushClass) {
+    state.activeBrush = brushClass;
+    document.querySelectorAll(".brush-dot").forEach(function(btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-brush") === brushClass);
+    });
+  }
+
+  function syncPOSButtonsUI() {
+    var pState = state.posActive;
+    var allOn = pState.n && pState.v && pState.adj;
+    byId("btnPosAll").classList.toggle("active", allOn);
+    byId("btnPosNoun").classList.toggle("active", pState.n);
+    byId("btnPosVerb").classList.toggle("active", pState.v);
+    byId("btnPosAdj").classList.toggle("active", pState.adj);
+
+    [byId("passage-1"), byId("questions-1")].forEach(function(container) {
+      if (!container) return;
+      container.classList.toggle("pos-on-n", pState.n);
+      container.classList.toggle("pos-on-v", pState.v);
+      container.classList.toggle("pos-on-adj", pState.adj);
+    });
+    syncActivePassageBridges();
+  }
+
+  function togglePOS(posType) {
+    var nextVal = !state.posActive[posType];
+    state.posActive[posType] = nextVal;
+    if (nextVal) {
+      [byId("passage-1"), byId("questions-1")].forEach(function(container) {
+        if (!container) return;
+        container.querySelectorAll('.w-token[data-pos="' + posType + '"].pos-suppressed').forEach(function(tok) {
+          tok.classList.remove("pos-suppressed");
+        });
+      });
+    }
+    syncPOSButtonsUI();
+  }
+
+  function toggleAllPOS() {
+    var pState = state.posActive;
+    var nextVal = !(pState.n && pState.v && pState.adj);
+    pState.n = nextVal;
+    pState.v = nextVal;
+    pState.adj = nextVal;
+    if (nextVal) {
+      [byId("passage-1"), byId("questions-1")].forEach(function(container) {
+        if (!container) return;
+        container.querySelectorAll(".w-token.pos-suppressed").forEach(function(tok) {
+          tok.classList.remove("pos-suppressed");
+        });
+      });
+    }
+    syncPOSButtonsUI();
+    showToast(nextVal ? "Đã highlight toàn bộ Danh từ, Động từ, Tính từ chính." : "Đã tắt highlight tự động.");
+  }
+
+  function highlightSelection() {
+    var sel = window.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) {
+      showToast("Hãy bôi đen một đoạn chữ trong bài đọc hoặc câu hỏi trước.");
+      return;
+    }
+    var range = sel.getRangeAt(0);
+    var activeP = byId("passage-1");
+    var activeQ = byId("questions-1");
+    var targetContainer = (activeP && activeP.contains(range.commonAncestorContainer)) ? activeP :
+                          ((activeQ && activeQ.contains(range.commonAncestorContainer)) ? activeQ : null);
+
+    if (!targetContainer) {
+      showToast("Hãy bôi đen văn bản trong bài đọc hoặc câu hỏi hiện tại.");
+      return;
+    }
+
+    var count = 0;
+    targetContainer.querySelectorAll(".w-token").forEach(function(tok) {
+      var intersects = false;
+      try { intersects = range.intersectsNode(tok); } catch (e) {}
+      if (intersects) {
+        MANUAL_CLASSES.forEach(function(c) { tok.classList.remove(c); });
+        tok.classList.remove("pos-suppressed");
+        tok.classList.add(state.activeBrush);
+        count++;
+      }
+    });
+    sel.removeAllRanges();
+    if (count > 0) {
+      syncHighlightBridges(targetContainer);
+      showToast("Đã highlight " + count + " từ được chọn.");
+    }
+  }
+
+  function clearPassageHighlights() {
+    [byId("passage-1"), byId("questions-1")].forEach(function(container) {
+      if (!container) return;
+      container.querySelectorAll(".w-token").forEach(function(tok) {
+        MANUAL_CLASSES.forEach(function(c) { tok.classList.remove(c); });
+        tok.classList.remove("pos-suppressed");
+      });
+    });
+    state.posActive = { n: false, v: false, adj: false };
+    syncPOSButtonsUI();
+    showToast("Đã xóa toàn bộ highlight của bài đọc và câu hỏi hiện tại.");
+  }
+
+  function toggleSummaries() {
+    document.body.classList.toggle("show-summaries");
+    byId("summaryToggleBtn").classList.toggle("active", document.body.classList.contains("show-summaries"));
+  }
+
+  function cycleFontSize() {
+    var sizes = ["14px", "15.5px", "17.5px"];
+    state.fontStep = (state.fontStep + 1) % sizes.length;
+    document.documentElement.style.setProperty("--font-size-base", sizes[state.fontStep]);
+    showToast("Cỡ chữ: " + sizes[state.fontStep]);
+  }
+
+  function renderVocabTable() {
+    var tb = byId("vocabTableBody");
+    tb.innerHTML = "";
+    state.vocabRows.forEach(function(row, idx) {
+      var tr = document.createElement("tr");
+      tr.innerHTML =
+        '<td><input type="text" data-vidx="' + idx + '" data-vcol="w" value="' + escHtml(row.w) + '" placeholder="e.g. longevity" /></td>' +
+        '<td><input type="text" data-vidx="' + idx + '" data-vcol="p" value="' + escHtml(row.p) + '" placeholder="n / v / adj" /></td>' +
+        '<td><input type="text" data-vidx="' + idx + '" data-vcol="d" value="' + escHtml(row.d) + '" placeholder="Meaning..." /></td>' +
+        '<td><input type="text" data-vidx="' + idx + '" data-vcol="e" value="' + escHtml(row.e) + '" placeholder="Example..." /></td>';
+      tb.appendChild(tr);
+    });
+  }
+
+  function openVocabModal() { renderVocabTable(); byId("vocabModal").classList.add("open"); }
+  function closeVocabModal() { byId("vocabModal").classList.remove("open"); }
+  function addVocabRow() { state.vocabRows.push({ w: "", p: "", d: "", e: "" }); renderVocabTable(); saveState(); }
+
+  function updateTimerDisplay() {
+    var m = Math.floor(state.secondsLeft / 60);
+    var s = state.secondsLeft % 60;
+    byId("timerText").textContent = String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+    byId("timerPill").classList.toggle("low", state.secondsLeft <= 180);
+  }
+
+  function toggleTimer() {
+    state.timerRunning = !state.timerRunning;
+    byId("timerToggleBtn").textContent = state.timerRunning ? "Pause" : "Resume";
+  }
+
+  /* =========================================================
+   * 7. EVENT DELEGATION & RESIZER
+   * ========================================================= */
+  function handleTokenClick(e, containerEl) {
+    if (!state.clickHighlightEnabled) return false;
+    var tok = e.target.closest(".w-token");
+    if (!tok) return false;
+
+    var sel = window.getSelection();
+    if (sel && !sel.isCollapsed) return false;
+
+    if (tok.closest("label")) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+
+    var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
+    if (hasManual) {
+      MANUAL_CLASSES.forEach(function(c) { tok.classList.remove(c); });
+      syncHighlightBridges(containerEl);
+      return true;
+    }
+
+    var pos = tok.getAttribute("data-pos");
+    var pState = state.posActive;
+    var isAutoHighlighted = (pos === "n" || pos === "v" || pos === "adj") && pState[pos] && !tok.classList.contains("pos-suppressed");
+
+    if (isAutoHighlighted) {
+      tok.classList.add("pos-suppressed");
+    } else {
+      tok.classList.remove("pos-suppressed");
+      tok.classList.add(state.activeBrush);
+    }
+    syncHighlightBridges(containerEl);
+    return true;
+  }
+
+  byId("leftPane").addEventListener("click", function(e) {
+    handleTokenClick(e, byId("passage-1"));
+  });
+
+  byId("leftPane").addEventListener("input", function(e) {
+    if (e.target.classList.contains("para-summary-input")) {
+      state.summaries[e.target.id] = e.target.value;
+      saveState();
+    }
+  });
+
+  byId("rightPane").addEventListener("change", function(e) {
+    var t = e.target;
+    if (t.type === "radio" && t.name && t.name.startsWith("q")) {
+      var qNum = parseInt(t.name.slice(1), 10);
+      state.answers[qNum] = t.value;
+      var group = t.closest(".tf-options, .mcq-options");
+      if (group) {
+        group.querySelectorAll("label").forEach(function(lb) { lb.classList.remove("selected"); });
+        if (t.parentElement) t.parentElement.classList.add("selected");
+      }
+      updatePaletteUI();
+      saveState();
+    } else if (t.classList.contains("multi-cb")) {
+      var qList = (t.getAttribute("data-qnums") || "").split(",").map(function(x) { return parseInt(x, 10); }).filter(Boolean);
+      var maxPick = parseInt(t.getAttribute("data-max") || String(qList.length), 10);
+      var group = t.closest(".mcq-options");
+      var checked = Array.prototype.slice.call(group.querySelectorAll("input.multi-cb:checked"));
+      if (checked.length > maxPick) {
+        t.checked = false;
+        showToast("Chỉ được chọn tối đa " + maxPick + " đáp án cho nhóm câu này.");
+        return;
+      }
+      group.querySelectorAll("label").forEach(function(lb) {
+        var inp = lb.querySelector("input");
+        lb.classList.toggle("selected", !!(inp && inp.checked));
+      });
+      var vals = checked.map(function(c) { return c.value; }).sort();
+      qList.forEach(function(qn, idx) {
+        state.answers[qn] = vals[idx] || "";
+      });
+      updatePaletteUI();
+      saveState();
+    } else if (t.classList.contains("blank-select")) {
+      var qSel = parseInt(t.getAttribute("data-q"), 10);
+      state.answers[qSel] = t.value;
+      updatePaletteUI();
+      saveState();
+    }
+  });
+
+  byId("rightPane").addEventListener("input", function(e) {
+    var t = e.target;
+    if (t.classList.contains("blank-input")) {
+      var qNum = parseInt(t.getAttribute("data-q"), 10);
+      state.answers[qNum] = t.value;
+      updatePaletteUI();
+      saveState();
+    }
+  });
+
+  byId("rightPane").addEventListener("click", function(e) {
+    if (handleTokenClick(e, byId("questions-1"))) return;
+    var flagBtn = e.target.closest("[data-flag]");
+    if (flagBtn) {
+      var qNum = parseInt(flagBtn.getAttribute("data-flag"), 10);
+      state.flagged[qNum] = !state.flagged[qNum];
+      flagBtn.classList.toggle("flagged", !!state.flagged[qNum]);
+      updatePaletteUI();
+      saveState();
+      return;
+    }
+    var locBtn = e.target.closest("[data-locate]");
+    if (locBtn) {
+      locateEvidence(locBtn.getAttribute("data-locate"));
+    }
+  });
+
+  byId("vocabTableBody").addEventListener("input", function(e) {
+    var idx = e.target.getAttribute("data-vidx");
+    var col = e.target.getAttribute("data-vcol");
+    if (idx !== null && col) {
+      state.vocabRows[parseInt(idx, 10)][col] = e.target.value;
+      saveState();
+    }
+  });
+
+  byId("vocabModal").addEventListener("click", function(e) {
+    if (e.target === byId("vocabModal")) closeVocabModal();
+  });
+
+  // Draggable Resizer
+  var resizer = byId("dragResizer");
+  var leftPane = byId("leftPane");
+  var workspace = byId("splitWorkspace");
+  var isDragging = false;
+
+  resizer.addEventListener("mousedown", function() {
+    isDragging = true;
+    resizer.classList.add("dragging");
+    document.body.style.userSelect = "none";
+  });
+
+  window.addEventListener("mousemove", function(e) {
+    if (!isDragging) return;
+    var rect = workspace.getBoundingClientRect();
+    var pct = ((e.clientX - rect.left) / rect.width) * 100;
+    if (pct >= 28 && pct <= 72) leftPane.style.width = pct.toFixed(2) + "%";
+  });
+
+  window.addEventListener("mouseup", function() {
+    if (isDragging) {
+      isDragging = false;
+      resizer.classList.remove("dragging");
+      document.body.style.userSelect = "";
+    }
+  });
+
+  // Expose handlers
+  window.toggleTimer = toggleTimer;
+  window.toggleSummaries = toggleSummaries;
+  window.openVocabModal = openVocabModal;
+  window.closeVocabModal = closeVocabModal;
+  window.addVocabRow = addVocabRow;
+  window.cycleFontSize = cycleFontSize;
+  window.toggleClickHighlight = toggleClickHighlight;
+  window.setBrush = setBrush;
+  window.togglePOS = togglePOS;
+  window.toggleAllPOS = toggleAllPOS;
+  window.highlightSelection = highlightSelection;
+  window.clearPassageHighlights = clearPassageHighlights;
+  window.submitTest = submitTest;
+  window.resetTest = resetTest;
+
+  // Initialize
+  loadState();
+  renderPassage();
+  tokenizePassages();
+  renderAllQuestions();
+  tokenizeQuestions();
+  renderPalette();
+  syncPOSButtonsUI();
+  document.querySelectorAll(".para-summary-input").forEach(function(ta) {
+    if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];
+  });
+  updateTimerDisplay();
+
+  setInterval(function() {
+    if (state.timerRunning && state.secondsLeft > 0) {
+      state.secondsLeft--;
+      updateTimerDisplay();
+      if (state.secondsLeft % 15 === 0) saveState();
+      if (state.secondsLeft === 0) {
+        showToast("Hết giờ làm bài 20 phút!");
+        submitTest();
+      }
+    }
+  }, 1000);
+})();
+</script>
+</body>
+</html>

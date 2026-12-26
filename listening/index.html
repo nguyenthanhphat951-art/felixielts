@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Listening (Prep, Foundation, Tactics &amp; Overview) — Mục lục bài nghe &amp; Transcript</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+  --warn: #b45309;
+  --warn-bg: #fffbeb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.container { max-width: 1020px; margin: 24px auto 48px; padding: 0 20px; }
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+.search-input {
+  flex: 1;
+  min-width: 240px;
+  max-width: 380px;
+  padding: 8px 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  background: var(--surface);
+  color: var(--ink);
+}
+.search-input:focus { outline: 2px solid #93c5fd; border-color: var(--accent); }
+.book-section { margin-bottom: 28px; }
+.book-heading {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: var(--ink);
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--border);
+}
+.track-list {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.track-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  transition: background .12s;
+}
+.track-row:last-child { border-bottom: none; }
+.track-row:hover { background: var(--accent-soft); }
+.track-main { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.lesson-tag {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.track-title { font-weight: 500; color: var(--ink); }
+.track-meta { display: flex; align-items: center; gap: 8px; flex-shrink: 0; flex-wrap: wrap; }
+.meta-pill {
+  font-size: 11.5px;
+  color: var(--muted);
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.pill-tr { background: var(--ok-bg); color: var(--ok); border-color: #bbf7d0; }
+.pill-warn { background: var(--warn-bg); color: var(--warn); border-color: #fde68a; }
+.pill-drive { background: var(--accent-soft); color: var(--accent); border-color: #bfdbfe; }
+.meta-dur { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 40px; text-align: right; }
+.meta-go { font-size: 13px; font-weight: 600; color: var(--accent); white-space: nowrap; }
+@media (max-width: 720px) {
+  .topbar { position: static; }
+  .track-row { flex-direction: column; align-items: flex-start; }
+  .track-meta { width: 100%; justify-content: flex-start; }
+}
+
+  .speaking-link { display:inline-flex; align-items:center; gap:6px; padding:7px 14px; border-radius:9px; background:#0f766e; color:#ffffff; text-decoration:none; font-size:13px; font-weight:600; transition:background .15s; white-space:nowrap; }
+  .speaking-link:hover { background:#115e59; }
+
+  .portal-links { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .reading-link { display:inline-flex; align-items:center; gap:6px; padding:7px 14px; border-radius:9px; background:#0369a1; color:#ffffff; text-decoration:none; font-size:13px; font-weight:600; transition:background .15s; white-space:nowrap; }
+  .reading-link:hover { background:#075985; }
+.writing-link { display:inline-flex; align-items:center; gap:6px; padding:7px 14px; border-radius:9px; background:#7c3aed; color:#ffffff; text-decoration:none; font-size:13px; font-weight:600; transition:background .15s; white-space:nowrap; }
+.writing-link:hover { background:#6d28d9; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">IELTS Listening — Prep, Foundation, Tactics &amp; Overview</div>
+  <div class="tabs" id="bookTabs">
+    <button class="btn active" data-filter="all">Tất cả</button>
+    <button class="btn" data-filter="prep1">PREP 1</button>
+    <button class="btn" data-filter="prep2">PREP 2</button>
+    <button class="btn" data-filter="foundation">FOUNDATION</button>
+    <button class="btn" data-filter="tactics1">TACTICS 1</button>
+    <button class="btn" data-filter="tactics2">TACTICS 2</button>
+    <button class="btn" data-filter="overview1">OVERVIEW 1</button>
+    <button class="btn" data-filter="overview2">OVERVIEW 2</button>
+  </div>
+<div class="portal-links"><a class="reading-link" href="../index.html">&larr; 4 Skills</a>
+    <a class="reading-link" href="../reading/index.html">Reading Library &rarr;</a><a class="writing-link" href="../writing/index.html">Writing Bank &rarr;</a><a class="speaking-link" href="../speaking/index.html">Speaking Bank &rarr;</a></div>
+</header>
+<main class="container">
+  <div class="toolbar">
+    <input type="search" id="searchBox" class="search-input" placeholder="Tìm theo tên bài nghe, Test hoặc Part...">
+  </div>
+  
+    
+  <section class="book-section" data-book-sec="prep1">
+      <h2 class="book-heading">IELTS PREP 1</h2>
+      <div class="track-list">
+        
+            <a class="track-row" href="lessons/l01_1.html" data-book="prep1" data-search="prep 1 l1: workshops part 1 — children&#x27;s engineering workshops">
+              <div class="track-main">
+                <span class="lesson-tag">L1: Workshops</span>
+                <span class="track-title">Part 1 — Children&#x27;s Engineering Workshops</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">7:02</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l01_2.html" data-book="prep1" data-search="prep 1 l1: workshops part 1 — junior cycle camp">
+              <div class="track-main">
+                <span class="lesson-tag">L1: Workshops</span>
+                <span class="track-title">Part 1 — Junior Cycle Camp</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">7:32</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l02_1.html" data-book="prep1" data-search="prep 1 l2: home &amp; life part 1 — furniture rental companies">
+              <div class="track-main">
+                <span class="lesson-tag">L2: Home &amp; Life</span>
+                <span class="track-title">Part 1 — Furniture Rental Companies</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">6:32</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l02_2.html" data-book="prep1" data-search="prep 1 l2: home &amp; life part 1 — one-day classes at steynford college">
+              <div class="track-main">
+                <span class="lesson-tag">L2: Home &amp; Life</span>
+                <span class="track-title">Part 1 — One-day Classes at Steynford College</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">6:41</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l05_1.html" data-book="prep1" data-search="prep 1 l5: mid-course part 1 — guitar group">
+              <div class="track-main">
+                <span class="lesson-tag">L5: Mid-Course</span>
+                <span class="track-title">Part 1 — Guitar Group</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">7:20</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l06_1.html" data-book="prep1" data-search="prep 1 l6: parks &amp; maps part 2 — plan of stevenson&#x27;s site (map q15–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L6: Parks &amp; Maps</span>
+                <span class="track-title">Part 2 — Plan of Stevenson&#x27;s Site (Map Q15–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">6:57</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l06_2.html" data-book="prep1" data-search="prep 1 l6: parks &amp; maps part 2 — minster park (map q15–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L6: Parks &amp; Maps</span>
+                <span class="track-title">Part 2 — Minster Park (Map Q15–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">7:04</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l07_1.html" data-book="prep1" data-search="prep 1 l7: leisure &amp; arts part 2 — street play scheme (mcq &amp; choose two)">
+              <div class="track-main">
+                <span class="lesson-tag">L7: Leisure &amp; Arts</span>
+                <span class="track-title">Part 2 — Street Play Scheme (MCQ &amp; Choose TWO)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">7:04</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l07_2.html" data-book="prep1" data-search="prep 1 l7: leisure &amp; arts part 2 — edelman pottery (mcq &amp; choose two)">
+              <div class="track-main">
+                <span class="lesson-tag">L7: Leisure &amp; Arts</span>
+                <span class="track-title">Part 2 — Edelman Pottery (MCQ &amp; Choose TWO)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">8:35</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l10_1.html" data-book="prep1" data-search="prep 1 l10: final check part 1 — oyster bay sailing club">
+              <div class="track-main">
+                <span class="lesson-tag">L10: Final Check</span>
+                <span class="track-title">Part 1 — Oyster Bay Sailing Club</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">5:51</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/l10_2.html" data-book="prep1" data-search="prep 1 l10: final check part 2 — nunston housing development (choose two &amp; map)">
+              <div class="track-main">
+                <span class="lesson-tag">L10: Final Check</span>
+                <span class="track-title">Part 2 — Nunston Housing Development (Choose TWO &amp; Map)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">7:17</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+      </div>
+    </section>
+  <section class="book-section" data-book-sec="prep2">
+      <h2 class="book-heading">IELTS PREP 2</h2>
+      <div class="track-list">
+        
+            <a class="track-row" href="lessons/p2_l02_1.html" data-book="prep2" data-search="prep 2 l2: volunteering part 2 — oniton hall (q15–20 matching)">
+              <div class="track-main">
+                <span class="lesson-tag">L2: Volunteering</span>
+                <span class="track-title">Part 2 — Oniton Hall (Q15–20 Matching)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">6:51</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l02_2.html" data-book="prep2" data-search="prep 2 l2: volunteering part 2 — volunteer roles (q11–16 matching)">
+              <div class="track-main">
+                <span class="lesson-tag">L2: Volunteering</span>
+                <span class="track-title">Part 2 — Volunteer roles (Q11–16 Matching)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">7:09</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l03_1.html" data-book="prep2" data-search="prep 2 l3: employment part 1 — bankside recruitment agency (q1–10)">
+              <div class="track-main">
+                <span class="lesson-tag">L3: Employment</span>
+                <span class="track-title">Part 1 — Bankside Recruitment Agency (Q1–10)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Evidence & Đáp án</span>
+                <span class="meta-dur">6:41</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l03_2.html" data-book="prep2" data-search="prep 2 l3: employment part 1 — job details from employment agency (q1–10)">
+              <div class="track-main">
+                <span class="lesson-tag">L3: Employment</span>
+                <span class="track-title">Part 1 — Job Details from Employment Agency (Q1–10)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Evidence & Đáp án</span>
+                <span class="meta-dur">6:47</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l05_1.html" data-book="prep2" data-search="prep 2 l5: mid-course 2 part 1 — advice on surfing holidays (q1–10)">
+              <div class="track-main">
+                <span class="lesson-tag">L5: Mid-Course 2</span>
+                <span class="track-title">Part 1 — Advice on Surfing Holidays (Q1–10)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Evidence & Đáp án</span>
+                <span class="meta-dur">5:44</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l05_2.html" data-book="prep2" data-search="prep 2 l5: mid-course 2 part 2 — childcare service (q11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L5: Mid-Course 2</span>
+                <span class="track-title">Part 2 — Childcare service (Q11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Transcript đầy đủ</span>
+                <span class="meta-dur">6:56</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l07_1.html" data-book="prep2" data-search="prep 2 l7: tourism part 2 — matthews island holidays (q11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L7: Tourism</span>
+                <span class="track-title">Part 2 — Matthews Island Holidays (Q11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Evidence & Đáp án</span>
+                <span class="meta-dur">6:58</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l07_2.html" data-book="prep2" data-search="prep 2 l7: tourism part 2 — hotel staff retention (q11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L7: Tourism</span>
+                <span class="track-title">Part 2 — Hotel Staff Retention (Q11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Evidence & Đáp án</span>
+                <span class="meta-dur">7:18</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l08_1.html" data-book="prep2" data-search="prep 2 l8: museums part 2 — museum building &amp; galleries (q11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L8: Museums</span>
+                <span class="track-title">Part 2 — Museum Building &amp; Galleries (Q11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Evidence & Đáp án</span>
+                <span class="meta-dur">7:16</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l08_2.html" data-book="prep2" data-search="prep 2 l8: museums part 2 — compton park runners club (q11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L8: Museums</span>
+                <span class="track-title">Part 2 — Compton Park Runners Club (Q11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Evidence & Đáp án</span>
+                <span class="meta-dur">6:25</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l10_1.html" data-book="prep2" data-search="prep 2 l10: final check 2 part 1 — local food shops (q1–10)">
+              <div class="track-main">
+                <span class="lesson-tag">L10: Final Check 2</span>
+                <span class="track-title">Part 1 — Local Food Shops (Q1–10)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Evidence & Đáp án</span>
+                <span class="meta-dur">5:49</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/p2_l10_2.html" data-book="prep2" data-search="prep 2 l10: final check 2 part 2 — children&#x27;s book festival workshops (q11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L10: Final Check 2</span>
+                <span class="track-title">Part 2 — Children&#x27;s Book Festival Workshops (Q11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Evidence & Đáp án</span>
+                <span class="meta-dur">6:10</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+      </div>
+    </section>
+  <section class="book-section" data-book-sec="foundation">
+      <h2 class="book-heading">IELTS FOUNDATION</h2>
+      <div class="track-list">
+        
+            <a class="track-row" href="lessons/f_l03_1.html" data-book="foundation" data-search="foundation l3: part 1 (4 tests) test 1: ferry to shetland islands  (questions 1–10)">
+              <div class="track-main">
+                <span class="lesson-tag">L3: Part 1 (4 Tests)</span>
+                <span class="track-title">Test 1: Ferry to Shetland Islands  (Questions 1–10)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">5:30</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l03_2.html" data-book="foundation" data-search="foundation l3: part 1 (4 tests) test 2: transport survey  (questions 1–10)">
+              <div class="track-main">
+                <span class="lesson-tag">L3: Part 1 (4 Tests)</span>
+                <span class="track-title">Test 2: Transport survey  (Questions 1–10)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">6:25</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l03_3.html" data-book="foundation" data-search="foundation l3: part 1 (4 tests) test 3: working at milo’s restaurants  (questions 1–10)">
+              <div class="track-main">
+                <span class="lesson-tag">L3: Part 1 (4 Tests)</span>
+                <span class="track-title">Test 3: Working at Milo’s Restaurants  (Questions 1–10)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">7:13</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l03_4.html" data-book="foundation" data-search="foundation l3: part 1 (4 tests) test 4: first day at work  (questions 1–10)">
+              <div class="track-main">
+                <span class="lesson-tag">L3: Part 1 (4 Tests)</span>
+                <span class="track-title">Test 4: First day at work  (Questions 1–10)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">6:05</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l04_1.html" data-book="foundation" data-search="foundation l4: part 2 (1) test 1: working as a makeup trainee  (questions 11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L4: Part 2 (1)</span>
+                <span class="track-title">Test 1: Working as a makeup trainee  (Questions 11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">6:54</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l04_2.html" data-book="foundation" data-search="foundation l4: part 2 (1) test 2: street food business  (questions 11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L4: Part 2 (1)</span>
+                <span class="track-title">Test 2: Street food business  (Questions 11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">6:20</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l07_1.html" data-book="foundation" data-search="foundation l7: part 2 (2) test 1: business exhibition  (questions 11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L7: Part 2 (2)</span>
+                <span class="track-title">Test 1: Business exhibition  (Questions 11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">6:42</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l07_2.html" data-book="foundation" data-search="foundation l7: part 2 (2) test 2: becoming a volunteer for ace  (questions 11–20)">
+              <div class="track-main">
+                <span class="lesson-tag">L7: Part 2 (2)</span>
+                <span class="track-title">Test 2: Becoming a volunteer for ACE  (Questions 11–20)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">6:38</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l08_1.html" data-book="foundation" data-search="foundation l8: part 3 (1) test 1: lecture on ocean biodiversity  (questions 21–30)">
+              <div class="track-main">
+                <span class="lesson-tag">L8: Part 3 (1)</span>
+                <span class="track-title">Test 1: Lecture on ocean biodiversity  (Questions 21–30)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">6:24</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l08_2.html" data-book="foundation" data-search="foundation l8: part 3 (1) test 2: sessions on food safety  (questions 21–30)">
+              <div class="track-main">
+                <span class="lesson-tag">L8: Part 3 (1)</span>
+                <span class="track-title">Test 2: Sessions on food safety  (Questions 21–30)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">6:56</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l09_1.html" data-book="foundation" data-search="foundation l9: part 3 (2) test 1: ethical and sustainable fashion  (questions 21–30)">
+              <div class="track-main">
+                <span class="lesson-tag">L9: Part 3 (2)</span>
+                <span class="track-title">Test 1: Ethical and sustainable fashion  (Questions 21–30)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">6:01</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+            <a class="track-row" href="lessons/f_l09_2.html" data-book="foundation" data-search="foundation l9: part 3 (2) test 2: science experiment for year 12 students  (questions 21–30)">
+              <div class="track-main">
+                <span class="lesson-tag">L9: Part 3 (2)</span>
+                <span class="track-title">Test 2: Science experiment for Year 12 students  (Questions 21–30)</span>
+              </div>
+              <div class="track-meta">
+                <span class="meta-pill">Đáp án & Cắt câu</span>
+                <span class="meta-dur">7:02</span>
+                <span class="meta-go">Mở bài →</span>
+              </div>
+            </a>
+      </div>
+    </section>
+
+  <section class="book-section" data-book-sec="tactics1">
+      <h2 class="book-heading">IELTS TACTICS 1</h2>
+      <div class="track-list">
+        
+        <a class="track-row" href="lessons/t1_t1_p1.html" data-book="tactics1" data-search="tactics 1 test 1 part 1 holiday rental">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 1</span>
+            <span class="track-title">Holiday Rental</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span><span class="meta-pill pill-warn">8kHz gốc</span>
+            <span class="meta-dur">6:26</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t1_p2.html" data-book="tactics1" data-search="tactics 1 test 1 part 2 local council report on traffic and highways">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 2</span>
+            <span class="track-title">Local Council Report on Traffic and Highways</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span><span class="meta-pill pill-warn">8kHz gốc</span>
+            <span class="meta-dur">6:25</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t1_p3.html" data-book="tactics1" data-search="tactics 1 test 1 part 3 city bike-sharing schemes">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 3</span>
+            <span class="track-title">City Bike-Sharing Schemes</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span><span class="meta-pill pill-warn">8kHz gốc</span>
+            <span class="meta-dur">6:49</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t1_p4.html" data-book="tactics1" data-search="tactics 1 test 1 part 4 the extinction of the dodo bird">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 4</span>
+            <span class="track-title">The Extinction of the Dodo Bird</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span><span class="meta-pill pill-warn">8kHz gốc</span>
+            <span class="meta-dur">9:14</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t2_p1.html" data-book="tactics1" data-search="tactics 1 test 2 part 1 buckworth conservation group">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 1</span>
+            <span class="track-title">Buckworth Conservation Group</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">5:34</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t2_p2.html" data-book="tactics1" data-search="tactics 1 test 2 part 2 boat trip round tasmania">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 2</span>
+            <span class="track-title">Boat Trip Round Tasmania</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:19</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t2_p3.html" data-book="tactics1" data-search="tactics 1 test 2 part 3 work experience for veterinary science students">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 3</span>
+            <span class="track-title">Work Experience for Veterinary Science Students</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:50</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t2_p4.html" data-book="tactics1" data-search="tactics 1 test 2 part 4 labyrinths">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 4</span>
+            <span class="track-title">Labyrinths</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:17</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t3_p1.html" data-book="tactics1" data-search="tactics 1 test 3 part 1 hinchingbrooke country park">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 1</span>
+            <span class="track-title">Hinchingbrooke Country Park</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:03</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t3_p2.html" data-book="tactics1" data-search="tactics 1 test 3 part 2 stanthorpe twinning association">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 2</span>
+            <span class="track-title">Stanthorpe Twinning Association</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:48</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t3_p3.html" data-book="tactics1" data-search="tactics 1 test 3 part 3 bread reuse project">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 3</span>
+            <span class="track-title">Bread Reuse Project</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:39</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t3_p4.html" data-book="tactics1" data-search="tactics 1 test 3 part 4 céide fields">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 4</span>
+            <span class="track-title">Céide Fields</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:21</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t4_p1.html" data-book="tactics1" data-search="tactics 1 test 4 part 1 advice on family visit">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 1</span>
+            <span class="track-title">Advice on Family Visit</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:32</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t4_p2.html" data-book="tactics1" data-search="tactics 1 test 4 part 2 football stadium tour">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 2</span>
+            <span class="track-title">Football Stadium Tour</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">8:29</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t4_p3.html" data-book="tactics1" data-search="tactics 1 test 4 part 3 handwriting &amp; learning discussion">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 3</span>
+            <span class="track-title">Handwriting &amp; Learning Discussion</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:53</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t4_p4.html" data-book="tactics1" data-search="tactics 1 test 4 part 4 research around the chembe bird sanctuary">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 4</span>
+            <span class="track-title">Research Around the Chembe Bird Sanctuary</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:49</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t5_p1.html" data-book="tactics1" data-search="tactics 1 test 5 part 1 wayside camera club membership form">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 1</span>
+            <span class="track-title">Wayside Camera Club Membership Form</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:14</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t5_p2.html" data-book="tactics1" data-search="tactics 1 test 5 part 2 picking mushrooms">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 2</span>
+            <span class="track-title">Picking Mushrooms</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:47</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t5_p3.html" data-book="tactics1" data-search="tactics 1 test 5 part 3 the luddites">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 3</span>
+            <span class="track-title">The Luddites</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">5:55</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t1_t5_p4.html" data-book="tactics1" data-search="tactics 1 test 5 part 4 space traffic management">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 4</span>
+            <span class="track-title">Space Traffic Management</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:40</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section class="book-section" data-book-sec="tactics2">
+      <h2 class="book-heading">IELTS TACTICS 2</h2>
+      <div class="track-list">
+        
+        <a class="track-row" href="lessons/t2_t1_p1.html" data-book="tactics2" data-search="tactics 2 test 1 part 1 campsites">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 1</span>
+            <span class="track-title">Campsites</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">—</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t1_p2.html" data-book="tactics2" data-search="tactics 2 test 1 part 2 frankston connect">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 2</span>
+            <span class="track-title">Frankston Connect</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:02</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t1_p3.html" data-book="tactics2" data-search="tactics 2 test 1 part 3 dolphin presentation">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 3</span>
+            <span class="track-title">Dolphin Presentation</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:14</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t1_p4.html" data-book="tactics2" data-search="tactics 2 test 1 part 4 recycling tyres in australia">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 4</span>
+            <span class="track-title">Recycling Tyres in Australia</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">—</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t2_p1.html" data-book="tactics2" data-search="tactics 2 test 2 part 1 oz housesitters">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 1</span>
+            <span class="track-title">Oz Housesitters</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:44</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t2_p2.html" data-book="tactics2" data-search="tactics 2 test 2 part 2 becoming a millionaire">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 2</span>
+            <span class="track-title">Becoming a Millionaire</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:49</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t2_p3.html" data-book="tactics2" data-search="tactics 2 test 2 part 3 subject of experiments">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 3</span>
+            <span class="track-title">Subject of Experiments</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:20</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t2_p4.html" data-book="tactics2" data-search="tactics 2 test 2 part 4 the telsa company">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 4</span>
+            <span class="track-title">The Tesla Company</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">—</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t3_p1.html" data-book="tactics2" data-search="tactics 2 test 3 part 1 sailing courses">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 1</span>
+            <span class="track-title">Sailing Courses</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:12</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t3_p2.html" data-book="tactics2" data-search="tactics 2 test 3 part 2 standley island">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 2</span>
+            <span class="track-title">Standley Island</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">5:20</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t3_p3.html" data-book="tactics2" data-search="tactics 2 test 3 part 3 research on absence from work">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 3</span>
+            <span class="track-title">Research on Absence from Work</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:13</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t3_p4.html" data-book="tactics2" data-search="tactics 2 test 3 part 4 transhumance">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 4</span>
+            <span class="track-title">Transhumance</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:33</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t4_p1.html" data-book="tactics2" data-search="tactics 2 test 4 part 1 bakewell travel">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 1</span>
+            <span class="track-title">Bakewell Travel</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:02</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t4_p2.html" data-book="tactics2" data-search="tactics 2 test 4 part 2 annual running competition – creton running sports club">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 2</span>
+            <span class="track-title">Annual Running Competition – Creton Running Sports Club</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:26</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t4_p3.html" data-book="tactics2" data-search="tactics 2 test 4 part 3 selective course">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 3</span>
+            <span class="track-title">Selective Course</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">—</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/t2_t4_p4.html" data-book="tactics2" data-search="tactics 2 test 4 part 4 boar and red deer">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 4</span>
+            <span class="track-title">Boar and Red Deer</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">8:26</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section class="book-section" data-book-sec="overview1">
+      <h2 class="book-heading">IELTS OVERVIEW 1</h2>
+      <div class="track-list">
+        
+        <a class="track-row" href="lessons/o1_t1_p1.html" data-book="overview1" data-search="overview 1 test 1 part 1 volunteering at mountain festival">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 1</span>
+            <span class="track-title">Volunteering at Mountain Festival</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">7:20</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t1_p2.html" data-book="overview1" data-search="overview 1 test 1 part 2 bay life sea trips">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 2</span>
+            <span class="track-title">Bay Life Sea Trips</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">6:14</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t1_p3.html" data-book="overview1" data-search="overview 1 test 1 part 3 research project discussion">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 3</span>
+            <span class="track-title">Research Project Discussion</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">7:18</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t1_p4.html" data-book="overview1" data-search="overview 1 test 1 part 4 wood &amp; craft lecture">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 4</span>
+            <span class="track-title">Wood &amp; Craft Lecture</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">4:55</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t2_p1.html" data-book="overview1" data-search="overview 1 test 2 part 1 plan a–f &amp; local services">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 1</span>
+            <span class="track-title">Plan A–F &amp; Local Services</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">8:16</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t2_p2.html" data-book="overview1" data-search="overview 1 test 2 part 2 local attractions &amp; museums">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 2</span>
+            <span class="track-title">Local Attractions &amp; Museums</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">5:41</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t2_p3.html" data-book="overview1" data-search="overview 1 test 2 part 3 science seminar &amp; lab work">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 3</span>
+            <span class="track-title">Science Seminar &amp; Lab Work</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">7:00</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t2_p4.html" data-book="overview1" data-search="overview 1 test 2 part 4 extinction of species">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 4</span>
+            <span class="track-title">Extinction of Species</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">6:20</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t3_p1.html" data-book="overview1" data-search="overview 1 test 3 part 1 barrington historical buildings tours">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 1</span>
+            <span class="track-title">Barrington Historical Buildings Tours</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">7:24</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t3_p2.html" data-book="overview1" data-search="overview 1 test 3 part 2 site orientation &amp; map">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 2</span>
+            <span class="track-title">Site Orientation &amp; Map</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">7:05</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t3_p3.html" data-book="overview1" data-search="overview 1 test 3 part 3 robotics &amp; underwater vehicles">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 3</span>
+            <span class="track-title">Robotics &amp; Underwater Vehicles</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">8:32</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t3_p4.html" data-book="overview1" data-search="overview 1 test 3 part 4 international space station (iss)">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 4</span>
+            <span class="track-title">International Space Station (ISS)</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">6:19</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t4_p1.html" data-book="overview1" data-search="overview 1 test 4 part 1 campground information">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 1</span>
+            <span class="track-title">Campground Information</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">6:31</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t4_p2.html" data-book="overview1" data-search="overview 1 test 4 part 2 bankside cultural complex">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 2</span>
+            <span class="track-title">Bankside Cultural Complex</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">5:24</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t4_p3.html" data-book="overview1" data-search="overview 1 test 4 part 3 lesson plans">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 3</span>
+            <span class="track-title">Lesson Plans</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">7:26</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t4_p4.html" data-book="overview1" data-search="overview 1 test 4 part 4 maori middens">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 4</span>
+            <span class="track-title">Maori Middens</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">6:59</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t5_p1.html" data-book="overview1" data-search="overview 1 test 5 part 1 activities for lily">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 1</span>
+            <span class="track-title">Activities for Lily</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">6:29</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t5_p2.html" data-book="overview1" data-search="overview 1 test 5 part 2 reading support for blind people">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 2</span>
+            <span class="track-title">Reading Support for Blind People</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">6:24</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t5_p3.html" data-book="overview1" data-search="overview 1 test 5 part 3 career planning module">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 3</span>
+            <span class="track-title">Career Planning Module</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">6:45</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o1_t5_p4.html" data-book="overview1" data-search="overview 1 test 5 part 4 preparing an environmental report">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 4</span>
+            <span class="track-title">Preparing an Environmental Report</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill pill-tr">Transcript đầy đủ</span>
+            <span class="meta-dur">7:07</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section class="book-section" data-book-sec="overview2">
+      <h2 class="book-heading">IELTS OVERVIEW 2</h2>
+      <div class="track-list">
+        
+        <a class="track-row" href="lessons/o2_t1_p1.html" data-book="overview2" data-search="overview 2 test 1 part 1 amateur dramatic society">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 1</span>
+            <span class="track-title">Amateur Dramatic Society</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:04</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t1_p2.html" data-book="overview2" data-search="overview 2 test 1 part 2 the story of the lunette – an ocean-going canoe">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 2</span>
+            <span class="track-title">The story of the Lunette – an ocean-going canoe</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:41</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t1_p3.html" data-book="overview2" data-search="overview 2 test 1 part 3 cooling tower / education house">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 3</span>
+            <span class="track-title">Cooling Tower / Education House</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:24</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t1_p4.html" data-book="overview2" data-search="overview 2 test 1 part 4 history of paint">
+          <div class="track-main">
+            <span class="lesson-tag">Test 1 • Part 4</span>
+            <span class="track-title">History of Paint</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">4:58</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t2_p1.html" data-book="overview2" data-search="overview 2 test 2 part 1 working in a summer camp in the usa">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 1</span>
+            <span class="track-title">Working in a summer camp in the USA</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:33</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t2_p2.html" data-book="overview2" data-search="overview 2 test 2 part 2 information for volunteers at clifton bird park">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 2</span>
+            <span class="track-title">Information for Volunteers at Clifton Bird Park</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:37</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t2_p3.html" data-book="overview2" data-search="overview 2 test 2 part 3 minority cultures of the world">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 3</span>
+            <span class="track-title">Minority Cultures of the World</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:55</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t2_p4.html" data-book="overview2" data-search="overview 2 test 2 part 4 urban biodiversity">
+          <div class="track-main">
+            <span class="lesson-tag">Test 2 • Part 4</span>
+            <span class="track-title">Urban biodiversity</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:15</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t3_p1.html" data-book="overview2" data-search="overview 2 test 3 part 1 perfect day catering booking form">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 1</span>
+            <span class="track-title">Perfect Day Catering Booking Form</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">5:47</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t3_p2.html" data-book="overview2" data-search="overview 2 test 3 part 2 plan of the gym">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 2</span>
+            <span class="track-title">Plan of the gym</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:09</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t3_p3.html" data-book="overview2" data-search="overview 2 test 3 part 3 reflecting on learning">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 3</span>
+            <span class="track-title">Reflecting on learning</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:01</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t3_p4.html" data-book="overview2" data-search="overview 2 test 3 part 4 design against crime">
+          <div class="track-main">
+            <span class="lesson-tag">Test 3 • Part 4</span>
+            <span class="track-title">Design against crime</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:27</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t4_p1.html" data-book="overview2" data-search="overview 2 test 4 part 1 interstate moves made easy">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 1</span>
+            <span class="track-title">Interstate Moves Made Easy</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:47</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t4_p2.html" data-book="overview2" data-search="overview 2 test 4 part 2 local council report on traffic and highways">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 2</span>
+            <span class="track-title">Local council report on traffic and highways</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:47</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t4_p3.html" data-book="overview2" data-search="overview 2 test 4 part 3 &quot;green&quot; innovations &amp; irrigation machine">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 3</span>
+            <span class="track-title">&quot;Green&quot; innovations &amp; Irrigation machine</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:41</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t4_p4.html" data-book="overview2" data-search="overview 2 test 4 part 4 language teaching: peer observation project">
+          <div class="track-main">
+            <span class="lesson-tag">Test 4 • Part 4</span>
+            <span class="track-title">Language teaching: peer observation project</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:54</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t5_p1.html" data-book="overview2" data-search="overview 2 test 5 part 1 furniture removals">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 1</span>
+            <span class="track-title">Furniture removals</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">7:03</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t5_p2.html" data-book="overview2" data-search="overview 2 test 5 part 2 ferry boat terminals &amp; area to be redeveloped">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 2</span>
+            <span class="track-title">Ferry boat terminals &amp; Area to be redeveloped</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">5:48</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t5_p3.html" data-book="overview2" data-search="overview 2 test 5 part 3 family history">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 3</span>
+            <span class="track-title">Family History</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:41</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+        <a class="track-row" href="lessons/o2_t5_p4.html" data-book="overview2" data-search="overview 2 test 5 part 4 endangered birds – the kakapo">
+          <div class="track-main">
+            <span class="lesson-tag">Test 5 • Part 4</span>
+            <span class="track-title">Endangered Birds – The Kakapo</span>
+          </div>
+          <div class="track-meta">
+            <span class="meta-pill">Đáp án chính thức</span>
+            <span class="meta-dur">6:47</span>
+            <span class="meta-go">Mở bài →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+</main>
+<script>
+let currentBook = 'all';
+const tabs = document.querySelectorAll('#bookTabs .btn');
+const searchBox = document.getElementById('searchBox');
+function applyFilter() {
+  const q = (searchBox.value || '').trim().toLowerCase();
+  document.querySelectorAll('.book-section').forEach(sec => {
+    const b = sec.dataset.bookSec;
+    const bookOk = currentBook === 'all' || currentBook === b;
+    let visible = 0;
+    sec.querySelectorAll('.track-row').forEach(row => {
+      const match = bookOk && (!q || row.dataset.search.includes(q));
+      row.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    sec.style.display = visible > 0 ? '' : 'none';
+  });
+}
+tabs.forEach(btn => btn.addEventListener('click', () => {
+  tabs.forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  currentBook = btn.dataset.filter;
+  applyFilter();
+}));
+searchBox.addEventListener('input', applyFilter);
+</script>
+</body>
+</html>

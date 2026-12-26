@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WT1 #71 — Female-to-Male Population Ratio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f8fb; --card: #ffffff; --text: #1e293b; --muted: #64748b;
+    --border: #dbe3ee; --accent: #0f766e; --accent-soft: #e6f6f4;
+    --ta-bg: #dbeafe; --ta-fg: #1e40af;
+    --cc-bg: #f3e8ff; --cc-fg: #6b21a8;
+    --lr-bg: #fef3c7; --lr-fg: #92400e;
+    --gra-bg: #ffe4e6; --gra-fg: #9f1239;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+  .topbar {
+    position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--border);
+    padding: 10px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .topbar-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .back-link { text-decoration: none; color: var(--accent); font-weight: 600; font-size: 13px; padding: 5px 10px; border-radius: 8px; background: var(--accent-soft); }
+  .tag { font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 6px; background: #eef2f6; color: #334155; }
+  .tag-type { background: #e0f2fe; color: #075985; }
+  .timer-box { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+  .btn { font-family: inherit; font-size: 13px; font-weight: 600; border: 1px solid var(--border); background: #fff; color: var(--text); padding: 6px 12px; border-radius: 8px; cursor: pointer; }
+  .btn:hover { background: #f1f5f9; }
+  .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn-primary:hover { background: #115e59; }
+  .container { max-width: 980px; margin: 18px auto 48px; padding: 0 16px; }
+  .prompt-card { background: var(--card); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 12px; padding: 16px 20px; margin-bottom: 16px; }
+  .prompt-meta { font-size: 12px; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+  .prompt-text { font-size: 15.5px; font-weight: 600; margin: 0; color: #0f172a; }
+  .chart-slot {
+    margin-top: 12px; border: 1.5px dashed #94a3b8; border-radius: 10px; padding: 18px;
+    text-align: center; background: #f8fafc;
+  }
+  .data-table-wrap { margin-top: 14px; overflow-x: auto; }
+  .data-caption { font-size: 13px; font-weight: 700; color: #0f172a; margin-bottom: 6px; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .data-table th, .data-table td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: center; }
+  .data-table th { background: #e6f6f4; color: #0f766e; font-weight: 700; }
+  .data-table td:first-child { text-align: left; font-weight: 600; }
+  .step-tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+  .step-tab { flex: 1; min-width: 180px; text-align: left; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-family: inherit; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+  .step-tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+  .card h2 { font-size: 16px; margin: 0 0 10px; color: #0f172a; }
+  .card h3 { font-size: 14px; margin: 12px 0 8px; color: #334155; }
+  .vocab-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+  .vocab-list li { padding: 6px 10px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 13.5px; }
+  .vocab-term { font-weight: 700; color: var(--accent); }
+  .vocab-mean { color: #475569; }
+  .drill-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; background: #fcfdff; }
+  .drill-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-bottom: 4px; }
+  .drill-label { font-weight: 700; font-size: 13.5px; color: #0f172a; }
+  .drill-hint { font-size: 12px; color: var(--muted); }
+  .drill-frame { font-size: 12.5px; color: #475569; margin-bottom: 6px; }
+  textarea { width: 100%; font-family: inherit; font-size: 14px; padding: 9px 11px; border: 1px solid #cbd5e1; border-radius: 8px; resize: vertical; color: var(--text); }
+  textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(15,118,110,0.12); }
+  .drill-feedback { font-size: 12.5px; margin-top: 6px; color: #334155; }
+  .ol-table { width: 100%; border-collapse: collapse; }
+  .ol-table td { border: 1px solid var(--border); padding: 10px; vertical-align: top; }
+  .ol-sec { width: 36%; background: #f8fafc; font-size: 13px; }
+  .ol-guide { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .essay-stats { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 10px 0 12px; font-size: 13px; font-weight: 600; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .pill { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 6px; }
+  .pill-ta { background: var(--ta-bg); color: var(--ta-fg); }
+  .pill-cc { background: var(--cc-bg); color: var(--cc-fg); }
+  .pill-lr { background: var(--lr-bg); color: var(--lr-fg); }
+  .pill-gra { background: var(--gra-bg); color: var(--gra-fg); }
+  .criteria-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 12px; }
+  .crit-box { border: 1px solid var(--border); border-radius: 10px; padding: 12px; background: #fff; }
+  .crit-box h4 { margin: 0 0 6px; font-size: 13.5px; }
+  .crit-box ul { margin: 0; padding-left: 16px; font-size: 12.5px; color: #334155; }
+  .crit-box li { margin-bottom: 4px; }
+  .highlight-preview { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 14px; font-size: 14px; line-height: 1.75; white-space: pre-wrap; margin-top: 10px; }
+  mark.err-ta { background: var(--ta-bg); color: var(--ta-fg); padding: 1px 4px; border-radius: 4px; }
+  mark.err-cc { background: var(--cc-bg); color: var(--cc-fg); padding: 1px 4px; border-radius: 4px; }
+  mark.err-lr { background: var(--lr-bg); color: var(--lr-fg); padding: 1px 4px; border-radius: 4px; }
+  mark.err-gra { background: var(--gra-bg); color: var(--gra-fg); padding: 1px 4px; border-radius: 4px; }
+  .note-small { font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-left">
+    <a class="back-link" href="../index.html">← Danh sách đề</a>
+    <span class="tag">WT1 • Đề 71</span>
+    <span class="tag tag-type">Table</span>
+    <span class="tag">Female-to-Male Population Ratio</span>
+  </div>
+  <div class="timer-box">
+    <span id="timerDisplay">20:00</span>
+    <button class="btn" id="timerToggle">Bắt đầu</button>
+    <button class="btn" id="timerReset">Đặt lại</button>
+  </div>
+</div>
+
+<div class="container">
+  <div class="prompt-card">
+    <div class="prompt-meta">IELTS WRITING TASK 1 • Table • Tối thiểu 150 từ</div>
+    <p class="prompt-text">The table below shows the population ratio of females per 100 males in six different areas in 1995 and 2005. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.</p>
+    <div class="chart-slot" id="chartSlot">
+      <img id="chartImg" src="images/Figure_71.png" alt="Figure 71: Female-to-Male Population Ratio" style="display:block; max-width:100%; margin:0 auto; border-radius:8px;">
+      <div id="chartPlaceholder">
+        <div style="font-weight:600; color:#334155; margin-bottom:4px;">Figure 71: Female-to-Male Population Ratio (Table)</div>
+        <div class="note-small">Đặt ảnh <code>WT1/images/Figure_71.png</code> để tự hiển thị, hoặc chọn ảnh trực tiếp từ máy:</div>
+        <label class="btn" style="display:inline-block; margin-top:8px;">
+          Chọn ảnh biểu đồ
+          <input type="file" id="imgPicker" accept="image/*" style="display:none;">
+        </label>
+        <button class="btn" id="clearImgBtn" style="display:none; margin-left:6px;">Xóa ảnh</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="step-tabs">
+    <button class="step-tab active" data-step="1">Bước 1: Luyện viết câu</button>
+    <button class="step-tab" data-step="2">Bước 2: Lên Outline số liệu</button>
+    <button class="step-tab" data-step="3">Bước 3: Viết bài &amp; Rà lỗi 4 tiêu chí</button>
+  </div>
+
+  <section class="panel active" id="step-1">
+    <div class="card">
+      <h2>Từ vựng gợi ý (Table)</h2>
+      <ul class="vocab-list">
+          <li><span class="vocab-term">compare</span> — <span class="vocab-mean">so sánh</span></li>
+          <li><span class="vocab-term">account for</span> — <span class="vocab-mean">chiếm (tỷ lệ)</span></li>
+          <li><span class="vocab-term">the highest proportion</span> — <span class="vocab-mean">tỷ lệ cao nhất</span></li>
+          <li><span class="vocab-term">the lowest figure</span> — <span class="vocab-mean">con số thấp nhất</span></li>
+          <li><span class="vocab-term">twice as high as</span> — <span class="vocab-mean">cao gấp đôi</span></li>
+          <li><span class="vocab-term">slightly lower than</span> — <span class="vocab-mean">thấp hơn một chút so với</span></li>
+          <li><span class="vocab-term">rank first / second</span> — <span class="vocab-mean">xếp thứ nhất / thứ hai</span></li>
+          <li><span class="vocab-term">in comparison with</span> — <span class="vocab-mean">khi so sánh với</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Viết 6 câu nền tảng</h2>
+      <div class="drill-card">
+        <div class="drill-head">
+          <span class="drill-label">Câu 1 — Paraphrase đề bài</span>
+          <span class="drill-hint">Đổi từ khóa chính, đơn vị đo và địa điểm/thời gian.</span>
+        </div>
+        <div class="drill-frame">Gợi ý khung: <em>The table/charts compare ... across ... in ...</em></div>
+        <textarea class="drill-input" data-idx="0" rows="2" placeholder="Viết câu của bạn tại đây..."></textarea>
+        <div class="drill-feedback" id="fb-0"></div>
+      </div>
+      <div class="drill-card">
+        <div class="drill-head">
+          <span class="drill-label">Câu 2 — Overview</span>
+          <span class="drill-hint">Nêu mục cao nhất, thấp nhất hoặc chênh lệch nổi bật nhất.</span>
+        </div>
+        <div class="drill-frame">Gợi ý khung: <em>Overall, ... accounted for the highest figure, whereas ... recorded the lowest.</em></div>
+        <textarea class="drill-input" data-idx="1" rows="2" placeholder="Viết câu của bạn tại đây..."></textarea>
+        <div class="drill-feedback" id="fb-1"></div>
+      </div>
+      <div class="drill-card">
+        <div class="drill-head">
+          <span class="drill-label">Câu 3 — Dẫn đầu / Cao nhất</span>
+          <span class="drill-hint">Gắn số liệu cụ thể và so sánh.</span>
+        </div>
+        <div class="drill-frame">Gợi ý khung: <em>Specifically, ... stood at ..., which was significantly higher than ...</em></div>
+        <textarea class="drill-input" data-idx="2" rows="2" placeholder="Viết câu của bạn tại đây..."></textarea>
+        <div class="drill-feedback" id="fb-2"></div>
+      </div>
+      <div class="drill-card">
+        <div class="drill-head">
+          <span class="drill-label">Câu 4 — So sánh ngang / gấp đôi</span>
+          <span class="drill-hint">Dùng cấu trúc so sánh bội số hoặc tương phản.</span>
+        </div>
+        <div class="drill-frame">Gợi ý khung: <em>By contrast, the figure for ... was roughly twice/half as large as ...</em></div>
+        <textarea class="drill-input" data-idx="3" rows="2" placeholder="Viết câu của bạn tại đây..."></textarea>
+        <div class="drill-feedback" id="fb-3"></div>
+      </div>
+      <div class="drill-card">
+        <div class="drill-head">
+          <span class="drill-label">Câu 5 — Nhóm trung bình / thấp</span>
+          <span class="drill-hint">Gộp nhóm tương đồng để tránh liệt kê rời rạc.</span>
+        </div>
+        <div class="drill-frame">Gợi ý khung: <em>The remaining categories made up much smaller shares, ranging from ... to ...</em></div>
+        <textarea class="drill-input" data-idx="4" rows="2" placeholder="Viết câu của bạn tại đây..."></textarea>
+        <div class="drill-feedback" id="fb-4"></div>
+      </div>
+      <div class="drill-card">
+        <div class="drill-head">
+          <span class="drill-label">Câu 6 — Điểm ngoại lệ</span>
+          <span class="drill-hint">Nhấn mạnh thay đổi hoặc ngoại lệ đáng chú ý.</span>
+        </div>
+        <div class="drill-frame">Gợi ý khung: <em>It is also notable that ... showed the biggest gap between ...</em></div>
+        <textarea class="drill-input" data-idx="5" rows="2" placeholder="Viết câu của bạn tại đây..."></textarea>
+        <div class="drill-feedback" id="fb-5"></div>
+      </div>
+      <button class="btn btn-primary" id="checkStep1">Kiểm tra nhanh 6 câu</button>
+    </div>
+  </section>
+
+  <section class="panel" id="step-2">
+    <div class="card">
+      <h2>Bảng tóm tắt Outline số liệu</h2>
+      <table class="ol-table">
+        <tbody>
+          <tr>
+            <td class="ol-sec"><strong>Introduction</strong><div class="ol-guide">Paraphrase đối tượng, đơn vị đo và thời gian.</div></td>
+            <td><textarea class="ol-input" data-ol="0" rows="2" placeholder="Ghi ý chính và số liệu/vị trí/bước..."></textarea></td>
+          </tr>
+          <tr>
+            <td class="ol-sec"><strong>Overview</strong><div class="ol-guide">2 đặc điểm nổi bật nhất (xu hướng chính + cao nhất/thấp nhất).</div></td>
+            <td><textarea class="ol-input" data-ol="1" rows="2" placeholder="Ghi ý chính và số liệu/vị trí/bước..."></textarea></td>
+          </tr>
+          <tr>
+            <td class="ol-sec"><strong>Body 1 — Nhóm số liệu chính 1</strong><div class="ol-guide">Số liệu mốc đầu → biến động → mốc cuối / so sánh cao nhất.</div></td>
+            <td><textarea class="ol-input" data-ol="2" rows="2" placeholder="Ghi ý chính và số liệu/vị trí/bước..."></textarea></td>
+          </tr>
+          <tr>
+            <td class="ol-sec"><strong>Body 2 — Nhóm số liệu chính 2</strong><div class="ol-guide">Số liệu nhóm còn lại + so sánh đối chiếu.</div></td>
+            <td><textarea class="ol-input" data-ol="3" rows="2" placeholder="Ghi ý chính và số liệu/vị trí/bước..."></textarea></td>
+          </tr>
+        </tbody>
+      </table>
+      <div style="margin-top:12px;">
+        <button class="btn btn-primary" id="copyOutline">Sao chép Outline sang Bước 3</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="step-3">
+    <div class="card">
+      <h2>Viết bài hoàn chỉnh (≥ 150 từ)</h2>
+      <textarea id="essayInput" rows="12" placeholder="Nhập bài viết IELTS Writing Task 1 tại đây..."></textarea>
+      <div class="essay-stats">
+        <span>Số từ: <strong id="wordCount">0</strong> / 150</span>
+        <span>Số đoạn: <strong id="paraCount">0</strong></span>
+        <span>Số câu: <strong id="sentCount">0</strong></span>
+        <button class="btn btn-primary" id="checkEssayBtn">Rà lỗi theo 4 tiêu chí</button>
+        <button class="btn" id="clearAllBtn">Xóa nháp</button>
+      </div>
+      <div class="legend">
+        <span class="pill pill-ta">TA — Đủ ý &amp; Số liệu</span>
+        <span class="pill pill-cc">CC — Mạch lạc &amp; Liên kết</span>
+        <span class="pill pill-lr">LR — Từ vựng</span>
+        <span class="pill pill-gra">GRA — Ngữ pháp</span>
+      </div>
+      <div id="essayReport" style="display:none;">
+        <h3>Bản đánh dấu trực tiếp trong bài</h3>
+        <div class="highlight-preview" id="highlightPreview"></div>
+        <div class="criteria-grid" id="criteriaGrid"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+const META = {"storageKey": "ielts_wt1_q71", "imgStorageKey": "ielts_wt1_q71_img", "chartType": "Table", "kind": "static", "minWords": 150, "timerMinutes": 20, "num": 71};
+
+// Tab switching
+document.querySelectorAll('.step-tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.step-tab').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('step-' + btn.dataset.step).classList.add('active');
+  });
+});
+
+// Optional local image loader for Task 1 chart
+const chartImg = document.getElementById('chartImg');
+const imgPicker = document.getElementById('imgPicker');
+const clearImgBtn = document.getElementById('clearImgBtn');
+const chartPlaceholder = document.getElementById('chartPlaceholder');
+function showChartImg() {
+  chartImg.style.display = 'block';
+  if (chartPlaceholder) chartPlaceholder.style.display = 'none';
+  if (clearImgBtn) clearImgBtn.style.display = 'inline-block';
+}
+if (chartImg) {
+  if (chartImg.complete && chartImg.naturalWidth > 0) showChartImg();
+  chartImg.addEventListener('load', showChartImg);
+  chartImg.addEventListener('error', () => {
+    chartImg.style.display = 'none';
+    if (chartPlaceholder) chartPlaceholder.style.display = 'block';
+  });
+  try {
+    const savedImg = localStorage.getItem(META.imgStorageKey);
+    if (savedImg) {
+      chartImg.src = savedImg;
+      chartImg.style.display = 'block';
+      if (clearImgBtn) clearImgBtn.style.display = 'inline-block';
+    }
+  } catch(e) {}
+}
+if (imgPicker) {
+  imgPicker.addEventListener('change', (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      chartImg.src = reader.result;
+      chartImg.style.display = 'block';
+      if (clearImgBtn) clearImgBtn.style.display = 'inline-block';
+      try { localStorage.setItem(META.imgStorageKey, reader.result); } catch(err) {}
+    };
+    reader.readAsDataURL(file);
+  });
+}
+if (clearImgBtn) {
+  clearImgBtn.addEventListener('click', () => {
+    try { localStorage.removeItem(META.imgStorageKey); } catch(e) {}
+    chartImg.removeAttribute('src');
+    chartImg.style.display = 'none';
+    clearImgBtn.style.display = 'none';
+  });
+}
+
+// Timer
+let remaining = META.timerMinutes * 60;
+let timerId = null;
+const timerDisplay = document.getElementById('timerDisplay');
+const timerToggle = document.getElementById('timerToggle');
+function renderTimer() {
+  const m = Math.floor(remaining / 60);
+  const s = remaining % 60;
+  timerDisplay.textContent = String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+}
+timerToggle.addEventListener('click', () => {
+  if (timerId) { clearInterval(timerId); timerId = null; timerToggle.textContent = 'Tiếp tục'; }
+  else {
+    timerId = setInterval(() => {
+      if (remaining > 0) { remaining--; renderTimer(); }
+      else { clearInterval(timerId); timerId = null; timerToggle.textContent = 'Hết giờ'; }
+    }, 1000);
+    timerToggle.textContent = 'Tạm dừng';
+  }
+});
+document.getElementById('timerReset').addEventListener('click', () => {
+  if (timerId) { clearInterval(timerId); timerId = null; }
+  remaining = META.timerMinutes * 60;
+  timerToggle.textContent = 'Bắt đầu';
+  renderTimer();
+});
+renderTimer();
+
+// Persistence
+function saveState() {
+  const drills = Array.from(document.querySelectorAll('.drill-input')).map(el => el.value);
+  const outline = Array.from(document.querySelectorAll('.ol-input')).map(el => el.value);
+  const essay = document.getElementById('essayInput').value;
+  try { localStorage.setItem(META.storageKey, JSON.stringify({ drills, outline, essay })); } catch(e) {}
+}
+function loadState() {
+  try {
+    const raw = localStorage.getItem(META.storageKey);
+    if (!raw) return;
+    const d = JSON.parse(raw);
+    if (d.drills) document.querySelectorAll('.drill-input').forEach((el, i) => el.value = d.drills[i] || '');
+    if (d.outline) document.querySelectorAll('.ol-input').forEach((el, i) => el.value = d.outline[i] || '');
+    if (d.essay) document.getElementById('essayInput').value = d.essay;
+  } catch(e) {}
+}
+document.querySelectorAll('.drill-input, .ol-input, #essayInput').forEach(el => {
+  el.addEventListener('input', () => { saveState(); updateStats(); });
+});
+
+function countWords(text) {
+  const m = text.trim().match(/[A-Za-z0-9'’-]+/g);
+  return m ? m.length : 0;
+}
+function updateStats() {
+  const txt = document.getElementById('essayInput').value.trim();
+  document.getElementById('wordCount').textContent = countWords(txt);
+  document.getElementById('paraCount').textContent = txt ? txt.split(/\r?\n\s*\r?\n/).filter(x => x.trim()).length : 0;
+  document.getElementById('sentCount').textContent = txt ? (txt.match(/[.!?]+/g) || []).length : 0;
+}
+
+document.getElementById('checkStep1').addEventListener('click', () => {
+  document.querySelectorAll('.drill-input').forEach((el, i) => {
+    const val = el.value.trim();
+    const fb = document.getElementById('fb-' + i);
+    const wc = countWords(val);
+    if (!val) { fb.innerHTML = '<span style="color:#9f1239;">Chưa viết câu.</span>'; return; }
+    const tips = [];
+    if (wc < 7) tips.push('Câu hơi ngắn (' + wc + ' từ).');
+    if (!/^[A-Z]/.test(val)) tips.push('Cần viết hoa chữ đầu.');
+    if (!/[.!?]$/.test(val)) tips.push('Thiếu dấu chấm cuối câu.');
+    if (/\b(i|we|you|my)\b/i.test(val)) tips.push('Task 1 tránh dùng đại từ nhân xưng cá nhân (I/we/you).');
+    fb.innerHTML = tips.length
+      ? '<span style="color:#92400e;">Gợi ý chỉnh: ' + tips.join(' ') + '</span>'
+      : '<span style="color:#0f766e;">Ổn về hình thức (' + wc + ' từ).</span>';
+  });
+});
+
+document.getElementById('copyOutline').addEventListener('click', () => {
+  const lines = [];
+  document.querySelectorAll('.ol-input').forEach(el => { if (el.value.trim()) lines.push(el.value.trim()); });
+  const essayEl = document.getElementById('essayInput');
+  if (lines.length && !essayEl.value.trim()) { essayEl.value = lines.join('\n\n'); saveState(); updateStats(); }
+  document.querySelector('.step-tab[data-step="3"]').click();
+});
+
+document.getElementById('clearAllBtn').addEventListener('click', () => {
+  if (!confirm('Xóa toàn bộ nội dung nháp của đề này?')) return;
+  document.querySelectorAll('.drill-input, .ol-input').forEach(el => el.value = '');
+  document.getElementById('essayInput').value = '';
+  document.getElementById('essayReport').style.display = 'none';
+  try { localStorage.removeItem(META.storageKey); } catch(e) {}
+  updateStats();
+});
+
+function escapeHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function markText(text, rules) {
+  const hits = [];
+  rules.forEach(r => {
+    const re = new RegExp(r.re.source, r.re.flags.includes('g') ? r.re.flags : r.re.flags + 'g');
+    let m;
+    while ((m = re.exec(text)) !== null) {
+      if (m[0].length === 0) { re.lastIndex++; continue; }
+      hits.push({ start: m.index, end: m.index + m[0].length, cls: r.cls, msg: r.msg });
+    }
+  });
+  hits.sort((a, b) => a.start - b.start || (b.end - b.start) - (a.end - a.start));
+  const merged = [];
+  let lastEnd = 0;
+  for (const h of hits) {
+    if (h.start < lastEnd) continue;
+    merged.push(h);
+    lastEnd = h.end;
+  }
+  let out = '';
+  let pos = 0;
+  for (const h of merged) {
+    out += escapeHtml(text.slice(pos, h.start));
+    out += `<mark class="err-${h.cls}" title="${escapeHtml(h.msg)}">${escapeHtml(text.slice(h.start, h.end))}</mark>`;
+    pos = h.end;
+  }
+  out += escapeHtml(text.slice(pos));
+  return out;
+}
+
+document.getElementById('checkEssayBtn').addEventListener('click', () => {
+  const raw = document.getElementById('essayInput').value.trim();
+  const wc = countWords(raw);
+  const paras = raw ? raw.split(/\r?\n\s*\r?\n/).filter(p => p.trim()) : [];
+  const lower = raw.toLowerCase();
+
+  const taNotes = [];
+  const ccNotes = [];
+  const lrNotes = [];
+  const graNotes = [];
+
+  if (wc < META.minWords) taNotes.push(`Bài hiện có ${wc} từ — cần đạt tối thiểu ${META.minWords} từ.`);
+  else taNotes.push(`Độ dài đạt yêu cầu (${wc} từ).`);
+
+  if (/\b(overall|in general|to summarise|it is clear that)\b/i.test(raw)) taNotes.push('Đã có dấu hiệu đoạn Overview.');
+  else taNotes.push('Chưa thấy từ mở đầu Overview (Overall / In general).');
+
+  if (META.kind === 'trend' || META.kind === 'static') {
+    const nums = raw.match(/\d+(\.\d+)?%?/g) || [];
+    if (nums.length < 4) taNotes.push('Ít số liệu cụ thể — nên trích dẫn thêm mốc/con số chính.');
+    else taNotes.push(`Đã trích dẫn ${nums.length} mốc/số liệu.`);
+  }
+
+  if (paras.length < 3) ccNotes.push(`Hiện có ${paras.length} đoạn — nên chia 4 đoạn (Intro / Overview / Body 1 / Body 2).`);
+  else ccNotes.push(`Bố cục ${paras.length} đoạn rõ ràng.`);
+
+  const linkers = ['overall', 'meanwhile', 'by contrast', 'however', 'whereas', 'while', 'subsequently', 'after that', 'next', 'finally', 'specifically', 'in addition'];
+  const used = linkers.filter(l => lower.includes(l));
+  ccNotes.push(used.length ? `Từ nối đang dùng: ${used.slice(0,6).join(', ')}.` : 'Cần bổ sung từ nối so sánh hoặc trình tự.');
+
+  const personal = raw.match(/\b(i|we|you|my|our)\b/gi) || [];
+  if (personal.length) lrNotes.push('Tránh dùng đại từ cá nhân (I/we/you) trong báo cáo Task 1.');
+  else lrNotes.push('Giọng văn khách quan, không dùng đại từ cá nhân.');
+
+  const basicWords = raw.match(/\b(go up|go down|a lot|very|big|small|thing|things)\b/gi) || [];
+  if (basicWords.length) lrNotes.push(`Nên nâng cấp từ phổ thông: ${[...new Set(basicWords.map(x=>x.toLowerCase()))].join(', ')}.`);
+
+  const contractions = raw.match(/\b(don't|doesn't|didn't|can't|won't|isn't|aren't|it's)\b/gi) || [];
+  if (contractions.length) graNotes.push(`Tránh viết tắt (${[...new Set(contractions)].join(', ')}).`);
+  const lowerStart = raw.split(/[.!?]\s+/).filter(s => /^[a-z]/.test(s.trim())).length;
+  if (lowerStart) graNotes.push(`Có ${lowerStart} câu chưa viết hoa chữ đầu.`);
+  if (!graNotes.length) graNotes.push('Không phát hiện lỗi viết tắt hay viết hoa cơ bản.');
+
+  const rules = [
+    { cls: 'gra', re: /\b(don't|doesn't|didn't|can't|won't|isn't|aren't|it's)\b/gi, msg: 'GRA: Tránh viết tắt' },
+    { cls: 'lr', re: /\b(go up|go down|a lot|very|thing|things|i|we|you)\b/gi, msg: 'LR: Từ phổ thông / đại từ cá nhân' },
+    { cls: 'cc', re: /\b(meanwhile|by contrast|however|whereas|subsequently|after that|finally|specifically)\b/gi, msg: 'CC: Từ nối' },
+    { cls: 'ta', re: /\b(overall|in general)\b/gi, msg: 'TA: Mở đầu Overview' },
+  ];
+
+  document.getElementById('highlightPreview').innerHTML = raw ? markText(raw, rules) : '<em>Chưa có nội dung để rà lỗi.</em>';
+  document.getElementById('criteriaGrid').innerHTML = [
+    { t: 'TA — Task Achievement', c: 'pill-ta', items: taNotes },
+    { t: 'CC — Coherence & Cohesion', c: 'pill-cc', items: ccNotes },
+    { t: 'LR — Lexical Resource', c: 'pill-lr', items: lrNotes },
+    { t: 'GRA — Grammatical Range & Accuracy', c: 'pill-gra', items: graNotes },
+  ].map(b => `<div class="crit-box"><h4><span class="pill ${b.c}">${b.t}</span></h4><ul>${b.items.map(x=>`<li>${escapeHtml(x)}</li>`).join('')}</ul></div>`).join('');
+  document.getElementById('essayReport').style.display = 'block';
+});
+
+loadState();
+updateStats();
+</script>
+</body>
+</html>

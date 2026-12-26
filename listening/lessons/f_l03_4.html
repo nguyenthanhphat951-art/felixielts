@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOUNDATION • Test 4: First day at work  (Questions 1–10)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.clip-status { font-size: 12px; font-weight: 600; color: var(--accent); min-width: 110px; }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+.q-content th { background: #f8fafc; }
+.q-sub { margin: 0 0 8px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.clip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
+.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.spk { color: var(--ink); }
+.clip-chip {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #bfdbfe;
+  background: #fff;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.clip-chip:hover { background: var(--accent); color: #fff; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #f8fafc;
+}
+.ev-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ev-q { font-size: 14px; }
+.ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
+.ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS FOUNDATION</span>
+    <span>L3: Part 1 (4 Tests) — Test 4: First day at work  (Questions 1–10)</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="f_l03_3.html">← Bài trước</a>
+    <a class="btn btn-sm" href="f_l04_1.html">Bài sau →</a>
+  </div>
+</header>
+
+<div class="audio-dock">
+  <div class="audio-inner">
+    <audio id="player" controls preload="metadata" src="../audio/foundation/f_l03_4.m4a"></audio>
+    <div class="speed-group">
+      <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+      <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+      <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+      <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+    </div>
+    <span class="clip-status" id="clipStatus"></span>
+  </div>
+</div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Nghe theo câu</h2>
+    </div>
+    <div class="q-content"><p class="q-inst">Questions 1–6</p>
+<p class="q-inst">Complete the notes below.</p>
+<p class="q-inst">Write ONE WORD AND/OR A NUMBER for each answer.</p>
+<div class="tbl-wrap"><table class="q-tbl"><tr><th>First day at work</th><th>First day at work</th></tr><tr><td>● Name of supervisor:</td><td>1…………………</td></tr><tr><td>● Where to leave coat and bag:</td><td>use 2………………… in staffroom</td></tr><tr><td>● See Tiffany in HR:</td><td>to give 3………………… number to collect 4…………………</td></tr><tr><td>● Location of HR office:</td><td>on 5………………… floor</td></tr><tr><td>● Supervisor’s mobile number:</td><td>6…………………</td></tr></table></div>
+<p class="q-inst">Questions 7–10</p>
+<p class="q-inst">Complete the table below.</p>
+<p class="q-inst">Write ONE WORD ONLY for each answer.</p>
+<div class="tbl-wrap"><table class="q-tbl"><tr><th>Responsibilities</th><th>Responsibilities</th><th>Responsibilities</th><th>Responsibilities</th></tr><tr><td></td><td>Task 1</td><td>Task 2</td><td>Notes</td></tr><tr><td>Bakery section</td><td>Check sell-by dates</td><td>Change price labels</td><td>Use 7………………… labels</td></tr><tr><td>Sushi takeaway counter</td><td>Re-stock with 8………………… boxes if needed</td><td>Wipe preparation area and clean the sink</td><td>Do not clean any knives</td></tr><tr><td>Meat and fish counters</td><td>Clean the serving area, including the weighing scales</td><td>Collect 9………………… for the fish from the cold-room</td><td>Must wear special 10…………………</td></tr></table></div></div>
+    <div class="clip-bar"><button type="button" class="btn btn-sm clip-btn" data-start="53.8" data-end="75.8" data-q="1">▶ Q1</button><button type="button" class="btn btn-sm clip-btn" data-start="76.1" data-end="98.1" data-q="2">▶ Q2</button><button type="button" class="btn btn-sm clip-btn" data-start="98.3" data-end="120.3" data-q="3">▶ Q3</button><button type="button" class="btn btn-sm clip-btn" data-start="120.6" data-end="142.6" data-q="4">▶ Q4</button><button type="button" class="btn btn-sm clip-btn" data-start="142.9" data-end="164.9" data-q="5">▶ Q5</button><button type="button" class="btn btn-sm clip-btn" data-start="165.2" data-end="187.2" data-q="6">▶ Q6</button><button type="button" class="btn btn-sm clip-btn" data-start="230.0" data-end="252.0" data-q="7">▶ Q7</button><button type="button" class="btn btn-sm clip-btn" data-start="262.2" data-end="284.2" data-q="8">▶ Q8</button><button type="button" class="btn btn-sm clip-btn" data-start="294.4" data-end="316.4" data-q="9">▶ Q9</button><button type="button" class="btn btn-sm clip-btn" data-start="326.6" data-end="348.6" data-q="10">▶ Q10</button></div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="1">
+          <label class="ans-q" for="in-1">Q1</label>
+          <input type="text" id="in-1" class="ans-input" data-q="1" placeholder="Question 1 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="53.8" data-end="75.8" data-q="1">▶</button>
+          <span class="ans-fb" id="fb-1"></span>
+        </div>
+        <div class="ans-row" data-q="2">
+          <label class="ans-q" for="in-2">Q2</label>
+          <input type="text" id="in-2" class="ans-input" data-q="2" placeholder="Question 2 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="76.1" data-end="98.1" data-q="2">▶</button>
+          <span class="ans-fb" id="fb-2"></span>
+        </div>
+        <div class="ans-row" data-q="3">
+          <label class="ans-q" for="in-3">Q3</label>
+          <input type="text" id="in-3" class="ans-input" data-q="3" placeholder="Question 3 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="98.3" data-end="120.3" data-q="3">▶</button>
+          <span class="ans-fb" id="fb-3"></span>
+        </div>
+        <div class="ans-row" data-q="4">
+          <label class="ans-q" for="in-4">Q4</label>
+          <input type="text" id="in-4" class="ans-input" data-q="4" placeholder="Question 4 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="120.6" data-end="142.6" data-q="4">▶</button>
+          <span class="ans-fb" id="fb-4"></span>
+        </div>
+        <div class="ans-row" data-q="5">
+          <label class="ans-q" for="in-5">Q5</label>
+          <input type="text" id="in-5" class="ans-input" data-q="5" placeholder="Question 5 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="142.9" data-end="164.9" data-q="5">▶</button>
+          <span class="ans-fb" id="fb-5"></span>
+        </div>
+        <div class="ans-row" data-q="6">
+          <label class="ans-q" for="in-6">Q6</label>
+          <input type="text" id="in-6" class="ans-input" data-q="6" placeholder="Question 6 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="165.2" data-end="187.2" data-q="6">▶</button>
+          <span class="ans-fb" id="fb-6"></span>
+        </div>
+        <div class="ans-row" data-q="7">
+          <label class="ans-q" for="in-7">Q7</label>
+          <input type="text" id="in-7" class="ans-input" data-q="7" placeholder="Question 7 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="230.0" data-end="252.0" data-q="7">▶</button>
+          <span class="ans-fb" id="fb-7"></span>
+        </div>
+        <div class="ans-row" data-q="8">
+          <label class="ans-q" for="in-8">Q8</label>
+          <input type="text" id="in-8" class="ans-input" data-q="8" placeholder="Question 8 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="262.2" data-end="284.2" data-q="8">▶</button>
+          <span class="ans-fb" id="fb-8"></span>
+        </div>
+        <div class="ans-row" data-q="9">
+          <label class="ans-q" for="in-9">Q9</label>
+          <input type="text" id="in-9" class="ans-input" data-q="9" placeholder="Question 9 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="294.4" data-end="316.4" data-q="9">▶</button>
+          <span class="ans-fb" id="fb-9"></span>
+        </div>
+        <div class="ans-row" data-q="10">
+          <label class="ans-q" for="in-10">Q10</label>
+          <input type="text" id="in-10" class="ans-input" data-q="10" placeholder="Question 10 (Điền từ / số)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="326.6" data-end="348.6" data-q="10">▶</button>
+          <span class="ans-fb" id="fb-10"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Hiện Transcript</button>
+    </div>
+    <div class="tr-body hidden" id="trBody">
+      
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 1: <strong>Kaeden</strong></span>
+                <button type="button" class="clip-chip" data-start="53.8" data-end="75.8" data-q="1">▶ Nghe đoạn Q1</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 2: <strong>locker(s)</strong></span>
+                <button type="button" class="clip-chip" data-start="76.1" data-end="98.1" data-q="2">▶ Nghe đoạn Q2</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 3: <strong>passport</strong></span>
+                <button type="button" class="clip-chip" data-start="98.3" data-end="120.3" data-q="3">▶ Nghe đoạn Q3</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 4: <strong>uniform</strong></span>
+                <button type="button" class="clip-chip" data-start="120.6" data-end="142.6" data-q="4">▶ Nghe đoạn Q4</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 5: <strong>third / 3rd</strong></span>
+                <button type="button" class="clip-chip" data-start="142.9" data-end="164.9" data-q="5">▶ Nghe đoạn Q5</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 6: <strong>0412 665 903</strong></span>
+                <button type="button" class="clip-chip" data-start="165.2" data-end="187.2" data-q="6">▶ Nghe đoạn Q6</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 7: <strong>yellow</strong></span>
+                <button type="button" class="clip-chip" data-start="230.0" data-end="252.0" data-q="7">▶ Nghe đoạn Q7</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 8: <strong>plastic</strong></span>
+                <button type="button" class="clip-chip" data-start="262.2" data-end="284.2" data-q="8">▶ Nghe đoạn Q8</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 9: <strong>ice</strong></span>
+                <button type="button" class="clip-chip" data-start="294.4" data-end="316.4" data-q="9">▶ Nghe đoạn Q9</button>
+              </div>
+            </div>
+
+            <div class="ev-card">
+              <div class="ev-head">
+                <span class="ev-q">Câu 10: <strong>gloves</strong></span>
+                <button type="button" class="clip-chip" data-start="326.6" data-end="348.6" data-q="10">▶ Nghe đoạn Q10</button>
+              </div>
+            </div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"1": "Kaeden", "2": "locker(s)", "3": "passport", "4": "uniform", "5": "third / 3rd", "6": "0412 665 903", "7": "yellow", "8": "plastic", "9": "ice", "10": "gloves"};
+const player = document.getElementById('player');
+const clipStatus = document.getElementById('clipStatus');
+let activeEnd = null;
+
+function skip(sec) {
+  activeEnd = null;
+  clipStatus.textContent = '';
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+function playClip(start, end, q) {
+  activeEnd = parseFloat(end);
+  clipStatus.textContent = 'Đang phát Q' + q;
+  const doSeek = () => {
+    player.currentTime = parseFloat(start);
+    player.play().catch(() => {});
+  };
+  if (player.readyState >= 1) doSeek();
+  else player.addEventListener('loadedmetadata', doSeek, { once: true });
+}
+
+player.addEventListener('timeupdate', () => {
+  if (activeEnd !== null && player.currentTime >= activeEnd) {
+    player.pause();
+    activeEnd = null;
+    clipStatus.textContent = '';
+  }
+});
+
+document.querySelectorAll('.clip-btn, .clip-chip').forEach(btn => {
+  btn.addEventListener('click', () => playClip(btn.dataset.start, btn.dataset.end, btn.dataset.q));
+});
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addWithParens = (p) => {
+    out.add(norm(p.replace(/[()]/g, '')));
+    out.add(norm(p.replace(/\([^)]*\)/g, '')));
+  };
+  parts.forEach(addWithParens);
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  // Support paired Choose-TWO questions sharing identical "X / Y" answer keys
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

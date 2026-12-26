@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OVERVIEW 1 • Test 4 Part 1 — Campground Information</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+  --warn: #b45309;
+  --warn-bg: #fffbeb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.warn-chip {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--warn);
+  background: var(--warn-bg);
+  border: 1px solid #fde68a;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.drive-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.drive-note { font-size: 13px; color: var(--muted); }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content p { margin: 5px 0; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; display: block; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: top; }
+.q-content th { background: #f8fafc; font-weight: 600; }
+.q-sub { margin: 14px 0 6px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0 8px; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 6px 10px; border-radius: 8px; margin-bottom: 5px; font-size: 14px; background: #f8fafc; }
+.tr-divider {
+  margin: 12px 0 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.sub-head { margin: 16px 0 10px; font-size: 14.5px; color: var(--ink); border-top: 1px solid var(--border); padding-top: 12px; }
+.ak-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 11px;
+  background: #f8fafc;
+}
+.ev-q { font-size: 13.5px; }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS OVERVIEW 1</span>
+    <span>Test 4 • Part 1 — Campground Information</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="o1_t3_p4.html">← Bài trước</a>
+    <a class="btn btn-sm" href="o1_t4_p2.html">Bài sau →</a>
+  </div>
+</header>
+
+
+        <div class="audio-dock">
+          <div class="audio-inner">
+            <audio id="player" controls preload="metadata" src="../audio/overview1/o1_t4_p1.mp3"></audio>
+            <div class="speed-group">
+              <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+              <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+              <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+              <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+            </div>
+            
+          </div>
+        </div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Trả lời</h2>
+    </div>
+    <div class="q-content"><h4 class="q-sub"><strong>Questions 1–10</strong></h4>
+<p class="q-inst">Complete the table below.</p>
+<p class="q-inst">Write NO MORE THAN TWO WORDS/NUMBERS for each answer.</p>
+<table class="q-tbl"><tr><td>Name of campground</td><td>Location</td><td>Special features</td><td>Other comments</td></tr><tr><td>Diamond Head</td><td>It's near the beach.</td><td>Near the entrance,
+ there's a 2 _____________</td><td>It can get busy – in summer, you need to book 1 _____________ 
+in advance.
+3 _____________ are necessary to use the washing machines but not the showers.</td></tr><tr><td>Cedar Grove</td><td>It's beside a 4 _____________</td><td>Suitable for children.
+
+ There's a large 5 _____________ 
+to explore.</td><td>There are no sheltered facilities for 6 _____________ 
+
+ For safety, campers need to bring their own 7 _____________</td></tr><tr><td>Wattle Ridge</td><td>It's in a remote location, close to
+ Wattle 8 _____________</td><td>Guided tours by park rangers.</td><td>It's 9 _____________ 
+kilometres away from the city.
+
+A good place to visit is 10 _____________ 
+Falls.</td></tr></table>
+<p><strong>Classroom notes:</strong></p>
+
+</div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="1">
+          <label class="ans-q" for="in-1">Q1</label>
+          <input type="text" id="in-1" class="ans-input" data-q="1" placeholder="Nhập đáp án Q1" autocomplete="off">
+          <span class="ans-fb" id="fb-1"></span>
+        </div>
+        <div class="ans-row" data-q="2">
+          <label class="ans-q" for="in-2">Q2</label>
+          <input type="text" id="in-2" class="ans-input" data-q="2" placeholder="Nhập đáp án Q2" autocomplete="off">
+          <span class="ans-fb" id="fb-2"></span>
+        </div>
+        <div class="ans-row" data-q="3">
+          <label class="ans-q" for="in-3">Q3</label>
+          <input type="text" id="in-3" class="ans-input" data-q="3" placeholder="Nhập đáp án Q3" autocomplete="off">
+          <span class="ans-fb" id="fb-3"></span>
+        </div>
+        <div class="ans-row" data-q="4">
+          <label class="ans-q" for="in-4">Q4</label>
+          <input type="text" id="in-4" class="ans-input" data-q="4" placeholder="Nhập đáp án Q4" autocomplete="off">
+          <span class="ans-fb" id="fb-4"></span>
+        </div>
+        <div class="ans-row" data-q="5">
+          <label class="ans-q" for="in-5">Q5</label>
+          <input type="text" id="in-5" class="ans-input" data-q="5" placeholder="Nhập đáp án Q5" autocomplete="off">
+          <span class="ans-fb" id="fb-5"></span>
+        </div>
+        <div class="ans-row" data-q="6">
+          <label class="ans-q" for="in-6">Q6</label>
+          <input type="text" id="in-6" class="ans-input" data-q="6" placeholder="Nhập đáp án Q6" autocomplete="off">
+          <span class="ans-fb" id="fb-6"></span>
+        </div>
+        <div class="ans-row" data-q="7">
+          <label class="ans-q" for="in-7">Q7</label>
+          <input type="text" id="in-7" class="ans-input" data-q="7" placeholder="Nhập đáp án Q7" autocomplete="off">
+          <span class="ans-fb" id="fb-7"></span>
+        </div>
+        <div class="ans-row" data-q="8">
+          <label class="ans-q" for="in-8">Q8</label>
+          <input type="text" id="in-8" class="ans-input" data-q="8" placeholder="Nhập đáp án Q8" autocomplete="off">
+          <span class="ans-fb" id="fb-8"></span>
+        </div>
+        <div class="ans-row" data-q="9">
+          <label class="ans-q" for="in-9">Q9</label>
+          <input type="text" id="in-9" class="ans-input" data-q="9" placeholder="Nhập đáp án Q9" autocomplete="off">
+          <span class="ans-fb" id="fb-9"></span>
+        </div>
+        <div class="ans-row" data-q="10">
+          <label class="ans-q" for="in-10">Q10</label>
+          <input type="text" id="in-10" class="ans-input" data-q="10" placeholder="Nhập đáp án Q10" autocomplete="off">
+          <span class="ans-fb" id="fb-10"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <div class="tr-section"><div class="tr-line">Hello. Welcome to National Parks. How can I help you?</div>
+<div class="tr-line">Oh, hi. I&#x27;ve recently moved to the area and I&#x27;d love to go camping. Can you suggest any good campgrounds?</div>
+<div class="tr-line">Sure. So, there&#x27;s three I&#x27;d recommend. They&#x27;re all quite different. Have you got a pen?</div>
+<div class="tr-line">Yes.</div>
+<div class="tr-line">Well, the nearest one is called Diamond Head Campground.</div>
+<div class="tr-line">Okay. Where&#x27;s that?</div>
+<div class="tr-line">The location is fantastic. Just across the road from Diamond Beach. You can walk there.</div>
+<div class="tr-line">Great.</div>
+<div class="tr-line">It has all the standard things like powered sites, toilets, hot showers.</div>
+<div class="tr-line">Sounds nice. Anything special?</div>
+<div class="tr-line">Yes, of course. There&#x27;s no need for a swimming pool given its location, but behind the main gate, just as you go in, you&#x27;ll find a lovely cafe, perfect for an afternoon ice cream.</div>
+<div class="tr-line">Okay.</div>
+<div class="tr-line">And there&#x27;s always something to do. It&#x27;s all outdoors. It&#x27;s a lovely atmosphere.</div>
+<div class="tr-line">Great. So, I guess the campsite&#x27;s very popular with families, then.</div>
+<div class="tr-line">Yes, actually. That&#x27;s something to note about Diamond Head. It gets very busy.</div>
+<div class="tr-line">I can imagine. How far ahead would I need to book?</div>
+<div class="tr-line">Um, most of the time 4 weeks ahead is fine, but come summertime when school finishes, at that time of year, you&#x27;d probably need to book 6 months or so before, otherwise you&#x27;ll never get a spot.</div>
+<div class="tr-line">I see. What about operating the showers? We&#x27;ll have to bring coins?</div>
+<div class="tr-line">Yes, but not for the showers. You&#x27;ll need them for the washing machines in the laundry.</div>
+<div class="tr-divider">[Questions 4–10]</div>
+<div class="tr-line">All right. So, what other campsites are there?</div>
+<div class="tr-line">Well, Cedar Grove is a favorite of mine.</div>
+<div class="tr-line">Okay. Where&#x27;s that?</div>
+<div class="tr-line">It&#x27;s quite a distance away, about a 3-hour drive along the coast road, and then you turn inland for a couple of hours. It&#x27;s right next to a small river. There&#x27;s lots of shade and plenty to do.</div>
+<div class="tr-line">Is it suitable for children?</div>
+<div class="tr-line">Definitely. And if they get tired of swimming, they can investigate the huge cave. It&#x27;s really dark and full of interesting things to look at with torches. They&#x27;ll have a lot of fun.</div>
+<div class="tr-line">Great. And what about facilities?</div>
+<div class="tr-line">Ah, that&#x27;s something I need to tell you. They&#x27;re a bit limited.</div>
+<div class="tr-line">What? No toilets?</div>
+<div class="tr-line">It has those, yes. But it doesn&#x27;t have any sheltered cooking areas. Most people who choose this campsite are quite experienced campers, so that doesn&#x27;t bother them.</div>
+<div class="tr-line">Okay, thanks. I&#x27;ll note that down. So, what will we have to bring? What about water?</div>
+<div class="tr-line">Yes, you&#x27;ll need to bring that. It&#x27;s not safe otherwise.</div>
+<div class="tr-line">Okay, I could bring some from home. Uh, so what about the third campsite? What&#x27;s it like?</div>
+<div class="tr-line">It&#x27;s called Wattle Ridge. It&#x27;s situated in quite a remote spot. If you&#x27;ve heard of Wattle Mountain, it&#x27;s up near there. Beautiful place. Such gorgeous scenery.</div>
+<div class="tr-line">Is there much to do?</div>
+<div class="tr-line">Oh, yes. The park&#x27;s special features relate to the nature in and around it.</div>
+<div class="tr-line">Sounds good.</div>
+<div class="tr-line">Yeah. The park rangers conduct guided tours.</div>
+<div class="tr-line">I see. So, the main disadvantage of this campsite would be the distance. Is that right?</div>
+<div class="tr-line">Yes, I&#x27;d say so.</div>
+<div class="tr-line">How far is it from the city?</div>
+<div class="tr-line">It&#x27;s 275 km, but the campsite is probably only about 25 km from the nearest town.</div>
+<div class="tr-line">Oh, okay. So, what else is there to do around there?</div>
+<div class="tr-line">There&#x27;s actually a beautiful waterfall, Colaby Falls. That&#x27;s well worth seeing.</div>
+<div class="tr-line">How do you spell that?</div>
+<div class="tr-line">C-O-L-A-B-Y.</div>
+<div class="tr-line">Sounds good. Thanks for all your help.</div></div><h3 class="sub-head">Đáp án chính thức</h3><div class="ak-grid">
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 1: <strong>café / cafe</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 2: <strong>6 months / six months</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 3: <strong>coins</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 4: <strong>(small) river</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 5: <strong>cave</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 6: <strong>cooking</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 7: <strong>water</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 8: <strong>mountain</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 9: <strong>275</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 10: <strong>COOLABY</strong></span>
+          </div>
+        </div></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"1": "café / cafe", "6": "cooking", "2": "6 months / six months", "7": "water", "3": "coins", "8": "mountain", "4": "(small) river", "9": "275", "5": "cave", "10": "COOLABY"};
+const player = document.getElementById('player');
+
+function skip(sec) {
+  if (!player) return;
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (player) player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/\ba\.?\s*m\.?\b/g, 'am')
+    .replace(/\bp\.?\s*m\.?\b/g, 'pm')
+    .replace(/(\d)(am|pm)\b/g, '$1 $2')
+    .replace(/(\d):(\d)/g, '$1.$2')
+    .replace(/(\d)\.(\d)/g, '$1__DOT__$2')
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/__DOT__/g, '.')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addNormalized = (v) => {
+    const n = norm(v);
+    if (!n) return;
+    out.add(n);
+    if (/^\d+\.\d*0$/.test(n)) out.add(n.replace(/\.?0+$/, ''));
+  };
+  const addWithParens = (p) => {
+    addNormalized(p.replace(/[()]/g, ''));
+    addNormalized(p.replace(/\([^)]*\)/g, ''));
+  };
+  const tailParen = parts.length > 1 ? parts[parts.length - 1].match(/\(([^)]+)\)\s*$/) : null;
+  parts.forEach(p => {
+    addWithParens(p);
+    if (tailParen && !p.includes('(')) {
+      addNormalized(p + ' ' + tailParen[1]);
+    }
+  });
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OVERVIEW 1 • Test 2 Part 2 — Local Attractions &amp; Museums</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+  --warn: #b45309;
+  --warn-bg: #fffbeb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.warn-chip {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--warn);
+  background: var(--warn-bg);
+  border: 1px solid #fde68a;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.drive-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.drive-note { font-size: 13px; color: var(--muted); }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content p { margin: 5px 0; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; display: block; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: top; }
+.q-content th { background: #f8fafc; font-weight: 600; }
+.q-sub { margin: 14px 0 6px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0 8px; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 6px 10px; border-radius: 8px; margin-bottom: 5px; font-size: 14px; background: #f8fafc; }
+.tr-divider {
+  margin: 12px 0 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.sub-head { margin: 16px 0 10px; font-size: 14.5px; color: var(--ink); border-top: 1px solid var(--border); padding-top: 12px; }
+.ak-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 11px;
+  background: #f8fafc;
+}
+.ev-q { font-size: 13.5px; }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS OVERVIEW 1</span>
+    <span>Test 2 • Part 2 — Local Attractions &amp; Museums</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="o1_t2_p1.html">← Bài trước</a>
+    <a class="btn btn-sm" href="o1_t2_p3.html">Bài sau →</a>
+  </div>
+</header>
+
+
+        <div class="audio-dock">
+          <div class="audio-inner">
+            <audio id="player" controls preload="metadata" src="../audio/overview1/o1_t2_p2.mp3"></audio>
+            <div class="speed-group">
+              <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+              <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+              <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+              <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+            </div>
+            
+          </div>
+        </div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Trả lời</h2>
+    </div>
+    <div class="q-content"><h4 class="q-sub"><strong>Questions 11–16</strong></h4>
+<p>What does the organiser tell the members about who should do each of the following tasks?</p>
+<p class="q-inst">Choose the correct letter, A, B or C, next to questions 11-16.</p>
+<p><strong>A </strong>All the members must do it.</p>
+<p><strong>B </strong>Members have the option of doing it.</p>
+<p><strong>C </strong>The organiser is responsible for doing it.</p>
+<p>Tasks</p>
+<table class="q-tbl"><tr><th></th><th><strong>A</strong></th><th><strong>B</strong></th><th><strong>C</strong></th></tr><tr><td><strong>11</strong> Taking tents</td><td></td><td></td><td></td></tr><tr><td><strong>12</strong> Booking campsites</td><td></td><td></td><td></td></tr><tr><td><strong>13</strong> Taking bicycles</td><td></td><td></td><td></td></tr><tr><td><strong>14</strong> Buying train tickets</td><td></td><td></td><td></td></tr><tr><td><strong>15</strong> Buying tickets for a football match</td><td></td><td></td><td></td></tr><tr><td><strong>16</strong> Collecting information about the area of the tour</td><td></td><td></td><td></td></tr></table>
+<p><strong>Classroom notes:</strong></p>
+<h4 class="q-sub"><strong>Questions 17–20</strong></h4>
+<p>Which location has the following attraction?</p>
+<p class="q-inst">Choose FOUR the correct letter, A-H, next to questions 17-20.</p>
+<p>Attractions</p>
+<p>Locations</p>
+<p>17 Westbury</p>
+<p>18 Cluny</p>
+<p>19 Pennerley</p>
+<p>20 Farlow</p>
+<p><strong>A </strong>farming museum</p>
+<p><strong>B </strong>horseriding</p>
+<p><strong>C </strong>locally produced food</p>
+<p><strong>D </strong>market selling clothes</p>
+<p><strong>E </strong>old ruins</p>
+<p><strong>F </strong>steam railway</p>
+<p><strong>G </strong>transport museum</p>
+<p><strong>H </strong>water sports</p>
+<p><strong>Classroom notes:</strong></p>
+
+</div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="11">
+          <label class="ans-q" for="in-11">Q11</label>
+          <input type="text" id="in-11" class="ans-input" data-q="11" placeholder="Nhập đáp án Q11" autocomplete="off">
+          <span class="ans-fb" id="fb-11"></span>
+        </div>
+        <div class="ans-row" data-q="12">
+          <label class="ans-q" for="in-12">Q12</label>
+          <input type="text" id="in-12" class="ans-input" data-q="12" placeholder="Nhập đáp án Q12" autocomplete="off">
+          <span class="ans-fb" id="fb-12"></span>
+        </div>
+        <div class="ans-row" data-q="13">
+          <label class="ans-q" for="in-13">Q13</label>
+          <input type="text" id="in-13" class="ans-input" data-q="13" placeholder="Nhập đáp án Q13" autocomplete="off">
+          <span class="ans-fb" id="fb-13"></span>
+        </div>
+        <div class="ans-row" data-q="14">
+          <label class="ans-q" for="in-14">Q14</label>
+          <input type="text" id="in-14" class="ans-input" data-q="14" placeholder="Nhập đáp án Q14" autocomplete="off">
+          <span class="ans-fb" id="fb-14"></span>
+        </div>
+        <div class="ans-row" data-q="15">
+          <label class="ans-q" for="in-15">Q15</label>
+          <input type="text" id="in-15" class="ans-input" data-q="15" placeholder="Nhập đáp án Q15" autocomplete="off">
+          <span class="ans-fb" id="fb-15"></span>
+        </div>
+        <div class="ans-row" data-q="16">
+          <label class="ans-q" for="in-16">Q16</label>
+          <input type="text" id="in-16" class="ans-input" data-q="16" placeholder="Nhập đáp án Q16" autocomplete="off">
+          <span class="ans-fb" id="fb-16"></span>
+        </div>
+        <div class="ans-row" data-q="17">
+          <label class="ans-q" for="in-17">Q17</label>
+          <input type="text" id="in-17" class="ans-input" data-q="17" placeholder="Nhập đáp án Q17" autocomplete="off">
+          <span class="ans-fb" id="fb-17"></span>
+        </div>
+        <div class="ans-row" data-q="18">
+          <label class="ans-q" for="in-18">Q18</label>
+          <input type="text" id="in-18" class="ans-input" data-q="18" placeholder="Nhập đáp án Q18" autocomplete="off">
+          <span class="ans-fb" id="fb-18"></span>
+        </div>
+        <div class="ans-row" data-q="19">
+          <label class="ans-q" for="in-19">Q19</label>
+          <input type="text" id="in-19" class="ans-input" data-q="19" placeholder="Nhập đáp án Q19" autocomplete="off">
+          <span class="ans-fb" id="fb-19"></span>
+        </div>
+        <div class="ans-row" data-q="20">
+          <label class="ans-q" for="in-20">Q20</label>
+          <input type="text" id="in-20" class="ans-input" data-q="20" placeholder="Nhập đáp án Q20" autocomplete="off">
+          <span class="ans-fb" id="fb-20"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <div class="tr-section"><div class="tr-line">Right now, let me bring you up to date with arrangements for our cycling tour next month. First of all, there&#x27;s the question of tents. As you know, the original idea was that I&#x27;d arranged to borrow some tents that belong to the college, but it turns out that the mountaineering club will be using them at the same time. So, I&#x27;m afraid you&#x27;ll have to bring your own. So, could you let me know whether you&#x27;ll be using a single tent or sharing, please? I&#x27;ll need to know how many tents there&#x27;ll be for when I make the reservation at the various campsites.</div>
+<div class="tr-line">Last time, some of you said you&#x27;d like to hire bikes and pick them up when we arrive rather than taking your own with you. Well, I&#x27;ve inquired about bike hire in Westbury, the town where we&#x27;ll be arriving. And unfortunately, there aren&#x27;t any shops that hire them out. So, I&#x27;m afraid it means taking your own. I&#x27;ll book them on the train when I book the train tickets.</div>
+<div class="tr-line">Which reminds me, I&#x27;ll need to know the final number of people going so I can get a group discount on the train fare. Something else that&#x27;ll need to be booked is tickets for the football match we discussed last time. I&#x27;ve inquired about availability and there are only a few seats left, so anyone who wants to go will need to get tickets very soon, ideally today or tomorrow.</div>
+<div class="tr-line">At our next meeting, I&#x27;ll be able to give you all individual packs with the final program and something about the area we&#x27;ll be cycling through and places we&#x27;ll be visiting. I&#x27;m afraid I haven&#x27;t had time to do that yet.</div>
+<div class="tr-divider">[Questions 17–20]</div>
+<div class="tr-line">Now I&#x27;ll tell you briefly about some of the attractions in the places we&#x27;ll be staying at. As I said, we&#x27;ll be taking the train to Westbury, which has one or two very good restaurants. One thing that&#x27;s definitely worth visiting there is the site where the original town was constructed nearly 1,000 years ago. There&#x27;s not much of the original buildings left, but there&#x27;s still plenty to see. The site is being excavated, and you&#x27;ll be able to help out if you want to.</div>
+<div class="tr-line">Our next overnight stop will be in the village of Clooney. There are several old barns here that have been converted into a museum showing the importance of sheep in the area over the centuries. The wool used to be sold for cloth and it made the district quite rich. There are plenty of photographs showing how agricultural workers used to live too.</div>
+<div class="tr-line">From there, we&#x27;ll go on to Penaly. Penaly is famous for its museum of village life, but that&#x27;s being refurbished at the moment and isn&#x27;t likely to reopen by the time we go there. But there&#x27;s an open air farmers market every day selling fruits, vegetables, cheese, and meat — all grown or processed within a few miles of the town and sold by the farmers themselves. It&#x27;s definitely worth a visit.</div>
+<div class="tr-line">In Farlow, which is one of the oldest towns in the area, there&#x27;s a museum that shows how horses used to be the most common way of traveling around and how they were gradually replaced by steam trains and later, of course, diesel and electric trains, buses, cars, and bicycles.</div>
+<div class="tr-line">Right now, I&#x27;ll pass round this sheet of paper.</div></div><h3 class="sub-head">Đáp án chính thức</h3><div class="ak-grid">
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 11: <strong>A</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 12: <strong>C</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 13: <strong>A</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 14: <strong>C</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 15: <strong>B</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 16: <strong>C</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 17: <strong>E (old ruins)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 18: <strong>A (farming museum)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 19: <strong>C (locally produced food)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 20: <strong>G (transport museum)</strong></span>
+          </div>
+        </div></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"11": "A", "16": "C", "12": "C", "17": "E (old ruins)", "13": "A", "18": "A (farming museum)", "14": "C", "19": "C (locally produced food)", "15": "B", "20": "G (transport museum)"};
+const player = document.getElementById('player');
+
+function skip(sec) {
+  if (!player) return;
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (player) player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/\ba\.?\s*m\.?\b/g, 'am')
+    .replace(/\bp\.?\s*m\.?\b/g, 'pm')
+    .replace(/(\d)(am|pm)\b/g, '$1 $2')
+    .replace(/(\d):(\d)/g, '$1.$2')
+    .replace(/(\d)\.(\d)/g, '$1__DOT__$2')
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/__DOT__/g, '.')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addNormalized = (v) => {
+    const n = norm(v);
+    if (!n) return;
+    out.add(n);
+    if (/^\d+\.\d*0$/.test(n)) out.add(n.replace(/\.?0+$/, ''));
+  };
+  const addWithParens = (p) => {
+    addNormalized(p.replace(/[()]/g, ''));
+    addNormalized(p.replace(/\([^)]*\)/g, ''));
+  };
+  const tailParen = parts.length > 1 ? parts[parts.length - 1].match(/\(([^)]+)\)\s*$/) : null;
+  parts.forEach(p => {
+    addWithParens(p);
+    if (tailParen && !p.includes('(')) {
+      addNormalized(p + ' ' + tailParen[1]);
+    }
+  });
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

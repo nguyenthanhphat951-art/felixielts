@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>File 20 — 20. Visual Arts, Literature &amp; Design (Mỹ thuật, Văn học &amp; Thiết kế)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #475569;
+  --primary: #0f766e;
+  --primary-hover: #115e59;
+  --primary-bg: #f0fdfa;
+  --ak-bg: #ecfdf5;
+  --ak-text: #047857;
+  --ak-border: #a7f3d0;
+  --pr-bg: #fffbeb;
+  --pr-text: #b45309;
+  --pr-border: #fde68a;
+  --done-bg: #eff6ff;
+  --done-text: #1d4ed8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  padding: 20px 16px 48px;
+}
+.wrap { max-width: 1160px; margin: 0 auto; }
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.topbar h1 { font-size: 20px; font-weight: 700; color: var(--text); }
+.topbar .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.back-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+.back-link:hover { text-decoration: underline; }
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+.search-input, .filter-select {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 8px 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+}
+.search-input { flex: 1 1 220px; min-width: 200px; }
+.filter-select { flex: 0 1 auto; max-width: 260px; }
+.ctrl-btn {
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ctrl-btn:hover { background: #f1f5f9; }
+.ctrl-btn.primary {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+.ctrl-btn.primary:hover { background: var(--primary-hover); }
+.status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.topic-block {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+.topic-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 15px;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 14px;
+}
+.topic-head a {
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.topic-head a:hover { text-decoration: underline; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid #f1f5f9; vertical-align: middle; }
+th { font-size: 11.5px; font-weight: 600; color: var(--muted); background: #fcfdff; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #f8fafc; }
+.code-cell { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.range-cell { white-space: nowrap; font-weight: 500; color: var(--muted); }
+.title-cell strong { font-weight: 600; color: var(--text); }
+.qtypes { margin-top: 3px; display: flex; flex-wrap: wrap; gap: 4px; }
+.qtype-tag {
+  font-size: 11px;
+  color: var(--muted);
+  background: #f1f5f9;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.pill-ak { background: var(--ak-bg); color: var(--ak-text); border: 1px solid var(--ak-border); }
+.pill-pr { background: var(--pr-bg); color: var(--pr-text); border: 1px solid var(--pr-border); }
+.pill-q { background: var(--primary-bg); color: var(--primary); }
+.pill-done { background: var(--done-bg); color: var(--done-text); }
+.prog-empty { color: #94a3b8; font-size: 12px; }
+.open-btn {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.open-btn:hover { background: var(--primary-hover); }
+.empty-state {
+  display: none;
+  text-align: center;
+  padding: 36px 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (max-width: 720px) {
+  .code-cell, th.col-code { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back-link" href="../index.html">← Quay lại Cổng thư viện tổng (31 chủ đề)</a>
+  <div class="topbar">
+    <div>
+      <h1>File 20 — 20. Visual Arts, Literature &amp; Design (Mỹ thuật, Văn học &amp; Thiết kế)</h1>
+      <div class="sub">Danh mục đầy đủ bài đọc thuộc chủ đề · Chế độ Single-Passage (20 phút / bài)</div>
+    </div>
+  </div>
+  <div class="controls">
+    <input id="qSearch" class="search-input" type="search" placeholder="Tìm theo tên bài đọc, mã bài, dạng câu hỏi..." oninput="filterTests()" />
+    
+    <select id="sFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả trạng thái đáp án</option>
+      <option value="AK">Có đáp án (Tự chấm)</option>
+      <option value="PR">Luyện đọc tự do (Chờ đáp án)</option>
+    </select>
+    <select id="pFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả phạm vi Passage</option>
+      <option value="P1">Passage 1 (Q1–13)</option>
+      <option value="P2">Passage 2 (Q14–26)</option>
+      <option value="P3">Passage 3 (Q27–40)</option>
+    </select>
+    <select id="progFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả tiến độ</option>
+      <option value="TODO">Chưa làm</option>
+      <option value="DONE">Đang làm / Đã làm</option>
+    </select>
+    <button type="button" class="ctrl-btn primary" onclick="openRandomTest()">Chọn ngẫu nhiên</button>
+    <button type="button" class="ctrl-btn" onclick="resetFilters()">Đặt lại</button>
+  </div>
+  <div class="status-bar">
+    <span id="filterInfo"></span>
+    <span>Tiến độ được tự động lưu trên trình duyệt của bạn</span>
+  </div>
+  <div id="listContainer">
+    <div class="topic-block" data-topic="20_Visual_Arts_Literature_and_Design"><div class="topic-head"><span>File 20 — 20. Visual Arts, Literature &amp; Design (Mỹ thuật, Văn học &amp; Thiết kế)</span></div><div class="table-wrap"><table><thead><tr><th class="col-code">Mã bài</th><th>Phạm vi</th><th>Tên bài đọc</th><th>Trạng thái</th><th>Số câu</th><th>Tiến độ</th><th>Thao tác</th></tr></thead><tbody><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p01 the rise of dystopian young adult novels q1–13 có đáp án tự chấm headings short answer mcq" data-status="AK" data-passage="P1" data-key="ielts_r_20_p01" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P01</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>The Rise of Dystopian Young Adult Novels</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Short Answer</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P01_The_Rise_of_Dystopian_Young_Adult_Novels.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p02 the connection between culture and thought q1–13 có đáp án tự chấm matching completion" data-status="AK" data-passage="P1" data-key="ielts_r_20_p02" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P02</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>The Connection Between Culture and Thought</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P02_The_Connection_Between_Culture_and_Thought.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p03 márquez and magical realism q1–13 có đáp án tự chấm matching completion" data-status="AK" data-passage="P1" data-key="ielts_r_20_p03" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P03</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>MÁRQUEZ AND MAGICAL REALISM</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P03_MA_RQUEZ_AND_MAGICAL_REALISM.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p04 red in russian art q1–13 có đáp án tự chấm headings completion" data-status="AK" data-passage="P1" data-key="ielts_r_20_p04" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P04</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>RED IN RUSSIAN ART</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P04_RED_IN_RUSSIAN_ART.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p05 graffiti q1–13 có đáp án tự chấm headings t/f/ng matching" data-status="AK" data-passage="P1" data-key="ielts_r_20_p05" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P05</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>GRAFFITI</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P05_GRAFFITI.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p06 biophilic design q14–26 luyện đọc tự do chờ đáp án matching completion multi-choice" data-status="PR" data-passage="P2" data-key="ielts_r_20_p06" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P06</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Biophilic Design</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Multi-Choice</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P06_Biophilic_Design.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p07 children’s literature q14–26 có đáp án tự chấm completion matching t/f/ng" data-status="AK" data-passage="P2" data-key="ielts_r_20_p07" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P07</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>CHILDREN’S LITERATURE</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Matching</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P07_CHILDREN_S_LITERATURE.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p08 art and engineering q14–26 luyện đọc tự do chờ đáp án matching completion" data-status="PR" data-passage="P2" data-key="ielts_r_20_p08" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P08</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Art and engineering</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P08_Art_and_engineering.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p09 photography q14–26 luyện đọc tự do chờ đáp án matching completion t/f/ng" data-status="PR" data-passage="P2" data-key="ielts_r_20_p09" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P09</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>PHOTOGRAPHY</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P09_PHOTOGRAPHY.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p10 public art programs: research update q14–26 luyện đọc tự do chờ đáp án headings matching completion" data-status="PR" data-passage="P2" data-key="ielts_r_20_p10" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P10</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Public art programs: research update</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P10_Public_art_programs_research_update.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p11 the myth of the eight-hour sleep q14–26 luyện đọc tự do chờ đáp án headings matching completion" data-status="PR" data-passage="P2" data-key="ielts_r_20_p11" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P11</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>The Myth of the Eight-hour Sleep</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P11_The_Myth_of_the_Eight_hour_Sleep.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p12 are artists liars q14–26 có đáp án tự chấm headings multi-choice completion" data-status="AK" data-passage="P2" data-key="ielts_r_20_p12" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P12</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Are Artists Liars</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Multi-Choice</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P12_Are_Artists_Liars.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p13 can we call it art - life-casting and art q14–26 có đáp án tự chấm matching y/n/ng mcq" data-status="AK" data-passage="P2" data-key="ielts_r_20_p13" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P13</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Can we call it ART - Life-Casting and Art</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P13_Can_we_call_it_ART_Life_Casting_and_Art.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p14 can we call it “art”? (2) q14–26 có đáp án tự chấm matching y/n/ng mcq" data-status="AK" data-passage="P2" data-key="ielts_r_20_p14" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P14</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Can we call it “Art”? (2)</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P14_Can_we_call_it_Art_2.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p15 is graffiti art or crime? q14–27 có đáp án tự chấm matching multi-choice completion" data-status="AK" data-passage="P2" data-key="ielts_r_20_p15" data-qcount="14" data-prog="TODO"><td class="code-cell">20_P15</td><td class="range-cell">Q14–27</td><td class="title-cell"><strong>Is Graffiti Art or Crime?</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Multi-Choice</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P15_Is_Graffiti_Art_or_Crime.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p16 the fashion industry q14–26 luyện đọc tự do chờ đáp án headings completion multi-choice" data-status="PR" data-passage="P2" data-key="ielts_r_20_p16" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P16</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>The fashion industry</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Multi-Choice</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P16_The_fashion_industry.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p17 why do we need the arts? q14–26 luyện đọc tự do chờ đáp án matching completion multi-choice" data-status="PR" data-passage="P2" data-key="ielts_r_20_p17" data-qcount="13" data-prog="TODO"><td class="code-cell">20_P17</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Why do we need the arts?</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Multi-Choice</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P17_Why_do_we_need_the_arts.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p18 grimm’s fairy tales q27–40 luyện đọc tự do chờ đáp án t/f/ng mcq completion" data-status="PR" data-passage="P3" data-key="ielts_r_20_p18" data-qcount="14" data-prog="TODO"><td class="code-cell">20_P18</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Grimm’s Fairy Tales</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">MCQ</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P18_Grimm_s_Fairy_Tales.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p19 images and places q33–40 luyện đọc tự do chờ đáp án matching mcq" data-status="PR" data-passage="P3" data-key="ielts_r_20_p19" data-qcount="8" data-prog="TODO"><td class="code-cell">20_P19</td><td class="range-cell">Q33–40</td><td class="title-cell"><strong>Images and Places</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">8 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P19_Images_and_Places.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p20 the art of deception q27–40 luyện đọc tự do chờ đáp án mcq completion y/n/ng" data-status="PR" data-passage="P3" data-key="ielts_r_20_p20" data-qcount="14" data-prog="TODO"><td class="code-cell">20_P20</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>The Art of Deception</strong><div class="qtypes"><span class="qtype-tag">MCQ</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Y/N/NG</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P20_The_Art_of_Deception.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p21 on art and artists q27–40 luyện đọc tự do chờ đáp án matching completion" data-status="PR" data-passage="P3" data-key="ielts_r_20_p21" data-qcount="14" data-prog="TODO"><td class="code-cell">20_P21</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>On art and artists</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P21_On_art_and_artists.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p22 the pirahã people of brazil q27–40 luyện đọc tự do chờ đáp án mcq completion y/n/ng" data-status="PR" data-passage="P3" data-key="ielts_r_20_p22" data-qcount="14" data-prog="TODO"><td class="code-cell">20_P22</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>The Pirahã people of Brazil</strong><div class="qtypes"><span class="qtype-tag">MCQ</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Y/N/NG</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P22_The_Pirah_people_of_Brazil.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p23 200 years of australian landscapes at the royal academy in q27–40 luyện đọc tự do chờ đáp án y/n/ng mcq matching" data-status="PR" data-passage="P3" data-key="ielts_r_20_p23" data-qcount="14" data-prog="TODO"><td class="code-cell">20_P23</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>200 Years of Australian Landscapes at the Royal Academy in</strong><div class="qtypes"><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">MCQ</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P23_200_Years_of_Australian_Landscapes_at_the.html">Làm bài</a></td></tr><tr data-search="file 20 — 20. visual arts, literature &amp; design (mỹ thuật, văn học &amp; thiết kế) 20_p24 200 years of australian landscapes at the royal academy in london q27–40 luyện đọc tự do chờ đáp án y/n/ng mcq matching" data-status="PR" data-passage="P3" data-key="ielts_r_20_p24" data-qcount="14" data-prog="TODO"><td class="code-cell">20_P24</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>200 Years of Australian Landscapes at the Royal Academy in London</strong><div class="qtypes"><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">MCQ</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="20_P24_200_Years_of_Australian_Landscapes_at_the.html">Làm bài</a></td></tr></tbody></table></div></div>
+  </div>
+  <div id="emptyState" class="empty-state">Không tìm thấy bài đọc phù hợp với bộ lọc hiện tại.</div>
+</div>
+<script>
+function readProgress(storageKey) {
+  try {
+    var raw = localStorage.getItem(storageKey);
+    if (!raw) return 0;
+    var parsed = JSON.parse(raw);
+    if (!parsed || !parsed.answers) return 0;
+    var count = 0;
+    Object.keys(parsed.answers).forEach(function(k) {
+      var v = parsed.answers[k];
+      if (Array.isArray(v)) {
+        if (v.length > 0) count++;
+      } else if (v !== null && v !== undefined && String(v).trim() !== '') {
+        count++;
+      }
+    });
+    return count;
+  } catch (e) {
+    return 0;
+  }
+}
+
+function hydrateProgress() {
+  document.querySelectorAll('tbody tr[data-key]').forEach(function(tr) {
+    var key = tr.dataset.key;
+    var total = parseInt(tr.dataset.qcount || '0', 10);
+    var done = readProgress(key);
+    var cell = tr.querySelector('.prog-cell');
+    if (done > 0) {
+      tr.dataset.prog = 'DONE';
+      if (cell) {
+        cell.innerHTML = '<span class="pill pill-done">Đã làm ' + done + '/' + total + '</span>';
+      }
+    } else {
+      tr.dataset.prog = 'TODO';
+      if (cell) {
+        cell.innerHTML = '<span class="prog-empty">Chưa làm</span>';
+      }
+    }
+  });
+}
+
+function filterTests() {
+  var q = (document.getElementById('qSearch').value || '').trim().toLowerCase();
+  var s = document.getElementById('sFilter').value;
+  var p = document.getElementById('pFilter').value;
+  var pr = document.getElementById('progFilter').value;
+
+  var visibleTotal = 0;
+  var totalAll = 0;
+
+  document.querySelectorAll('.topic-block').forEach(function(blk) {
+    var visibleInBlk = 0;
+    blk.querySelectorAll('tbody tr').forEach(function(tr) {
+      totalAll++;
+      var okSearch = !q || (tr.dataset.search || '').indexOf(q) !== -1;
+      var okStatus = (s === 'ALL' || tr.dataset.status === s);
+      var okPassage = (p === 'ALL' || tr.dataset.passage === p);
+      var okProg = (pr === 'ALL' || tr.dataset.prog === pr);
+      var ok = okSearch && okStatus && okPassage && okProg;
+      tr.style.display = ok ? '' : 'none';
+      if (ok) {
+        visibleInBlk++;
+        visibleTotal++;
+      }
+    });
+    blk.style.display = visibleInBlk > 0 ? '' : 'none';
+  });
+
+  var info = document.getElementById('filterInfo');
+  if (info) {
+    info.textContent = 'Đang hiển thị ' + visibleTotal + ' / ' + totalAll + ' bài đọc';
+  }
+  var empty = document.getElementById('emptyState');
+  if (empty) {
+    empty.style.display = visibleTotal === 0 ? 'block' : 'none';
+  }
+}
+
+function resetFilters() {
+  document.getElementById('qSearch').value = '';
+  document.getElementById('sFilter').value = 'ALL';
+  document.getElementById('pFilter').value = 'ALL';
+  document.getElementById('progFilter').value = 'ALL';
+  filterTests();
+}
+
+function openRandomTest() {
+  var visibleLinks = [];
+  document.querySelectorAll('.topic-block').forEach(function(blk) {
+    if (blk.style.display === 'none') return;
+    blk.querySelectorAll('tbody tr').forEach(function(tr) {
+      if (tr.style.display !== 'none') {
+        var a = tr.querySelector('a.open-btn');
+        if (a && a.getAttribute('href')) {
+          visibleLinks.push(a.getAttribute('href'));
+        }
+      }
+    });
+  });
+  if (visibleLinks.length === 0) return;
+  var pick = visibleLinks[Math.floor(Math.random() * visibleLinks.length)];
+  window.open(pick, '_blank');
+}
+
+window.addEventListener('DOMContentLoaded', function() {
+  hydrateProgress();
+  filterTests();
+});
+window.addEventListener('focus', function() {
+  hydrateProgress();
+  filterTests();
+});
+</script>
+</body>
+</html>

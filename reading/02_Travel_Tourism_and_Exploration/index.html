@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>File 02 — 02. Travel, Tourism &amp; Exploration (Du lịch &amp; Thám hiểm)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #475569;
+  --primary: #0f766e;
+  --primary-hover: #115e59;
+  --primary-bg: #f0fdfa;
+  --ak-bg: #ecfdf5;
+  --ak-text: #047857;
+  --ak-border: #a7f3d0;
+  --pr-bg: #fffbeb;
+  --pr-text: #b45309;
+  --pr-border: #fde68a;
+  --done-bg: #eff6ff;
+  --done-text: #1d4ed8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  padding: 20px 16px 48px;
+}
+.wrap { max-width: 1160px; margin: 0 auto; }
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.topbar h1 { font-size: 20px; font-weight: 700; color: var(--text); }
+.topbar .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.back-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+.back-link:hover { text-decoration: underline; }
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+.search-input, .filter-select {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 8px 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+}
+.search-input { flex: 1 1 220px; min-width: 200px; }
+.filter-select { flex: 0 1 auto; max-width: 260px; }
+.ctrl-btn {
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ctrl-btn:hover { background: #f1f5f9; }
+.ctrl-btn.primary {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+.ctrl-btn.primary:hover { background: var(--primary-hover); }
+.status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.topic-block {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+.topic-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 15px;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 14px;
+}
+.topic-head a {
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.topic-head a:hover { text-decoration: underline; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid #f1f5f9; vertical-align: middle; }
+th { font-size: 11.5px; font-weight: 600; color: var(--muted); background: #fcfdff; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #f8fafc; }
+.code-cell { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.range-cell { white-space: nowrap; font-weight: 500; color: var(--muted); }
+.title-cell strong { font-weight: 600; color: var(--text); }
+.qtypes { margin-top: 3px; display: flex; flex-wrap: wrap; gap: 4px; }
+.qtype-tag {
+  font-size: 11px;
+  color: var(--muted);
+  background: #f1f5f9;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.pill-ak { background: var(--ak-bg); color: var(--ak-text); border: 1px solid var(--ak-border); }
+.pill-pr { background: var(--pr-bg); color: var(--pr-text); border: 1px solid var(--pr-border); }
+.pill-q { background: var(--primary-bg); color: var(--primary); }
+.pill-done { background: var(--done-bg); color: var(--done-text); }
+.prog-empty { color: #94a3b8; font-size: 12px; }
+.open-btn {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.open-btn:hover { background: var(--primary-hover); }
+.empty-state {
+  display: none;
+  text-align: center;
+  padding: 36px 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (max-width: 720px) {
+  .code-cell, th.col-code { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back-link" href="../index.html">← Quay lại Cổng thư viện tổng (31 chủ đề)</a>
+  <div class="topbar">
+    <div>
+      <h1>File 02 — 02. Travel, Tourism &amp; Exploration (Du lịch &amp; Thám hiểm)</h1>
+      <div class="sub">Danh mục đầy đủ bài đọc thuộc chủ đề · Chế độ Single-Passage (20 phút / bài)</div>
+    </div>
+  </div>
+  <div class="controls">
+    <input id="qSearch" class="search-input" type="search" placeholder="Tìm theo tên bài đọc, mã bài, dạng câu hỏi..." oninput="filterTests()" />
+    
+    <select id="sFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả trạng thái đáp án</option>
+      <option value="AK">Có đáp án (Tự chấm)</option>
+      <option value="PR">Luyện đọc tự do (Chờ đáp án)</option>
+    </select>
+    <select id="pFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả phạm vi Passage</option>
+      <option value="P1">Passage 1 (Q1–13)</option>
+      <option value="P2">Passage 2 (Q14–26)</option>
+      <option value="P3">Passage 3 (Q27–40)</option>
+    </select>
+    <select id="progFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả tiến độ</option>
+      <option value="TODO">Chưa làm</option>
+      <option value="DONE">Đang làm / Đã làm</option>
+    </select>
+    <button type="button" class="ctrl-btn primary" onclick="openRandomTest()">Chọn ngẫu nhiên</button>
+    <button type="button" class="ctrl-btn" onclick="resetFilters()">Đặt lại</button>
+  </div>
+  <div class="status-bar">
+    <span id="filterInfo"></span>
+    <span>Tiến độ được tự động lưu trên trình duyệt của bạn</span>
+  </div>
+  <div id="listContainer">
+    <div class="topic-block" data-topic="02_Travel_Tourism_and_Exploration"><div class="topic-head"><span>File 02 — 02. Travel, Tourism &amp; Exploration (Du lịch &amp; Thám hiểm)</span></div><div class="table-wrap"><table><thead><tr><th class="col-code">Mã bài</th><th>Phạm vi</th><th>Tên bài đọc</th><th>Trạng thái</th><th>Số câu</th><th>Tiến độ</th><th>Thao tác</th></tr></thead><tbody><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p01 bondi q1–13 luyện đọc tự do chờ đáp án t/f/ng short answer" data-status="PR" data-passage="P1" data-key="ielts_r_02_p01" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P01</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Bondi</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P01_Bondi.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p02 bondi beach q1–13 có đáp án tự chấm t/f/ng short answer completion" data-status="AK" data-passage="P1" data-key="ielts_r_02_p02" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P02</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Bondi Beach</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Short Answer</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P02_Bondi_Beach.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p03 conquering the south pole q1–13 luyện đọc tự do chờ đáp án t/f/ng completion" data-status="PR" data-passage="P1" data-key="ielts_r_02_p03" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P03</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Conquering the South Pole</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P03_Conquering_the_South_Pole.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p04 roman shipbuilding and navigation q1–13 luyện đọc tự do chờ đáp án t/f/ng completion" data-status="PR" data-passage="P1" data-key="ielts_r_02_p04" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P04</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Roman shipbuilding and navigation</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P04_Roman_shipbuilding_and_navigation.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p05 the extraordinary watkin tench q1–13 có đáp án tự chấm t/f/ng short answer" data-status="AK" data-passage="P1" data-key="ielts_r_02_p05" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P05</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>The Extraordinary Watkin Tench</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P05_The_Extraordinary_Watkin_Tench.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p06 voyage of going beyond the blue line q1–13 luyện đọc tự do chờ đáp án t/f/ng completion short answer" data-status="PR" data-passage="P1" data-key="ielts_r_02_p06" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P06</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Voyage of Going Beyond the Blue Line</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P06_Voyage_of_Going_Beyond_the_Blue_Line.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p07 voyage of going: beyond the blue line 2 q1–13 có đáp án tự chấm t/f/ng completion short answer" data-status="AK" data-passage="P1" data-key="ielts_r_02_p07" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P07</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Voyage of Going: beyond the blue line 2</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P07_Voyage_of_Going_beyond_the_blue_line_2.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p08 world ecotourism in the developing courtiers q1–13 có đáp án tự chấm matching completion" data-status="AK" data-passage="P1" data-key="ielts_r_02_p08" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P08</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>World Ecotourism in the developing courtiers</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P08_World_Ecotourism_in_the_developing_courtie.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p09 eco-resort management practices q14–26 có đáp án tự chấm mcq completion multi-choice" data-status="AK" data-passage="P2" data-key="ielts_r_02_p09" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P09</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Eco-Resort Management Practices</strong><div class="qtypes"><span class="qtype-tag">MCQ</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Multi-Choice</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P09_Eco_Resort_Management_Practices.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p10 extraterrestrial national park q1–13 có đáp án tự chấm t/f/ng matching" data-status="AK" data-passage="P1" data-key="ielts_r_02_p10" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P10</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Extraterrestrial National Park</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P10_Extraterrestrial_National_Park.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p11 the final frontier for tourism q1–13 có đáp án tự chấm headings matching t/f/ng" data-status="AK" data-passage="P1" data-key="ielts_r_02_p11" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P11</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>The Final Frontier for Tourism</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Matching</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P11_The_Final_Frontier_for_Tourism.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p12 beyond the blue line q27–40 có đáp án tự chấm completion mcq t/f/ng" data-status="AK" data-passage="P3" data-key="ielts_r_02_p12" data-qcount="14" data-prog="TODO"><td class="code-cell">02_P12</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Beyond the Blue Line</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">MCQ</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P12_Beyond_the_Blue_Line.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p13 travel accounts q28–40 có đáp án tự chấm completion mcq" data-status="AK" data-passage="P3" data-key="ielts_r_02_p13" data-qcount="13" data-prog="TODO"><td class="code-cell">02_P13</td><td class="range-cell">Q28–40</td><td class="title-cell"><strong>Travel Accounts</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P13_Travel_Accounts.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p14 a new voyage round the world q27–40 luyện đọc tự do chờ đáp án mcq completion y/n/ng" data-status="PR" data-passage="P3" data-key="ielts_r_02_p14" data-qcount="14" data-prog="TODO"><td class="code-cell">02_P14</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>A New Voyage Round the World</strong><div class="qtypes"><span class="qtype-tag">MCQ</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Y/N/NG</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P14_A_New_Voyage_Round_the_World.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p15 how to clean a beach q27–40 luyện đọc tự do chờ đáp án y/n/ng completion mcq" data-status="PR" data-passage="P3" data-key="ielts_r_02_p15" data-qcount="14" data-prog="TODO"><td class="code-cell">02_P15</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>How to clean a beach</strong><div class="qtypes"><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">Completion</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P15_How_to_clean_a_beach.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p16 pacific navigation and voyaging q32–40 luyện đọc tự do chờ đáp án mcq matching" data-status="PR" data-passage="P3" data-key="ielts_r_02_p16" data-qcount="9" data-prog="TODO"><td class="code-cell">02_P16</td><td class="range-cell">Q32–40</td><td class="title-cell"><strong>Pacific Navigation and Voyaging</strong><div class="qtypes"><span class="qtype-tag">MCQ</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">9 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P16_Pacific_Navigation_and_Voyaging.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p17 travelling plants q27–40 luyện đọc tự do chờ đáp án matching completion mcq" data-status="PR" data-passage="P3" data-key="ielts_r_02_p17" data-qcount="14" data-prog="TODO"><td class="code-cell">02_P17</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Travelling Plants</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P17_Travelling_Plants.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p18 alfred wegener: science, exploration and the theory of continental drift q27–40 luyện đọc tự do chờ đáp án y/n/ng completion mcq" data-status="PR" data-passage="P3" data-key="ielts_r_02_p18" data-qcount="14" data-prog="TODO"><td class="code-cell">02_P18</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Alfred Wegener: science, exploration and the theory of continental drift</strong><div class="qtypes"><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">Completion</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P18_Alfred_Wegener_science_exploration_and_the.html">Làm bài</a></td></tr><tr data-search="file 02 — 02. travel, tourism &amp; exploration (du lịch &amp; thám hiểm) 02_p19 the exploration of mars q27–40 có đáp án tự chấm matching mcq t/f/ng" data-status="AK" data-passage="P3" data-key="ielts_r_02_p19" data-qcount="14" data-prog="TODO"><td class="code-cell">02_P19</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>The Exploration of Mars</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">MCQ</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="02_P19_The_Exploration_of_Mars.html">Làm bài</a></td></tr></tbody></table></div></div>
+  </div>
+  <div id="emptyState" class="empty-state">Không tìm thấy bài đọc phù hợp với bộ lọc hiện tại.</div>
+</div>
+<script>
+function readProgress(storageKey) {
+  try {
+    var raw = localStorage.getItem(storageKey);
+    if (!raw) return 0;
+    var parsed = JSON.parse(raw);
+    if (!parsed || !parsed.answers) return 0;
+    var count = 0;
+    Object.keys(parsed.answers).forEach(function(k) {
+      var v = parsed.answers[k];
+      if (Array.isArray(v)) {
+        if (v.length > 0) count++;
+      } else if (v !== null && v !== undefined && String(v).trim() !== '') {
+        count++;
+      }
+    });
+    return count;
+  } catch (e) {
+    return 0;
+  }
+}
+
+function hydrateProgress() {
+  document.querySelectorAll('tbody tr[data-key]').forEach(function(tr) {
+    var key = tr.dataset.key;
+    var total = parseInt(tr.dataset.qcount || '0', 10);
+    var done = readProgress(key);
+    var cell = tr.querySelector('.prog-cell');
+    if (done > 0) {
+      tr.dataset.prog = 'DONE';
+      if (cell) {
+        cell.innerHTML = '<span class="pill pill-done">Đã làm ' + done + '/' + total + '</span>';
+      }
+    } else {
+      tr.dataset.prog = 'TODO';
+      if (cell) {
+        cell.innerHTML = '<span class="prog-empty">Chưa làm</span>';
+      }
+    }
+  });
+}
+
+function filterTests() {
+  var q = (document.getElementById('qSearch').value || '').trim().toLowerCase();
+  var s = document.getElementById('sFilter').value;
+  var p = document.getElementById('pFilter').value;
+  var pr = document.getElementById('progFilter').value;
+
+  var visibleTotal = 0;
+  var totalAll = 0;
+
+  document.querySelectorAll('.topic-block').forEach(function(blk) {
+    var visibleInBlk = 0;
+    blk.querySelectorAll('tbody tr').forEach(function(tr) {
+      totalAll++;
+      var okSearch = !q || (tr.dataset.search || '').indexOf(q) !== -1;
+      var okStatus = (s === 'ALL' || tr.dataset.status === s);
+      var okPassage = (p === 'ALL' || tr.dataset.passage === p);
+      var okProg = (pr === 'ALL' || tr.dataset.prog === pr);
+      var ok = okSearch && okStatus && okPassage && okProg;
+      tr.style.display = ok ? '' : 'none';
+      if (ok) {
+        visibleInBlk++;
+        visibleTotal++;
+      }
+    });
+    blk.style.display = visibleInBlk > 0 ? '' : 'none';
+  });
+
+  var info = document.getElementById('filterInfo');
+  if (info) {
+    info.textContent = 'Đang hiển thị ' + visibleTotal + ' / ' + totalAll + ' bài đọc';
+  }
+  var empty = document.getElementById('emptyState');
+  if (empty) {
+    empty.style.display = visibleTotal === 0 ? 'block' : 'none';
+  }
+}
+
+function resetFilters() {
+  document.getElementById('qSearch').value = '';
+  document.getElementById('sFilter').value = 'ALL';
+  document.getElementById('pFilter').value = 'ALL';
+  document.getElementById('progFilter').value = 'ALL';
+  filterTests();
+}
+
+function openRandomTest() {
+  var visibleLinks = [];
+  document.querySelectorAll('.topic-block').forEach(function(blk) {
+    if (blk.style.display === 'none') return;
+    blk.querySelectorAll('tbody tr').forEach(function(tr) {
+      if (tr.style.display !== 'none') {
+        var a = tr.querySelector('a.open-btn');
+        if (a && a.getAttribute('href')) {
+          visibleLinks.push(a.getAttribute('href'));
+        }
+      }
+    });
+  });
+  if (visibleLinks.length === 0) return;
+  var pick = visibleLinks[Math.floor(Math.random() * visibleLinks.length)];
+  window.open(pick, '_blank');
+}
+
+window.addEventListener('DOMContentLoaded', function() {
+  hydrateProgress();
+  filterTests();
+});
+window.addEventListener('focus', function() {
+  hydrateProgress();
+  filterTests();
+});
+</script>
+</body>
+</html>

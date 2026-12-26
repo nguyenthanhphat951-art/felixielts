@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PREP 1 • Part 1 — Guitar Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.clip-status { font-size: 12px; font-weight: 600; color: var(--accent); min-width: 110px; }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+.q-content th { background: #f8fafc; }
+.q-sub { margin: 0 0 8px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.clip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
+.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.spk { color: var(--ink); }
+.clip-chip {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #bfdbfe;
+  background: #fff;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.clip-chip:hover { background: var(--accent); color: #fff; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #f8fafc;
+}
+.ev-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ev-q { font-size: 14px; }
+.ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
+.ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS PREP 1</span>
+    <span>L5: Mid-Course — Part 1 — Guitar Group</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="l02_2.html">← Bài trước</a>
+    <a class="btn btn-sm" href="l06_1.html">Bài sau →</a>
+  </div>
+</header>
+
+<div class="audio-dock">
+  <div class="audio-inner">
+    <audio id="player" controls preload="metadata" src="../audio/prep1/l05_1.m4a"></audio>
+    <div class="speed-group">
+      <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+      <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+      <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+      <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+    </div>
+    <span class="clip-status" id="clipStatus"></span>
+  </div>
+</div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Nghe theo câu</h2>
+    </div>
+    <div class="q-content"><p class="q-line">Listening &amp; Reading Consolidation Practice</p>
+<p class="q-line">Listening Part 1 — Guitar Group</p>
+<p class="q-inst">Questions 1 – 6</p>
+<p class="q-inst">Complete the form below.</p>
+<p class="q-inst">Write ONE WORD AND/OR A NUMBER for each answer.</p>
+<p class="q-line">Guitar Group</p>
+<div class="tbl-wrap"><table class="q-tbl"><tr><th>Coordinator:</th><th>Gary 1…………………</th></tr><tr><td>Level:</td><td>2…………………</td></tr><tr><td>Place:</td><td>the 3…………………<br>4………………… Street<br>First floor, Room T347</td></tr><tr><td>Time:</td><td>Thursday morning at 5…………………</td></tr><tr><td>Recommended website:</td><td>‘The perfect 6…………………’</td></tr></table></div>
+<p class="q-inst">Questions 7 – 10</p>
+<p class="q-inst">Complete the table below.</p>
+<p class="q-inst">Write ONE WORD ONLY for each answer.</p>
+<p class="q-line">A typical 45-minute guitar lesson</p>
+<div class="tbl-wrap"><table class="q-tbl"><tr><th>Time</th><th>Activity</th><th>Notes</th></tr><tr><td>5 minutes</td><td>tuning guitars</td><td>using an app or by 7…………………</td></tr><tr><td>10 minutes</td><td>strumming chords<br>using our thumbs</td><td>keeping time while the teacher is<br>8…………………</td></tr><tr><td>15 minutes</td><td>playing songs</td><td>often listening to a 9………………… of a<br>song</td></tr><tr><td>10 minutes</td><td>playing single notes<br>and simple tunes</td><td>playing together, then 10…………………</td></tr><tr><td>5 minutes</td><td>noting things to<br>practise at home</td><td></td></tr></table></div></div>
+    <div class="clip-bar"><button type="button" class="btn btn-sm clip-btn" data-start="78.6" data-end="91.6" data-q="1">▶ Q1</button><button type="button" class="btn btn-sm clip-btn" data-start="127.1" data-end="140.1" data-q="2">▶ Q2</button><button type="button" class="btn btn-sm clip-btn" data-start="153.2" data-end="166.2" data-q="3">▶ Q3</button><button type="button" class="btn btn-sm clip-btn" data-start="177.6" data-end="190.6" data-q="4">▶ Q4</button><button type="button" class="btn btn-sm clip-btn" data-start="201.4" data-end="214.4" data-q="5">▶ Q5</button><button type="button" class="btn btn-sm clip-btn" data-start="224.2" data-end="237.2" data-q="6">▶ Q6</button><button type="button" class="btn btn-sm clip-btn" data-start="289.4" data-end="302.4" data-q="7">▶ Q7</button><button type="button" class="btn btn-sm clip-btn" data-start="334.0" data-end="347.0" data-q="8">▶ Q8</button><button type="button" class="btn btn-sm clip-btn" data-start="356.6" data-end="369.6" data-q="9">▶ Q9</button><button type="button" class="btn btn-sm clip-btn" data-start="409.2" data-end="422.2" data-q="10">▶ Q10</button></div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="1">
+          <label class="ans-q" for="in-1">Q1</label>
+          <input type="text" id="in-1" class="ans-input" data-q="1" placeholder="Coordinator surname: Gary ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="78.6" data-end="91.6" data-q="1">▶</button>
+          <span class="ans-fb" id="fb-1"></span>
+        </div>
+        <div class="ans-row" data-q="2">
+          <label class="ans-q" for="in-2">Q2</label>
+          <input type="text" id="in-2" class="ans-input" data-q="2" placeholder="Level: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="127.1" data-end="140.1" data-q="2">▶</button>
+          <span class="ans-fb" id="fb-2"></span>
+        </div>
+        <div class="ans-row" data-q="3">
+          <label class="ans-q" for="in-3">Q3</label>
+          <input type="text" id="in-3" class="ans-input" data-q="3" placeholder="Place: ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="153.2" data-end="166.2" data-q="3">▶</button>
+          <span class="ans-fb" id="fb-3"></span>
+        </div>
+        <div class="ans-row" data-q="4">
+          <label class="ans-q" for="in-4">Q4</label>
+          <input type="text" id="in-4" class="ans-input" data-q="4" placeholder="Street: ___ Street" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="177.6" data-end="190.6" data-q="4">▶</button>
+          <span class="ans-fb" id="fb-4"></span>
+        </div>
+        <div class="ans-row" data-q="5">
+          <label class="ans-q" for="in-5">Q5</label>
+          <input type="text" id="in-5" class="ans-input" data-q="5" placeholder="Time: ___ am" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="201.4" data-end="214.4" data-q="5">▶</button>
+          <span class="ans-fb" id="fb-5"></span>
+        </div>
+        <div class="ans-row" data-q="6">
+          <label class="ans-q" for="in-6">Q6</label>
+          <input type="text" id="in-6" class="ans-input" data-q="6" placeholder="Bring own ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="224.2" data-end="237.2" data-q="6">▶</button>
+          <span class="ans-fb" id="fb-6"></span>
+        </div>
+        <div class="ans-row" data-q="7">
+          <label class="ans-q" for="in-7">Q7</label>
+          <input type="text" id="in-7" class="ans-input" data-q="7" placeholder="Play by ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="289.4" data-end="302.4" data-q="7">▶</button>
+          <span class="ans-fb" id="fb-7"></span>
+        </div>
+        <div class="ans-row" data-q="8">
+          <label class="ans-q" for="in-8">Q8</label>
+          <input type="text" id="in-8" class="ans-input" data-q="8" placeholder="Keep time by ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="334.0" data-end="347.0" data-q="8">▶</button>
+          <span class="ans-fb" id="fb-8"></span>
+        </div>
+        <div class="ans-row" data-q="9">
+          <label class="ans-q" for="in-9">Q9</label>
+          <input type="text" id="in-9" class="ans-input" data-q="9" placeholder="Make a ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="356.6" data-end="369.6" data-q="9">▶</button>
+          <span class="ans-fb" id="fb-9"></span>
+        </div>
+        <div class="ans-row" data-q="10">
+          <label class="ans-q" for="in-10">Q10</label>
+          <input type="text" id="in-10" class="ans-input" data-q="10" placeholder="Practise ___" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="409.2" data-end="422.2" data-q="10">▶</button>
+          <span class="ans-fb" id="fb-10"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <div class=" tr-line" id="tr-line-0"><span><strong class="spk">WOMAN:</strong> Hi, Coleman. How are you?</span></div>
+<div class=" tr-line" id="tr-line-1"><span><strong class="spk">MAN:</strong> Good, thanks.</span></div>
+<div class=" tr-line" id="tr-line-2"><span><strong class="spk">WOMAN:</strong> I wanted to have a chat with you because our friend Josh told me that you&#x27;ve joined a guitar group, and it sounds interesting. I&#x27;d really like to learn myself.</span></div>
+<div class=" tr-line" id="tr-line-3"><span><strong class="spk">MAN:</strong> Why don&#x27;t you come along? I&#x27;m sure there&#x27;s room for another person.</span></div>
+<div class=" tr-line" id="tr-line-4"><span><strong class="spk">WOMAN:</strong> Really? So, who runs the classes?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-5"><button type="button" class="clip-chip" data-start="78.6" data-end="91.6" data-q="1">▶ Q1</button><span><strong class="spk">MAN:</strong> He&#x27;s called a coordinator. His name&#x27;s Gary Mathieson.</span></div>
+<div class=" tr-line" id="tr-line-6"><span><strong class="spk">WOMAN:</strong> Let me note that down. Gary... how do you spell his surname?</span></div>
+<div class=" tr-line" id="tr-line-7"><span><strong class="spk">MAN:</strong> It&#x27;s M-A-T-H-I-E-S-O-N.</span></div>
+<div class=" tr-line" id="tr-line-8"><span><strong class="spk">WOMAN:</strong> Right, thanks.</span></div>
+<div class=" tr-line" id="tr-line-9"><span><strong class="spk">MAN:</strong> He&#x27;s retired, actually, but he&#x27;s a really nice guy, and he used to play in a lot of bands.</span></div>
+<div class=" tr-line" id="tr-line-10"><span><strong class="spk">WOMAN:</strong> Thanks. So, how long have you been going?</span></div>
+<div class=" tr-line" id="tr-line-11"><span><strong class="spk">MAN:</strong> About a month now.</span></div>
+<div class=" tr-line" id="tr-line-12"><span><strong class="spk">WOMAN:</strong> And could you play anything before you started?</span></div>
+<div class=" tr-line" id="tr-line-13"><span><strong class="spk">MAN:</strong> I knew a few chords, but that&#x27;s all.</span></div>
+<div class=" tr-line" id="tr-line-14"><span><strong class="spk">WOMAN:</strong> I&#x27;m sure everyone will be better than me.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-15"><button type="button" class="clip-chip" data-start="127.1" data-end="140.1" data-q="2">▶ Q2</button><span><strong class="spk">MAN:</strong> That&#x27;s what I thought too. When I first spoke to Gary on the phone, he said it was a class for beginners, but I was still worried that everyone would be better than me. But we were all equally hopeless.</span></div>
+<div class=" tr-line" id="tr-line-16"><span><strong class="spk">WOMAN:</strong> Oh, that&#x27;s reassuring. So, where do you meet?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-17"><button type="button" class="clip-chip" data-start="153.2" data-end="166.2" data-q="3">▶ Q3</button><span><strong class="spk">MAN:</strong> Well, when I joined the group, they were meeting in Gary&#x27;s home. But as the group got bigger, he decided to book a room at the college in town. I prefer going there.</span></div>
+<div class=" tr-line" id="tr-line-18"><span><strong class="spk">WOMAN:</strong> I know that place. I used to go to tap-dancing classes there when I was at secondary school. I haven&#x27;t been since, though, and I can&#x27;t remember what road it&#x27;s in. Is it Lock Street?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-19"><button type="button" class="clip-chip" data-start="177.6" data-end="190.6" data-q="4">▶ Q4</button><span><strong class="spk">MAN:</strong> It&#x27;s just beyond there, at the bottom of New Street, near the city roundabout.</span></div>
+<div class=" tr-line" id="tr-line-20"><span><strong class="spk">WOMAN:</strong> Yes, of course.</span></div>
+<div class=" tr-line" id="tr-line-21"><span><strong class="spk">MAN:</strong> The guitar club is on the first floor in room T347.</span></div>
+<div class=" tr-line" id="tr-line-22"><span><strong class="spk">WOMAN:</strong> Right. And when do you meet? Is it at the weekend?</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-23"><button type="button" class="clip-chip" data-start="201.4" data-end="214.4" data-q="5">▶ Q5</button><span><strong class="spk">MAN:</strong> We meet on Thursdays. It used to be 10:30, and that suited me well, but now we meet at 11:00. The class that&#x27;s in there before us asked if they could have the room for another 30 minutes.</span></div>
+<div class=" tr-line" id="tr-line-24"><span><strong class="spk">WOMAN:</strong> Oh, I see. Well, I&#x27;d love to come, but I don&#x27;t have a guitar.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-25"><button type="button" class="clip-chip" data-start="224.2" data-end="237.2" data-q="6">▶ Q6</button><span><strong class="spk">MAN:</strong> Well, you can always buy a second-hand one. There&#x27;s a website called The Perfect Instrument that sells all kinds of guitars, violins and so on. I&#x27;m sure you&#x27;ll find something there.</span></div>
+<div class=" tr-line" id="tr-line-26"><span><strong class="spk">WOMAN:</strong> So, what&#x27;s a typical lesson like with Gary?</span></div>
+<div class=" tr-line" id="tr-line-27"><span><strong class="spk">MAN:</strong> Well, he always starts by getting us to tune our guitars. That takes about five minutes.</span></div>
+<div class=" tr-line" id="tr-line-28"><span><strong class="spk">WOMAN:</strong> Uh-huh.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-29"><button type="button" class="clip-chip" data-start="289.4" data-end="302.4" data-q="7">▶ Q7</button><span><strong class="spk">MAN:</strong> Some people have an app they use, but others do it by ear. Gary goes round and helps them. And while he&#x27;s doing that, he tells us what he&#x27;s going to do during the lesson.</span></div>
+<div class=" tr-line" id="tr-line-30"><span><strong class="spk">WOMAN:</strong> Right.</span></div>
+<div class=" tr-line" id="tr-line-31"><span><strong class="spk">MAN:</strong> First, we usually spend about ten minutes doing some strumming.</span></div>
+<div class=" tr-line" id="tr-line-32"><span><strong class="spk">WOMAN:</strong> So, is that using—oh, what are they called—plectrums?</span></div>
+<div class=" tr-line" id="tr-line-33"><span><strong class="spk">MAN:</strong> No, we just use our thumbs.</span></div>
+<div class=" tr-line" id="tr-line-34"><span><strong class="spk">WOMAN:</strong> Ah, much easier.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-35"><button type="button" class="clip-chip" data-start="334.0" data-end="347.0" data-q="8">▶ Q8</button><span><strong class="spk">MAN:</strong> Gary reminds us where to put our fingers for each chord, and then we play them together. Sometimes we all just start laughing because we&#x27;re so bad at keeping time. So Gary starts clapping to help us.</span></div>
+<div class=" tr-line" id="tr-line-36"><span><strong class="spk">WOMAN:</strong> Do you learn to play any songs?</span></div>
+<div class=" tr-line" id="tr-line-37"><span><strong class="spk">MAN:</strong> Yes, we do at least one song with words and chords. I mean, that&#x27;s harder than you think.</span></div>
+<div class=" tr-line" id="tr-line-38"><span><strong class="spk">WOMAN:</strong> Oh, I&#x27;m sure it is.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-39"><button type="button" class="clip-chip" data-start="356.6" data-end="369.6" data-q="9">▶ Q9</button><span><strong class="spk">MAN:</strong> That part of the lesson takes about 15 minutes. He often brings a recording of the song and plays it to us first. Then he hands out the song, and if there&#x27;s a new chord in it, we practise that before we play it together, but really slowly.</span></div>
+<div class=" tr-line" id="tr-line-40"><span><strong class="spk">WOMAN:</strong> Do you do any finger picking?</span></div>
+<div class=" tr-line" id="tr-line-41"><span><strong class="spk">MAN:</strong> That&#x27;s the last ten minutes of the lesson, when we pick out the individual notes from a tune he&#x27;s made up. It&#x27;s always quite simple.</span></div>
+<div class=" tr-line" id="tr-line-42"><span><strong class="spk">WOMAN:</strong> That must be hard, though.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-43"><button type="button" class="clip-chip" data-start="409.2" data-end="422.2" data-q="10">▶ Q10</button><span><strong class="spk">MAN:</strong> Oh, it is. But people like it because they can really concentrate. And if we&#x27;re all playing well, it sounds quite impressive. The only trouble is that he sometimes gets us to play one at a time—you know, alone.</span></div>
+<div class=" tr-line" id="tr-line-44"><span><strong class="spk">WOMAN:</strong> Oh, that&#x27;s scary.</span></div>
+<div class=" tr-line" id="tr-line-45"><span><strong class="spk">MAN:</strong> Mm, it is. But I&#x27;ve got used to it now. At the end, he spends about five minutes telling us what to practise for the following week.</span></div>
+<div class=" tr-line" id="tr-line-46"><span><strong class="spk">WOMAN:</strong> Well, thanks, Coleman. I&#x27;ll go and have a look at that website, I think.</span></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"1": "Mathieson", "2": "beginners", "3": "college", "4": "New", "5": "11 / eleven (am)", "6": "instrument", "7": "ear", "8": "clapping", "9": "recording", "10": "alone"};
+const player = document.getElementById('player');
+const clipStatus = document.getElementById('clipStatus');
+let activeEnd = null;
+
+function skip(sec) {
+  activeEnd = null;
+  clipStatus.textContent = '';
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+function playClip(start, end, q) {
+  activeEnd = parseFloat(end);
+  clipStatus.textContent = 'Đang phát Q' + q;
+  const doSeek = () => {
+    player.currentTime = parseFloat(start);
+    player.play().catch(() => {});
+  };
+  if (player.readyState >= 1) doSeek();
+  else player.addEventListener('loadedmetadata', doSeek, { once: true });
+}
+
+player.addEventListener('timeupdate', () => {
+  if (activeEnd !== null && player.currentTime >= activeEnd) {
+    player.pause();
+    activeEnd = null;
+    clipStatus.textContent = '';
+  }
+});
+
+document.querySelectorAll('.clip-btn, .clip-chip').forEach(btn => {
+  btn.addEventListener('click', () => playClip(btn.dataset.start, btn.dataset.end, btn.dataset.q));
+});
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/\ba\.?\s*m\.?\b/g, 'am')
+    .replace(/\bp\.?\s*m\.?\b/g, 'pm')
+    .replace(/(\d)(am|pm)\b/g, '$1 $2')
+    .replace(/(\d):(\d)/g, '$1.$2')
+    .replace(/(\d)\.(\d)/g, '$1__DOT__$2')
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/__DOT__/g, '.')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addNormalized = (v) => {
+    const n = norm(v);
+    if (!n) return;
+    out.add(n);
+    if (/^\d+\.\d*0$/.test(n)) out.add(n.replace(/\.?0+$/, ''));
+  };
+  const addWithParens = (p) => {
+    addNormalized(p.replace(/[()]/g, ''));
+    addNormalized(p.replace(/\([^)]*\)/g, ''));
+  };
+  const tailParen = parts.length > 1 ? parts[parts.length - 1].match(/\(([^)]+)\)\s*$/) : null;
+  parts.forEach(p => {
+    addWithParens(p);
+    if (tailParen && !p.includes('(')) {
+      addNormalized(p + ' ' + tailParen[1]);
+    }
+  });
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  // Support paired Choose-TWO questions sharing identical "X / Y" answer keys
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PREP 1 • Part 2 — Edelman Pottery (MCQ &amp; Choose TWO)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.clip-status { font-size: 12px; font-weight: 600; color: var(--accent); min-width: 110px; }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+.q-content th { background: #f8fafc; }
+.q-sub { margin: 0 0 8px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.clip-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
+.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.spk { color: var(--ink); }
+.clip-chip {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #bfdbfe;
+  background: #fff;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.clip-chip:hover { background: var(--accent); color: #fff; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #f8fafc;
+}
+.ev-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ev-q { font-size: 14px; }
+.ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
+.ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS PREP 1</span>
+    <span>L7: Leisure &amp; Arts — Part 2 — Edelman Pottery (MCQ &amp; Choose TWO)</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="l07_1.html">← Bài trước</a>
+    <a class="btn btn-sm" href="l10_1.html">Bài sau →</a>
+  </div>
+</header>
+
+<div class="audio-dock">
+  <div class="audio-inner">
+    <audio id="player" controls preload="metadata" src="../audio/prep1/l07_2.mp3"></audio>
+    <div class="speed-group">
+      <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+      <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+      <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+      <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+      <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+    </div>
+    <span class="clip-status" id="clipStatus"></span>
+  </div>
+</div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Nghe theo câu</h2>
+    </div>
+    <div class="q-content"><h4 class="q-sub">Part 2 — Edelman Pottery</h4>
+<p class="q-inst">Questions 11 – 16</p>
+<p class="q-inst">Choose the correct letter, A, B or C.</p>
+<p class="q-line">11 Heather says pottery differs from other art</p>
+<p class="q-line">forms because ____</p>
+<p class="q-line">A it lasts longer in the ground.</p>
+<p class="q-line">B it is practised by more people.</p>
+<p class="q-line">C it can be repaired more easily.</p>
+<p class="q-line">12 Archaeologists sometimes identify the use of</p>
+<p class="q-line">ancient pottery from</p>
+<p class="q-line">A the clay it was made with.</p>
+<p class="q-line">B the marks that are on it.</p>
+<p class="q-line">C the basic shape of it.</p>
+<p class="q-line">13 Some people join Heather&#x27;s pottery class</p>
+<p class="q-line">because they want to</p>
+<p class="q-line">A create an item that looks very old.</p>
+<p class="q-line">B find something that they are good at.</p>
+<p class="q-line">C make something that will outlive them.</p>
+<p class="q-line">14 What does Heather value most about being a</p>
+<p class="q-line">potter?</p>
+<p class="q-line">A its calming effect</p>
+<p class="q-line">B its messy nature</p>
+<p class="q-line">C its physical benefits</p>
+<p class="q-line">15 Most of the visitors to Edelman Pottery</p>
+<p class="q-line">A bring friends to join courses.</p>
+<p class="q-line">B have never made a pot before.</p>
+<p class="q-line">C try to learn techniques too quickly.</p>
+<p class="q-line">16 Heather reminds her visitors that they</p>
+<p class="q-line">should</p>
+<p class="q-line">A put on their aprons.</p>
+<p class="q-line">B change their clothes.</p>
+<p class="q-line">C take off their jewellery</p>
+<p class="q-inst">Questions 17 and 18</p>
+<p class="q-inst">Choose TWO letters, A-E.</p>
+<p class="q-line">Which TWO things does Heather explain about</p>
+<p class="q-line">kilns?</p>
+<p class="q-line">A what their function is</p>
+<p class="q-line">B when they were invented</p>
+<p class="q-line">C ways of keeping them safe</p>
+<p class="q-line">D where to put one in your home</p>
+<p class="q-line">E what some people use instead of one</p>
+<p class="q-inst">Questions 19 and 20</p>
+<p class="q-inst">Choose TWO letters, A-E.</p>
+<p class="q-line">Which TWO points does Heather make about a</p>
+<p class="q-line">potter&#x27;s tools?</p>
+<p class="q-line">A Some are hard to hold.</p>
+<p class="q-line">B Some are worth buying.</p>
+<p class="q-line">C Some are essential items.</p>
+<p class="q-line">D Some have memorable names.</p>
+<p class="q-line">E Some are available for use by participants.</p></div>
+    <div class="clip-bar"><button type="button" class="btn btn-sm clip-btn" data-start="94.0" data-end="124.0" data-q="11">▶ Q11</button><button type="button" class="btn btn-sm clip-btn" data-start="124.0" data-end="154.0" data-q="12">▶ Q12</button><button type="button" class="btn btn-sm clip-btn" data-start="154.0" data-end="184.0" data-q="13">▶ Q13</button><button type="button" class="btn btn-sm clip-btn" data-start="184.0" data-end="214.0" data-q="14">▶ Q14</button><button type="button" class="btn btn-sm clip-btn" data-start="214.0" data-end="241.0" data-q="15">▶ Q15</button><button type="button" class="btn btn-sm clip-btn" data-start="241.0" data-end="266.4" data-q="16">▶ Q16</button><button type="button" class="btn btn-sm clip-btn" data-start="318.0" data-end="386.0" data-q="17-18">▶ Q17-18</button><button type="button" class="btn btn-sm clip-btn" data-start="392.0" data-end="469.4" data-q="19-20">▶ Q19-20</button></div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="11">
+          <label class="ans-q" for="in-11">Q11</label>
+          <input type="text" id="in-11" class="ans-input" data-q="11" placeholder="Question 11 (A/B/C)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="94.0" data-end="124.0" data-q="11">▶</button>
+          <span class="ans-fb" id="fb-11"></span>
+        </div>
+        <div class="ans-row" data-q="12">
+          <label class="ans-q" for="in-12">Q12</label>
+          <input type="text" id="in-12" class="ans-input" data-q="12" placeholder="Question 12 (A/B/C)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="124.0" data-end="154.0" data-q="12">▶</button>
+          <span class="ans-fb" id="fb-12"></span>
+        </div>
+        <div class="ans-row" data-q="13">
+          <label class="ans-q" for="in-13">Q13</label>
+          <input type="text" id="in-13" class="ans-input" data-q="13" placeholder="Question 13 (A/B/C)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="154.0" data-end="184.0" data-q="13">▶</button>
+          <span class="ans-fb" id="fb-13"></span>
+        </div>
+        <div class="ans-row" data-q="14">
+          <label class="ans-q" for="in-14">Q14</label>
+          <input type="text" id="in-14" class="ans-input" data-q="14" placeholder="Question 14 (A/B/C)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="184.0" data-end="214.0" data-q="14">▶</button>
+          <span class="ans-fb" id="fb-14"></span>
+        </div>
+        <div class="ans-row" data-q="15">
+          <label class="ans-q" for="in-15">Q15</label>
+          <input type="text" id="in-15" class="ans-input" data-q="15" placeholder="Question 15 (A/B/C)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="214.0" data-end="241.0" data-q="15">▶</button>
+          <span class="ans-fb" id="fb-15"></span>
+        </div>
+        <div class="ans-row" data-q="16">
+          <label class="ans-q" for="in-16">Q16</label>
+          <input type="text" id="in-16" class="ans-input" data-q="16" placeholder="Question 16 (A/B/C)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="241.0" data-end="266.4" data-q="16">▶</button>
+          <span class="ans-fb" id="fb-16"></span>
+        </div>
+        <div class="ans-row" data-q="17-18">
+          <label class="ans-q" for="in-17-18">Q17-18</label>
+          <input type="text" id="in-17-18" class="ans-input" data-q="17-18" placeholder="Questions 17 &amp; 18 — Choose TWO (A–E)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="318.0" data-end="386.0" data-q="17-18">▶</button>
+          <span class="ans-fb" id="fb-17-18"></span>
+        </div>
+        <div class="ans-row" data-q="19-20">
+          <label class="ans-q" for="in-19-20">Q19-20</label>
+          <input type="text" id="in-19-20" class="ans-input" data-q="19-20" placeholder="Questions 19 &amp; 20 — Choose TWO (A–E)" autocomplete="off">
+          <button type="button" class="btn btn-sm clip-btn" data-start="392.0" data-end="469.4" data-q="19-20">▶</button>
+          <span class="ans-fb" id="fb-19-20"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <div class=" tr-line" id="tr-line-0"><span><strong class="spk">HEATHER:</strong> Hello and welcome. My name&#x27;s Heather McCallum, and I&#x27;m one of the potters who work here at Edelman Pottery. Before we go into the workshop, I just want to say a bit about the craft of pottery. Then we&#x27;ll have a look at the equipment, and you can try making a pot of your own.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-1"><button type="button" class="clip-chip" data-start="94.0" data-end="124.0" data-q="11">▶ Q11</button><span>Like many people, I&#x27;m sure you know that pottery as an art form is tens of thousands of years old. And we know this because it stands the test of time. Things like baskets and pictures don&#x27;t survive in the earth in the same way that pots do. And even if ancient pots are found in small pieces, they still provide a lot of information about the past.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-2"><button type="button" class="clip-chip" data-start="124.0" data-end="154.0" data-q="12">▶ Q12</button><span>There&#x27;s no doubt that pottery has given archaeologists a fascinating insight into how ancient humans lived. The shape of an artefact may have been lost, but archaeologists can tell whether the pots were for, say, storage or cooking, by examining the impressions on the clay – the scratches from tools. And the clay itself can reveal where the pots came from.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-3"><button type="button" class="clip-chip" data-start="154.0" data-end="184.0" data-q="13">▶ Q13</button><span>When I ask people why they want to take a pottery class with me, they sometimes talk about these things. Like our ancestors, they hope that something they create will also last longer than they do – that their work, whether it is good or not, might say something about humanity many years after their death.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-4"><button type="button" class="clip-chip" data-start="184.0" data-end="214.0" data-q="14">▶ Q14</button><span>Of course, you will all have your own reasons for coming here. As far as I&#x27;m concerned, what I love most is the concentration you need to make a good pot. That focus takes you away from the stresses of everyday life. If you&#x27;re elderly, it&#x27;s also good exercise for hands and wrists and helps with arthritis. And of course, it&#x27;s a fun activity for children because it&#x27;s so messy.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-5"><button type="button" class="clip-chip" data-start="214.0" data-end="241.0" data-q="15">▶ Q15</button><span>Here at Edelman Pottery, we show you some of the basic pottery techniques so that you can use these to create whatever you wish – a gift for a friend, perhaps. Like nearly everyone who comes here, I&#x27;m sure this is the first time you will have tried the art, so we&#x27;ll keep things simple today.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-6"><button type="button" class="clip-chip" data-start="241.0" data-end="266.4" data-q="16">▶ Q16</button><span>Now, before we move on, can I just say a word about what you&#x27;re wearing? As we said in our email, please remove any watches, necklaces, etc., and put them somewhere safe. If you have long hair, do tie it back now. We&#x27;ll provide aprons later, but I trust your clothes are old, but comfortable – not your favourite T-shirt or jeans.</span></div>
+<div class=" tr-line" id="tr-line-7"><span>So, now we&#x27;re in the workshop. Have a look around; there&#x27;s a lot going on. To make pottery that will last, you need a potter&#x27;s wheel, a kiln – which is basically a very hot oven where you fire the pottery – and some tools.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-8"><button type="button" class="clip-chip" data-start="318.0" data-end="386.0" data-q="17-18">▶ Q17-18</button><span>So, first, the kiln. If you look over in the far corner, you&#x27;ll see one of ours. Since their invention, kilns have changed very little, though in the past 20 years a lot of progress has been made in temperature control. Basically, a kiln removes the water from clay at temperatures of around 1,000 degrees Celsius. This allows anything you&#x27;ve made to set permanently in shape.</span></div>
+<div class=" tr-line" id="tr-line-9"><span>It&#x27;s a pretty ugly, heavy object that&#x27;s hard to keep in a house or flat, so most people don&#x27;t have one. You may think, &quot;Can&#x27;t I use my oven?&quot; Well, that&#x27;s possible, but domestic ovens don&#x27;t really get hot enough, and eventually the clay will crack and fall apart. Some people fire pottery in a fire pit outside, but bear in mind that can be dangerous. You also need to know about safety procedures for kilns, as they release toxic compounds into the air.</span></div>
+<div class=" tr-line tr-has-ans" id="tr-line-10"><button type="button" class="clip-chip" data-start="392.0" data-end="469.4" data-q="19-20">▶ Q19-20</button><span>Every potter needs a potter&#x27;s wheel. This machine is used to shape the clay into an object with circular walls or sides, such as a bowl. Its invention revolutionised the pottery industry, allowing multiple items to be produced in a day.</span></div>
+<div class=" tr-line" id="tr-line-11"><span>Lastly, there are a number of different tools that potters use, depending on what they want to make. When you start, your hands can make all kinds of shapes and curves without relying on a sculpting tool. However, there are some basic tools that you will need to handle the clay on the wheel. Some look very strange and have even odder names that you may find hard to remember. Rather than go through them all now, I&#x27;ll just name a few tools as we go along. We can provide these, and I wouldn&#x27;t recommend spending money on them yet.</span></div>
+<div class=" tr-line" id="tr-line-12"><span>So, let&#x27;s try making a pot of your own. If you sit down...</span></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"11": "A", "12": "B", "13": "C", "14": "A", "15": "B", "16": "C", "17-18": "A, E", "19-20": "C, E"};
+const player = document.getElementById('player');
+const clipStatus = document.getElementById('clipStatus');
+let activeEnd = null;
+
+function skip(sec) {
+  activeEnd = null;
+  clipStatus.textContent = '';
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+function playClip(start, end, q) {
+  activeEnd = parseFloat(end);
+  clipStatus.textContent = 'Đang phát Q' + q;
+  const doSeek = () => {
+    player.currentTime = parseFloat(start);
+    player.play().catch(() => {});
+  };
+  if (player.readyState >= 1) doSeek();
+  else player.addEventListener('loadedmetadata', doSeek, { once: true });
+}
+
+player.addEventListener('timeupdate', () => {
+  if (activeEnd !== null && player.currentTime >= activeEnd) {
+    player.pause();
+    activeEnd = null;
+    clipStatus.textContent = '';
+  }
+});
+
+document.querySelectorAll('.clip-btn, .clip-chip').forEach(btn => {
+  btn.addEventListener('click', () => playClip(btn.dataset.start, btn.dataset.end, btn.dataset.q));
+});
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addWithParens = (p) => {
+    out.add(norm(p.replace(/[()]/g, '')));
+    out.add(norm(p.replace(/\([^)]*\)/g, '')));
+  };
+  parts.forEach(addWithParens);
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  let total = 0;
+  // Support paired Choose-TWO questions sharing identical "X / Y" answer keys
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+
+    // Combined multi-letter input (e.g., data-q="11-12", key="C, E")
+    if (/^[a-z](?:\s*,\s*[a-z])+$/i.test(key.trim()) && q.includes('-')) {
+      const expected = [...new Set(key.toUpperCase().match(/[A-Z]/g) || [])];
+      total += expected.length;
+      const cleaned = String(inp.value || '').toUpperCase().replace(/\bAND\b/g, ' ').replace(/[^A-Z]+/g, ' ').trim();
+      let tokens = cleaned ? cleaned.split(/\s+/) : [];
+      if (tokens.length === 1 && tokens[0].length > 1 && tokens[0].length <= expected.length) {
+        tokens = tokens[0].split('');
+      }
+      const userLetters = [...new Set(tokens.filter(t => t.length === 1))];
+      const validFormat = tokens.length > 0 && tokens.every(t => t.length === 1) && userLetters.length <= expected.length;
+      const matched = validFormat ? userLetters.filter(l => expected.includes(l)).length : 0;
+      ok += matched;
+      if (matched === expected.length) {
+        inp.classList.add('ok');
+        fb.classList.add('ok');
+        fb.textContent = '✓ Đúng (' + matched + '/' + expected.length + ')';
+      } else if (matched > 0) {
+        inp.classList.add('bad');
+        fb.classList.add('bad');
+        fb.textContent = 'Đúng ' + matched + '/' + expected.length + ' — Đáp án: ' + key;
+      } else {
+        inp.classList.add('bad');
+        fb.classList.add('bad');
+        fb.textContent = '✗ ' + key;
+      }
+      return;
+    }
+
+    total += 1;
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      const pairId = Math.floor((Number(q) - 1) / 2);
+      const gKey = pairId + ':' + kNorm;
+      if (usedPair[gKey] === u) isOk = false;
+      else usedPair[gKey] = u;
+    }
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + total;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

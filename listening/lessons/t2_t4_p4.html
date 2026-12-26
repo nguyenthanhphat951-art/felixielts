@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TACTICS 2 • Test 4 Part 4 — Boar and Red Deer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+  --warn: #b45309;
+  --warn-bg: #fffbeb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.warn-chip {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--warn);
+  background: var(--warn-bg);
+  border: 1px solid #fde68a;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.drive-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.drive-note { font-size: 13px; color: var(--muted); }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content p { margin: 5px 0; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; display: block; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: top; }
+.q-content th { background: #f8fafc; font-weight: 600; }
+.q-sub { margin: 14px 0 6px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0 8px; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 6px 10px; border-radius: 8px; margin-bottom: 5px; font-size: 14px; background: #f8fafc; }
+.tr-divider {
+  margin: 12px 0 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.sub-head { margin: 16px 0 10px; font-size: 14.5px; color: var(--ink); border-top: 1px solid var(--border); padding-top: 12px; }
+.ak-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 11px;
+  background: #f8fafc;
+}
+.ev-q { font-size: 13.5px; }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS TACTICS 2</span>
+    <span>Test 4 • Part 4 — Boar and Red Deer</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="t2_t4_p3.html">← Bài trước</a>
+    <a class="btn btn-sm" href="o1_t1_p1.html">Bài sau →</a>
+  </div>
+</header>
+
+
+        <div class="audio-dock">
+          <div class="audio-inner">
+            <audio id="player" controls preload="metadata" src="../audio/tactics2/t2_t4_p4.mp3"></audio>
+            <div class="speed-group">
+              <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+              <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+              <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+              <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+            </div>
+            
+          </div>
+        </div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Trả lời</h2>
+    </div>
+    <div class="q-content"><h4 class="q-sub">Questions 31-40</h4>
+<p class="q-inst">Complete the notes below.</p>
+<p class="q-inst">Write ONE WORD ONLY for each answer.</p>
+<p>Boar and Red Deer</p>
+<p>Boar</p>
+<p>● Boar is not a 31______________ species.</p>
+<p>● Their number should be controlled as a result of their damage to the 32______________</p>
+<p>● They also spread 33______________</p>
+<p>● Law was passed regarding banning use of 34______________ in killing boars.</p>
+<p>● Measures should be taken to keep the boars in the 35______________ away from people in</p>
+<p>urban areas.</p>
+<p>● The early 1990s witnessed a signiﬁcant population rise of boars due to their escape</p>
+<p>from 36______________</p>
+<p>Red Deer</p>
+<p>● Red deer can also damage agricultural produce, such as grain and 37______________</p>
+<p>● In winter the red deer come out to the villages for 38______________</p>
+<p>● The number of deer remains stable for 39______________</p>
+<p>● Deer can have a devastating eﬀect on the local 40______________</p></div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="31">
+          <label class="ans-q" for="in-31">Q31</label>
+          <input type="text" id="in-31" class="ans-input" data-q="31" placeholder="Nhập đáp án Q31" autocomplete="off">
+          <span class="ans-fb" id="fb-31"></span>
+        </div>
+        <div class="ans-row" data-q="32">
+          <label class="ans-q" for="in-32">Q32</label>
+          <input type="text" id="in-32" class="ans-input" data-q="32" placeholder="Nhập đáp án Q32" autocomplete="off">
+          <span class="ans-fb" id="fb-32"></span>
+        </div>
+        <div class="ans-row" data-q="33">
+          <label class="ans-q" for="in-33">Q33</label>
+          <input type="text" id="in-33" class="ans-input" data-q="33" placeholder="Nhập đáp án Q33" autocomplete="off">
+          <span class="ans-fb" id="fb-33"></span>
+        </div>
+        <div class="ans-row" data-q="34">
+          <label class="ans-q" for="in-34">Q34</label>
+          <input type="text" id="in-34" class="ans-input" data-q="34" placeholder="Nhập đáp án Q34" autocomplete="off">
+          <span class="ans-fb" id="fb-34"></span>
+        </div>
+        <div class="ans-row" data-q="35">
+          <label class="ans-q" for="in-35">Q35</label>
+          <input type="text" id="in-35" class="ans-input" data-q="35" placeholder="Nhập đáp án Q35" autocomplete="off">
+          <span class="ans-fb" id="fb-35"></span>
+        </div>
+        <div class="ans-row" data-q="36">
+          <label class="ans-q" for="in-36">Q36</label>
+          <input type="text" id="in-36" class="ans-input" data-q="36" placeholder="Nhập đáp án Q36" autocomplete="off">
+          <span class="ans-fb" id="fb-36"></span>
+        </div>
+        <div class="ans-row" data-q="37">
+          <label class="ans-q" for="in-37">Q37</label>
+          <input type="text" id="in-37" class="ans-input" data-q="37" placeholder="Nhập đáp án Q37" autocomplete="off">
+          <span class="ans-fb" id="fb-37"></span>
+        </div>
+        <div class="ans-row" data-q="38">
+          <label class="ans-q" for="in-38">Q38</label>
+          <input type="text" id="in-38" class="ans-input" data-q="38" placeholder="Nhập đáp án Q38" autocomplete="off">
+          <span class="ans-fb" id="fb-38"></span>
+        </div>
+        <div class="ans-row" data-q="39">
+          <label class="ans-q" for="in-39">Q39</label>
+          <input type="text" id="in-39" class="ans-input" data-q="39" placeholder="Nhập đáp án Q39" autocomplete="off">
+          <span class="ans-fb" id="fb-39"></span>
+        </div>
+        <div class="ans-row" data-q="40">
+          <label class="ans-q" for="in-40">Q40</label>
+          <input type="text" id="in-40" class="ans-input" data-q="40" placeholder="Nhập đáp án Q40" autocomplete="off">
+          <span class="ans-fb" id="fb-40"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <p class="muted-note">Tài liệu gốc không kèm transcript; bảng đáp án chính thức của phần này:</p><div class="ak-grid">
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 31: <strong>protected</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 32: <strong>environment</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 33: <strong>diseases</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 34: <strong>poison</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 35: <strong>forest</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 36: <strong>captivity</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 37: <strong>potatoes</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 38: <strong>food</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 39: <strong>hunting</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 40: <strong>crops</strong></span>
+          </div>
+        </div></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"31": "protected", "36": "captivity", "32": "environment", "37": "potatoes", "33": "diseases", "38": "food", "34": "poison", "39": "hunting", "35": "forest", "40": "crops"};
+const player = document.getElementById('player');
+
+function skip(sec) {
+  if (!player) return;
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (player) player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addWithParens = (p) => {
+    out.add(norm(p.replace(/[()]/g, '')));
+    out.add(norm(p.replace(/\([^)]*\)/g, '')));
+  };
+  parts.forEach(addWithParens);
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

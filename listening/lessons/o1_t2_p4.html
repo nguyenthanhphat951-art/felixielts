@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OVERVIEW 1 • Test 2 Part 4 — Extinction of Species</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+  --warn: #b45309;
+  --warn-bg: #fffbeb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.warn-chip {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--warn);
+  background: var(--warn-bg);
+  border: 1px solid #fde68a;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.drive-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.drive-note { font-size: 13px; color: var(--muted); }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content p { margin: 5px 0; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; display: block; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: top; }
+.q-content th { background: #f8fafc; font-weight: 600; }
+.q-sub { margin: 14px 0 6px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0 8px; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 6px 10px; border-radius: 8px; margin-bottom: 5px; font-size: 14px; background: #f8fafc; }
+.tr-divider {
+  margin: 12px 0 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.sub-head { margin: 16px 0 10px; font-size: 14.5px; color: var(--ink); border-top: 1px solid var(--border); padding-top: 12px; }
+.ak-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 11px;
+  background: #f8fafc;
+}
+.ev-q { font-size: 13.5px; }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS OVERVIEW 1</span>
+    <span>Test 2 • Part 4 — Extinction of Species</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="o1_t2_p3.html">← Bài trước</a>
+    <a class="btn btn-sm" href="o1_t3_p1.html">Bài sau →</a>
+  </div>
+</header>
+
+
+        <div class="audio-dock">
+          <div class="audio-inner">
+            <audio id="player" controls preload="metadata" src="../audio/overview1/o1_t2_p4.mp3"></audio>
+            <div class="speed-group">
+              <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+              <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+              <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+              <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+            </div>
+            
+          </div>
+        </div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Trả lời</h2>
+    </div>
+    <div class="q-content"><h4 class="q-sub"><strong>Questions 31–40</strong></h4>
+<p class="q-inst">Complete the notes below.</p>
+<p class="q-inst">Write ONE WORD ONLY for each answer</p>
+<p>Extinction of Species</p>
+<p>Recent problems in Australia:</p>
+<p>• a species of parrot is under threat due to the production of wind energy</p>
+<p>• several species of <strong>31</strong> _____________ are at risk because of increased housing</p>
+<p>• loss of food source due to pesticides is affecting many animals, especially <strong>32</strong> _____________</p>
+<p>• Production of single crops like <strong>33</strong> _____________ is harming wildlife</p>
+<p>Attitude to endangered animals:</p>
+<p>• Can be influenced by the <strong>34</strong> _____________</p>
+<p>(e.g. the panda)</p>
+<p>• People are less concerned about smaller animals, e.g. <strong>35</strong> _____________</p>
+<p>• Some animals are ignored because they are viewed:</p>
+<p>a) with <strong>36</strong> _____________</p>
+<p>b) as our <strong>37</strong> _____________ in terms of food</p>
+<p>c) with disgust</p>
+<p>Reasons for preventing extinction:</p>
+<p>• to improve our knowledge of the ecosystem</p>
+<p>• the ecosystem needs to be <strong>38</strong> _____________ to be stable</p>
+<p>• some types of <strong>39</strong> _____________ can help to signal environmental problems</p>
+<p>• animals can help in medicine, e.g.:</p>
+<p>a) improved well-being for people from having a pet</p>
+<p>b) cobwebs help with medical disorders related to <strong>40</strong> _____________</p>
+<p><strong>Classroom notes:</strong></p>
+
+</div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="31">
+          <label class="ans-q" for="in-31">Q31</label>
+          <input type="text" id="in-31" class="ans-input" data-q="31" placeholder="Nhập đáp án Q31" autocomplete="off">
+          <span class="ans-fb" id="fb-31"></span>
+        </div>
+        <div class="ans-row" data-q="32">
+          <label class="ans-q" for="in-32">Q32</label>
+          <input type="text" id="in-32" class="ans-input" data-q="32" placeholder="Nhập đáp án Q32" autocomplete="off">
+          <span class="ans-fb" id="fb-32"></span>
+        </div>
+        <div class="ans-row" data-q="33">
+          <label class="ans-q" for="in-33">Q33</label>
+          <input type="text" id="in-33" class="ans-input" data-q="33" placeholder="Nhập đáp án Q33" autocomplete="off">
+          <span class="ans-fb" id="fb-33"></span>
+        </div>
+        <div class="ans-row" data-q="34">
+          <label class="ans-q" for="in-34">Q34</label>
+          <input type="text" id="in-34" class="ans-input" data-q="34" placeholder="Nhập đáp án Q34" autocomplete="off">
+          <span class="ans-fb" id="fb-34"></span>
+        </div>
+        <div class="ans-row" data-q="35">
+          <label class="ans-q" for="in-35">Q35</label>
+          <input type="text" id="in-35" class="ans-input" data-q="35" placeholder="Nhập đáp án Q35" autocomplete="off">
+          <span class="ans-fb" id="fb-35"></span>
+        </div>
+        <div class="ans-row" data-q="36">
+          <label class="ans-q" for="in-36">Q36</label>
+          <input type="text" id="in-36" class="ans-input" data-q="36" placeholder="Nhập đáp án Q36" autocomplete="off">
+          <span class="ans-fb" id="fb-36"></span>
+        </div>
+        <div class="ans-row" data-q="37">
+          <label class="ans-q" for="in-37">Q37</label>
+          <input type="text" id="in-37" class="ans-input" data-q="37" placeholder="Nhập đáp án Q37" autocomplete="off">
+          <span class="ans-fb" id="fb-37"></span>
+        </div>
+        <div class="ans-row" data-q="38">
+          <label class="ans-q" for="in-38">Q38</label>
+          <input type="text" id="in-38" class="ans-input" data-q="38" placeholder="Nhập đáp án Q38" autocomplete="off">
+          <span class="ans-fb" id="fb-38"></span>
+        </div>
+        <div class="ans-row" data-q="39">
+          <label class="ans-q" for="in-39">Q39</label>
+          <input type="text" id="in-39" class="ans-input" data-q="39" placeholder="Nhập đáp án Q39" autocomplete="off">
+          <span class="ans-fb" id="fb-39"></span>
+        </div>
+        <div class="ans-row" data-q="40">
+          <label class="ans-q" for="in-40">Q40</label>
+          <input type="text" id="in-40" class="ans-input" data-q="40" placeholder="Nhập đáp án Q40" autocomplete="off">
+          <span class="ans-fb" id="fb-40"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <div class="tr-section"><div class="tr-line">Good afternoon. From my work as curator at the Brisbane Zoo, it is becoming increasingly obvious to me that the animal world is a highly endangered one. It sometimes seems as though a new species is added to the endangered list every day, and a great deal of this is due to human activity.</div>
+<div class="tr-line">You may have read about the orange-bellied parrot colonies in South Australia. These are under threat from wind farms. So even our attempts to save energy can have a negative impact.</div>
+<div class="tr-line">A further example is provided by the expansion of our cities. Here in Australia, many species of frog are losing their habitat as a direct result of this urban development.</div>
+<div class="tr-line">What&#x27;s more, thanks to the increasing use of pesticides, fewer insects are surviving. Many species depend upon these as a food source, birds in particular, and so their numbers are declining as well. So even in rural areas we are having a damaging effect on species. In fact, when our farmers choose to grow large amounts of one staple crop each year — corn is a perfect example — this often results in the greater need for chemicals and fertilizers, which has a devastating effect on local wildlife.</div>
+<div class="tr-line">Clearly something needs to be done about this. However, very little can be achieved without full public support, and our general attitude is not always a positive one. Of course, it is easy to get people interested in animals such as the panda. Thanks to the attention it is given in the media, people are very aware of its plight and so are willing to give a great deal of support. However, it is not so easy to attract sympathy for those essential smaller species such as insects. They may seem insignificant, but these tiny creatures have an enormous effect on our ecosystem.</div>
+<div class="tr-line">And it isn&#x27;t only size that is a problem when it comes to our attitude towards animals. There are certain animals that we would prefer to simply ignore for various reasons. Firstly, we might do this because of fear. That is the normal reaction when people see a shark or a snake, for example. Another reason might be that we believe that certain animals are rivals when it comes to food. Locusts and even mice could come into this category. Then there are animals that we view with disgust because of how they look or feel — the many different parasites, for example.</div>
+<div class="tr-line">You may well ask, what does it matter if any of these species dies? Extinction is a fact of life after all. I would argue that there are several reasons to be concerned about the extinction of any species. Each species helps us to understand more about how our ecosystem works. One species can be linked to many others in the food chain, for example, and inevitably they all lead back to us in some way. We now know that the more complex the ecosystem is, the more stable it is. When this is the case, large numbers of one animal are quickly controlled by outbreaks of its predators.</div>
+<div class="tr-line">We&#x27;ve also begun to realize that the presence or absence of certain plants can alert us to changes in our environment. One type of plant might indicate the presence of rich mineral deposits; another might alert us to toxic water.</div>
+<div class="tr-line">And so even seemingly insignificant species can be helpful and beneficial to us. This is especially true in the area of medicine. There are many well-documented cases of the health benefits of pet ownership, especially with the ill or the handicapped. But not many people know that spiders are also being used in medicine. The cobwebs they make can be used to assist with certain blood disorders — it actually helps blood to clot.</div>
+<div class="tr-line">Imagine how much more there is for us still to discover from plants and animals. But we can only do this if we can save these creatures from extinction. Perhaps in the end it is our self-interest that will save the animals.</div></div><h3 class="sub-head">Đáp án chính thức</h3><div class="ak-grid">
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 31: <strong>frog</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 32: <strong>birds</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 33: <strong>corn</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 34: <strong>media</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 35: <strong>insects</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 36: <strong>fear</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 37: <strong>rivals</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 38: <strong>complex</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 39: <strong>plants</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 40: <strong>blood</strong></span>
+          </div>
+        </div></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"31": "frog", "36": "fear", "32": "birds", "37": "rivals", "33": "corn", "38": "complex", "34": "media", "39": "plants", "35": "insects", "40": "blood"};
+const player = document.getElementById('player');
+
+function skip(sec) {
+  if (!player) return;
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (player) player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/\ba\.?\s*m\.?\b/g, 'am')
+    .replace(/\bp\.?\s*m\.?\b/g, 'pm')
+    .replace(/(\d)(am|pm)\b/g, '$1 $2')
+    .replace(/(\d):(\d)/g, '$1.$2')
+    .replace(/(\d)\.(\d)/g, '$1__DOT__$2')
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/__DOT__/g, '.')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addNormalized = (v) => {
+    const n = norm(v);
+    if (!n) return;
+    out.add(n);
+    if (/^\d+\.\d*0$/.test(n)) out.add(n.replace(/\.?0+$/, ''));
+  };
+  const addWithParens = (p) => {
+    addNormalized(p.replace(/[()]/g, ''));
+    addNormalized(p.replace(/\([^)]*\)/g, ''));
+  };
+  const tailParen = parts.length > 1 ? parts[parts.length - 1].match(/\(([^)]+)\)\s*$/) : null;
+  parts.forEach(p => {
+    addWithParens(p);
+    if (tailParen && !p.includes('(')) {
+      addNormalized(p + ' ' + tailParen[1]);
+    }
+  });
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

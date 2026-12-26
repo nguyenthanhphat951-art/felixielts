@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OVERVIEW 1 • Test 5 Part 3 — Career Planning Module</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+  --warn: #b45309;
+  --warn-bg: #fffbeb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.warn-chip {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--warn);
+  background: var(--warn-bg);
+  border: 1px solid #fde68a;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.drive-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.drive-note { font-size: 13px; color: var(--muted); }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content p { margin: 5px 0; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; display: block; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: top; }
+.q-content th { background: #f8fafc; font-weight: 600; }
+.q-sub { margin: 14px 0 6px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0 8px; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 6px 10px; border-radius: 8px; margin-bottom: 5px; font-size: 14px; background: #f8fafc; }
+.tr-divider {
+  margin: 12px 0 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.sub-head { margin: 16px 0 10px; font-size: 14.5px; color: var(--ink); border-top: 1px solid var(--border); padding-top: 12px; }
+.ak-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 11px;
+  background: #f8fafc;
+}
+.ev-q { font-size: 13.5px; }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS OVERVIEW 1</span>
+    <span>Test 5 • Part 3 — Career Planning Module</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="o1_t5_p2.html">← Bài trước</a>
+    <a class="btn btn-sm" href="o1_t5_p4.html">Bài sau →</a>
+  </div>
+</header>
+
+
+        <div class="audio-dock">
+          <div class="audio-inner">
+            <audio id="player" controls preload="metadata" src="../audio/overview1/o1_t5_p3.mp3"></audio>
+            <div class="speed-group">
+              <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+              <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+              <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+              <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+            </div>
+            
+          </div>
+        </div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Trả lời</h2>
+    </div>
+    <div class="q-content"><h4 class="q-sub"><strong>Questions 21–24</strong></h4>
+<p>What did Hannah and Martin like about each of the following sessions in 'Opportunities in Tourism'?</p>
+<p class="q-inst">Choose FOUR correct answers, A-G, next to questions 21-24.</p>
+<p>What they liked</p>
+<p><strong>Sessions on 'Opportunities in Tourism'</strong></p>
+<p>Seminar with recruitment specialists <strong>21</strong> _____________</p>
+<p>Employer presentations <strong>22</strong> _____________</p>
+<p>Networking event <strong>23</strong> _____________</p>
+<p>An interview with a hotel manager <strong>24</strong> _____________</p>
+<p><strong>A </strong>immediately useful advice</p>
+<p><strong>B </strong>helpful for future decisions</p>
+<p><strong>C </strong>up to date</p>
+<p><strong>D </strong>friendly and supportive</p>
+<p><strong>E </strong>well organized</p>
+<p><strong>F </strong>confidence boosting</p>
+<p><strong>G </strong>easy to remember</p>
+<p><strong>Classroom notes:</strong></p>
+<h4 class="q-sub"><strong>Questions 25–30</strong></h4>
+<p class="q-inst">Choose the correct answer.</p>
+<table class="q-tbl"><tr><th><strong>Questions</strong></th><th><strong>Notes</strong></th></tr><tr><td><strong>25 </strong>What was the purpose of the Careers Advice Module online assessment?<br/><strong>A. </strong>to test students' knowledge of the topic<br/><strong>B. </strong>to tell students which type of work would suit them<br/><strong>C. </strong>to raise students' awareness of their motivation</td><td></td></tr><tr><td><strong>26 </strong>What did Hannah and Martin like about the visit from a career coach?<br/><strong>A. </strong>The information given was helpful.<br/><strong>B. </strong>The speaker was interesting.<br/><strong>C. </strong>The session was interactive.</td><td></td></tr><tr><td><strong>27 </strong>Why do Hannah and Martin agree that the off-campus activity day was helpful?<br/><strong>A. </strong>It was relevant to their needs.<br/><strong>B. </strong>It was a challenge to perform under pressure.<br/><strong>C. </strong>It was possible to share information with other students.</td><td></td></tr><tr><td><strong>28 </strong>What did Hannah and Martin agree they learnt from the practice interviews?<br/><strong>A. </strong>how to write a job application<br/><strong>B. </strong>how to use body language effectively<br/><strong>C. </strong>how to give evidence of their skills</td><td></td></tr><tr><td><strong>29 </strong>What did Hannah do as a result of tutor feedback on the course?<br/><strong>A. </strong>She got additional help with her writing skills.<br/><strong>B. </strong>She did extra background reading.<br/><strong>C. </strong>She took a more active role in class discussions.</td><td></td></tr><tr><td><strong>30 </strong>As a result of the student survey, Hannah and Martin agree improvements could be made to<br/><strong>A. </strong>the wording of instructions given for assignments.<br/><strong>B. </strong>the methods used by tutors for marking.<br/><strong>C. </strong>the content of the course objectives.</td><td></td></tr></table>
+<p><strong>Classroom notes:</strong></p>
+
+</div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="21">
+          <label class="ans-q" for="in-21">Q21</label>
+          <input type="text" id="in-21" class="ans-input" data-q="21" placeholder="Nhập đáp án Q21" autocomplete="off">
+          <span class="ans-fb" id="fb-21"></span>
+        </div>
+        <div class="ans-row" data-q="22">
+          <label class="ans-q" for="in-22">Q22</label>
+          <input type="text" id="in-22" class="ans-input" data-q="22" placeholder="Nhập đáp án Q22" autocomplete="off">
+          <span class="ans-fb" id="fb-22"></span>
+        </div>
+        <div class="ans-row" data-q="23">
+          <label class="ans-q" for="in-23">Q23</label>
+          <input type="text" id="in-23" class="ans-input" data-q="23" placeholder="Nhập đáp án Q23" autocomplete="off">
+          <span class="ans-fb" id="fb-23"></span>
+        </div>
+        <div class="ans-row" data-q="24">
+          <label class="ans-q" for="in-24">Q24</label>
+          <input type="text" id="in-24" class="ans-input" data-q="24" placeholder="Nhập đáp án Q24" autocomplete="off">
+          <span class="ans-fb" id="fb-24"></span>
+        </div>
+        <div class="ans-row" data-q="25">
+          <label class="ans-q" for="in-25">Q25</label>
+          <input type="text" id="in-25" class="ans-input" data-q="25" placeholder="Nhập đáp án Q25" autocomplete="off">
+          <span class="ans-fb" id="fb-25"></span>
+        </div>
+        <div class="ans-row" data-q="26">
+          <label class="ans-q" for="in-26">Q26</label>
+          <input type="text" id="in-26" class="ans-input" data-q="26" placeholder="Nhập đáp án Q26" autocomplete="off">
+          <span class="ans-fb" id="fb-26"></span>
+        </div>
+        <div class="ans-row" data-q="27">
+          <label class="ans-q" for="in-27">Q27</label>
+          <input type="text" id="in-27" class="ans-input" data-q="27" placeholder="Nhập đáp án Q27" autocomplete="off">
+          <span class="ans-fb" id="fb-27"></span>
+        </div>
+        <div class="ans-row" data-q="28">
+          <label class="ans-q" for="in-28">Q28</label>
+          <input type="text" id="in-28" class="ans-input" data-q="28" placeholder="Nhập đáp án Q28" autocomplete="off">
+          <span class="ans-fb" id="fb-28"></span>
+        </div>
+        <div class="ans-row" data-q="29">
+          <label class="ans-q" for="in-29">Q29</label>
+          <input type="text" id="in-29" class="ans-input" data-q="29" placeholder="Nhập đáp án Q29" autocomplete="off">
+          <span class="ans-fb" id="fb-29"></span>
+        </div>
+        <div class="ans-row" data-q="30">
+          <label class="ans-q" for="in-30">Q30</label>
+          <input type="text" id="in-30" class="ans-input" data-q="30" placeholder="Nhập đáp án Q30" autocomplete="off">
+          <span class="ans-fb" id="fb-30"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <div class="tr-section"><div class="tr-line">Martin, we need to discuss our feedback for Dr. Mason.</div>
+<div class="tr-line">Yes, about the career planning module.</div>
+<div class="tr-line">Right. Let&#x27;s start with the part on opportunities in tourism.</div>
+<div class="tr-line">Good. The first session was the seminar with two recruitment specialists. Did you go to that?</div>
+<div class="tr-line">Yes. They had all those visuals which helped fix the points they made in your mind. So all the details about contracts and things weren&#x27;t as boring as they might have been.</div>
+<div class="tr-line">Yes. It&#x27;ll be hard to forget that session. What about the presentations given by employers?</div>
+<div class="tr-line">It was great to get clear and relevant tips which we can use straight away in our job applications.</div>
+<div class="tr-line">Exactly. Now, what about the networking event when we met all those people from the tourism industry?</div>
+<div class="tr-line">That really made me think about how my career might develop in the long term and what sort of choices I might have to make.</div>
+<div class="tr-line">That&#x27;s interesting &#x27;cause I felt the same. I&#x27;ve been wondering whether to go into catering or travel eventually.</div>
+<div class="tr-line">Finally, we had the interview with the hotel manager. That could have been planned better as we didn&#x27;t have enough time with her. But personally, I was more sure of myself after that and ready to take the next step.</div>
+<div class="tr-line">Yes, I felt very positive afterwards. So, what&#x27;s next?</div>
+<div class="tr-divider">[Questions 25–30]</div>
+<div class="tr-line">We need to review the rest of the careers advice module. Let&#x27;s talk about the online assessment we did. I&#x27;d thought it would check what we knew about our subject, which I was a bit worried about, but actually it was to indicate what sort of job would be best for each of us.</div>
+<div class="tr-line">I wasn&#x27;t keen to do it, but it was useful. Um, what about the visit from the career coach? I didn&#x27;t get much information there.</div>
+<div class="tr-line">I enjoyed that personally. She wasn&#x27;t the most engaging speaker, but I liked the way that we all had to get involved and take part in the discussion.</div>
+<div class="tr-line">Absolutely. That was a good way of doing it. I just found some later speakers more informative.</div>
+<div class="tr-line">Um, then there was the activity day we spent off campus at the exhibition center. That was fun, wasn&#x27;t it? And practical, as it felt as though the activities and exercises were exactly the sort of thing we might be doing in future jobs.</div>
+<div class="tr-line">Definitely. And personally, I enjoyed being given time limits and having to work quickly, but I just like that kind of thing.</div>
+<div class="tr-line">I don&#x27;t. But the training was expertly done and the staff had plenty of knowledge to share.</div>
+<div class="tr-line">I thought the practice job interviews were useful.</div>
+<div class="tr-line">Did you? I spent ages preparing my letter of application and I can&#x27;t say I found that to be a good use of time.</div>
+<div class="tr-line">Nor me, but it was good to learn about ways of talking about our abilities and supporting the claims we make about the skills we have.</div>
+<div class="tr-line">Yes, that was good. But they did go on about the importance of the handshake and how you sit and so on, and we&#x27;d already talked about that hundreds of times.</div>
+<div class="tr-line">The feedback I got from my tutor on this module was really useful. She told me that I didn&#x27;t participate enough when we were talking in groups, so I forced myself to join in. And actually, I quite enjoyed it. I&#x27;ve always got lots of ideas from books and articles, but before that, I found it easier to express my ideas in writing.</div>
+<div class="tr-line">Right. Finally, there&#x27;s the survey we did with other students on the course. Let&#x27;s just look at the results of that. Did anyone mention how the assessments were graded? I felt sometimes different teachers valued different things.</div>
+<div class="tr-line">Hmm, well that didn&#x27;t come up from other students. A few said they hadn&#x27;t clearly understood the aims of the course. Should we raise that in our feedback?</div>
+<div class="tr-line">Hmm, looking at their comments though, that was because they didn&#x27;t do their research properly at the start.</div>
+<div class="tr-line">Okay. A more significant point raised is the titles and guidelines for assignments. Students said they often got the wrong idea and needed tutors&#x27; help to make tasks clear.</div>
+<div class="tr-line">Right, that&#x27;s something we need to bring up, then. Anything else?</div>
+<div class="tr-line">I think that&#x27;s it. Now we need to start writing things up.</div></div><h3 class="sub-head">Đáp án chính thức</h3><div class="ak-grid">
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 21: <strong>G (easy to remember)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 22: <strong>A (immediately useful advice)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 23: <strong>B (helpful for future decisions)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 24: <strong>F (confidence boosting)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 25: <strong>B</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 26: <strong>C</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 27: <strong>A</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 28: <strong>C</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 29: <strong>C</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 30: <strong>A</strong></span>
+          </div>
+        </div></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"21": "G (easy to remember)", "26": "C", "22": "A (immediately useful advice)", "27": "A", "23": "B (helpful for future decisions)", "28": "C", "24": "F (confidence boosting)", "29": "C", "25": "B", "30": "A"};
+const player = document.getElementById('player');
+
+function skip(sec) {
+  if (!player) return;
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (player) player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/\ba\.?\s*m\.?\b/g, 'am')
+    .replace(/\bp\.?\s*m\.?\b/g, 'pm')
+    .replace(/(\d)(am|pm)\b/g, '$1 $2')
+    .replace(/(\d):(\d)/g, '$1.$2')
+    .replace(/(\d)\.(\d)/g, '$1__DOT__$2')
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/__DOT__/g, '.')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addNormalized = (v) => {
+    const n = norm(v);
+    if (!n) return;
+    out.add(n);
+    if (/^\d+\.\d*0$/.test(n)) out.add(n.replace(/\.?0+$/, ''));
+  };
+  const addWithParens = (p) => {
+    addNormalized(p.replace(/[()]/g, ''));
+    addNormalized(p.replace(/\([^)]*\)/g, ''));
+  };
+  const tailParen = parts.length > 1 ? parts[parts.length - 1].match(/\(([^)]+)\)\s*$/) : null;
+  parts.forEach(p => {
+    addWithParens(p);
+    if (tailParen && !p.includes('(')) {
+      addNormalized(p + ' ' + tailParen[1]);
+    }
+  });
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>

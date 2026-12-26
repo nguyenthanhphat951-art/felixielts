@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>File 08 — 08. Mammals, Wildlife &amp; Conservation (Động vật có vú &amp; Bảo tồn)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #475569;
+  --primary: #0f766e;
+  --primary-hover: #115e59;
+  --primary-bg: #f0fdfa;
+  --ak-bg: #ecfdf5;
+  --ak-text: #047857;
+  --ak-border: #a7f3d0;
+  --pr-bg: #fffbeb;
+  --pr-text: #b45309;
+  --pr-border: #fde68a;
+  --done-bg: #eff6ff;
+  --done-text: #1d4ed8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  padding: 20px 16px 48px;
+}
+.wrap { max-width: 1160px; margin: 0 auto; }
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.topbar h1 { font-size: 20px; font-weight: 700; color: var(--text); }
+.topbar .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.back-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+.back-link:hover { text-decoration: underline; }
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+.search-input, .filter-select {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 8px 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+}
+.search-input { flex: 1 1 220px; min-width: 200px; }
+.filter-select { flex: 0 1 auto; max-width: 260px; }
+.ctrl-btn {
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ctrl-btn:hover { background: #f1f5f9; }
+.ctrl-btn.primary {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+.ctrl-btn.primary:hover { background: var(--primary-hover); }
+.status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.topic-block {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+.topic-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 15px;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 14px;
+}
+.topic-head a {
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.topic-head a:hover { text-decoration: underline; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid #f1f5f9; vertical-align: middle; }
+th { font-size: 11.5px; font-weight: 600; color: var(--muted); background: #fcfdff; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #f8fafc; }
+.code-cell { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.range-cell { white-space: nowrap; font-weight: 500; color: var(--muted); }
+.title-cell strong { font-weight: 600; color: var(--text); }
+.qtypes { margin-top: 3px; display: flex; flex-wrap: wrap; gap: 4px; }
+.qtype-tag {
+  font-size: 11px;
+  color: var(--muted);
+  background: #f1f5f9;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.pill-ak { background: var(--ak-bg); color: var(--ak-text); border: 1px solid var(--ak-border); }
+.pill-pr { background: var(--pr-bg); color: var(--pr-text); border: 1px solid var(--pr-border); }
+.pill-q { background: var(--primary-bg); color: var(--primary); }
+.pill-done { background: var(--done-bg); color: var(--done-text); }
+.prog-empty { color: #94a3b8; font-size: 12px; }
+.open-btn {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.open-btn:hover { background: var(--primary-hover); }
+.empty-state {
+  display: none;
+  text-align: center;
+  padding: 36px 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (max-width: 720px) {
+  .code-cell, th.col-code { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back-link" href="../index.html">← Quay lại Cổng thư viện tổng (31 chủ đề)</a>
+  <div class="topbar">
+    <div>
+      <h1>File 08 — 08. Mammals, Wildlife &amp; Conservation (Động vật có vú &amp; Bảo tồn)</h1>
+      <div class="sub">Danh mục đầy đủ bài đọc thuộc chủ đề · Chế độ Single-Passage (20 phút / bài)</div>
+    </div>
+  </div>
+  <div class="controls">
+    <input id="qSearch" class="search-input" type="search" placeholder="Tìm theo tên bài đọc, mã bài, dạng câu hỏi..." oninput="filterTests()" />
+    
+    <select id="sFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả trạng thái đáp án</option>
+      <option value="AK">Có đáp án (Tự chấm)</option>
+      <option value="PR">Luyện đọc tự do (Chờ đáp án)</option>
+    </select>
+    <select id="pFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả phạm vi Passage</option>
+      <option value="P1">Passage 1 (Q1–13)</option>
+      <option value="P2">Passage 2 (Q14–26)</option>
+      <option value="P3">Passage 3 (Q27–40)</option>
+    </select>
+    <select id="progFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả tiến độ</option>
+      <option value="TODO">Chưa làm</option>
+      <option value="DONE">Đang làm / Đã làm</option>
+    </select>
+    <button type="button" class="ctrl-btn primary" onclick="openRandomTest()">Chọn ngẫu nhiên</button>
+    <button type="button" class="ctrl-btn" onclick="resetFilters()">Đặt lại</button>
+  </div>
+  <div class="status-bar">
+    <span id="filterInfo"></span>
+    <span>Tiến độ được tự động lưu trên trình duyệt của bạn</span>
+  </div>
+  <div id="listContainer">
+    <div class="topic-block" data-topic="08_Mammals_Wildlife_and_Conservation"><div class="topic-head"><span>File 08 — 08. Mammals, Wildlife &amp; Conservation (Động vật có vú &amp; Bảo tồn)</span></div><div class="table-wrap"><table><thead><tr><th class="col-code">Mã bài</th><th>Phạm vi</th><th>Tên bài đọc</th><th>Trạng thái</th><th>Số câu</th><th>Tiến độ</th><th>Thao tác</th></tr></thead><tbody><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p01 a survivor’s story - the introduction of non-native species q1–13 luyện đọc tự do chờ đáp án t/f/ng completion" data-status="PR" data-passage="P1" data-key="ielts_r_08_p01" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P01</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>A survivor’s story - the introduction of non-native species</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P01_A_survivor_s_story_the_introduction_of_non.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p02 back to wild q1–13 luyện đọc tự do chờ đáp án t/f/ng completion short answer" data-status="PR" data-passage="P1" data-key="ielts_r_08_p02" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P02</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>BACK TO WILD</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P02_BACK_TO_WILD.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p03 bats to the rescue q1–13 luyện đọc tự do chờ đáp án t/f/ng completion" data-status="PR" data-passage="P1" data-key="ielts_r_08_p03" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P03</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Bats to the rescue</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P03_Bats_to_the_rescue.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p04 new understanding of giraffes in the wild q1–13 luyện đọc tự do chờ đáp án t/f/ng completion" data-status="PR" data-passage="P1" data-key="ielts_r_08_p04" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P04</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>New Understanding of Giraffes in the Wild</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P04_New_Understanding_of_Giraffes_in_the_Wild.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p05 the coming back of the extinct - grass in britain q1–13 có đáp án tự chấm t/f/ng matching" data-status="AK" data-passage="P1" data-key="ielts_r_08_p05" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P05</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>The coming back of the Extinct - Grass in Britain</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P05_The_coming_back_of_the_Extinct_Grass_in_Br.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p06 the extinct grass in britain q1–13 có đáp án tự chấm completion matching" data-status="AK" data-passage="P1" data-key="ielts_r_08_p06" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P06</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>The Extinct Grass in Britain</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P06_The_Extinct_Grass_in_Britain.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p07 the extinction of cave bears q1–13 luyện đọc tự do chờ đáp án t/f/ng completion" data-status="PR" data-passage="P1" data-key="ielts_r_08_p07" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P07</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>THE EXTINCTION OF CAVE BEARS</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P07_THE_EXTINCTION_OF_CAVE_BEARS.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p08 the thylacine q1–13 luyện đọc tự do chờ đáp án completion t/f/ng" data-status="PR" data-passage="P1" data-key="ielts_r_08_p08" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P08</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>The Thylacine</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P08_The_Thylacine.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p09 the white horse of uffington q1–13 luyện đọc tự do chờ đáp án t/f/ng completion" data-status="PR" data-passage="P1" data-key="ielts_r_08_p09" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P09</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>The White Horse of Uffington</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P09_The_White_Horse_of_Uffington.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p10 why we need to protect polar bears q1–13 luyện đọc tự do chờ đáp án t/f/ng completion" data-status="PR" data-passage="P1" data-key="ielts_r_08_p10" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P10</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Why we need to protect polar bears</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P10_Why_we_need_to_protect_polar_bears.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p11 bovids q1–13 có đáp án tự chấm mcq matching short answer" data-status="AK" data-passage="P1" data-key="ielts_r_08_p11" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P11</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Bovids</strong><div class="qtypes"><span class="qtype-tag">MCQ</span><span class="qtype-tag">Matching</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P11_Bovids.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p12 origin of species _ continent formation q1–13 có đáp án tự chấm matching completion" data-status="AK" data-passage="P1" data-key="ielts_r_08_p12" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P12</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Origin of Species _ Continent Formation</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P12_Origin_of_Species_Continent_Formation.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p13 the culture of chimpanzee! q1–14 có đáp án tự chấm matching t/f/ng short answer" data-status="AK" data-passage="P1" data-key="ielts_r_08_p13" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P13</td><td class="range-cell">Q1–14</td><td class="title-cell"><strong>The culture of Chimpanzee!</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P13_The_culture_of_Chimpanzee.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p14 the formation of continents and the evolution of species q1–13 luyện đọc tự do chờ đáp án matching completion" data-status="PR" data-passage="P1" data-key="ielts_r_08_p14" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P14</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>THE FORMATION OF CONTINENTS AND THE EVOLUTION OF SPECIES</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P14_THE_FORMATION_OF_CONTINENTS_AND_THE_EVOLUT.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p15 biodiversity q14–26 có đáp án tự chấm t/f/ng completion" data-status="AK" data-passage="P2" data-key="ielts_r_08_p15" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P15</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Biodiversity</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P15_Biodiversity.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p16 mammoth kill q14–26 luyện đọc tự do chờ đáp án completion matching" data-status="PR" data-passage="P2" data-key="ielts_r_08_p16" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P16</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Mammoth Kill</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P16_Mammoth_Kill.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p17 mammoth kill 2 q14–26 có đáp án tự chấm completion matching" data-status="AK" data-passage="P2" data-key="ielts_r_08_p17" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P17</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Mammoth kill 2</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P17_Mammoth_kill_2.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p18 numeracy: can animals tell numbers? q15–27 có đáp án tự chấm completion t/f/ng" data-status="AK" data-passage="P2" data-key="ielts_r_08_p18" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P18</td><td class="range-cell">Q15–27</td><td class="title-cell"><strong>Numeracy: can animals tell numbers?</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P18_Numeracy_can_animals_tell_numbers.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p19 tasmanian tiger q14–26 có đáp án tự chấm completion matching mcq" data-status="AK" data-passage="P2" data-key="ielts_r_08_p19" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P19</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Tasmanian Tiger</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Matching</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P19_Tasmanian_Tiger.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p20 the tasmanian tiger q14–26 luyện đọc tự do chờ đáp án completion matching mcq" data-status="PR" data-passage="P2" data-key="ielts_r_08_p20" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P20</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>The Tasmanian Tiger</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Matching</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P20_The_Tasmanian_Tiger.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p21 asiatic black bear q14–28 có đáp án tự chấm completion y/n/ng mcq" data-status="AK" data-passage="P2" data-key="ielts_r_08_p21" data-qcount="15" data-prog="TODO"><td class="code-cell">08_P21</td><td class="range-cell">Q14–28</td><td class="title-cell"><strong>Asiatic black bear</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">15 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P21_Asiatic_black_bear.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p22 monkeys and forests q14–27 có đáp án tự chấm matching completion" data-status="AK" data-passage="P2" data-key="ielts_r_08_p22" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P22</td><td class="range-cell">Q14–27</td><td class="title-cell"><strong>Monkeys and Forests</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P22_Monkeys_and_Forests.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p23 the dingo debate q14–26 luyện đọc tự do chờ đáp án matching completion" data-status="PR" data-passage="P2" data-key="ielts_r_08_p23" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P23</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>The Dingo Debate</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P23_The_Dingo_Debate.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p24 the discovery of a baby mammoth q14–26 luyện đọc tự do chờ đáp án matching completion" data-status="PR" data-passage="P2" data-key="ielts_r_08_p24" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P24</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>The discovery of a baby mammoth</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P24_The_discovery_of_a_baby_mammoth.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p25 the return of monkey life q14–26 luyện đọc tự do chờ đáp án matching completion" data-status="PR" data-passage="P2" data-key="ielts_r_08_p25" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P25</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>The return of monkey life</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P25_The_return_of_monkey_life.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p26 the return of the black-footed ferret q14–26 luyện đọc tự do chờ đáp án completion matching" data-status="PR" data-passage="P2" data-key="ielts_r_08_p26" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P26</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>The return of the black-footed ferret</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P26_The_return_of_the_black_footed_ferret.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p27 the study of chimpanzee culture q14–27 có đáp án tự chấm matching t/f/ng short answer" data-status="AK" data-passage="P2" data-key="ielts_r_08_p27" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P27</td><td class="range-cell">Q14–27</td><td class="title-cell"><strong>The Study of Chimpanzee Culture</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P27_The_Study_of_Chimpanzee_Culture.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p28 do animals really remember? q14–26 luyện đọc tự do chờ đáp án headings multi-choice completion" data-status="PR" data-passage="P2" data-key="ielts_r_08_p28" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P28</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Do animals really remember?</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Multi-Choice</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P28_Do_animals_really_remember.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p29 jellyfish - the dominant species q14–26 luyện đọc tự do chờ đáp án matching multi-choice completion" data-status="PR" data-passage="P2" data-key="ielts_r_08_p29" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P29</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Jellyfish - The Dominant Species</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Multi-Choice</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P29_Jellyfish_The_Dominant_Species.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p30 animal personhood q28–40 có đáp án tự chấm mcq completion" data-status="AK" data-passage="P3" data-key="ielts_r_08_p30" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P30</td><td class="range-cell">Q28–40</td><td class="title-cell"><strong>ANIMAL PERSONHOOD</strong><div class="qtypes"><span class="qtype-tag">MCQ</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P30_ANIMAL_PERSONHOOD.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p31 elephant communication q28–40 có đáp án tự chấm completion mcq" data-status="AK" data-passage="P3" data-key="ielts_r_08_p31" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P31</td><td class="range-cell">Q28–40</td><td class="title-cell"><strong>Elephant communication</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P31_Elephant_communication.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p32 organism’s appearance q29–40 có đáp án tự chấm matching short answer completion" data-status="AK" data-passage="P3" data-key="ielts_r_08_p32" data-qcount="12" data-prog="TODO"><td class="code-cell">08_P32</td><td class="range-cell">Q29–40</td><td class="title-cell"><strong>Organism’s Appearance</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Short Answer</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">12 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P32_Organism_s_Appearance.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p33 termite mounds q27–40 luyện đọc tự do chờ đáp án completion y/n/ng" data-status="PR" data-passage="P3" data-key="ielts_r_08_p33" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P33</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Termite Mounds</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Y/N/NG</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P33_Termite_Mounds.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p34 the tuatara – past and future q27–40 luyện đọc tự do chờ đáp án mcq y/n/ng completion" data-status="PR" data-passage="P3" data-key="ielts_r_08_p34" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P34</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>The Tuatara – Past and Future</strong><div class="qtypes"><span class="qtype-tag">MCQ</span><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P34_The_Tuatara_Past_and_Future.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p35 australia’s megafauna controversy q27–40 luyện đọc tự do chờ đáp án y/n/ng completion" data-status="PR" data-passage="P3" data-key="ielts_r_08_p35" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P35</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Australia’s Megafauna Controversy</strong><div class="qtypes"><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P35_Australia_s_Megafauna_Controversy.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p36 extinct: the giant deer q28–40 có đáp án tự chấm completion short answer matching mcq" data-status="AK" data-passage="P3" data-key="ielts_r_08_p36" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P36</td><td class="range-cell">Q28–40</td><td class="title-cell"><strong>Extinct: the Giant Deer</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Short Answer</span><span class="qtype-tag">Matching</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P36_Extinct_the_Giant_Deer.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p37 irish elk - extinct: the giant deer q28–40 luyện đọc tự do chờ đáp án completion short answer matching mcq" data-status="PR" data-passage="P3" data-key="ielts_r_08_p37" data-qcount="13" data-prog="TODO"><td class="code-cell">08_P37</td><td class="range-cell">Q28–40</td><td class="title-cell"><strong>Irish Elk - Extinct: the Giant Deer</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Short Answer</span><span class="qtype-tag">Matching</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P37_Irish_Elk_Extinct_the_Giant_Deer.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p38 diprotodon, human, pleistocene _ modern wombat skeletons q27–40 có đáp án tự chấm matching completion mcq" data-status="AK" data-passage="P3" data-key="ielts_r_08_p38" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P38</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Diprotodon, human, Pleistocene _ modern wombat skeletons</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P38_Diprotodon_human_Pleistocene_modern_wombat.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p39 rights for apes q27–40 luyện đọc tự do chờ đáp án completion mcq y/n/ng" data-status="PR" data-passage="P3" data-key="ielts_r_08_p39" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P39</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Rights for apes</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">MCQ</span><span class="qtype-tag">Y/N/NG</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P39_Rights_for_apes.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p40 how a prehistoric predator took to the skies q27–40 luyện đọc tự do chờ đáp án completion y/n/ng mcq" data-status="PR" data-passage="P3" data-key="ielts_r_08_p40" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P40</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>How a prehistoric predator took to the skies</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P40_How_a_prehistoric_predator_took_to_the_ski.html">Làm bài</a></td></tr><tr data-search="file 08 — 08. mammals, wildlife &amp; conservation (động vật có vú &amp; bảo tồn) 08_p41 to catch a king q27–40 luyện đọc tự do chờ đáp án completion y/n/ng mcq" data-status="PR" data-passage="P3" data-key="ielts_r_08_p41" data-qcount="14" data-prog="TODO"><td class="code-cell">08_P41</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>To catch a king</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">Y/N/NG</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="08_P41_To_catch_a_king.html">Làm bài</a></td></tr></tbody></table></div></div>
+  </div>
+  <div id="emptyState" class="empty-state">Không tìm thấy bài đọc phù hợp với bộ lọc hiện tại.</div>
+</div>
+<script>
+function readProgress(storageKey) {
+  try {
+    var raw = localStorage.getItem(storageKey);
+    if (!raw) return 0;
+    var parsed = JSON.parse(raw);
+    if (!parsed || !parsed.answers) return 0;
+    var count = 0;
+    Object.keys(parsed.answers).forEach(function(k) {
+      var v = parsed.answers[k];
+      if (Array.isArray(v)) {
+        if (v.length > 0) count++;
+      } else if (v !== null && v !== undefined && String(v).trim() !== '') {
+        count++;
+      }
+    });
+    return count;
+  } catch (e) {
+    return 0;
+  }
+}
+
+function hydrateProgress() {
+  document.querySelectorAll('tbody tr[data-key]').forEach(function(tr) {
+    var key = tr.dataset.key;
+    var total = parseInt(tr.dataset.qcount || '0', 10);
+    var done = readProgress(key);
+    var cell = tr.querySelector('.prog-cell');
+    if (done > 0) {
+      tr.dataset.prog = 'DONE';
+      if (cell) {
+        cell.innerHTML = '<span class="pill pill-done">Đã làm ' + done + '/' + total + '</span>';
+      }
+    } else {
+      tr.dataset.prog = 'TODO';
+      if (cell) {
+        cell.innerHTML = '<span class="prog-empty">Chưa làm</span>';
+      }
+    }
+  });
+}
+
+function filterTests() {
+  var q = (document.getElementById('qSearch').value || '').trim().toLowerCase();
+  var s = document.getElementById('sFilter').value;
+  var p = document.getElementById('pFilter').value;
+  var pr = document.getElementById('progFilter').value;
+
+  var visibleTotal = 0;
+  var totalAll = 0;
+
+  document.querySelectorAll('.topic-block').forEach(function(blk) {
+    var visibleInBlk = 0;
+    blk.querySelectorAll('tbody tr').forEach(function(tr) {
+      totalAll++;
+      var okSearch = !q || (tr.dataset.search || '').indexOf(q) !== -1;
+      var okStatus = (s === 'ALL' || tr.dataset.status === s);
+      var okPassage = (p === 'ALL' || tr.dataset.passage === p);
+      var okProg = (pr === 'ALL' || tr.dataset.prog === pr);
+      var ok = okSearch && okStatus && okPassage && okProg;
+      tr.style.display = ok ? '' : 'none';
+      if (ok) {
+        visibleInBlk++;
+        visibleTotal++;
+      }
+    });
+    blk.style.display = visibleInBlk > 0 ? '' : 'none';
+  });
+
+  var info = document.getElementById('filterInfo');
+  if (info) {
+    info.textContent = 'Đang hiển thị ' + visibleTotal + ' / ' + totalAll + ' bài đọc';
+  }
+  var empty = document.getElementById('emptyState');
+  if (empty) {
+    empty.style.display = visibleTotal === 0 ? 'block' : 'none';
+  }
+}
+
+function resetFilters() {
+  document.getElementById('qSearch').value = '';
+  document.getElementById('sFilter').value = 'ALL';
+  document.getElementById('pFilter').value = 'ALL';
+  document.getElementById('progFilter').value = 'ALL';
+  filterTests();
+}
+
+function openRandomTest() {
+  var visibleLinks = [];
+  document.querySelectorAll('.topic-block').forEach(function(blk) {
+    if (blk.style.display === 'none') return;
+    blk.querySelectorAll('tbody tr').forEach(function(tr) {
+      if (tr.style.display !== 'none') {
+        var a = tr.querySelector('a.open-btn');
+        if (a && a.getAttribute('href')) {
+          visibleLinks.push(a.getAttribute('href'));
+        }
+      }
+    });
+  });
+  if (visibleLinks.length === 0) return;
+  var pick = visibleLinks[Math.floor(Math.random() * visibleLinks.length)];
+  window.open(pick, '_blank');
+}
+
+window.addEventListener('DOMContentLoaded', function() {
+  hydrateProgress();
+  filterTests();
+});
+window.addEventListener('focus', function() {
+  hydrateProgress();
+  filterTests();
+});
+</script>
+</body>
+</html>

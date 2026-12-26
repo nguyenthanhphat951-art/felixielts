@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>File 09 — 09. Plants, Forests &amp; Ecosystems (Thực vật, Rừng &amp; Hệ sinh thái)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #475569;
+  --primary: #0f766e;
+  --primary-hover: #115e59;
+  --primary-bg: #f0fdfa;
+  --ak-bg: #ecfdf5;
+  --ak-text: #047857;
+  --ak-border: #a7f3d0;
+  --pr-bg: #fffbeb;
+  --pr-text: #b45309;
+  --pr-border: #fde68a;
+  --done-bg: #eff6ff;
+  --done-text: #1d4ed8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  padding: 20px 16px 48px;
+}
+.wrap { max-width: 1160px; margin: 0 auto; }
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.topbar h1 { font-size: 20px; font-weight: 700; color: var(--text); }
+.topbar .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.back-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+.back-link:hover { text-decoration: underline; }
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+.search-input, .filter-select {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 8px 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+}
+.search-input { flex: 1 1 220px; min-width: 200px; }
+.filter-select { flex: 0 1 auto; max-width: 260px; }
+.ctrl-btn {
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.ctrl-btn:hover { background: #f1f5f9; }
+.ctrl-btn.primary {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+.ctrl-btn.primary:hover { background: var(--primary-hover); }
+.status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.topic-block {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+.topic-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 15px;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 14px;
+}
+.topic-head a {
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.topic-head a:hover { text-decoration: underline; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid #f1f5f9; vertical-align: middle; }
+th { font-size: 11.5px; font-weight: 600; color: var(--muted); background: #fcfdff; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #f8fafc; }
+.code-cell { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.range-cell { white-space: nowrap; font-weight: 500; color: var(--muted); }
+.title-cell strong { font-weight: 600; color: var(--text); }
+.qtypes { margin-top: 3px; display: flex; flex-wrap: wrap; gap: 4px; }
+.qtype-tag {
+  font-size: 11px;
+  color: var(--muted);
+  background: #f1f5f9;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.pill-ak { background: var(--ak-bg); color: var(--ak-text); border: 1px solid var(--ak-border); }
+.pill-pr { background: var(--pr-bg); color: var(--pr-text); border: 1px solid var(--pr-border); }
+.pill-q { background: var(--primary-bg); color: var(--primary); }
+.pill-done { background: var(--done-bg); color: var(--done-text); }
+.prog-empty { color: #94a3b8; font-size: 12px; }
+.open-btn {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.open-btn:hover { background: var(--primary-hover); }
+.empty-state {
+  display: none;
+  text-align: center;
+  padding: 36px 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (max-width: 720px) {
+  .code-cell, th.col-code { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back-link" href="../index.html">← Quay lại Cổng thư viện tổng (31 chủ đề)</a>
+  <div class="topbar">
+    <div>
+      <h1>File 09 — 09. Plants, Forests &amp; Ecosystems (Thực vật, Rừng &amp; Hệ sinh thái)</h1>
+      <div class="sub">Danh mục đầy đủ bài đọc thuộc chủ đề · Chế độ Single-Passage (20 phút / bài)</div>
+    </div>
+  </div>
+  <div class="controls">
+    <input id="qSearch" class="search-input" type="search" placeholder="Tìm theo tên bài đọc, mã bài, dạng câu hỏi..." oninput="filterTests()" />
+    
+    <select id="sFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả trạng thái đáp án</option>
+      <option value="AK">Có đáp án (Tự chấm)</option>
+      <option value="PR">Luyện đọc tự do (Chờ đáp án)</option>
+    </select>
+    <select id="pFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả phạm vi Passage</option>
+      <option value="P1">Passage 1 (Q1–13)</option>
+      <option value="P2">Passage 2 (Q14–26)</option>
+      <option value="P3">Passage 3 (Q27–40)</option>
+    </select>
+    <select id="progFilter" class="filter-select" onchange="filterTests()">
+      <option value="ALL">Tất cả tiến độ</option>
+      <option value="TODO">Chưa làm</option>
+      <option value="DONE">Đang làm / Đã làm</option>
+    </select>
+    <button type="button" class="ctrl-btn primary" onclick="openRandomTest()">Chọn ngẫu nhiên</button>
+    <button type="button" class="ctrl-btn" onclick="resetFilters()">Đặt lại</button>
+  </div>
+  <div class="status-bar">
+    <span id="filterInfo"></span>
+    <span>Tiến độ được tự động lưu trên trình duyệt của bạn</span>
+  </div>
+  <div id="listContainer">
+    <div class="topic-block" data-topic="09_Plants_Forests_and_Ecosystems"><div class="topic-head"><span>File 09 — 09. Plants, Forests &amp; Ecosystems (Thực vật, Rừng &amp; Hệ sinh thái)</span></div><div class="table-wrap"><table><thead><tr><th class="col-code">Mã bài</th><th>Phạm vi</th><th>Tên bài đọc</th><th>Trạng thái</th><th>Số câu</th><th>Tiến độ</th><th>Thao tác</th></tr></thead><tbody><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p01 carnivorous plant q1–13 luyện đọc tự do chờ đáp án completion t/f/ng" data-status="PR" data-passage="P1" data-key="ielts_r_09_p01" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P01</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Carnivorous plant</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P01_Carnivorous_plant.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p02 living walls - a successful environmental project q1–13 luyện đọc tự do chờ đáp án completion t/f/ng" data-status="PR" data-passage="P1" data-key="ielts_r_09_p02" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P02</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Living walls - a successful environmental project</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P02_Living_walls_a_successful_environmental_pr.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p03 wood: a valuable resource in new zealand&#x27;s economy q1–13 luyện đọc tự do chờ đáp án t/f/ng completion" data-status="PR" data-passage="P1" data-key="ielts_r_09_p03" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P03</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Wood: a valuable resource in New Zealand&#x27;s economy</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P03_Wood_a_valuable_resource_in_New_Zealand_s.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p04 bamboo a wonder plant 2 q1–13 có đáp án tự chấm matching short answer" data-status="AK" data-passage="P1" data-key="ielts_r_09_p04" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P04</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Bamboo A Wonder Plant 2</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P04_Bamboo_A_Wonder_Plant_2.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p05 bamboo, a wonder plant q1–13 có đáp án tự chấm matching short answer" data-status="AK" data-passage="P1" data-key="ielts_r_09_p05" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P05</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Bamboo, A Wonder Plant</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P05_Bamboo_A_Wonder_Plant.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p06 the wonder plant q1–13 luyện đọc tự do chờ đáp án matching short answer" data-status="PR" data-passage="P1" data-key="ielts_r_09_p06" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P06</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>The Wonder Plant</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Short Answer</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P06_The_Wonder_Plant.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p07 amazon rainforest of peru q1–13 có đáp án tự chấm multi-choice short answer matching" data-status="AK" data-passage="P1" data-key="ielts_r_09_p07" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P07</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Amazon Rainforest of Peru</strong><div class="qtypes"><span class="qtype-tag">Multi-Choice</span><span class="qtype-tag">Short Answer</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P07_Amazon_Rainforest_of_Peru.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p08 longaeve ancient bristlecone pine q1–13 có đáp án tự chấm matching mcq completion" data-status="AK" data-passage="P1" data-key="ielts_r_09_p08" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P08</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>LONGAEVE Ancient Bristlecone Pine</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">MCQ</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P08_LONGAEVE_Ancient_Bristlecone_Pine.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p09 plant scents q1–13 có đáp án tự chấm matching t/f/ng mcq" data-status="AK" data-passage="P1" data-key="ielts_r_09_p09" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P09</td><td class="range-cell">Q1–13</td><td class="title-cell"><strong>Plant Scents</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P09_Plant_Scents.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p10 plant wars q14–27 có đáp án tự chấm completion t/f/ng" data-status="AK" data-passage="P2" data-key="ielts_r_09_p10" data-qcount="14" data-prog="TODO"><td class="code-cell">09_P10</td><td class="range-cell">Q14–27</td><td class="title-cell"><strong>Plant Wars</strong><div class="qtypes"><span class="qtype-tag">Completion</span><span class="qtype-tag">T/F/NG</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P10_Plant_Wars.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p11 seed hunting q14–26 có đáp án tự chấm t/f/ng completion multi-choice" data-status="AK" data-passage="P2" data-key="ielts_r_09_p11" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P11</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Seed Hunting</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Multi-Choice</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P11_Seed_Hunting.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p12 forest management in pennsylvania, usa q14–26 luyện đọc tự do chờ đáp án matching completion" data-status="PR" data-passage="P2" data-key="ielts_r_09_p12" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P12</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Forest management in Pennsylvania, USA</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P12_Forest_management_in_Pennsylvania_USA.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p13 how do plants talk to each other? q14–26 luyện đọc tự do chờ đáp án headings completion matching" data-status="PR" data-passage="P2" data-key="ielts_r_09_p13" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P13</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>How do plants talk to each other?</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Matching</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P13_How_do_plants_talk_to_each_other.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p14 researcher on the tree crown q14–27 có đáp án tự chấm matching completion" data-status="AK" data-passage="P2" data-key="ielts_r_09_p14" data-qcount="14" data-prog="TODO"><td class="code-cell">09_P14</td><td class="range-cell">Q14–27</td><td class="title-cell"><strong>Researcher on the Tree Crown</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P14_Researcher_on_the_Tree_Crown.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p15 return of the elm to britain q14–26 luyện đọc tự do chờ đáp án matching completion" data-status="PR" data-passage="P2" data-key="ielts_r_09_p15" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P15</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Return of the Elm to Britain</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P15_Return_of_the_Elm_to_Britain.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p16 the effects of deforestation q14–26 có đáp án tự chấm headings completion" data-status="AK" data-passage="P2" data-key="ielts_r_09_p16" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P16</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>The Effects of Deforestation</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-ak">Có đáp án</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P16_The_E_ects_of_Deforestation.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p17 the global importance of wetlands q14–26 luyện đọc tự do chờ đáp án matching completion" data-status="PR" data-passage="P2" data-key="ielts_r_09_p17" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P17</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>The global importance of wetlands</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P17_The_global_importance_of_wetlands.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p18 bristlecone pines q14–26 luyện đọc tự do chờ đáp án matching mcq completion" data-status="PR" data-passage="P2" data-key="ielts_r_09_p18" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P18</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Bristlecone Pines</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">MCQ</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P18_Bristlecone_Pines.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p19 john ray and the study of plants q14–26 luyện đọc tự do chờ đáp án headings completion multi-choice" data-status="PR" data-passage="P2" data-key="ielts_r_09_p19" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P19</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>John Ray and the Study of Plants</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Completion</span><span class="qtype-tag">Multi-Choice</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P19_John_Ray_and_the_Study_of_Plants.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p20 palm oil q14–26 luyện đọc tự do chờ đáp án matching multi-choice completion" data-status="PR" data-passage="P2" data-key="ielts_r_09_p20" data-qcount="13" data-prog="TODO"><td class="code-cell">09_P20</td><td class="range-cell">Q14–26</td><td class="title-cell"><strong>Palm Oil</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Multi-Choice</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">13 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P20_Palm_Oil.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p21 flower power q27–40 luyện đọc tự do chờ đáp án headings matching completion" data-status="PR" data-passage="P3" data-key="ielts_r_09_p21" data-qcount="14" data-prog="TODO"><td class="code-cell">09_P21</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Flower Power</strong><div class="qtypes"><span class="qtype-tag">Headings</span><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P21_Flower_Power.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p22 plant ‘thermometer’ triggers springtime growth by measuring night-time heat q27–40 luyện đọc tự do chờ đáp án t/f/ng matching completion" data-status="PR" data-passage="P3" data-key="ielts_r_09_p22" data-qcount="14" data-prog="TODO"><td class="code-cell">09_P22</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Plant ‘thermometer’ triggers springtime growth by measuring night-time heat</strong><div class="qtypes"><span class="qtype-tag">T/F/NG</span><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P22_Plant_thermometer_triggers_springtime_grow.html">Làm bài</a></td></tr><tr data-search="file 09 — 09. plants, forests &amp; ecosystems (thực vật, rừng &amp; hệ sinh thái) 09_p23 amateur naturalists q27–40 luyện đọc tự do chờ đáp án matching completion mcq" data-status="PR" data-passage="P3" data-key="ielts_r_09_p23" data-qcount="14" data-prog="TODO"><td class="code-cell">09_P23</td><td class="range-cell">Q27–40</td><td class="title-cell"><strong>Amateur Naturalists</strong><div class="qtypes"><span class="qtype-tag">Matching</span><span class="qtype-tag">Completion</span><span class="qtype-tag">MCQ</span></div></td><td><span class="pill pill-pr">Luyện đọc tự do</span></td><td><span class="pill pill-q">14 câu</span></td><td class="prog-cell"><span class="prog-empty">Chưa làm</span></td><td><a class="open-btn" href="09_P23_Amateur_Naturalists.html">Làm bài</a></td></tr></tbody></table></div></div>
+  </div>
+  <div id="emptyState" class="empty-state">Không tìm thấy bài đọc phù hợp với bộ lọc hiện tại.</div>
+</div>
+<script>
+function readProgress(storageKey) {
+  try {
+    var raw = localStorage.getItem(storageKey);
+    if (!raw) return 0;
+    var parsed = JSON.parse(raw);
+    if (!parsed || !parsed.answers) return 0;
+    var count = 0;
+    Object.keys(parsed.answers).forEach(function(k) {
+      var v = parsed.answers[k];
+      if (Array.isArray(v)) {
+        if (v.length > 0) count++;
+      } else if (v !== null && v !== undefined && String(v).trim() !== '') {
+        count++;
+      }
+    });
+    return count;
+  } catch (e) {
+    return 0;
+  }
+}
+
+function hydrateProgress() {
+  document.querySelectorAll('tbody tr[data-key]').forEach(function(tr) {
+    var key = tr.dataset.key;
+    var total = parseInt(tr.dataset.qcount || '0', 10);
+    var done = readProgress(key);
+    var cell = tr.querySelector('.prog-cell');
+    if (done > 0) {
+      tr.dataset.prog = 'DONE';
+      if (cell) {
+        cell.innerHTML = '<span class="pill pill-done">Đã làm ' + done + '/' + total + '</span>';
+      }
+    } else {
+      tr.dataset.prog = 'TODO';
+      if (cell) {
+        cell.innerHTML = '<span class="prog-empty">Chưa làm</span>';
+      }
+    }
+  });
+}
+
+function filterTests() {
+  var q = (document.getElementById('qSearch').value || '').trim().toLowerCase();
+  var s = document.getElementById('sFilter').value;
+  var p = document.getElementById('pFilter').value;
+  var pr = document.getElementById('progFilter').value;
+
+  var visibleTotal = 0;
+  var totalAll = 0;
+
+  document.querySelectorAll('.topic-block').forEach(function(blk) {
+    var visibleInBlk = 0;
+    blk.querySelectorAll('tbody tr').forEach(function(tr) {
+      totalAll++;
+      var okSearch = !q || (tr.dataset.search || '').indexOf(q) !== -1;
+      var okStatus = (s === 'ALL' || tr.dataset.status === s);
+      var okPassage = (p === 'ALL' || tr.dataset.passage === p);
+      var okProg = (pr === 'ALL' || tr.dataset.prog === pr);
+      var ok = okSearch && okStatus && okPassage && okProg;
+      tr.style.display = ok ? '' : 'none';
+      if (ok) {
+        visibleInBlk++;
+        visibleTotal++;
+      }
+    });
+    blk.style.display = visibleInBlk > 0 ? '' : 'none';
+  });
+
+  var info = document.getElementById('filterInfo');
+  if (info) {
+    info.textContent = 'Đang hiển thị ' + visibleTotal + ' / ' + totalAll + ' bài đọc';
+  }
+  var empty = document.getElementById('emptyState');
+  if (empty) {
+    empty.style.display = visibleTotal === 0 ? 'block' : 'none';
+  }
+}
+
+function resetFilters() {
+  document.getElementById('qSearch').value = '';
+  document.getElementById('sFilter').value = 'ALL';
+  document.getElementById('pFilter').value = 'ALL';
+  document.getElementById('progFilter').value = 'ALL';
+  filterTests();
+}
+
+function openRandomTest() {
+  var visibleLinks = [];
+  document.querySelectorAll('.topic-block').forEach(function(blk) {
+    if (blk.style.display === 'none') return;
+    blk.querySelectorAll('tbody tr').forEach(function(tr) {
+      if (tr.style.display !== 'none') {
+        var a = tr.querySelector('a.open-btn');
+        if (a && a.getAttribute('href')) {
+          visibleLinks.push(a.getAttribute('href'));
+        }
+      }
+    });
+  });
+  if (visibleLinks.length === 0) return;
+  var pick = visibleLinks[Math.floor(Math.random() * visibleLinks.length)];
+  window.open(pick, '_blank');
+}
+
+window.addEventListener('DOMContentLoaded', function() {
+  hydrateProgress();
+  filterTests();
+});
+window.addEventListener('focus', function() {
+  hydrateProgress();
+  filterTests();
+});
+</script>
+</body>
+</html>

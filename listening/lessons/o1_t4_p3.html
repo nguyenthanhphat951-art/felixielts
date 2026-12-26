@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OVERVIEW 1 • Test 4 Part 3 — Lesson Plans</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+  --warn: #b45309;
+  --warn-bg: #fffbeb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 15px;
+}
+a { color: inherit; text-decoration: none; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+.btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
+.btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.audio-dock {
+  position: sticky;
+  top: 57px;
+  z-index: 30;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+}
+.audio-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+audio { flex: 1; min-width: 260px; height: 40px; }
+.speed-group { display: flex; gap: 4px; align-items: center; }
+.warn-chip {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--warn);
+  background: var(--warn-bg);
+  border: 1px solid #fde68a;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.drive-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.drive-note { font-size: 13px; color: var(--muted); }
+.layout {
+  max-width: 1280px;
+  margin: 20px auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.card-head h2 { margin: 0; font-size: 16px; }
+.q-content { font-size: 14.5px; margin-bottom: 18px; }
+.q-content p { margin: 5px 0; }
+.q-content img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); margin: 10px 0; display: block; }
+.q-content table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+.q-content th, .q-content td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: top; }
+.q-content th { background: #f8fafc; font-weight: 600; }
+.q-sub { margin: 14px 0 6px; font-size: 15px; color: var(--ink); }
+.q-inst { margin: 4px 0 8px; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.ans-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.ans-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ans-q { font-weight: 700; font-size: 13px; min-width: 38px; color: var(--muted); }
+.ans-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+}
+.ans-input.ok { border-color: var(--ok); background: var(--ok-bg); }
+.ans-input.bad { border-color: var(--bad); background: var(--bad-bg); }
+.ans-fb { font-size: 12.5px; font-weight: 600; }
+.ans-fb.ok { color: var(--ok); }
+.ans-fb.bad { color: var(--bad); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.score-pill { font-weight: 700; font-size: 13.5px; color: var(--accent); margin-left: auto; }
+.tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
+.tr-body.hidden { display: none; }
+.tr-line { padding: 6px 10px; border-radius: 8px; margin-bottom: 5px; font-size: 14px; background: #f8fafc; }
+.tr-divider {
+  margin: 12px 0 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.sub-head { margin: 16px 0 10px; font-size: 14.5px; color: var(--ink); border-top: 1px solid var(--border); padding-top: 12px; }
+.ak-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.ev-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 11px;
+  background: #f8fafc;
+}
+.ev-q { font-size: 13.5px; }
+.muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <a class="btn btn-sm" href="../index.html">← Mục lục</a>
+    <span class="badge">IELTS OVERVIEW 1</span>
+    <span>Test 4 • Part 3 — Lesson Plans</span>
+  </div>
+  <div style="display:flex;gap:6px;">
+    <a class="btn btn-sm" href="o1_t4_p2.html">← Bài trước</a>
+    <a class="btn btn-sm" href="o1_t4_p4.html">Bài sau →</a>
+  </div>
+</header>
+
+
+        <div class="audio-dock">
+          <div class="audio-inner">
+            <audio id="player" controls preload="metadata" src="../audio/overview1/o1_t4_p3.mp3"></audio>
+            <div class="speed-group">
+              <button type="button" class="btn btn-sm" onclick="skip(-5)">-5s</button>
+              <button type="button" class="btn btn-sm" onclick="skip(5)">+5s</button>
+              <button type="button" class="btn btn-sm spd" data-spd="0.75">0.75x</button>
+              <button type="button" class="btn btn-sm spd active" data-spd="1">1x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
+              <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
+            </div>
+            
+          </div>
+        </div>
+
+<main class="layout">
+  <section class="card">
+    <div class="card-head">
+      <h2>Đề bài &amp; Trả lời</h2>
+    </div>
+    <div class="q-content"><h4 class="q-sub"><strong>Questions 21–25</strong></h4>
+<p class="q-inst">Choose the correct answer.</p>
+<p>Lesson plans </p>
+<table class="q-tbl"><tr><th><strong>Questions</strong></th><th><strong>Notes</strong></th></tr><tr><td><strong>21 </strong>In preparation for the field trip, Andrew and Molly have<br/><strong>A. </strong>produced a letter.<br/><strong>B. </strong>received permission to visit a pond.<br/><strong>C. </strong>checked Health and Safety requirements.</td><td></td></tr><tr><td><strong>22 </strong>Andrew and Molly have decided against giving worksheets on the field trip because<br/><strong>A. </strong>they don't want the activity to be too structured.<br/><strong>B. </strong>they want the children to focus on collecting specimens.<br/><strong>C. </strong>they don't think there will be enough time.</td><td></td></tr><tr><td><strong>23 </strong>In their third lesson, what 's the purpose of the picture activity?<br/><strong>A. </strong>The children practice drawing and labelling.<br/><strong>B. </strong>The children identify the food chain in the pond.<br/><strong>C. </strong>The children learn the names of pond creatures.</td><td></td></tr><tr><td><strong>24 </strong>Why does the professor suggest a follow-up activity?<br/><strong>A. </strong>to give the children speaking practice<br/><strong>B. </strong>to introduce the topic of mammals<br/><strong>C. </strong>to provide variation in the lesson</td><td></td></tr><tr><td><strong>25 </strong>Andrew and Molly plan to use a movie instead of a live animal in the last lesson, because it will be more<br/><strong>A. </strong>practical<br/><strong>B. </strong>effective<br/><strong>C. </strong>motivating</td><td></td></tr></table>
+<p><strong>Classroom notes:</strong></p>
+<h4 class="q-sub"><strong>Questions 26–30</strong></h4>
+<p class="q-inst">Complete the flow-chart below.</p>
+<p class="q-inst">Choose FIVE correct answers, A-H, next to questions 26-30.</p>
+<p>Plan for last lesson</p>
+<p>(class) watch a movie</p>
+<p><strong>↓</strong></p>
+<p>(small groups) have a discussion</p>
+<p><strong>↓</strong></p>
+<p>(class) <strong>26</strong> _____________</p>
+<p><strong>↓</strong></p>
+<p>(pairs) <strong>27</strong> _____________</p>
+<p><strong>↓</strong></p>
+<p>(class) <strong>28</strong> _____________</p>
+<p><strong>↓</strong></p>
+<p>(individuals) <strong>29</strong> _____________</p>
+<p><strong>↓</strong></p>
+<p>(individuals) <strong>30</strong> _____________</p>
+<p><strong>A </strong>ask questions</p>
+<p><strong>B. </strong>complete a worksheet</p>
+<p><strong>C. </strong>do a drawing</p>
+<p><strong>D. </strong>listen to the teachers</p>
+<p><strong>E. </strong>make a list</p>
+<p><strong>F. </strong>observe a live animal</p>
+<p><strong>G. </strong>report ideas</p>
+<p><strong>H. </strong>spell key words</p>
+<p><strong>Classroom notes:</strong></p>
+
+</div>
+    <div class="ans-list">
+      
+        <div class="ans-row" data-q="21">
+          <label class="ans-q" for="in-21">Q21</label>
+          <input type="text" id="in-21" class="ans-input" data-q="21" placeholder="Nhập đáp án Q21" autocomplete="off">
+          <span class="ans-fb" id="fb-21"></span>
+        </div>
+        <div class="ans-row" data-q="22">
+          <label class="ans-q" for="in-22">Q22</label>
+          <input type="text" id="in-22" class="ans-input" data-q="22" placeholder="Nhập đáp án Q22" autocomplete="off">
+          <span class="ans-fb" id="fb-22"></span>
+        </div>
+        <div class="ans-row" data-q="23">
+          <label class="ans-q" for="in-23">Q23</label>
+          <input type="text" id="in-23" class="ans-input" data-q="23" placeholder="Nhập đáp án Q23" autocomplete="off">
+          <span class="ans-fb" id="fb-23"></span>
+        </div>
+        <div class="ans-row" data-q="24">
+          <label class="ans-q" for="in-24">Q24</label>
+          <input type="text" id="in-24" class="ans-input" data-q="24" placeholder="Nhập đáp án Q24" autocomplete="off">
+          <span class="ans-fb" id="fb-24"></span>
+        </div>
+        <div class="ans-row" data-q="25">
+          <label class="ans-q" for="in-25">Q25</label>
+          <input type="text" id="in-25" class="ans-input" data-q="25" placeholder="Nhập đáp án Q25" autocomplete="off">
+          <span class="ans-fb" id="fb-25"></span>
+        </div>
+        <div class="ans-row" data-q="26">
+          <label class="ans-q" for="in-26">Q26</label>
+          <input type="text" id="in-26" class="ans-input" data-q="26" placeholder="Nhập đáp án Q26" autocomplete="off">
+          <span class="ans-fb" id="fb-26"></span>
+        </div>
+        <div class="ans-row" data-q="27">
+          <label class="ans-q" for="in-27">Q27</label>
+          <input type="text" id="in-27" class="ans-input" data-q="27" placeholder="Nhập đáp án Q27" autocomplete="off">
+          <span class="ans-fb" id="fb-27"></span>
+        </div>
+        <div class="ans-row" data-q="28">
+          <label class="ans-q" for="in-28">Q28</label>
+          <input type="text" id="in-28" class="ans-input" data-q="28" placeholder="Nhập đáp án Q28" autocomplete="off">
+          <span class="ans-fb" id="fb-28"></span>
+        </div>
+        <div class="ans-row" data-q="29">
+          <label class="ans-q" for="in-29">Q29</label>
+          <input type="text" id="in-29" class="ans-input" data-q="29" placeholder="Nhập đáp án Q29" autocomplete="off">
+          <span class="ans-fb" id="fb-29"></span>
+        </div>
+        <div class="ans-row" data-q="30">
+          <label class="ans-q" for="in-30">Q30</label>
+          <input type="text" id="in-30" class="ans-input" data-q="30" placeholder="Nhập đáp án Q30" autocomplete="off">
+          <span class="ans-fb" id="fb-30"></span>
+        </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="btnCheck">Kiểm tra đáp án</button>
+      <button type="button" class="btn" id="btnShow">Hiện đáp án</button>
+      <button type="button" class="btn" id="btnReset">Làm lại</button>
+      <span class="score-pill" id="scorePill"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Transcript &amp; Đáp án</h2>
+      <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
+    </div>
+    <div class="tr-body" id="trBody">
+      <div class="tr-section"><div class="tr-line">Hello. Come on in. Thanks. How are things?</div>
+<div class="tr-line">Fine, thanks.</div>
+<div class="tr-line">Good. Well, you&#x27;re going into a school for your first experience of classroom teaching next week, aren&#x27;t you? And you&#x27;ve been planning a series of lessons.</div>
+<div class="tr-line">Yes, we&#x27;ve done that.</div>
+<div class="tr-line">Good. What topic have you chosen?</div>
+<div class="tr-line">Animal life. We&#x27;ve grouped the lessons around three key concepts: that&#x27;s predators and prey, the food chain, and biological adaptation.</div>
+<div class="tr-line">Fine. Now, you&#x27;ve planned for four lessons in total. Is that right?</div>
+<div class="tr-line">Yes. Do you want to run through those then?</div>
+<div class="tr-line">Well, first we&#x27;re going to take the children on a field trip to introduce our topic areas. We thought we&#x27;d take them to look at a pond.</div>
+<div class="tr-line">You&#x27;ve checked out one in the area, have you?</div>
+<div class="tr-line">Yes. It&#x27;s not far away from the school, about 10 minutes&#x27; walk. And we&#x27;ve already asked the landowner if he&#x27;d allow us to go there and that&#x27;s fine.</div>
+<div class="tr-line">Okay. I assume you&#x27;ve looked up the health and safety guidelines, too.</div>
+<div class="tr-line">The class teacher is going to do that for us. She&#x27;s also going to get the secretary to type up a letter for the parents. Then if you approve our plan, she&#x27;ll send it out.</div>
+<div class="tr-line">Excellent. Back to the field trip. We&#x27;ll get the children to observe the animals and insects that visit the pond. How will you focus their attention?</div>
+<div class="tr-line">We were going to give them worksheets — that seemed to be what most teachers do — but then we decided not to. We wanted to get away from structured classroom-type activities.</div>
+<div class="tr-line">That&#x27;s fair enough. Okay.</div>
+<div class="tr-line">They can tell each other what they already know about pond life. We thought that some of them might have collected things like tadpoles with their parents.</div>
+<div class="tr-line">And is that one lesson or two?</div>
+<div class="tr-line">That&#x27;s a double lesson, so we&#x27;ll have plenty of time. Then for the third lesson, which is the following day, Molly&#x27;s drawn some big pictures of pond creatures. We&#x27;re going to get the children to talk about them and guess what eats what. We&#x27;ll stick the pictures up on the board in a random way and then get individual kids coming out to the front in turns and trying to put them in the order of the food chain. The class can give feedback and we hope that with a little help they&#x27;ll eventually come up with the right sequence.</div>
+<div class="tr-line">Sounds good. And is there any follow-up activity?</div>
+<div class="tr-line">Um, we hadn&#x27;t planned one.</div>
+<div class="tr-line">You might just give them a parallel activity with a different set of animals. It would provide a change of focus. The pupils could work individually and be writing instead of listening and talking.</div>
+<div class="tr-line">I think that&#x27;s a good idea. I could do some pictures of big mammals. They&#x27;re more likely to know about them, aren&#x27;t they?</div>
+<div class="tr-line">Okay. Um, what about the last lesson? What have you got planned for that?</div>
+<div class="tr-line">In the last lesson, we want to get the kids thinking about adaptation. So, we&#x27;ve got a movie about chameleons.</div>
+<div class="tr-line">You didn&#x27;t think of bringing in a live animal to observe — a toad or something?</div>
+<div class="tr-line">We did think of it. We knew that it&#x27;d be more interesting for the kids than watching a movie. Real animals have more of an impact, but we just decided the movie would be easier to manage.</div>
+<div class="tr-line">That&#x27;s true.</div>
+<div class="tr-divider">[Questions 26–30]</div>
+<div class="tr-line">Okay. So in the last lesson the whole class watches the movie, and what happens after that then?</div>
+<div class="tr-line">After that we&#x27;ll give the children a chance to talk to each other about the movie. We&#x27;ll put them into groups of three or four and they can exchange ideas about what they&#x27;ve learned and what they liked and so on. And we&#x27;ll be walking around the room and listening to what they&#x27;re saying.</div>
+<div class="tr-line">And after that, we&#x27;ll get the class together again and then introduce the concept of adaptation. This is really the only real direct teacher input where they just have to sit and listen to what we&#x27;re saying. We&#x27;ll use the example of the chameleon&#x27;s long tongue and how it&#x27;s designed to catch flying prey.</div>
+<div class="tr-line">Fine.</div>
+<div class="tr-line">Then we thought we&#x27;d divide the class up again into twos and get them to list other adaptive features — things they noticed in the movie — and we&#x27;ll go around helping them if necessary.</div>
+<div class="tr-line">Yes.</div>
+<div class="tr-line">Then we&#x27;ll get the whole class together again so they can tell us their ideas and we&#x27;ll write them up on the board. After that, we&#x27;re going to give each child a table to fill in. They&#x27;ll do that by themselves, and we&#x27;ll collect the worksheets in to look at later. There are three columns. They&#x27;ve got different physical features that chameleons have for hunting, defense, and so on.</div>
+<div class="tr-line">If I were you, I&#x27;d give the kids the features so they only have to sort and copy them, and they&#x27;ll be able to concentrate on the key ideas instead of worrying about spelling.</div>
+<div class="tr-line">Right.</div>
+<div class="tr-line">Is that it?</div>
+<div class="tr-line">If there&#x27;s a spare 5 minutes at the end of the lesson, we want the children to copy a picture of a chameleon just to wrap up the lesson.</div>
+<div class="tr-line">Okay. All right. That&#x27;s fine.</div></div><h3 class="sub-head">Đáp án chính thức</h3><div class="ak-grid">
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 21: <strong>B</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 22: <strong>A</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 23: <strong>B</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 24: <strong>C</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 25: <strong>A</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 26: <strong>D (listen to the teachers)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 27: <strong>E (make a list)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 28: <strong>G (report ideas)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 29: <strong>B (complete a worksheet)</strong></span>
+          </div>
+        </div>
+
+        <div class="ev-card">
+          <div class="ev-head">
+            <span class="ev-q">Câu 30: <strong>C (do a drawing)</strong></span>
+          </div>
+        </div></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const ANSWERS = {"21": "B", "26": "D (listen to the teachers)", "22": "A", "27": "E (make a list)", "23": "B", "28": "G (report ideas)", "24": "C", "29": "B (complete a worksheet)", "25": "A", "30": "C (do a drawing)"};
+const player = document.getElementById('player');
+
+function skip(sec) {
+  if (!player) return;
+  player.currentTime = Math.max(0, Math.min(player.duration || 9999, player.currentTime + sec));
+}
+
+document.querySelectorAll('.spd').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.spd').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (player) player.playbackRate = parseFloat(btn.dataset.spd);
+  });
+});
+
+
+
+const trBody = document.getElementById('trBody');
+const btnToggleTr = document.getElementById('btnToggleTr');
+btnToggleTr.addEventListener('click', () => {
+  const hidden = trBody.classList.toggle('hidden');
+  btnToggleTr.textContent = hidden ? 'Hiện Transcript' : 'Ẩn Transcript';
+});
+
+function norm(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/\ba\.?\s*m\.?\b/g, 'am')
+    .replace(/\bp\.?\s*m\.?\b/g, 'pm')
+    .replace(/(\d)(am|pm)\b/g, '$1 $2')
+    .replace(/(\d):(\d)/g, '$1.$2')
+    .replace(/(\d)\.(\d)/g, '$1__DOT__$2')
+    .replace(/[£$€.,!?]/g, ' ')
+    .replace(/__DOT__/g, '.')
+    .replace(/\s+/g, ' ').trim();
+}
+
+function acceptedVariants(rawKey) {
+  let s = String(rawKey || '').trim();
+  const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+  const out = new Set();
+  const addNormalized = (v) => {
+    const n = norm(v);
+    if (!n) return;
+    out.add(n);
+    if (/^\d+\.\d*0$/.test(n)) out.add(n.replace(/\.?0+$/, ''));
+  };
+  const addWithParens = (p) => {
+    addNormalized(p.replace(/[()]/g, ''));
+    addNormalized(p.replace(/\([^)]*\)/g, ''));
+  };
+  const tailParen = parts.length > 1 ? parts[parts.length - 1].match(/\(([^)]+)\)\s*$/) : null;
+  parts.forEach(p => {
+    addWithParens(p);
+    if (tailParen && !p.includes('(')) {
+      addNormalized(p + ' ' + tailParen[1]);
+    }
+  });
+  addWithParens(s);
+  return [...out].filter(Boolean);
+}
+
+document.getElementById('btnCheck').addEventListener('click', () => {
+  const inputs = [...document.querySelectorAll('.ans-input')];
+  let ok = 0;
+  const usedPair = {};
+  inputs.forEach(inp => {
+    const q = inp.dataset.q;
+    const key = ANSWERS[q] || '';
+    const u = norm(inp.value);
+    const fb = document.getElementById('fb-' + q);
+    const vars = acceptedVariants(key);
+    let isOk = u && vars.includes(u);
+    if (isOk && /^[a-z]\s*\/\s*[a-z]$/i.test(key.trim())) {
+      const kNorm = key.trim().toUpperCase();
+      if (usedPair[kNorm] === u) isOk = false;
+      else usedPair[kNorm] = u;
+    }
+    inp.classList.remove('ok', 'bad');
+    fb.classList.remove('ok', 'bad');
+    if (isOk) {
+      ok++;
+      inp.classList.add('ok');
+      fb.classList.add('ok');
+      fb.textContent = '✓ Đúng';
+    } else {
+      inp.classList.add('bad');
+      fb.classList.add('bad');
+      fb.textContent = '✗ ' + key;
+    }
+  });
+  document.getElementById('scorePill').textContent = 'Đúng ' + ok + '/' + inputs.length;
+});
+
+document.getElementById('btnShow').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    const q = inp.dataset.q;
+    inp.value = ANSWERS[q] || '';
+    inp.classList.remove('bad');
+    inp.classList.add('ok');
+    const fb = document.getElementById('fb-' + q);
+    fb.className = 'ans-fb ok';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  document.querySelectorAll('.ans-input').forEach(inp => {
+    inp.value = '';
+    inp.classList.remove('ok', 'bad');
+    const fb = document.getElementById('fb-' + inp.dataset.q);
+    fb.className = 'ans-fb';
+    fb.textContent = '';
+  });
+  document.getElementById('scorePill').textContent = '';
+});
+</script>
+</body>
+</html>
