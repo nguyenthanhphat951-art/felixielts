@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -78,7 +78,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -159,14 +159,14 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
 .tr-body.hidden { display: none; }
 .tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
-.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.tr-has-ans { background: #eef3fe; border-left: 3px solid var(--accent); }
 .spk { color: var(--ink); }
 .clip-chip {
   display: inline-block;
   margin-right: 8px;
   padding: 2px 8px;
   border-radius: 999px;
-  border: 1px solid #bfdbfe;
+  border: 1px solid #bdd2fb;
   background: #fff;
   color: var(--accent);
   font-family: inherit;
@@ -187,6 +187,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
 .ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
 </style>
 </head>
 <body>
@@ -222,13 +380,13 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     <div class="card-head">
       <h2>Đề bài &amp; Nghe theo câu</h2>
     </div>
-    <div class="q-content"><p class="q-inst">Questions 1–6</p>
+    <div class="q-content"><p class="q-group-title"><strong>Questions 1–6</strong></p>
 <p class="q-inst">Complete the notes below.</p>
-<p class="q-inst">Write ONE WORD AND/OR A NUMBER for each answer.</p>
+<p class="q-inst">Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p>
 <div class="tbl-wrap"><table class="q-tbl"><tr><th>First day at work</th><th>First day at work</th></tr><tr><td>● Name of supervisor:</td><td>1…………………</td></tr><tr><td>● Where to leave coat and bag:</td><td>use 2………………… in staffroom</td></tr><tr><td>● See Tiffany in HR:</td><td>to give 3………………… number to collect 4…………………</td></tr><tr><td>● Location of HR office:</td><td>on 5………………… floor</td></tr><tr><td>● Supervisor’s mobile number:</td><td>6…………………</td></tr></table></div>
-<p class="q-inst">Questions 7–10</p>
+<p class="q-group-title"><strong>Questions 7–10</strong></p>
 <p class="q-inst">Complete the table below.</p>
-<p class="q-inst">Write ONE WORD ONLY for each answer.</p>
+<p class="q-inst">Write <strong>ONE WORD ONLY</strong> for each answer.</p>
 <div class="tbl-wrap"><table class="q-tbl"><tr><th>Responsibilities</th><th>Responsibilities</th><th>Responsibilities</th><th>Responsibilities</th></tr><tr><td></td><td>Task 1</td><td>Task 2</td><td>Notes</td></tr><tr><td>Bakery section</td><td>Check sell-by dates</td><td>Change price labels</td><td>Use 7………………… labels</td></tr><tr><td>Sushi takeaway counter</td><td>Re-stock with 8………………… boxes if needed</td><td>Wipe preparation area and clean the sink</td><td>Do not clean any knives</td></tr><tr><td>Meat and fish counters</td><td>Clean the serving area, including the weighing scales</td><td>Collect 9………………… for the fish from the cold-room</td><td>Must wear special 10…………………</td></tr></table></div></div>
     <div class="clip-bar"><button type="button" class="btn btn-sm clip-btn" data-start="53.8" data-end="75.8" data-q="1">▶ Q1</button><button type="button" class="btn btn-sm clip-btn" data-start="76.1" data-end="98.1" data-q="2">▶ Q2</button><button type="button" class="btn btn-sm clip-btn" data-start="98.3" data-end="120.3" data-q="3">▶ Q3</button><button type="button" class="btn btn-sm clip-btn" data-start="120.6" data-end="142.6" data-q="4">▶ Q4</button><button type="button" class="btn btn-sm clip-btn" data-start="142.9" data-end="164.9" data-q="5">▶ Q5</button><button type="button" class="btn btn-sm clip-btn" data-start="165.2" data-end="187.2" data-q="6">▶ Q6</button><button type="button" class="btn btn-sm clip-btn" data-start="230.0" data-end="252.0" data-q="7">▶ Q7</button><button type="button" class="btn btn-sm clip-btn" data-start="262.2" data-end="284.2" data-q="8">▶ Q8</button><button type="button" class="btn btn-sm clip-btn" data-start="294.4" data-end="316.4" data-q="9">▶ Q9</button><button type="button" class="btn btn-sm clip-btn" data-start="326.6" data-end="348.6" data-q="10">▶ Q10</button></div>
     <div class="ans-list">
@@ -309,7 +467,87 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     </div>
     <div class="tr-body hidden" id="trBody">
       
-            <div class="ev-card">
+            <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="1.5" data-end="13.6" data-q="0:01">▶ 0:01</button><span>Part 1. You will hear a supervisor in a supermarket talking to a new worker on her first day. First,</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="12.1" data-end="50.3" data-q="0:12">▶ 0:12</button><span>you have some time to look at questions 1 to 6. Now listen carefully and answer questions</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="48.8" data-end="54.8" data-q="0:48">▶ 0:48</button><span>1 to 6.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="53.3" data-end="60.4" data-q="0:53">▶ 0:53</button><span>Hello Charlotte. I&#39;m Caden, one of the supervisors. Welcome to the team.</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="58.9" data-end="61.4" data-q="0:58">▶ 0:58</button><span>Hi, Aiden.</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="59.9" data-end="62.4" data-q="0:59">▶ 0:59</button><span>It&#39;s Caden.</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="60.9" data-end="64.4" data-q="1:00">▶ 1:00</button><span>I&#39;m so sorry.</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="62.9" data-end="73.9" data-q="1:02">▶ 1:02</button><span>Don&#39;t worry. People often get my name wrong. They never know how to spell it. It&#39;s K-A-E-D-E-N,</span></div>
+<div class="tr-line" id="tr-line-8"><button type="button" class="clip-chip" data-start="72.4" data-end="76.4" data-q="1:12">▶ 1:12</button><span>in case you ever need to write it.</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="74.9" data-end="78.4" data-q="1:14">▶ 1:14</button><span>I&#39;ll try and remember.</span></div>
+<div class="tr-line" id="tr-line-10"><button type="button" class="clip-chip" data-start="76.9" data-end="84.0" data-q="1:16">▶ 1:16</button><span>So, there are a few practical things you need to sort out this morning. Then I&#39;ll show</span></div>
+<div class="tr-line" id="tr-line-11"><button type="button" class="clip-chip" data-start="82.5" data-end="86.6" data-q="1:22">▶ 1:22</button><span>you what you&#39;re going to do today.</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="85.1" data-end="92.5" data-q="1:25">▶ 1:25</button><span>The email I received said to go to the front desk to show my letter of appointment and pick</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="91.0" data-end="94.3" data-q="1:30">▶ 1:30</button><span>up my badge.</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="92.8" data-end="98.6" data-q="1:32">▶ 1:32</button><span>You&#39;ll need that for the staff room and other areas of the supermarket where shoppers aren&#39;t</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="97.1" data-end="99.8" data-q="1:37">▶ 1:37</button><span>allowed.</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="98.3" data-end="105.7" data-q="1:38">▶ 1:38</button><span>So, after you&#39;ve finished at the front desk, I&#39;ll take you to the staff room. Put your coat</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-17"><button type="button" class="clip-chip" data-start="104.2" data-end="110.6" data-q="1:44">▶ 1:44</button><span>and ruck-circuit in one of the lockers there. Take whichever one is free.</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="109.1" data-end="112.2" data-q="1:49">▶ 1:49</button><span>Will I have a key?</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="110.7" data-end="118.1" data-q="1:50">▶ 1:50</button><span>Yes. Try not to lose it. At the end of the day, leave it in the door for the next person</span></div>
+<div class="tr-line" id="tr-line-20"><button type="button" class="clip-chip" data-start="116.6" data-end="119.1" data-q="1:56">▶ 1:56</button><span>to use.</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="117.6" data-end="120.2" data-q="1:57">▶ 1:57</button><span>Will do.</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="118.7" data-end="125.7" data-q="1:58">▶ 1:58</button><span>You also need to go to the HR department to see Tiffany. She&#39;s really helpful.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-23"><button type="button" class="clip-chip" data-start="124.2" data-end="132.1" data-q="2:04">▶ 2:04</button><span>I was told to bring my passport with me. HR need to take a note of the number in it.</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="130.6" data-end="134.6" data-q="2:10">▶ 2:10</button><span>That&#39;s right. Or you can show your ID card.</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="133.1" data-end="136.5" data-q="2:13">▶ 2:13</button><span>I don&#39;t have one of those.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-26"><button type="button" class="clip-chip" data-start="135.0" data-end="142.5" data-q="2:14">▶ 2:14</button><span>Okay. Tiffany will give you a uniform. They have lots in different sizes, so you just tell</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="141.0" data-end="147.0" data-q="2:21">▶ 2:21</button><span>her what you need. I won&#39;t come with you to HR. I&#39;ve got to go and sort something else</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-28"><button type="button" class="clip-chip" data-start="145.6" data-end="150.3" data-q="2:25">▶ 2:25</button><span>out. A problem with a bread slicer.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-29"><button type="button" class="clip-chip" data-start="148.8" data-end="153.8" data-q="2:28">▶ 2:28</button><span>Is the HR office near the staff room?</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-30"><button type="button" class="clip-chip" data-start="152.3" data-end="158.7" data-q="2:32">▶ 2:32</button><span>The staff room&#39;s on the first floor and HR are a couple of floors above that, on the third</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="157.2" data-end="162.1" data-q="2:37">▶ 2:37</button><span>floor. There&#39;s a staircase outside the staff room.</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="160.6" data-end="163.1" data-q="2:40">▶ 2:40</button><span>Okay.</span></div>
+<div class="tr-line" id="tr-line-33"><button type="button" class="clip-chip" data-start="161.6" data-end="167.4" data-q="2:41">▶ 2:41</button><span>When you&#39;re finished with HR, come and find me in the bakery section of the shop.</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="165.9" data-end="170.1" data-q="2:45">▶ 2:45</button><span>I&#39;m looking forward to getting started.</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="168.6" data-end="175.4" data-q="2:48">▶ 2:48</button><span>I&#39;ll just give you my phone number in case you can&#39;t find me. Have you got your phone</span></div>
+<div class="tr-line" id="tr-line-36"><button type="button" class="clip-chip" data-start="173.9" data-end="176.4" data-q="2:53">▶ 2:53</button><span>there?</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="174.9" data-end="179.8" data-q="2:54">▶ 2:54</button><span>Yes. Okay. Ready?</span></div>
+<div class="tr-line" id="tr-line-38"><button type="button" class="clip-chip" data-start="178.3" data-end="187.1" data-q="2:58">▶ 2:58</button><span>It&#39;s 0412665903.</span></div>
+<div class="tr-line" id="tr-line-39"><button type="button" class="clip-chip" data-start="185.6" data-end="192.7" data-q="3:05">▶ 3:05</button><span>Okay. Done.</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="191.2" data-end="219.5" data-q="3:11">▶ 3:11</button><span>Before you hear the rest of the conversation, you have some time to look at questions 7-10.</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="218.0" data-end="226.5" data-q="3:37">▶ 3:37</button><span>Now listen and answer questions 7-10.</span></div>
+<div class="tr-line" id="tr-line-42"><button type="button" class="clip-chip" data-start="225.0" data-end="233.1" data-q="3:45">▶ 3:45</button><span>Hello Charlotte. Your tasks today are in the bakery section, on the sushi counter and on</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="231.6" data-end="240.3" data-q="3:51">▶ 3:51</button><span>the meat and fish counters. The first job is to check sell by dates on the bread and cakes.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-44"><button type="button" class="clip-chip" data-start="238.8" data-end="245.1" data-q="3:58">▶ 3:58</button><span>If any of the dates are today&#39;s, put a new price label on the packaging.</span></div>
+<div class="tr-line" id="tr-line-45"><button type="button" class="clip-chip" data-start="243.6" data-end="251.7" data-q="4:03">▶ 4:03</button><span>What if any of the labels are yesterday&#39;s dates or older? Do I throw those items away?</span></div>
+<div class="tr-line" id="tr-line-46"><button type="button" class="clip-chip" data-start="250.2" data-end="256.3" data-q="4:10">▶ 4:10</button><span>Yes, but that shouldn&#39;t happen. We check the stock every day. When something needs a</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-47"><button type="button" class="clip-chip" data-start="254.8" data-end="261.0" data-q="4:14">▶ 4:14</button><span>new price label, put a yellow one on the package next to the original price.</span></div>
+<div class="tr-line" id="tr-line-48"><button type="button" class="clip-chip" data-start="259.5" data-end="262.0" data-q="4:19">▶ 4:19</button><span>Okay.</span></div>
+<div class="tr-line" id="tr-line-49"><button type="button" class="clip-chip" data-start="260.5" data-end="266.0" data-q="4:20">▶ 4:20</button><span>After that, you&#39;ll go to the sushi takeaway counter.</span></div>
+<div class="tr-line" id="tr-line-50"><button type="button" class="clip-chip" data-start="264.5" data-end="268.8" data-q="4:24">▶ 4:24</button><span>Will I be preparing boxes of food?</span></div>
+<div class="tr-line" id="tr-line-51"><button type="button" class="clip-chip" data-start="267.3" data-end="271.6" data-q="4:27">▶ 4:27</button><span>For today, you&#39;ll just be helping the staff.</span></div>
+<div class="tr-line" id="tr-line-52"><button type="button" class="clip-chip" data-start="270.1" data-end="273.2" data-q="4:30">▶ 4:30</button><span>Yes, of course.</span></div>
+<div class="tr-line" id="tr-line-53"><button type="button" class="clip-chip" data-start="271.7" data-end="278.3" data-q="4:31">▶ 4:31</button><span>You&#39;ll see lots of flat cardboard boxes at one end of the counter. Beneath those is where</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-54"><button type="button" class="clip-chip" data-start="276.8" data-end="283.6" data-q="4:36">▶ 4:36</button><span>we keep the plastic boxes. We run out of those really quickly, so you should bring more from</span></div>
+<div class="tr-line" id="tr-line-55"><button type="button" class="clip-chip" data-start="282.1" data-end="285.2" data-q="4:42">▶ 4:42</button><span>the store room.</span></div>
+<div class="tr-line" id="tr-line-56"><button type="button" class="clip-chip" data-start="283.7" data-end="287.9" data-q="4:43">▶ 4:43</button><span>Is that my only task on the sushi counter?</span></div>
+<div class="tr-line" id="tr-line-57"><button type="button" class="clip-chip" data-start="286.4" data-end="293.3" data-q="4:46">▶ 4:46</button><span>No. You also need to clean the area where they prepare the dishes. There are cloths and bottles</span></div>
+<div class="tr-line" id="tr-line-58"><button type="button" class="clip-chip" data-start="291.8" data-end="297.8" data-q="4:51">▶ 4:51</button><span>of spray by the sink. Oh, and please make sure you clean that too.</span></div>
+<div class="tr-line" id="tr-line-59"><button type="button" class="clip-chip" data-start="296.3" data-end="300.5" data-q="4:56">▶ 4:56</button><span>Sure. That&#39;s important, isn&#39;t it?</span></div>
+<div class="tr-line" id="tr-line-60"><button type="button" class="clip-chip" data-start="299.0" data-end="305.3" data-q="4:59">▶ 4:59</button><span>Absolutely. But you mustn&#39;t wash up knives. You have to do some training before you&#39;re</span></div>
+<div class="tr-line" id="tr-line-61"><button type="button" class="clip-chip" data-start="303.8" data-end="307.5" data-q="5:03">▶ 5:03</button><span>allowed to touch sharp objects.</span></div>
+<div class="tr-line" id="tr-line-62"><button type="button" class="clip-chip" data-start="306.0" data-end="310.0" data-q="5:05">▶ 5:05</button><span>What should I do if there are any?</span></div>
+<div class="tr-line" id="tr-line-63"><button type="button" class="clip-chip" data-start="308.5" data-end="311.9" data-q="5:08">▶ 5:08</button><span>Ask someone to put them in the dishwasher.</span></div>
+<div class="tr-line" id="tr-line-64"><button type="button" class="clip-chip" data-start="310.4" data-end="315.2" data-q="5:10">▶ 5:10</button><span>Okay. Thanks. I don&#39;t want to get anything wrong.</span></div>
+<div class="tr-line" id="tr-line-65"><button type="button" class="clip-chip" data-start="313.7" data-end="318.4" data-q="5:13">▶ 5:13</button><span>Don&#39;t worry. You&#39;ll be fine. And I&#39;ll be around to help.</span></div>
+<div class="tr-line" id="tr-line-66"><button type="button" class="clip-chip" data-start="316.9" data-end="319.4" data-q="5:16">▶ 5:16</button><span>Right.</span></div>
+<div class="tr-line" id="tr-line-67"><button type="button" class="clip-chip" data-start="317.9" data-end="325.9" data-q="5:17">▶ 5:17</button><span>Finally, the meat and fish counters. You need to clean the area where staff serve customers,</span></div>
+<div class="tr-line" id="tr-line-68"><button type="button" class="clip-chip" data-start="324.4" data-end="327.9" data-q="5:24">▶ 5:24</button><span>including wiping the weighing scales.</span></div>
+<div class="tr-line" id="tr-line-69"><button type="button" class="clip-chip" data-start="326.4" data-end="331.7" data-q="5:26">▶ 5:26</button><span>Okay. Anything else?</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-70"><button type="button" class="clip-chip" data-start="330.2" data-end="335.9" data-q="5:30">▶ 5:30</button><span>The fish is laid on ice, but when that starts to melt, you&#39;ll need to get more from the</span></div>
+<div class="tr-line" id="tr-line-71"><button type="button" class="clip-chip" data-start="334.4" data-end="337.1" data-q="5:34">▶ 5:34</button><span>cold room.</span></div>
+<div class="tr-line" id="tr-line-72"><button type="button" class="clip-chip" data-start="335.6" data-end="343.4" data-q="5:35">▶ 5:35</button><span>I know the staff on the food counters wear a hat. Will that be the same for me?</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-73"><button type="button" class="clip-chip" data-start="341.9" data-end="348.3" data-q="5:41">▶ 5:41</button><span>You won&#39;t be serving customers directly, so no. But make sure you put on thermal gloves</span></div>
+<div class="tr-line" id="tr-line-74"><button type="button" class="clip-chip" data-start="346.8" data-end="352.4" data-q="5:46">▶ 5:46</button><span>when you take anything out of the cold room. The temperature&#39;s low enough in there to get</span></div>
+<div class="tr-line" id="tr-line-75"><button type="button" class="clip-chip" data-start="350.9" data-end="354.7" data-q="5:50">▶ 5:50</button><span>frostbite from touching things.</span></div>
+<div class="tr-line" id="tr-line-76"><button type="button" class="clip-chip" data-start="353.2" data-end="358.8" data-q="5:53">▶ 5:53</button><span>Understood.</span></div>
+<div class="tr-line" id="tr-line-77"><button type="button" class="clip-chip" data-start="357.3" data-end="365.4" data-q="5:57">▶ 5:57</button><span>That is the end of part one. You now have one minute to check your answers to part one.</span></div>
+</div>
+<div class="ev-card">
               <div class="ev-head">
                 <span class="ev-q">Câu 1: <strong>Kaeden</strong></span>
                 <button type="button" class="clip-chip" data-start="53.8" data-end="75.8" data-q="1">▶ Nghe đoạn Q1</button>
@@ -506,6 +744,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

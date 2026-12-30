@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -81,7 +81,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -198,6 +198,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-q { font-size: 13.5px; }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
 </style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -234,7 +392,7 @@ audio { flex: 1; min-width: 260px; height: 40px; }
       <h2>Đề bài &amp; Trả lời</h2>
     </div>
     <div class="q-content"><h4 class="q-sub"><strong>Questions 11 and 12</strong></h4>
-<p class="q-inst"><em>Choose TWO letters, </em><strong>A-E</strong><em>.</em></p>
+<p class="q-inst"><em>Choose <strong>TWO letters</strong>, </em><strong>A-E</strong><em>.</em></p>
 <p><em>Which TWO things does the speaker say about visiting the football stadium with children?</em></p>
 <p><strong>A   </strong>Children can get their photo taken with a football player.</p>
 <p><strong>B   </strong>There is a competition for children today.</p>
@@ -242,7 +400,7 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 <p><strong>D   </strong>Children will need sunhats and drinks.</p>
 <p><strong>E   </strong>The café has a special offer on meals for children.</p>
 <h4 class="q-sub"><strong>Questions 13 and 14</strong></h4>
-<p class="q-inst"><em>Choose TWO letters, </em><strong>A-E</strong><em>.</em></p>
+<p class="q-inst"><em>Choose <strong>TWO letters</strong>, </em><strong>A-E</strong><em>.</em></p>
 <p><em>Which TWO features of the stadium tour are new this year?</em></p>
 <p><strong>A   </strong>VIP tour</p>
 <p><strong>B   </strong>360 cinema experience</p>
@@ -327,7 +485,59 @@ audio { flex: 1; min-width: 260px; height: 40px; }
       <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
     </div>
     <div class="tr-body" id="trBody">
-      <p class="muted-note">Tài liệu gốc không kèm transcript; bảng đáp án chính thức của phần này:</p><div class="ak-grid">
+      <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="4.6" data-end="14.3" data-q="0:04">▶ 0:04</button><span>Part 2. You will hear a guide talking to members of the public who are visiting a football stadium in the UK.</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="12.8" data-end="19.8" data-q="0:12">▶ 0:12</button><span>First, you have some time to look at questions 11 to 14.</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="18.3" data-end="54.4" data-q="0:18">▶ 0:18</button><span>Now listen carefully and answer questions 11 to 14.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="52.9" data-end="61.3" data-q="0:52">▶ 0:52</button><span>Good morning and welcome to City Football Club.</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="59.8" data-end="67.3" data-q="0:59">▶ 0:59</button><span>I&#39;d like to give you some useful information about your visit to the stadium today</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="65.8" data-end="73.3" data-q="1:05">▶ 1:05</button><span>and then we&#39;ll start the tour of the areas of the stadium that are open to visitors.</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="71.8" data-end="81.5" data-q="1:11">▶ 1:11</button><span>I can see lots of children here today, so just to let mums and dads know a few things before we start.</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="80.0" data-end="86.5" data-q="1:20">▶ 1:20</button><span>The stadium has lots of stairs and the players tunnel is very dark.</span></div>
+<div class="tr-line" id="tr-line-8"><button type="button" class="clip-chip" data-start="85.0" data-end="90.5" data-q="1:25">▶ 1:25</button><span>Please don&#39;t let your children wander off on their own.</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="89.0" data-end="96.7" data-q="1:29">▶ 1:29</button><span>Even for a minute, we don&#39;t want any accidents or anyone getting frightened.</span></div>
+<div class="tr-line" id="tr-line-10"><button type="button" class="clip-chip" data-start="95.2" data-end="103.7" data-q="1:35">▶ 1:35</button><span>Cameras are permitted everywhere and you can take pictures of your child shooting a penalty.</span></div>
+<div class="tr-line" id="tr-line-11"><button type="button" class="clip-chip" data-start="102.2" data-end="109.7" data-q="1:42">▶ 1:42</button><span>Assistance are helping to organise this and hopefully the queue won&#39;t be too long.</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="108.2" data-end="113.7" data-q="1:48">▶ 1:48</button><span>It&#39;s very hot and sunny out on the pitch today.</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="112.2" data-end="121.7" data-q="1:52">▶ 1:52</button><span>You can get food and drink at the cafe and I really recommend the healthy lunchboxes for children.</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="120.2" data-end="128.9" data-q="2:00">▶ 2:00</button><span>Also in the cafe, children are invited to do a football-themed drawing.</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="127.5" data-end="138.9" data-q="2:07">▶ 2:07</button><span>We&#39;ll pick the best one at the end of the afternoon, so don&#39;t forget to put your name and contact details on the back.</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="137.4" data-end="146.9" data-q="2:17">▶ 2:17</button><span>That way, if you&#39;ve left the stadium before then, we&#39;ll send your prize, but sadly we can&#39;t return drawings.</span></div>
+<div class="tr-line" id="tr-line-17"><button type="button" class="clip-chip" data-start="147.0" data-end="151.5" data-q="2:27">▶ 2:27</button><span>I&#39;d like to mention some features of the tour.</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="150.0" data-end="159.5" data-q="2:30">▶ 2:30</button><span>We&#39;ll start with the 360 cinema experience, which has been very popular over the years.</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="158.0" data-end="168.8" data-q="2:38">▶ 2:38</button><span>And then I&#39;ll take you to the players&#39; dressing rooms before going outside to the seating area and the pitch.</span></div>
+<div class="tr-line" id="tr-line-20"><button type="button" class="clip-chip" data-start="167.3" data-end="176.8" data-q="2:47">▶ 2:47</button><span>I should say if you&#39;d prefer your visit to be self-guided, please collect headphones from the reception</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="175.3" data-end="182.8" data-q="2:55">▶ 2:55</button><span>and then you can listen to the pre-recorded information at your own speed.</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="181.3" data-end="189.1" data-q="3:01">▶ 3:01</button><span>We&#39;ve only just introduced this feature and would appreciate your feedback.</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="187.6" data-end="198.1" data-q="3:07">▶ 3:07</button><span>We&#39;re thinking of offering tours in other languages in future, so if you have any thoughts on that, we&#39;d welcome those too.</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="196.6" data-end="205.4" data-q="3:16">▶ 3:16</button><span>If you plan to return another time, you might like to book one of our VIP tours.</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="203.9" data-end="211.4" data-q="3:23">▶ 3:23</button><span>We&#39;ve only just started offering these and they can be booked online.</span></div>
+<div class="tr-line" id="tr-line-26"><button type="button" class="clip-chip" data-start="209.9" data-end="221.2" data-q="3:29">▶ 3:29</button><span>Before you hear the rest of the talk, you have some time to look at questions 15 to 20.</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="219.7" data-end="259.6" data-q="3:39">▶ 3:39</button><span>Now listen and answer questions 15 to 20.</span></div>
+<div class="tr-line" id="tr-line-28"><button type="button" class="clip-chip" data-start="262.0" data-end="271.5" data-q="4:22">▶ 4:22</button><span>Now the stadium you see today was built in 1989 as part of a three-year redevelopment project.</span></div>
+<div class="tr-line" id="tr-line-29"><button type="button" class="clip-chip" data-start="270.0" data-end="279.5" data-q="4:30">▶ 4:30</button><span>While that project was going on, the team had to play its matches at the ground of another club.</span></div>
+<div class="tr-line" id="tr-line-30"><button type="button" class="clip-chip" data-start="278.0" data-end="285.5" data-q="4:38">▶ 4:38</button><span>Apart from that, the club has been here on this site since 1870.</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="284.0" data-end="294.6" data-q="4:44">▶ 4:44</button><span>As some of you may know, that was the start of a really important decade in the history of football in this country.</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="293.1" data-end="305.7" data-q="4:53">▶ 4:53</button><span>For example, 1870 was also the year that football teams started to include a player whose role it was to guard the goal.</span></div>
+<div class="tr-line" id="tr-line-33"><button type="button" class="clip-chip" data-start="304.2" data-end="312.7" data-q="5:04">▶ 5:04</button><span>It&#39;s hard to imagine what the game must have been like without someone in that position, isn&#39;t it?</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="311.2" data-end="321.5" data-q="5:11">▶ 5:11</button><span>In 1872 and 73, many other clubs were established, both here and abroad.</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="320.0" data-end="331.5" data-q="5:19">▶ 5:19</button><span>And the following year, in 1874, referees were allowed to send players off if they committed certain offences.</span></div>
+<div class="tr-line" id="tr-line-36"><button type="button" class="clip-chip" data-start="330.0" data-end="337.5" data-q="5:29">▶ 5:29</button><span>And also in that year, teams started having to swap ends at half time.</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="336.0" data-end="349.1" data-q="5:35">▶ 5:35</button><span>One fact I was interested to discover was that in early football games, the aim was for the scorer to get the ball between two flag posts.</span></div>
+<div class="tr-line" id="tr-line-38"><button type="button" class="clip-chip" data-start="347.6" data-end="355.1" data-q="5:47">▶ 5:47</button><span>And later between sticks joined at the top with a piece of tape.</span></div>
+<div class="tr-line" id="tr-line-39"><button type="button" class="clip-chip" data-start="353.6" data-end="363.1" data-q="5:53">▶ 5:53</button><span>In 1875, that tape was replaced with the solid crossbar that we&#39;re familiar with today.</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="361.6" data-end="378.9" data-q="6:01">▶ 6:01</button><span>1877 saw the founding of further new clubs, and the history books tell us that in the same year, all the clubs decided to set a limit of 90 minutes for each match.</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="377.4" data-end="382.9" data-q="6:17">▶ 6:17</button><span>Before that, it was a more casual arrangement.</span></div>
+<div class="tr-line" id="tr-line-42"><button type="button" class="clip-chip" data-start="381.4" data-end="391.9" data-q="6:21">▶ 6:21</button><span>And this sometimes caused huge arguments, and sometimes fights during matches when one team called the end of the game,</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="390.4" data-end="398.6" data-q="6:30">▶ 6:30</button><span>and the other team wanted to play on to try and score a winning goal.</span></div>
+<div class="tr-line" id="tr-line-44"><button type="button" class="clip-chip" data-start="397.1" data-end="404.6" data-q="6:37">▶ 6:37</button><span>By 1878, the number of teams in the football league increased again.</span></div>
+<div class="tr-line" id="tr-line-45"><button type="button" class="clip-chip" data-start="403.1" data-end="413.6" data-q="6:43">▶ 6:43</button><span>In addition, referees started using whistles, and electric lamps were installed on certain pitches.</span></div>
+<div class="tr-line" id="tr-line-46"><button type="button" class="clip-chip" data-start="412.1" data-end="422.4" data-q="6:52">▶ 6:52</button><span>This was a significant change, as games could then be played in the evenings all year round.</span></div>
+<div class="tr-line" id="tr-line-47"><button type="button" class="clip-chip" data-start="420.9" data-end="433.4" data-q="7:00">▶ 7:00</button><span>In 1880, clubs began to charge fans for admission to games, even though players were still amateurs and had other proper jobs.</span></div>
+<div class="tr-line" id="tr-line-48"><button type="button" class="clip-chip" data-start="431.9" data-end="447.3" data-q="7:11">▶ 7:11</button><span>That&#39;s hard to imagine in the modern professional game, where top players earn significant sums of money from both playing and commercial activities.</span></div>
+<div class="tr-line" id="tr-line-49"><button type="button" class="clip-chip" data-start="445.8" data-end="455.3" data-q="7:25">▶ 7:25</button><span>That is the end of part 2. You now have 30 seconds to check your answers to part 2.</span></div>
+</div>
+<p class="muted-note">Transcript tự động từ file audio (faster-whisper) — đối chiếu cùng bảng đáp án chính thức:</p><div class="ak-grid">
         <div class="ev-card">
           <div class="ev-head">
             <span class="ev-q">Câu 11: <strong>B / C</strong></span>
@@ -490,6 +700,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

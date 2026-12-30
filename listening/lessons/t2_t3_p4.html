@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -81,7 +81,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -198,6 +198,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-q { font-size: 13.5px; }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
 </style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -233,22 +391,22 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     <div class="card-head">
       <h2>Đề bài &amp; Trả lời</h2>
     </div>
-    <div class="q-content"><h4 class="q-sub">Questions 31-40</h4>
+    <div class="q-content"><h4 class="q-sub"><strong>Questions 31–40</strong></h4>
 <p class="q-inst">Complete the notes below.</p>
-<p class="q-inst">Write ONE WORD ONLY for each answer.</p>
+<p class="q-inst">Write <strong>ONE WORD ONLY</strong> for each answer.</p>
 <p>Transhumance</p>
 <p>Two types of transhumance</p>
 <p>● Fixed: mainly in countries with predictable seasons, e.g. Switzerland.</p>
 <p>● Nomadic: in areas with unpredictable climatic conditions, e.g. Somalia.</p>
 <p>Study on the Movement of Pastoralists</p>
-<p>● For ﬁxed transhumance, the pattern of movement is described as 31______________</p>
+<p>● For fixed transhumance, the pattern of movement is described as 31______________</p>
 <p>● While for nomadic transhumance, the pattern is more complex and varied.</p>
-<p>Diﬀerences in terms of homes</p>
+<p>Differences in terms of homes</p>
 <p>● Fixed transhumance live in a semi-permanent shelter on high ground such as 32______________</p>
 <p>● Nomadic transhumance always stay in portable shelters, e.g. homes of the Gabra people</p>
 <p>carried on 33______________</p>
 <p>Number of people involved</p>
-<p>● For ﬁxed transhumance, only 34______________   pastoralists make the journey.</p>
+<p>● For fixed transhumance, only 34______________   pastoralists make the journey.</p>
 <p>● However, all nomadic transhumance migrate with their livestock.</p>
 <p>Diet and Goods</p>
 <p>● Fixed transhumance:</p>
@@ -326,7 +484,74 @@ audio { flex: 1; min-width: 260px; height: 40px; }
       <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
     </div>
     <div class="tr-body" id="trBody">
-      <p class="muted-note">Tài liệu gốc không kèm transcript; bảng đáp án chính thức của phần này:</p><div class="ak-grid">
+      <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="0.1" data-end="9.1" data-q="0:00">▶ 0:00</button><span>Now turn to Section 4.</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="7.6" data-end="10.7" data-q="0:07">▶ 0:07</button><span>Section 4.</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="9.2" data-end="16.4" data-q="0:09">▶ 0:09</button><span>You will hear a lecturer in Development Studies talking about transhumans.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="14.9" data-end="20.9" data-q="0:14">▶ 0:14</button><span>That is the way groups of people move from place to place with their animals.</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="19.4" data-end="75.6" data-q="0:19">▶ 0:19</button><span>First, you have some time to look at questions 31 to 40.</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="74.1" data-end="82.9" data-q="1:14">▶ 1:14</button><span>Now listen carefully and answer questions 31 to 40.</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="81.4" data-end="84.8" data-q="1:21">▶ 1:21</button><span>Good afternoon everyone.</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="83.3" data-end="88.9" data-q="1:23">▶ 1:23</button><span>Today I&#39;m going to talk about what may be a new concept to you,</span></div>
+<div class="tr-line" id="tr-line-8"><button type="button" class="clip-chip" data-start="87.4" data-end="93.2" data-q="1:27">▶ 1:27</button><span>the movement of people with their herds of animals from place to place.</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="91.7" data-end="96.1" data-q="1:31">▶ 1:31</button><span>This is known as transhumans.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-10"><button type="button" class="clip-chip" data-start="94.6" data-end="105.1" data-q="1:34">▶ 1:34</button><span>These peoples are pastoralists and their animals include cows, sheep, goats, horses, camels and reindeer.</span></div>
+<div class="tr-line" id="tr-line-11"><button type="button" class="clip-chip" data-start="103.6" data-end="110.6" data-q="1:43">▶ 1:43</button><span>Now researchers sometimes make a distinction between two types of transhumans,</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="109.1" data-end="117.1" data-q="1:49">▶ 1:49</button><span>fixed and nomadic, and talk about various factors which differentiate between them.</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="115.6" data-end="122.3" data-q="1:55">▶ 1:55</button><span>The first and most important distinction they make is to do with the climate.</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="120.8" data-end="126.2" data-q="2:00">▶ 2:00</button><span>Fixed transhumans occurs in countries such as Switzerland,</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="124.7" data-end="130.6" data-q="2:04">▶ 2:04</button><span>where seasons are predictable in terms of weather and timing.</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="129.1" data-end="135.7" data-q="2:09">▶ 2:09</button><span>Nomadic transhumans, on the other hand, is generally practiced in areas</span></div>
+<div class="tr-line" id="tr-line-17"><button type="button" class="clip-chip" data-start="134.2" data-end="139.5" data-q="2:14">▶ 2:14</button><span>where climatic conditions are difficult to predict.</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="138.0" data-end="146.9" data-q="2:17">▶ 2:17</button><span>An example of such a location is Somalia, as the anticipated rains often just don&#39;t appear.</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="145.4" data-end="154.0" data-q="2:25">▶ 2:25</button><span>Secondly, researchers sometimes look at the type of journey that pastoralists make, their movement.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-20"><button type="button" class="clip-chip" data-start="152.5" data-end="158.6" data-q="2:32">▶ 2:32</button><span>For fixed transhumans, the pattern is sometimes known as vertical,</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="157.1" data-end="163.6" data-q="2:37">▶ 2:37</button><span>because it typically consists of a journey from lower ground in the winter season</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="162.1" data-end="167.5" data-q="2:42">▶ 2:42</button><span>to higher ground in the summer and vice versa.</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="166.0" data-end="174.4" data-q="2:45">▶ 2:45</button><span>In the wild, of course, animals frequently follow these kinds of migration patterns themselves.</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="172.9" data-end="179.3" data-q="2:52">▶ 2:52</button><span>Nomadic transhumans generally takes place over a longer distance,</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="177.8" data-end="181.7" data-q="2:57">▶ 2:57</button><span>and it&#39;s far more complex.</span></div>
+<div class="tr-line" id="tr-line-26"><button type="button" class="clip-chip" data-start="180.2" data-end="185.1" data-q="3:00">▶ 3:00</button><span>The actual pattern varies from year to year,</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="183.6" data-end="191.6" data-q="3:03">▶ 3:03</button><span>and it&#39;s determined primarily by the animals&#39; needs for grass and also for water.</span></div>
+<div class="tr-line" id="tr-line-28"><button type="button" class="clip-chip" data-start="190.1" data-end="196.0" data-q="3:10">▶ 3:10</button><span>Another distinction is sometimes made in terms of homes.</span></div>
+<div class="tr-line" id="tr-line-29"><button type="button" class="clip-chip" data-start="194.5" data-end="202.6" data-q="3:14">▶ 3:14</button><span>In the case of fixed transhumans, the group will typically have permanent homes in the valley and a shelter,</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-30"><button type="button" class="clip-chip" data-start="201.1" data-end="209.5" data-q="3:21">▶ 3:21</button><span>which is semi-permanent in the mountains, such as a cabin, to offer some protection from the weather.</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="208.0" data-end="215.5" data-q="3:28">▶ 3:28</button><span>In nomadic transhumans, however, the pastoralists always live in temporary shelters,</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="214.0" data-end="222.6" data-q="3:34">▶ 3:34</button><span>which are transported by their livestock from place to place, and are usually light and portable.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-33"><button type="button" class="clip-chip" data-start="221.2" data-end="229.7" data-q="3:41">▶ 3:41</button><span>In northern Kenya, for example, the Gabra pastoralist carries the frame of his home on his camel,</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="228.2" data-end="233.7" data-q="3:48">▶ 3:48</button><span>and then covers it with branches when he stops for the night.</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="232.2" data-end="238.7" data-q="3:52">▶ 3:52</button><span>A fourth factor often mentioned is the number of people taking part.</span></div>
+<div class="tr-line" id="tr-line-36"><button type="button" class="clip-chip" data-start="237.2" data-end="245.3" data-q="3:57">▶ 3:57</button><span>In the case of fixed transhumans, only the people who actually look after the herds travel.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-37"><button type="button" class="clip-chip" data-start="243.8" data-end="251.9" data-q="4:03">▶ 4:03</button><span>These are normally the young ones because they can withstand adverse physical conditions more easily.</span></div>
+<div class="tr-line" id="tr-line-38"><button type="button" class="clip-chip" data-start="250.5" data-end="258.4" data-q="4:10">▶ 4:10</button><span>By contrast, in nomadic transhumans, the whole group moves with their livestock.</span></div>
+<div class="tr-line" id="tr-line-39"><button type="button" class="clip-chip" data-start="256.9" data-end="264.2" data-q="4:16">▶ 4:16</button><span>The last points of comparison often made by researchers are diet and goods.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-40"><button type="button" class="clip-chip" data-start="262.7" data-end="270.4" data-q="4:22">▶ 4:22</button><span>In fixed transhumans, those who do not move from the valleys often start working as farmers,</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="268.9" data-end="272.1" data-q="4:28">▶ 4:28</button><span>cultivating the land.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-42"><button type="button" class="clip-chip" data-start="270.6" data-end="279.8" data-q="4:30">▶ 4:30</button><span>They build up contacts with other communities, and in some cases, they may also trade animals for grain.</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="278.4" data-end="283.7" data-q="4:38">▶ 4:38</button><span>In nomadic transhumans, there are fewer contacts.</span></div>
+<div class="tr-line" id="tr-line-44"><button type="button" class="clip-chip" data-start="282.2" data-end="288.5" data-q="4:42">▶ 4:42</button><span>The group are generally regarded as providers of all their own needs,</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-45"><button type="button" class="clip-chip" data-start="287.0" data-end="299.6" data-q="4:47">▶ 4:47</button><span>and they obtain food such as cheese and meat and also their clothing from their herds.</span></div>
+<div class="tr-line" id="tr-line-46"><button type="button" class="clip-chip" data-start="298.1" data-end="308.1" data-q="4:58">▶ 4:58</button><span>Another example is found in Algeria in North Africa, to see how far this model applies to transhumans there.</span></div>
+<div class="tr-line" id="tr-line-47"><button type="button" class="clip-chip" data-start="306.6" data-end="313.1" data-q="5:06">▶ 5:06</button><span>Fixed transhumans from valley to mountain pastures is common in the area,</span></div>
+<div class="tr-line" id="tr-line-48"><button type="button" class="clip-chip" data-start="311.6" data-end="319.4" data-q="5:11">▶ 5:11</button><span>but some recent pastoralists also take their herds on longer journeys at the end of spring,</span></div>
+<div class="tr-line" id="tr-line-49"><button type="button" class="clip-chip" data-start="317.9" data-end="325.8" data-q="5:17">▶ 5:17</button><span>from the Sahara in the south to the plains in the north where there is more abundant rainfall.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-50"><button type="button" class="clip-chip" data-start="324.3" data-end="330.6" data-q="5:24">▶ 5:24</button><span>They have traditionally assisted local farmers with the harvest, which takes place</span></div>
+<div class="tr-line" id="tr-line-51"><button type="button" class="clip-chip" data-start="329.1" data-end="333.8" data-q="5:29">▶ 5:29</button><span>while they are temporarily a resident there.</span></div>
+<div class="tr-line" id="tr-line-52"><button type="button" class="clip-chip" data-start="332.3" data-end="340.6" data-q="5:32">▶ 5:32</button><span>We have to decide whether their move would fall within the category of fixed or nomadic transhumans.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-53"><button type="button" class="clip-chip" data-start="339.2" data-end="346.2" data-q="5:39">▶ 5:39</button><span>It is true they live in tents and these are movable and temporary right through the year,</span></div>
+<div class="tr-line" id="tr-line-54"><button type="button" class="clip-chip" data-start="344.7" data-end="350.2" data-q="5:44">▶ 5:44</button><span>whether they are in the Sahara or in the north of Algeria.</span></div>
+<div class="tr-line" id="tr-line-55"><button type="button" class="clip-chip" data-start="348.7" data-end="354.2" data-q="5:48">▶ 5:48</button><span>So, in considering their homes, they appear nomadic.</span></div>
+<div class="tr-line" id="tr-line-56"><button type="button" class="clip-chip" data-start="352.7" data-end="359.2" data-q="5:52">▶ 5:52</button><span>On the other hand, in relation to their patterns of movement, they do not.</span></div>
+<div class="tr-line" id="tr-line-57"><button type="button" class="clip-chip" data-start="357.7" data-end="363.4" data-q="5:57">▶ 5:57</button><span>They drive their livestock through the same passes and mountains each year,</span></div>
+<div class="tr-line" id="tr-line-58"><button type="button" class="clip-chip" data-start="361.9" data-end="366.2" data-q="6:01">▶ 6:01</button><span>which suggests fixed transhumans.</span></div>
+<div class="tr-line" id="tr-line-59"><button type="button" class="clip-chip" data-start="364.8" data-end="371.8" data-q="6:04">▶ 6:04</button><span>Here, in fact, we have a case showing some features of both types of transhumans,</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-60"><button type="button" class="clip-chip" data-start="370.3" data-end="375.9" data-q="6:10">▶ 6:10</button><span>which we might more precisely refer to as intermediate.</span></div>
+<div class="tr-line" id="tr-line-61"><button type="button" class="clip-chip" data-start="374.4" data-end="380.6" data-q="6:14">▶ 6:14</button><span>This all goes to show that you should treat every theory with great care</span></div>
+<div class="tr-line" id="tr-line-62"><button type="button" class="clip-chip" data-start="379.1" data-end="387.7" data-q="6:19">▶ 6:19</button><span>and not force your case history into a model if it doesn&#39;t fit.</span></div>
+<div class="tr-line" id="tr-line-63"><button type="button" class="clip-chip" data-start="386.2" data-end="390.6" data-q="6:26">▶ 6:26</button><span>That is the end of section 4.</span></div>
+<div class="tr-line" id="tr-line-64"><button type="button" class="clip-chip" data-start="389.1" data-end="394.2" data-q="6:29">▶ 6:29</button><span>You now have half a minute to check your answers.</span></div>
+</div>
+<p class="muted-note">Transcript tự động từ file audio (faster-whisper) — đối chiếu cùng bảng đáp án chính thức:</p><div class="ak-grid">
         <div class="ev-card">
           <div class="ev-head">
             <span class="ev-q">Câu 31: <strong>vertical</strong></span>
@@ -489,6 +714,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

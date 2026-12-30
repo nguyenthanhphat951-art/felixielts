@@ -9,10 +9,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f6f8fb; --card: #ffffff; --text: #1e293b; --muted: #64748b;
-    --border: #dbe3ee; --accent: #0f766e; --accent-soft: #e6f6f4;
-    --ta-bg: #dbeafe; --ta-fg: #1e40af;
-    --cc-bg: #f3e8ff; --cc-fg: #6b21a8;
+    --bg: #f6f8fe; --card: #ffffff; --text: #172554; --muted: #64748b;
+    --border: #dce4f5; --accent: #0d52de; --accent-soft: #eef3fe;
+    --ta-bg: #eef3fe; --ta-fg: #0a41b3;
+    --cc-bg: #fdf2f6; --cc-fg: #9d174d;
     --lr-bg: #fef3c7; --lr-fg: #92400e;
     --gra-bg: #ffe4e6; --gra-fg: #9f1239;
   }
@@ -25,12 +25,12 @@
   .topbar-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .back-link { text-decoration: none; color: var(--accent); font-weight: 600; font-size: 13px; padding: 5px 10px; border-radius: 8px; background: var(--accent-soft); }
   .tag { font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 6px; background: #eef2f6; color: #334155; }
-  .tag-type { background: #e0f2fe; color: #075985; }
+  .tag-type { background: #fdf2f6; color: #9d174d; }
   .timer-box { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
   .btn { font-family: inherit; font-size: 13px; font-weight: 600; border: 1px solid var(--border); background: #fff; color: var(--text); padding: 6px 12px; border-radius: 8px; cursor: pointer; }
   .btn:hover { background: #f1f5f9; }
   .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .btn-primary:hover { background: #115e59; }
+  .btn-primary:hover { background: #0a41b3; }
   .container { max-width: 980px; margin: 18px auto 48px; padding: 0 16px; }
   .prompt-card { background: var(--card); border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 12px; padding: 16px 20px; margin-bottom: 16px; }
   .prompt-meta { font-size: 12px; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
@@ -43,7 +43,7 @@
   .data-caption { font-size: 13px; font-weight: 700; color: #0f172a; margin-bottom: 6px; }
   .data-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
   .data-table th, .data-table td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: center; }
-  .data-table th { background: #e6f6f4; color: #0f766e; font-weight: 700; }
+  .data-table th { background: #eef3fe; color: #0d52de; font-weight: 700; }
   .data-table td:first-child { text-align: left; font-weight: 600; }
   .step-tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
   .step-tab { flex: 1; min-width: 180px; text-align: left; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-family: inherit; font-size: 13.5px; font-weight: 600; color: var(--muted); }
@@ -63,7 +63,7 @@
   .drill-hint { font-size: 12px; color: var(--muted); }
   .drill-frame { font-size: 12.5px; color: #475569; margin-bottom: 6px; }
   textarea { width: 100%; font-family: inherit; font-size: 14px; padding: 9px 11px; border: 1px solid #cbd5e1; border-radius: 8px; resize: vertical; color: var(--text); }
-  textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(15,118,110,0.12); }
+  textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(13,82,222,0.12); }
   .drill-feedback { font-size: 12.5px; margin-top: 6px; color: #334155; }
   .ol-table { width: 100%; border-collapse: collapse; }
   .ol-table td { border: 1px solid var(--border); padding: 10px; vertical-align: top; }
@@ -110,7 +110,7 @@
     <p class="prompt-text">The chart below shows the percentages of different types of household waste that were recycled in one city between 1992 and 2002. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.</p>
     <div class="chart-slot" id="chartSlot">
       <img id="chartImg" src="images/Figure_02.png" alt="Figure 2: Household Waste Recycling" style="display:block; max-width:100%; margin:0 auto; border-radius:8px;">
-      <div id="chartPlaceholder">
+      <div id="chartPlaceholder" style="display:none;">
         <div style="font-weight:600; color:#334155; margin-bottom:4px;">Figure 2: Household Waste Recycling (Bar Chart)</div>
         <div class="note-small">Đặt ảnh <code>WT1/images/Figure_02.png</code> để tự hiển thị, hoặc chọn ảnh trực tiếp từ máy:</div>
         <label class="btn" style="display:inline-block; margin-top:8px;">
@@ -392,7 +392,7 @@ document.getElementById('checkStep1').addEventListener('click', () => {
     if (/\b(i|we|you|my)\b/i.test(val)) tips.push('Task 1 tránh dùng đại từ nhân xưng cá nhân (I/we/you).');
     fb.innerHTML = tips.length
       ? '<span style="color:#92400e;">Gợi ý chỉnh: ' + tips.join(' ') + '</span>'
-      : '<span style="color:#0f766e;">Ổn về hình thức (' + wc + ' từ).</span>';
+      : '<span style="color:#0d52de;">Ổn về hình thức (' + wc + ' từ).</span>';
   });
 });
 

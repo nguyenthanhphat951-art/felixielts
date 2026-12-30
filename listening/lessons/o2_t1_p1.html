@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -81,7 +81,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -198,6 +198,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-q { font-size: 13.5px; }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
 </style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -235,7 +393,7 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     </div>
     <div class="q-content"><h4 class="q-sub"><strong>Questions 1–10</strong></h4>
 <p class="q-inst">Complete the notes below.</p>
-<p class="q-inst">Write ONE WORD AND/OR A NUMBER for each answer.</p>
+<p class="q-inst">Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p>
 <table class="q-tbl"><tr><th><strong>Amateur Dramatic Society</strong></th></tr><tr><td><strong>Secretary:</strong></td><td>Jane Caulfield</td></tr><tr><td><strong>Mailing address:</strong></td><td>117 Green Road, Prestwin</td></tr><tr><td><strong>Location for rehearsals:</strong></td><td>The 1 _____________ House, Wynn</td></tr><tr><td></td><td>No experience necessary</td></tr><tr><td></td><td>They need actors and 2 _____________ singers</td></tr><tr><td></td><td>Also need people who can 3 _____________</td></tr><tr><td></td><td>Meetings: 6–8 p.m. every 4 _____________</td></tr><tr><td></td><td>Closed in 5 _____________ (for 2 weeks)</td></tr><tr><td><strong>Membership costs:</strong></td><td></td></tr><tr><td><strong>Standard:</strong></td><td>£40 (includes a 6 _____________ once a year)</td></tr><tr><td><strong>Over 60s or unemployed:</strong></td><td>£ 7 _____________</td></tr><tr><td></td><td></td></tr><tr><td><strong>Youth group:</strong></td><td>for people aged 8 _____________ years old and under</td></tr><tr><td><strong>Shows:</strong></td><td>• mostly plays by 9 _____________ authors</td></tr><tr><td></td><td>• family show in December</td></tr><tr><td></td><td>(raises money for children’s 10 _____________ )</td></tr></table>
 <p><strong>Classroom notes:</strong></p>
 
@@ -307,7 +465,104 @@ audio { flex: 1; min-width: 260px; height: 40px; }
       <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
     </div>
     <div class="tr-body" id="trBody">
-      <p class="muted-note">Tài liệu gốc không kèm transcript; bảng đáp án chính thức của phần này:</p><div class="ak-grid">
+      <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="0.8" data-end="8.7" data-q="0:00">▶ 0:00</button><span>IELTS listening, version 50730.</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="7.2" data-end="13.6" data-q="0:07">▶ 0:07</button><span>You will hear a number of different recordings and you will have to answer questions on what</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="12.1" data-end="15.4" data-q="0:12">▶ 0:12</button><span>you hear.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="13.9" data-end="20.3" data-q="0:13">▶ 0:13</button><span>There will be time for you to read the instructions and questions and you will have a chance to</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="18.8" data-end="22.6" data-q="0:18">▶ 0:18</button><span>check your work.</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="21.1" data-end="27.0" data-q="0:21">▶ 0:21</button><span>All the recordings will be played once only.</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="25.5" data-end="30.4" data-q="0:25">▶ 0:25</button><span>The test is in four parts.</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="28.9" data-end="34.6" data-q="0:28">▶ 0:28</button><span>Write all your answers in the listening question booklet.</span></div>
+<div class="tr-line" id="tr-line-8"><button type="button" class="clip-chip" data-start="33.1" data-end="39.6" data-q="0:33">▶ 0:33</button><span>At the end of the test, you will be given ten minutes to transfer your answers to an</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="38.1" data-end="42.6" data-q="0:38">▶ 0:38</button><span>answer sheet.</span></div>
+<div class="tr-line" id="tr-line-10"><button type="button" class="clip-chip" data-start="41.1" data-end="52.3" data-q="0:41">▶ 0:41</button><span>Now turn to part one on page two of your question booklet.</span></div>
+<div class="tr-line" id="tr-line-11"><button type="button" class="clip-chip" data-start="50.8" data-end="54.2" data-q="0:50">▶ 0:50</button><span>Part One.</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="52.7" data-end="59.4" data-q="0:52">▶ 0:52</button><span>You will hear a telephone conversation between a man who wants to join an amateur dramatic</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="57.9" data-end="64.4" data-q="0:57">▶ 0:57</button><span>society and the society secretary.</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="62.9" data-end="93.3" data-q="1:02">▶ 1:02</button><span>First you have some time to look at questions one to five.</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="91.8" data-end="100.4" data-q="1:31">▶ 1:31</button><span>Now listen carefully and answer questions one to five.</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="98.9" data-end="103.1" data-q="1:38">▶ 1:38</button><span>Hello, how can I help you?</span></div>
+<div class="tr-line" id="tr-line-17"><button type="button" class="clip-chip" data-start="101.6" data-end="109.2" data-q="1:41">▶ 1:41</button><span>Hi, I&#39;ve just moved to the area and saw an advertisement for your drama society so I&#39;m</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="107.7" data-end="111.6" data-q="1:47">▶ 1:47</button><span>calling to find out some more details.</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="110.1" data-end="114.3" data-q="1:50">▶ 1:50</button><span>Sure, I&#39;m the society secretary.</span></div>
+<div class="tr-line" id="tr-line-20"><button type="button" class="clip-chip" data-start="112.8" data-end="116.1" data-q="1:52">▶ 1:52</button><span>My name&#39;s Jane Callfield.</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="114.6" data-end="117.1" data-q="1:54">▶ 1:54</button><span>Thanks.</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="115.6" data-end="121.6" data-q="1:55">▶ 1:55</button><span>Can you tell me exactly where the society is based?</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="120.1" data-end="130.0" data-q="2:00">▶ 2:00</button><span>Well the address for the society is my address which is 117 green road like the colour and</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="128.5" data-end="131.8" data-q="2:08">▶ 2:08</button><span>that&#39;s impressed win.</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="130.3" data-end="133.9" data-q="2:10">▶ 2:10</button><span>But that&#39;s just the mailing address.</span></div>
+<div class="tr-line" id="tr-line-26"><button type="button" class="clip-chip" data-start="132.4" data-end="136.4" data-q="2:12">▶ 2:12</button><span>It&#39;s not where we actually rehearse.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-27"><button type="button" class="clip-chip" data-start="134.9" data-end="140.0" data-q="2:14">▶ 2:14</button><span>We do that at the clubhouse in Win.</span></div>
+<div class="tr-line" id="tr-line-28"><button type="button" class="clip-chip" data-start="138.5" data-end="142.0" data-q="2:18">▶ 2:18</button><span>It&#39;s behind the playing fields.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-29"><button type="button" class="clip-chip" data-start="140.5" data-end="144.1" data-q="2:20">▶ 2:20</button><span>It used to be a cricket club you see.</span></div>
+<div class="tr-line" id="tr-line-30"><button type="button" class="clip-chip" data-start="142.6" data-end="145.6" data-q="2:22">▶ 2:22</button><span>Oh, right.</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="144.1" data-end="150.3" data-q="2:24">▶ 2:24</button><span>So is this a new interest or do you have some acting experience?</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="148.8" data-end="154.8" data-q="2:28">▶ 2:28</button><span>It doesn&#39;t matter if you haven&#39;t you know, experience isn&#39;t a requirement.</span></div>
+<div class="tr-line" id="tr-line-33"><button type="button" class="clip-chip" data-start="153.3" data-end="160.4" data-q="2:33">▶ 2:33</button><span>That&#39;s good because I haven&#39;t got any but I am musical and I&#39;ve got some experience of</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="158.9" data-end="161.4" data-q="2:38">▶ 2:38</button><span>song festivals.</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="159.9" data-end="163.4" data-q="2:39">▶ 2:39</button><span>Oh that&#39;s great.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-36"><button type="button" class="clip-chip" data-start="161.9" data-end="168.4" data-q="2:41">▶ 2:41</button><span>We&#39;re always looking for actors and singers of course, especially male ones.</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="166.9" data-end="171.2" data-q="2:46">▶ 2:46</button><span>Oh, by the way, do you have a car?</span></div>
+<div class="tr-line" id="tr-line-38"><button type="button" class="clip-chip" data-start="169.7" data-end="173.0" data-q="2:49">▶ 2:49</button><span>Yes, why?</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-39"><button type="button" class="clip-chip" data-start="171.5" data-end="175.6" data-q="2:51">▶ 2:51</button><span>It&#39;s a big help if you&#39;re able to drive.</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="174.1" data-end="179.1" data-q="2:54">▶ 2:54</button><span>Not all our members have access to transport so it&#39;s very helpful.</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="177.6" data-end="180.1" data-q="2:57">▶ 2:57</button><span>I see.</span></div>
+<div class="tr-line" id="tr-line-42"><button type="button" class="clip-chip" data-start="178.6" data-end="183.5" data-q="2:58">▶ 2:58</button><span>Well, I&#39;m sure I can help out there.</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="182.0" data-end="186.1" data-q="3:02">▶ 3:02</button><span>So when do you actually meet?</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-44"><button type="button" class="clip-chip" data-start="184.6" data-end="189.5" data-q="3:04">▶ 3:04</button><span>On Tuesday from 6 to 8pm.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-45"><button type="button" class="clip-chip" data-start="188.0" data-end="193.1" data-q="3:08">▶ 3:08</button><span>Sorry, you said Tuesday not Thursday.</span></div>
+<div class="tr-line" id="tr-line-46"><button type="button" class="clip-chip" data-start="191.6" data-end="194.1" data-q="3:11">▶ 3:11</button><span>Yes.</span></div>
+<div class="tr-line" id="tr-line-47"><button type="button" class="clip-chip" data-start="192.6" data-end="195.1" data-q="3:12">▶ 3:12</button><span>Good.</span></div>
+<div class="tr-line" id="tr-line-48"><button type="button" class="clip-chip" data-start="193.6" data-end="196.9" data-q="3:13">▶ 3:13</button><span>Thursday&#39;s are a problem for me.</span></div>
+<div class="tr-line" id="tr-line-49"><button type="button" class="clip-chip" data-start="195.4" data-end="200.5" data-q="3:15">▶ 3:15</button><span>I do some private tutoring and can&#39;t move that.</span></div>
+<div class="tr-line" id="tr-line-50"><button type="button" class="clip-chip" data-start="199.0" data-end="201.7" data-q="3:18">▶ 3:18</button><span>Right.</span></div>
+<div class="tr-line" id="tr-line-51"><button type="button" class="clip-chip" data-start="200.2" data-end="205.1" data-q="3:20">▶ 3:20</button><span>And that&#39;s all year, no breaks.</span></div>
+<div class="tr-line" id="tr-line-52"><button type="button" class="clip-chip" data-start="203.6" data-end="206.2" data-q="3:23">▶ 3:23</button><span>Good point.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-53"><button type="button" class="clip-chip" data-start="204.7" data-end="215.4" data-q="3:24">▶ 3:24</button><span>We do close for a couple of weeks, you know, in August so we don&#39;t get together then.</span></div>
+<div class="tr-line" id="tr-line-54"><button type="button" class="clip-chip" data-start="213.9" data-end="220.9" data-q="3:33">▶ 3:33</button><span>Before you hear the rest of the conversation, you have some time to look at questions 6 to</span></div>
+<div class="tr-line" id="tr-line-55"><button type="button" class="clip-chip" data-start="219.4" data-end="246.5" data-q="3:39">▶ 3:39</button><span>10.</span></div>
+<div class="tr-line" id="tr-line-56"><button type="button" class="clip-chip" data-start="245.0" data-end="253.7" data-q="4:05">▶ 4:05</button><span>Now listen and answer a question 6 to 10.</span></div>
+<div class="tr-line" id="tr-line-57"><button type="button" class="clip-chip" data-start="252.2" data-end="256.0" data-q="4:12">▶ 4:12</button><span>And is there a joining fee?</span></div>
+<div class="tr-line" id="tr-line-58"><button type="button" class="clip-chip" data-start="254.5" data-end="258.3" data-q="4:14">▶ 4:14</button><span>To be a member costs just 40 pounds.</span></div>
+<div class="tr-line" id="tr-line-59"><button type="button" class="clip-chip" data-start="256.8" data-end="259.3" data-q="4:16">▶ 4:16</button><span>A year?</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-60"><button type="button" class="clip-chip" data-start="257.8" data-end="262.1" data-q="4:17">▶ 4:17</button><span>Yes, and that covers our annual dinner.</span></div>
+<div class="tr-line" id="tr-line-61"><button type="button" class="clip-chip" data-start="260.6" data-end="263.1" data-q="4:20">▶ 4:20</button><span>Right.</span></div>
+<div class="tr-line" id="tr-line-62"><button type="button" class="clip-chip" data-start="262.4" data-end="269.5" data-q="4:22">▶ 4:22</button><span>But there&#39;s a rate for concessions which are for people over 60 and the unemployed.</span></div>
+<div class="tr-line" id="tr-line-63"><button type="button" class="clip-chip" data-start="268.0" data-end="273.4" data-q="4:27">▶ 4:27</button><span>I&#39;ve just retired so that&#39;s good news.</span></div>
+<div class="tr-line" id="tr-line-64"><button type="button" class="clip-chip" data-start="271.9" data-end="274.7" data-q="4:31">▶ 4:31</button><span>What&#39;s the discount?</span></div>
+<div class="tr-line" id="tr-line-65"><button type="button" class="clip-chip" data-start="273.2" data-end="276.4" data-q="4:33">▶ 4:33</button><span>It was 10%.</span></div>
+<div class="tr-line" id="tr-line-66"><button type="button" class="clip-chip" data-start="274.9" data-end="277.9" data-q="4:34">▶ 4:34</button><span>But now it&#39;s more.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-67"><button type="button" class="clip-chip" data-start="276.4" data-end="282.5" data-q="4:36">▶ 4:36</button><span>You pay just 25 pounds, which is a reduction of 15 pounds.</span></div>
+<div class="tr-line" id="tr-line-68"><button type="button" class="clip-chip" data-start="281.0" data-end="286.7" data-q="4:41">▶ 4:41</button><span>Every little helps after all, especially with a teenage son.</span></div>
+<div class="tr-line" id="tr-line-69"><button type="button" class="clip-chip" data-start="285.2" data-end="290.7" data-q="4:45">▶ 4:45</button><span>Actually, I wanted to ask if there&#39;s an age limit.</span></div>
+<div class="tr-line" id="tr-line-70"><button type="button" class="clip-chip" data-start="289.2" data-end="292.6" data-q="4:49">▶ 4:49</button><span>Could Jack come along too?</span></div>
+<div class="tr-line" id="tr-line-71"><button type="button" class="clip-chip" data-start="291.1" data-end="293.6" data-q="4:51">▶ 4:51</button><span>Yes, 15.</span></div>
+<div class="tr-line" id="tr-line-72"><button type="button" class="clip-chip" data-start="292.1" data-end="299.4" data-q="4:52">▶ 4:52</button><span>Actually, we have a special youth group and that&#39;s open to anyone up to and including</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-73"><button type="button" class="clip-chip" data-start="297.9" data-end="301.3" data-q="4:57">▶ 4:57</button><span>16 years old.</span></div>
+<div class="tr-line" id="tr-line-74"><button type="button" class="clip-chip" data-start="299.8" data-end="302.9" data-q="4:59">▶ 4:59</button><span>So he could join that.</span></div>
+<div class="tr-line" id="tr-line-75"><button type="button" class="clip-chip" data-start="301.4" data-end="303.9" data-q="5:01">▶ 5:01</button><span>Great.</span></div>
+<div class="tr-line" id="tr-line-76"><button type="button" class="clip-chip" data-start="302.4" data-end="305.9" data-q="5:02">▶ 5:02</button><span>Keep him out of trouble.</span></div>
+<div class="tr-line" id="tr-line-77"><button type="button" class="clip-chip" data-start="304.4" data-end="308.6" data-q="5:04">▶ 5:04</button><span>And what about the shows you put on?</span></div>
+<div class="tr-line" id="tr-line-78"><button type="button" class="clip-chip" data-start="307.1" data-end="310.6" data-q="5:07">▶ 5:07</button><span>You said you were very busy.</span></div>
+<div class="tr-line" id="tr-line-79"><button type="button" class="clip-chip" data-start="309.1" data-end="312.6" data-q="5:09">▶ 5:09</button><span>Do you have plays, etc.</span></div>
+<div class="tr-line" id="tr-line-80"><button type="button" class="clip-chip" data-start="311.1" data-end="313.6" data-q="5:11">▶ 5:11</button><span>Every year?</span></div>
+<div class="tr-line" id="tr-line-81"><button type="button" class="clip-chip" data-start="312.1" data-end="315.2" data-q="5:12">▶ 5:12</button><span>Or how does it work?</span></div>
+<div class="tr-line" id="tr-line-82"><button type="button" class="clip-chip" data-start="313.7" data-end="319.2" data-q="5:13">▶ 5:13</button><span>Well, we put on at least two productions a year.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-83"><button type="button" class="clip-chip" data-start="317.7" data-end="325.0" data-q="5:17">▶ 5:17</button><span>Occasionally we might do Shakespeare, but normally we choose works by modern playwrights.</span></div>
+<div class="tr-line" id="tr-line-84"><button type="button" class="clip-chip" data-start="323.5" data-end="328.2" data-q="5:23">▶ 5:23</button><span>Sounds quite varied and challenging.</span></div>
+<div class="tr-line" id="tr-line-85"><button type="button" class="clip-chip" data-start="326.7" data-end="331.7" data-q="5:26">▶ 5:26</button><span>And you rehearse for the two productions when you meet up?</span></div>
+<div class="tr-line" id="tr-line-86"><button type="button" class="clip-chip" data-start="330.2" data-end="332.9" data-q="5:30">▶ 5:30</button><span>Certainly.</span></div>
+<div class="tr-line" id="tr-line-87"><button type="button" class="clip-chip" data-start="331.4" data-end="334.8" data-q="5:31">▶ 5:31</button><span>But that&#39;s not all we do.</span></div>
+<div class="tr-line" id="tr-line-88"><button type="button" class="clip-chip" data-start="333.3" data-end="340.0" data-q="5:33">▶ 5:33</button><span>We also write our own family show each winter for the December holidays, which is always</span></div>
+<div class="tr-line" id="tr-line-89"><button type="button" class="clip-chip" data-start="338.5" data-end="344.6" data-q="5:38">▶ 5:38</button><span>a lot of fun and is actually very popular in the local community.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-90"><button type="button" class="clip-chip" data-start="343.1" data-end="348.0" data-q="5:43">▶ 5:43</button><span>We donate the money we make to the Children&#39;s Hospital here.</span></div>
+<div class="tr-line" id="tr-line-91"><button type="button" class="clip-chip" data-start="346.6" data-end="350.5" data-q="5:46">▶ 5:46</button><span>Oh, that sounds very nice.</span></div>
+<div class="tr-line" id="tr-line-92"><button type="button" class="clip-chip" data-start="349.0" data-end="356.1" data-q="5:49">▶ 5:49</button><span>I&#39;ve been involved in charity work.</span></div>
+<div class="tr-line" id="tr-line-93"><button type="button" class="clip-chip" data-start="354.6" data-end="358.6" data-q="5:54">▶ 5:54</button><span>That is the end of part one.</span></div>
+<div class="tr-line" id="tr-line-94"><button type="button" class="clip-chip" data-start="357.1" data-end="362.5" data-q="5:57">▶ 5:57</button><span>You now have one minute to check your answers to part one.</span></div>
+</div>
+<p class="muted-note">Transcript tự động từ file audio (faster-whisper) — đối chiếu cùng bảng đáp án chính thức:</p><div class="ak-grid">
         <div class="ev-card">
           <div class="ev-head">
             <span class="ev-q">Câu 1: <strong>club</strong></span>
@@ -489,6 +744,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

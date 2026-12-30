@@ -9,14 +9,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f6f8fb;
+    --bg: #f6f8fe;
     --card: #ffffff;
-    --text: #1e293b;
+    --text: #172554;
     --muted: #64748b;
-    --border: #dbe3ee;
-    --accent: #0f766e;
-    --accent-hover: #115e59;
-    --accent-soft: #e6f6f4;
+    --border: #dce4f5;
+    --accent: #0d52de;
+    --accent-hover: #0a41b3;
+    --accent-soft: #eef3fe;
+    --pink: #f7cbda;
+    --pink-soft: #fdf2f6;
+    --pink-fg: #9d174d;
+    --pink-border: #f3c1d3;
   }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: 'Lexend', sans-serif; background: var(--bg); color: var(--text); }
@@ -25,7 +29,7 @@
     display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
     gap: 12px; margin-bottom: 16px;
   }
-  .title-block h1 { font-size: 20px; margin: 0 0 4px; color: #0f172a; }
+  .title-block h1 { font-size: 20px; margin: 0 0 2px; color: var(--text); }
   .title-block .sub { font-size: 13px; color: var(--muted); }
   .portal-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .portal-btn {
@@ -33,12 +37,14 @@
     border-radius: 9px; font-size: 13px; font-weight: 600; text-decoration: none;
     transition: all .15s; white-space: nowrap;
   }
-  .portal-btn-listening { background: #e6f6f4; color: #0f766e; border: 1px solid #99f6e4; }
-  .portal-btn-listening:hover { background: #ccfbf1; }
-  .portal-btn-reading { background: #0369a1; color: #ffffff; border: 1px solid #0369a1; }
-  .portal-btn-reading:hover { background: #075985; }
-  .portal-btn-speaking { background: #0f766e; color: #ffffff; border: 1px solid #0f766e; }
-  .portal-btn-speaking:hover { background: #115e59; }
+  .portal-btn-home { background: #ffffff; color: var(--text); border: 1px solid var(--border); }
+  .portal-btn-home:hover { background: var(--accent-soft); color: var(--accent); border-color: #bdd2fb; }
+  .portal-btn-listening { background: var(--accent-soft); color: var(--accent); border: 1px solid #bdd2fb; }
+  .portal-btn-listening:hover { background: #dce7fd; }
+  .portal-btn-reading { background: var(--pink-soft); color: var(--pink-fg); border: 1px solid var(--pink-border); }
+  .portal-btn-reading:hover { background: #fce5ee; }
+  .portal-btn-speaking { background: var(--accent); color: #ffffff; border: 1px solid var(--accent); }
+  .portal-btn-speaking:hover { background: var(--accent-hover); }
   .controls {
     display: flex; flex-wrap: wrap; gap: 10px; background: var(--card);
     border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 14px;
@@ -46,51 +52,52 @@
   }
   input, select {
     font-family: inherit; font-size: 13.5px; padding: 8px 10px;
-    border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: var(--text);
+    border: 1px solid var(--border); border-radius: 8px; background: #fff; color: var(--text);
   }
+  input:focus, select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(13,82,222,0.12); }
   input { flex: 1; min-width: 220px; }
   .tabs { display: inline-flex; gap: 6px; flex-wrap: wrap; }
   .tab-btn {
     font-family: inherit; font-size: 13px; font-weight: 600; padding: 7px 12px;
-    border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: #334155;
+    border-radius: 8px; border: 1px solid var(--border); background: #fff; color: #334155;
     cursor: pointer; transition: all .15s;
   }
-  .tab-btn:hover { background: #f1f5f9; }
-  .tab-btn.active { background: #7c3aed; color: #fff; border-color: #7c3aed; }
+  .tab-btn:hover { background: var(--accent-soft); color: var(--accent); }
+  .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
   .table-wrap {
     background: var(--card); border-radius: 12px; border: 1px solid var(--border);
     overflow-x: auto;
   }
   table { width: 100%; border-collapse: collapse; }
-  th, td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: 13px; vertical-align: top; }
-  th { background: #f1f5f9; font-weight: 700; color: #334155; white-space: nowrap; }
+  th, td { padding: 10px 12px; border-bottom: 1px solid #e7ecf7; text-align: left; font-size: 13px; vertical-align: top; }
+  th { background: var(--accent-soft); font-weight: 700; color: var(--text); white-space: nowrap; }
   tr:last-child td { border-bottom: none; }
-  tr:hover td { background: #f8fafc; }
+  tr:hover td { background: #f8faff; }
   a.open { color: var(--accent); font-weight: 600; text-decoration: none; white-space: nowrap; }
   a.open:hover { text-decoration: underline; }
   .pill {
     font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 5px;
     display: inline-block; white-space: nowrap;
   }
-  .pill-wt1 { background: #fef3c7; color: #92400e; }
-  .pill-wt2 { background: #e0f2fe; color: #075985; }
-  .pill-part { background: #f1f5f9; color: #475569; margin-top: 4px; }
+  .pill-wt1 { background: var(--pink-soft); color: var(--pink-fg); border: 1px solid var(--pink-border); }
+  .pill-wt2 { background: var(--accent-soft); color: var(--accent); border: 1px solid #bdd2fb; }
+  .pill-part { background: #f4f6fb; color: #475569; margin-top: 4px; }
   .empty { padding: 28px 16px; text-align: center; color: var(--muted); font-size: 13.5px; }
-  .code-cell { white-space: nowrap; font-weight: 700; color: #0f172a; }
+  .code-cell { white-space: nowrap; font-weight: 700; color: var(--text); }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="topbar">
     <div class="title-block">
-      <h1>IELTS Writing Bank — Danh sách đề luyện tập</h1>
-      <div class="sub">Task 1 (biểu đồ, bản đồ, quy trình) &amp; Task 2 (4 phần theo chủ đề) · Đồng hồ đếm ngược, đếm từ &amp; khung dàn ý</div>
+      <h1>IELTS Writing Bank</h1>
+      <div class="sub">Task 1 &amp; Task 2 · 249 đề luyện tập</div>
     </div>
     <div class="portal-nav">
-      <a class="portal-btn portal-btn-listening" href="../index.html">&larr; 4 Skills</a>
-        <a class="portal-btn portal-btn-listening" href="../listening/index.html">Listening &rarr;</a>
-      <a class="portal-btn portal-btn-reading" href="../reading/index.html">Reading Library &rarr;</a>
-      <a class="portal-btn portal-btn-speaking" href="../speaking/index.html">Speaking Bank &rarr;</a>
+      <a class="portal-btn portal-btn-home" href="../index.html">&larr; 4 Skills</a>
+      <a class="portal-btn portal-btn-listening" href="../listening/index.html">Listening &rarr;</a>
+      <a class="portal-btn portal-btn-reading" href="../reading/index.html">Reading &rarr;</a>
+      <a class="portal-btn portal-btn-speaking" href="../speaking/index.html">Speaking &rarr;</a>
     </div>
   </div>
 

@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -81,7 +81,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -198,6 +198,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-q { font-size: 13.5px; }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
 </style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -233,40 +391,40 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     <div class="card-head">
       <h2>Đề bài &amp; Trả lời</h2>
     </div>
-    <div class="q-content"><h4 class="q-sub">Questions 11-16</h4>
+    <div class="q-content"><h4 class="q-sub"><strong>Questions 11–16</strong></h4>
 <p class="q-inst">Choose the correct letter, A, B or C.</p>
 <p>Becoming a millionaire</p>
 <p>Questions Notes</p>
-<p>11 Arthur feels that when starting a business, mistakes</p>
+<p><strong>11</strong> Arthur feels that when starting a business, mistakes</p>
 <p>should be</p>
 <p>A. seen as an opportunity to learn.</p>
 <p>B. predicted and minimised.</p>
 <p>C. avoided at all costs.</p>
-<p>12 Recent American studies found that conﬁdence will</p>
+<p><strong>12</strong> Recent American studies found that confidence will</p>
 <p>A. sometimes reduce people's chances of success.</p>
 <p>B. be increased by reading self-help books.</p>
 <p>C. ensure good results on business courses.</p>
-<p>13 The American studies recommended that new</p>
+<p><strong>13</strong> The American studies recommended that new</p>
 <p>entrepreneurs</p>
 <p>A. listen to their colleagues' advice.</p>
 <p>B. get professional help when things go wrong.</p>
 <p>C. remain concentrated on their aims.</p>
-<p>14 What does Arthur say about his own experience of</p>
+<p><strong>14</strong> What does Arthur say about his own experience of</p>
 <p>marketing?</p>
 <p>A. He relied on what he already knew.</p>
 <p>B. He hired an expert to take care of it.</p>
 <p>C. He realised its importance too late.</p>
-<p>15 What does Arthur think is an important quality</p>
+<p><strong>15</strong> What does Arthur think is an important quality</p>
 <p>shared by good leaders?</p>
 <p>A. They are ambitious for their company.</p>
-<p>B. They can deal with diﬃcult people.</p>
+<p>B. They can deal with difficult people.</p>
 <p>C. They earn the respect of their workforce.</p>
-<p>16 What does Arthur say about taking risks?</p>
+<p><strong>16</strong> What does Arthur say about taking risks?</p>
 <p>A. He advises being cautious.</p>
 <p>B. He favours a long-term view.</p>
-<p>C. He believes it is ﬁnancially advantageous.</p>
-<h4 class="q-sub">Questions 17 and 18</h4>
-<p class="q-inst">Choose TWO letters, A-E.</p>
+<p>C. He believes it is financially advantageous.</p>
+<h4 class="q-sub"><strong>Questions 17 and 18</strong></h4>
+<p class="q-inst">Choose <strong>TWO letters</strong>, A-E.</p>
 <p class="q-inst">Write the correct letters in boxes 17 and 18 on your answer sheet.</p>
 <p>Which TWO things does Arthur say people should focus on when developing their business</p>
 <p>idea?</p>
@@ -274,12 +432,12 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 <p>17-18 Which TWO things does Arthur say people should</p>
 <p>focus on when developing their business idea?</p>
 <p>A. Making sure the idea is original</p>
-<p>B. Oﬀering a better deal than competitors</p>
+<p>B. Offering a better deal than competitors</p>
 <p>C. Being committed to it</p>
 <p>D. Paying attention to detail</p>
 <p>E. Fixing realistic prices</p>
-<h4 class="q-sub">Questions 19 and 20</h4>
-<p class="q-inst">Choose TWO letters, A-E.</p>
+<h4 class="q-sub"><strong>Questions 19 and 20</strong></h4>
+<p class="q-inst">Choose <strong>TWO letters</strong>, A-E.</p>
 <p class="q-inst">Write the correct letters in boxes 19 and 20 on your answer sheet.</p>
 <p>Which TWO things does Arthur say helped him get his business started?</p>
 <p>Questions Notes</p>
@@ -289,7 +447,7 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 <p>B. Getting a loan from a bank</p>
 <p>C. Good business advice</p>
 <p>D. A favourable economic climate</p>
-<p>E. An eﬀective approach to business</p></div>
+<p>E. An effective approach to business</p></div>
     <div class="ans-list">
       
         <div class="ans-row" data-q="11">
@@ -357,7 +515,58 @@ audio { flex: 1; min-width: 260px; height: 40px; }
       <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
     </div>
     <div class="tr-body" id="trBody">
-      <p class="muted-note">Tài liệu gốc không kèm transcript; bảng đáp án chính thức của phần này:</p><div class="ak-grid">
+      <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="0.6" data-end="9.5" data-q="0:00">▶ 0:00</button><span>Part 2. You will hear part of a radio program in which a successful businessman is advising</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="8.0" data-end="16.9" data-q="0:08">▶ 0:08</button><span>listeners on how to become a self-made millionaire. First, you have some time to look at questions</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="15.4" data-end="71.8" data-q="0:15">▶ 0:15</button><span>11 to 16. Now listen carefully and answer questions 11 to 16.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="70.3" data-end="78.2" data-q="1:10">▶ 1:10</button><span>Everybody dreams of becoming a millionaire one day. So we asked Arthur Knowles who made</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="76.7" data-end="84.0" data-q="1:16">▶ 1:16</button><span>his millions in the plumbing business to give the budding entrepreneurs among you a few tips</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="82.5" data-end="89.2" data-q="1:22">▶ 1:22</button><span>on how to make your first million. Arthur, welcome to the program.</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="87.7" data-end="90.5" data-q="1:27">▶ 1:27</button><span>Thanks Sue.</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="89.0" data-end="94.4" data-q="1:29">▶ 1:29</button><span>So Arthur, what advice do you have for our listeners?</span></div>
+<div class="tr-line" id="tr-line-8"><button type="button" class="clip-chip" data-start="92.9" data-end="99.2" data-q="1:32">▶ 1:32</button><span>Well one thing I&#39;ve heard people say is that when you&#39;re starting up a business you can&#39;t</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="97.7" data-end="106.1" data-q="1:37">▶ 1:37</button><span>afford to make mistakes. Well I believe in the old saying a person who never made a mistake</span></div>
+<div class="tr-line" id="tr-line-10"><button type="button" class="clip-chip" data-start="104.6" data-end="111.6" data-q="1:44">▶ 1:44</button><span>never made anything. You can&#39;t really predict when you&#39;ll make mistakes and you have to look</span></div>
+<div class="tr-line" id="tr-line-11"><button type="button" class="clip-chip" data-start="110.1" data-end="118.2" data-q="1:50">▶ 1:50</button><span>at them as a positive experience and one that means you won&#39;t make the same mistake again.</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="116.7" data-end="122.8" data-q="1:56">▶ 1:56</button><span>You need to be able to cope with the world of business but according to recent American</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="121.3" data-end="130.4" data-q="2:01">▶ 2:01</button><span>business school studies, believing in yourself isn&#39;t enough by itself to guarantee success.</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="128.9" data-end="136.4" data-q="2:08">▶ 2:08</button><span>Success can be a good thing but a person can have too much confidence and people who try</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="134.9" data-end="143.8" data-q="2:14">▶ 2:14</button><span>to learn to be confident by buying those how to succeed books are just wasting their time.</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="142.3" data-end="149.8" data-q="2:22">▶ 2:22</button><span>The advice given in these American studies was that being a successful entrepreneur comes</span></div>
+<div class="tr-line" id="tr-line-17"><button type="button" class="clip-chip" data-start="148.3" data-end="156.2" data-q="2:28">▶ 2:28</button><span>down to having the right attitude. It&#39;s no good getting depressed every time something goes</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="154.7" data-end="162.8" data-q="2:34">▶ 2:34</button><span>wrong. Always keep your goals in mind and never give up and don&#39;t listen to all the people</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="161.3" data-end="170.0" data-q="2:41">▶ 2:41</button><span>around you who say, oh this will never work. One thing I&#39;ve learned in business is that</span></div>
+<div class="tr-line" id="tr-line-20"><button type="button" class="clip-chip" data-start="168.5" data-end="175.9" data-q="2:48">▶ 2:48</button><span>you don&#39;t have to be an expert in everything like marketing for example. When I started my</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="174.4" data-end="181.2" data-q="2:54">▶ 2:54</button><span>business I tried to do it all myself but I soon realized that although I knew everything</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="179.7" data-end="187.3" data-q="2:59">▶ 2:59</button><span>there was to know about plumbing I didn&#39;t have much idea about how to sell my ideas.</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="185.8" data-end="192.6" data-q="3:05">▶ 3:05</button><span>So I got someone who knew more about this to take care of the marketing side of things</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="191.1" data-end="199.3" data-q="3:11">▶ 3:11</button><span>for me. Then as for leadership, well you&#39;ve got to be someone your workers look up to because</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="197.8" data-end="205.7" data-q="3:17">▶ 3:17</button><span>you&#39;ve been seen to make the right decisions. You have to be able to control people but listen</span></div>
+<div class="tr-line" id="tr-line-26"><button type="button" class="clip-chip" data-start="204.2" data-end="212.0" data-q="3:24">▶ 3:24</button><span>to them at the same time. Some people are driven to make their companies successful but</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="210.5" data-end="218.9" data-q="3:30">▶ 3:30</button><span>that too often leads to a ruthless approach. Then there&#39;s the question of taking risks,</span></div>
+<div class="tr-line" id="tr-line-28"><button type="button" class="clip-chip" data-start="217.4" data-end="225.7" data-q="3:37">▶ 3:37</button><span>even calculated ones. I personally feel it&#39;s actually better to tread carefully when it</span></div>
+<div class="tr-line" id="tr-line-29"><button type="button" class="clip-chip" data-start="224.2" data-end="232.1" data-q="3:44">▶ 3:44</button><span>comes to taking short-term risks. You need a degree of vision certainly but it&#39;s easy to</span></div>
+<div class="tr-line" id="tr-line-30"><button type="button" class="clip-chip" data-start="230.6" data-end="238.6" data-q="3:50">▶ 3:50</button><span>get carried away by your desire to increase profits and if things go wrong you can end</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="237.1" data-end="247.8" data-q="3:57">▶ 3:57</button><span>up losing more than you gain. Before you hear the rest of the program you have some time</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="246.3" data-end="278.6" data-q="4:06">▶ 4:06</button><span>to look at questions 17 to 20. Now listen and answer questions 17 to 20. So if you have</span></div>
+<div class="tr-line" id="tr-line-33"><button type="button" class="clip-chip" data-start="277.1" data-end="285.1" data-q="4:37">▶ 4:37</button><span>a great idea for a business what should you do next? Well the first thing to ask yourself</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="283.6" data-end="291.1" data-q="4:43">▶ 4:43</button><span>is whether there&#39;s a need for your product or service. Can you cater for people&#39;s needs</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="289.6" data-end="296.3" data-q="4:49">▶ 4:49</button><span>better than existing companies? You don&#39;t need to worry about whether it&#39;s original or not</span></div>
+<div class="tr-line" id="tr-line-36"><button type="button" class="clip-chip" data-start="294.8" data-end="302.1" data-q="4:54">▶ 4:54</button><span>because there isn&#39;t always enough of a demand for completely new ideas and the second thing</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="300.6" data-end="309.6" data-q="5:00">▶ 5:00</button><span>to ask yourself is not what colour should the packet be or how much should it cost but do I</span></div>
+<div class="tr-line" id="tr-line-38"><button type="button" class="clip-chip" data-start="308.1" data-end="315.7" data-q="5:08">▶ 5:08</button><span>care enough about this idea to dedicate the next 10 years of my life to it because realistically</span></div>
+<div class="tr-line" id="tr-line-39"><button type="button" class="clip-chip" data-start="314.2" data-end="322.0" data-q="5:14">▶ 5:14</button><span>that&#39;s how long it will take. Tell us how you got started Arthur. How do you explain your</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="320.5" data-end="328.4" data-q="5:20">▶ 5:20</button><span>early success? Well I started my business just as the economy was going into a recession</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="326.9" data-end="333.3" data-q="5:26">▶ 5:26</button><span>which wasn&#39;t the best time and I was lucky to survive especially as the banks weren&#39;t</span></div>
+<div class="tr-line" id="tr-line-42"><button type="button" class="clip-chip" data-start="331.8" data-end="338.9" data-q="5:31">▶ 5:31</button><span>being particularly supportive to small businesses at that time. If I&#39;d listened to the business</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="337.4" data-end="344.9" data-q="5:37">▶ 5:37</button><span>advice I was given back then I&#39;d never have got started. My strengths were that I knew</span></div>
+<div class="tr-line" id="tr-line-44"><button type="button" class="clip-chip" data-start="343.4" data-end="351.1" data-q="5:43">▶ 5:43</button><span>I could provide a better service than my competitors who really hadn&#39;t spotted the opportunities</span></div>
+<div class="tr-line" id="tr-line-45"><button type="button" class="clip-chip" data-start="349.6" data-end="356.8" data-q="5:49">▶ 5:49</button><span>that were out there and that my wife had a good job and was able to pay the household bills</span></div>
+<div class="tr-line" id="tr-line-46"><button type="button" class="clip-chip" data-start="355.3" data-end="362.5" data-q="5:55">▶ 5:55</button><span>while I was getting the company on its feet. The first couple of years were very tough but</span></div>
+<div class="tr-line" id="tr-line-47"><button type="button" class="clip-chip" data-start="361.0" data-end="372.6" data-q="6:01">▶ 6:01</button><span>I knew I would make it eventually. Okay now we&#39;re going to take some calls from listeners.</span></div>
+<div class="tr-line" id="tr-line-48"><button type="button" class="clip-chip" data-start="371.1" data-end="379.0" data-q="6:11">▶ 6:11</button><span>That is the end of part two. You now have 30 seconds to check your answers to part two.</span></div>
+</div>
+<p class="muted-note">Transcript tự động từ file audio (faster-whisper) — đối chiếu cùng bảng đáp án chính thức:</p><div class="ak-grid">
         <div class="ev-card">
           <div class="ev-head">
             <span class="ev-q">Câu 11: <strong>A</strong></span>
@@ -520,6 +729,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

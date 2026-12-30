@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -78,7 +78,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -159,14 +159,14 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
 .tr-body.hidden { display: none; }
 .tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
-.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.tr-has-ans { background: #eef3fe; border-left: 3px solid var(--accent); }
 .spk { color: var(--ink); }
 .clip-chip {
   display: inline-block;
   margin-right: 8px;
   padding: 2px 8px;
   border-radius: 999px;
-  border: 1px solid #bfdbfe;
+  border: 1px solid #bdd2fb;
   background: #fff;
   color: var(--accent);
   font-family: inherit;
@@ -187,6 +187,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
 .ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
 </style>
 </head>
 <body>
@@ -222,34 +380,34 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     <div class="card-head">
       <h2>Đề bài &amp; Nghe theo câu</h2>
     </div>
-    <div class="q-content"><p class="q-inst">Questions 21 and 22</p>
-<p class="q-inst">Choose TWO letters, A-E.</p>
+    <div class="q-content"><p class="q-group-title"><strong>Questions 21 and 22</strong></p>
+<p class="q-inst">Choose <strong>TWO letters</strong>, A-E.</p>
 <p class="q-inst">Which TWO features of the lecture on ocean biodiversity had the greatest impact on the students?</p>
 <p class="q-line">A   the references to local problems</p>
 <p class="q-line">B   the broad focus of the examples</p>
 <p class="q-line">C   the practical suggestions for solutions</p>
 <p class="q-line">D   the type of issues discussed</p>
 <p class="q-line">E   the implications for government policy</p>
-<p class="q-inst">Questions 23 and 24</p>
-<p class="q-inst">Choose TWO letters, A-E.</p>
+<p class="q-group-title"><strong>Questions 23 and 24</strong></p>
+<p class="q-inst">Choose <strong>TWO letters</strong>, A-E.</p>
 <p class="q-inst">Which TWO details about the research project particularly impressed the students?</p>
 <p class="q-line">A   the team&#x27;s previous successes</p>
 <p class="q-line">B   its wide geographical scale</p>
 <p class="q-line">C   the use of new technology</p>
 <p class="q-line">D   the extensive statistical evidence</p>
 <p class="q-line">E   the large range of specialists involved</p>
-<p class="q-inst">Questions 25-30</p>
+<p class="q-group-title"><strong>Questions 25–30</strong></p>
 <p class="q-inst">What is the students&#x27; opinion of each of the following resources related to ocean biodiversity?</p>
 <p class="q-inst">Choose SIX answers from the box and write the correct letter, A-H, next to Questions 25-30.</p>
 <p class="q-line">Opinions</p>
 <div class="tbl-wrap"><table class="q-tbl"><tr><th>A   This is aimed at a very specialist audience.<br>B   This is now rather outdated.<br>C   This was an effective description of a new danger.<br>D   This suggests possible ways to improve the situation.<br>E   This does not give a balanced account.<br>F   This is too predictable to be useful.<br>G   This gives insufficient evidence for its claims.<br>H   This gives a clear explanation of the problems.</th></tr></table></div>
 <p class="q-line">Resources</p>
-<p class="q-line">25  Article on invasive lionfish   ……………</p>
-<p class="q-line">26  Documentary on microplastics   ……………</p>
-<p class="q-line">27  Podcast on ocean pollution   ……………</p>
-<p class="q-line">28  Book on coastal ecosystems   ……………</p>
-<p class="q-line">29  Article on metal toxicity   ……………</p>
-<p class="q-line">30  Podcast on floating marine cities   ……………</p></div>
+<p class="q-line"><strong>25</strong>  Article on invasive lionfish   ……………</p>
+<p class="q-line"><strong>26</strong>  Documentary on microplastics   ……………</p>
+<p class="q-line"><strong>27</strong>  Podcast on ocean pollution   ……………</p>
+<p class="q-line"><strong>28</strong>  Book on coastal ecosystems   ……………</p>
+<p class="q-line"><strong>29</strong>  Article on metal toxicity   ……………</p>
+<p class="q-line"><strong>30</strong>  Podcast on floating marine cities   ……………</p></div>
     <div class="clip-bar"><button type="button" class="btn btn-sm clip-btn" data-start="79.2" data-end="101.2" data-q="21-22">▶ Q21-22</button><button type="button" class="btn btn-sm clip-btn" data-start="142.7" data-end="164.7" data-q="23-24">▶ Q23-24</button><button type="button" class="btn btn-sm clip-btn" data-start="237.1" data-end="259.1" data-q="25">▶ Q25</button><button type="button" class="btn btn-sm clip-btn" data-start="259.5" data-end="281.5" data-q="26">▶ Q26</button><button type="button" class="btn btn-sm clip-btn" data-start="281.9" data-end="303.9" data-q="27">▶ Q27</button><button type="button" class="btn btn-sm clip-btn" data-start="304.3" data-end="326.3" data-q="28">▶ Q28</button><button type="button" class="btn btn-sm clip-btn" data-start="326.8" data-end="348.8" data-q="29">▶ Q29</button><button type="button" class="btn btn-sm clip-btn" data-start="349.2" data-end="371.2" data-q="30">▶ Q30</button></div>
     <div class="ans-list">
       
@@ -317,7 +475,69 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     </div>
     <div class="tr-body hidden" id="trBody">
       
-            <div class="ev-card">
+            <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="0.2" data-end="10.8" data-q="0:00">▶ 0:00</button><span>Part 3. You will hear two marine biology students discussing a lecture on marine biodiversity</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="9.3" data-end="19.7" data-q="0:09">▶ 0:09</button><span>and conservation from a visiting speaker. First, you have some time to look at questions 21</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="18.2" data-end="60.1" data-q="0:18">▶ 0:18</button><span>to 24. Now listen carefully and answer questions 21 to 24.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="58.6" data-end="64.0" data-q="0:58">▶ 0:58</button><span>That lecture from the visiting speaker yesterday was good, wasn&#39;t it?</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="62.5" data-end="70.6" data-q="1:02">▶ 1:02</button><span>Yeah, I learned a lot from her about ocean biodiversity. I&#39;ve already done some reading</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="69.1" data-end="76.7" data-q="1:09">▶ 1:09</button><span>on it and I did an assignment on some of the problems associated with it last year. But</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="75.2" data-end="81.5" data-q="1:15">▶ 1:15</button><span>I especially liked the way her lecture focused on more long-term issues.</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="80.0" data-end="87.1" data-q="1:20">▶ 1:20</button><span>Yes, things that aren&#39;t currently receiving widespread attention but are likely to be</span></div>
+<div class="tr-line" id="tr-line-8"><button type="button" class="clip-chip" data-start="85.6" data-end="93.7" data-q="1:25">▶ 1:25</button><span>important in the future. That impressed me too. It wasn&#39;t exactly a feel-good conclusion</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="92.2" data-end="97.7" data-q="1:32">▶ 1:32</button><span>because it&#39;s hard to see any real solution for a lot of the problems.</span></div>
+<div class="tr-line" id="tr-line-10"><button type="button" class="clip-chip" data-start="96.2" data-end="104.1" data-q="1:36">▶ 1:36</button><span>No, though she did point to where policy changes could be made to protect our marine and coastal</span></div>
+<div class="tr-line" id="tr-line-11"><button type="button" class="clip-chip" data-start="102.6" data-end="105.1" data-q="1:42">▶ 1:42</button><span>environments.</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="103.6" data-end="112.3" data-q="1:43">▶ 1:43</button><span>Hmm, but that&#39;s just at a national level. The example she gave were at a more global level</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="110.8" data-end="117.6" data-q="1:50">▶ 1:50</button><span>and they really made it clear to me just how wide-ranging the threats to ocean biodiversity</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="116.1" data-end="118.6" data-q="1:56">▶ 1:56</button><span>are.</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="117.1" data-end="119.9" data-q="1:57">▶ 1:57</button><span>Yes, me too.</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="118.4" data-end="125.7" data-q="1:58">▶ 1:58</button><span>The research project she described was impressive, wasn&#39;t it? I&#39;d have thought it was quite unusual</span></div>
+<div class="tr-line" id="tr-line-17"><button type="button" class="clip-chip" data-start="124.2" data-end="128.5" data-q="2:04">▶ 2:04</button><span>to have so many experts working together.</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="127.0" data-end="134.4" data-q="2:06">▶ 2:06</button><span>Yeah, and from such different backgrounds, must have been a really exciting team to work with.</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="132.9" data-end="141.3" data-q="2:12">▶ 2:12</button><span>I&#39;d heard of a couple of them before. They were involved in research way back in 2009,</span></div>
+<div class="tr-line" id="tr-line-20"><button type="button" class="clip-chip" data-start="139.8" data-end="144.2" data-q="2:19">▶ 2:19</button><span>learning about the dangers of ocean pollution.</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="142.7" data-end="147.2" data-q="2:22">▶ 2:22</button><span>But now people are much more aware of that, aren&#39;t they?</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="145.7" data-end="148.9" data-q="2:25">▶ 2:25</button><span>I suppose so.</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="147.4" data-end="154.3" data-q="2:27">▶ 2:27</button><span>Another thing about the research is that the team members came from all around the world.</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="152.8" data-end="159.5" data-q="2:32">▶ 2:32</button><span>Though I suppose that&#39;s not unusual nowadays, now everyone can work remotely.</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="158.0" data-end="165.9" data-q="2:37">▶ 2:37</button><span>Right. I like the way she didn&#39;t bombard us with figures. I mean, they were available,</span></div>
+<div class="tr-line" id="tr-line-26"><button type="button" class="clip-chip" data-start="164.4" data-end="169.8" data-q="2:44">▶ 2:44</button><span>but she focused more on the general points they indicated.</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="169.3" data-end="176.5" data-q="2:49">▶ 2:49</button><span>And the description of improvements in systems used for tracking marine animals and things</span></div>
+<div class="tr-line" id="tr-line-28"><button type="button" class="clip-chip" data-start="175.0" data-end="179.3" data-q="2:55">▶ 2:55</button><span>like robots were really interesting.</span></div>
+<div class="tr-line" id="tr-line-29"><button type="button" class="clip-chip" data-start="177.8" data-end="186.5" data-q="2:57">▶ 2:57</button><span>Yes. And her description of how robotics can be used to investigate threats to biodiversity.</span></div>
+<div class="tr-line" id="tr-line-30"><button type="button" class="clip-chip" data-start="185.0" data-end="191.0" data-q="3:05">▶ 3:05</button><span>Absolutely.</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="189.5" data-end="230.7" data-q="3:09">▶ 3:09</button><span>Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="229.2" data-end="238.6" data-q="3:49">▶ 3:49</button><span>Now listen and answer questions 25 to 30.</span></div>
+<div class="tr-line" id="tr-line-33"><button type="button" class="clip-chip" data-start="237.1" data-end="243.9" data-q="3:57">▶ 3:57</button><span>While you&#39;re here, can we talk about the list of resources we have to evaluate for the seminar</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="242.4" data-end="248.7" data-q="4:02">▶ 4:02</button><span>tomorrow? I&#39;ve had a look at them all, but it&#39;s been a bit of a rush.</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="247.2" data-end="254.9" data-q="4:07">▶ 4:07</button><span>Yeah. What did you think of that article on Invasive Lionfish? The one claiming they were</span></div>
+<div class="tr-line" id="tr-line-36"><button type="button" class="clip-chip" data-start="253.4" data-end="258.8" data-q="4:13">▶ 4:13</button><span>expanding their habitat throughout the Mediterranean Sea?</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="257.3" data-end="265.1" data-q="4:17">▶ 4:17</button><span>Well, the writer went on about how dangerous they were in environmental terms, which is</span></div>
+<div class="tr-line" id="tr-line-38"><button type="button" class="clip-chip" data-start="263.6" data-end="270.6" data-q="4:23">▶ 4:23</button><span>probably true, but he didn&#39;t really provide much information to explain why.</span></div>
+<div class="tr-line" id="tr-line-39"><button type="button" class="clip-chip" data-start="269.1" data-end="272.2" data-q="4:29">▶ 4:29</button><span>I know what you mean.</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="270.7" data-end="278.3" data-q="4:30">▶ 4:30</button><span>I watched the documentary on microplastics, at least I started to, but then I found it was</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="276.8" data-end="281.5" data-q="4:36">▶ 4:36</button><span>made 10 years ago, so I gave up.</span></div>
+<div class="tr-line" id="tr-line-42"><button type="button" class="clip-chip" data-start="280.0" data-end="287.2" data-q="4:40">▶ 4:40</button><span>I watched at the end, but you&#39;re right. It was showing its age. People had hardly heard</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="285.7" data-end="293.0" data-q="4:45">▶ 4:45</button><span>of microplastics then, whereas now everyone knows about them and how dangerous they are.</span></div>
+<div class="tr-line" id="tr-line-44"><button type="button" class="clip-chip" data-start="291.5" data-end="297.5" data-q="4:51">▶ 4:51</button><span>Yeah. Did you listen to the podcast on Ocean Pollution?</span></div>
+<div class="tr-line" id="tr-line-45"><button type="button" class="clip-chip" data-start="296.0" data-end="302.1" data-q="4:56">▶ 4:56</button><span>I didn&#39;t get anything out of it though. Most of it was stayed in the obvious.</span></div>
+<div class="tr-line" id="tr-line-46"><button type="button" class="clip-chip" data-start="300.6" data-end="308.8" data-q="5:00">▶ 5:00</button><span>Yes. It mentioned pesticides and plastic and things, and it clearly made the point that they</span></div>
+<div class="tr-line" id="tr-line-47"><button type="button" class="clip-chip" data-start="307.3" data-end="316.3" data-q="5:07">▶ 5:07</button><span>were a bad thing. But everybody knows that anyway. Did you read that book on coastal ecosystems?</span></div>
+<div class="tr-line" id="tr-line-48"><button type="button" class="clip-chip" data-start="314.8" data-end="318.1" data-q="5:14">▶ 5:14</button><span>The one by John Harper.</span></div>
+<div class="tr-line" id="tr-line-49"><button type="button" class="clip-chip" data-start="316.6" data-end="324.1" data-q="5:16">▶ 5:16</button><span>Yes. I found a hog going at first. It went into a lot of detail about things like the</span></div>
+<div class="tr-line" id="tr-line-50"><button type="button" class="clip-chip" data-start="322.6" data-end="330.6" data-q="5:22">▶ 5:22</button><span>effects of offshore wind farms and fish farms. But actually, I ended up with a much better</span></div>
+<div class="tr-line" id="tr-line-51"><button type="button" class="clip-chip" data-start="329.1" data-end="336.1" data-q="5:29">▶ 5:29</button><span>understanding of the issues. Yes, I agree. And I thought it was a well-written summary of</span></div>
+<div class="tr-line" id="tr-line-52"><button type="button" class="clip-chip" data-start="334.6" data-end="339.7" data-q="5:34">▶ 5:34</button><span>those. And the diagrams helped a lot too.</span></div>
+<div class="tr-line" id="tr-line-53"><button type="button" class="clip-chip" data-start="338.2" data-end="345.9" data-q="5:38">▶ 5:38</button><span>The article on metal toxicity was way above my head. I didn&#39;t know anything about how metals</span></div>
+<div class="tr-line" id="tr-line-54"><button type="button" class="clip-chip" data-start="344.4" data-end="352.4" data-q="5:44">▶ 5:44</button><span>from industrial emissions react in the ocean. And I still don&#39;t understand it.</span></div>
+<div class="tr-line" id="tr-line-55"><button type="button" class="clip-chip" data-start="350.9" data-end="357.3" data-q="5:50">▶ 5:50</button><span>I gave up reading after the first chapter. I just couldn&#39;t follow it.</span></div>
+<div class="tr-line" id="tr-line-56"><button type="button" class="clip-chip" data-start="355.8" data-end="364.4" data-q="5:55">▶ 5:55</button><span>That podcast on floating marine cities was interesting. Though it presented a rather one-sided picture,</span></div>
+<div class="tr-line" id="tr-line-57"><button type="button" class="clip-chip" data-start="362.9" data-end="370.4" data-q="6:02">▶ 6:02</button><span>I thought. Yes. It focused on how this would benefit people and ignored the effects on the</span></div>
+<div class="tr-line" id="tr-line-58"><button type="button" class="clip-chip" data-start="368.9" data-end="377.4" data-q="6:08">▶ 6:08</button><span>environment. But anyway.</span></div>
+<div class="tr-line" id="tr-line-59"><button type="button" class="clip-chip" data-start="375.9" data-end="385.1" data-q="6:15">▶ 6:15</button><span>That is the end of part three. You now have 30 seconds to check your answers to part three.</span></div>
+</div>
+<div class="ev-card">
               <div class="ev-head">
                 <span class="ev-q">Câu 21-22: <strong>B, D</strong></span>
                 <button type="button" class="clip-chip" data-start="79.2" data-end="101.2" data-q="21-22">▶ Nghe đoạn Q21-22</button>
@@ -534,6 +754,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

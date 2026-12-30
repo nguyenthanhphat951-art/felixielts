@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -78,7 +78,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -159,14 +159,14 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
 .tr-body.hidden { display: none; }
 .tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
-.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.tr-has-ans { background: #eef3fe; border-left: 3px solid var(--accent); }
 .spk { color: var(--ink); }
 .clip-chip {
   display: inline-block;
   margin-right: 8px;
   padding: 2px 8px;
   border-radius: 999px;
-  border: 1px solid #bfdbfe;
+  border: 1px solid #bdd2fb;
   background: #fff;
   color: var(--accent);
   font-family: inherit;
@@ -187,6 +187,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
 .ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
 </style>
 </head>
 <body>
@@ -222,30 +380,30 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     <div class="card-head">
       <h2>Đề bài &amp; Nghe theo câu</h2>
     </div>
-    <div class="q-content"><p class="q-inst">Questions 21-25</p>
+    <div class="q-content"><p class="q-group-title"><strong>Questions 21–25</strong></p>
 <p class="q-inst">Choose the correct letter, A, B or C.</p>
 <p class="q-line">Science experiment for Year 12 students</p>
-<p class="q-line">21  How does Clare feel about the students in her Year 12 science class?</p>
+<p class="q-line"><strong>21</strong>  How does Clare feel about the students in her Year 12 science class?</p>
 <p class="q-line">A   worried that they are not making progress</p>
 <p class="q-line">B   challenged by their poor behaviour in class</p>
 <p class="q-line">C   frustrated at their lack of interest in the subject</p>
-<p class="q-line">22  How does Jake react to Clare’s suggestion about an experiment based on children’s diet?</p>
+<p class="q-line"><strong>22</strong>  How does Jake react to Clare’s suggestion about an experiment based on children’s diet?</p>
 <p class="q-line">A   He is concerned that the results might not be meaningful.</p>
 <p class="q-line">B   He feels some of the data might be difficult to obtain.</p>
 <p class="q-line">C   He suspects that the conclusions might be upsetting.</p>
-<p class="q-line">23  What problem do they agree may be involved in an experiment involving animals?</p>
+<p class="q-line"><strong>23</strong>  What problem do they agree may be involved in an experiment involving animals?</p>
 <p class="q-line">A   Any results may not apply to humans.</p>
 <p class="q-line">B   It may be complicated to get permission.</p>
 <p class="q-line">C   Students may not be happy about animal experiments.</p>
-<p class="q-line">24  What question do they decide the experiment should address?</p>
+<p class="q-line"><strong>24</strong>  What question do they decide the experiment should address?</p>
 <p class="q-line">A   Are mice capable of controlling their food intake?</p>
 <p class="q-line">B   Does an increase in sugar lead to health problems?</p>
 <p class="q-line">C   How much do supplements of different kinds affect health?</p>
-<p class="q-line">25  Clare might also consider doing another experiment involving</p>
+<p class="q-line"><strong>25</strong>  Clare might also consider doing another experiment involving</p>
 <p class="q-line">A   other types of food supplement.</p>
 <p class="q-line">B   different genetic strains of mice.</p>
 <p class="q-line">C   varying amounts of exercise.</p>
-<p class="q-inst">Questions 26-30</p>
+<p class="q-group-title"><strong>Questions 26–30</strong></p>
 <p class="q-inst">Complete the flowchart below.</p>
 <p class="q-inst">Choose FIVE answers from the box and write the correct letter, A–H, next to Questions 26-30.</p>
 <div class="tbl-wrap"><table class="q-tbl"><tr><th>A   size<br>B   escape<br>C   age<br>D   water<br>E   cereal<br>F   calculations<br>G   changes<br>H   colour</th></tr></table></div>
@@ -337,7 +495,76 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     </div>
     <div class="tr-body hidden" id="trBody">
       
-            <div class="ev-card">
+            <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="1.0" data-end="9.8" data-q="0:01">▶ 0:01</button><span>Part 3. You will hear a trainee science teacher called Claire talking about her practical</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="8.3" data-end="16.7" data-q="0:08">▶ 0:08</button><span>teaching work to another trainee called Jake. First, you have some time to look at questions</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="15.2" data-end="59.3" data-q="0:15">▶ 0:15</button><span>21 to 25. Now listen carefully and answer questions 21 to 25.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="57.8" data-end="66.5" data-q="0:57">▶ 0:57</button><span>Hi Jake. How are you getting on with the practical teaching?</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="65.0" data-end="71.5" data-q="1:04">▶ 1:04</button><span>It&#39;s harder than I expected but I&#39;ve got some great classes. How about you?</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="70.0" data-end="76.5" data-q="1:09">▶ 1:09</button><span>Not brilliant. I&#39;m really struggling with my Year 12 science class.</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="75.0" data-end="78.5" data-q="1:14">▶ 1:14</button><span>Are they hard to control?</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="77.0" data-end="83.5" data-q="1:16">▶ 1:16</button><span>Well, I don&#39;t have discipline problems as such. It&#39;s just that they don&#39;t seem to think that</span></div>
+<div class="tr-line" id="tr-line-8"><button type="button" class="clip-chip" data-start="82.0" data-end="89.5" data-q="1:21">▶ 1:21</button><span>science has anything to do with their lives. It&#39;s depressing. They listen to what I say</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="88.0" data-end="95.5" data-q="1:27">▶ 1:27</button><span>and I gave them a test last week and the results weren&#39;t too bad. But there&#39;s no real engagement.</span></div>
+<div class="tr-line" id="tr-line-10"><button type="button" class="clip-chip" data-start="94.0" data-end="96.5" data-q="1:33">▶ 1:33</button><span>Right.</span></div>
+<div class="tr-line" id="tr-line-11"><button type="button" class="clip-chip" data-start="95.0" data-end="102.5" data-q="1:34">▶ 1:34</button><span>And as part of my teaching practice, I have to design an experiment for them to do. I was wondering</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="101.0" data-end="107.5" data-q="1:40">▶ 1:40</button><span>about something on the children&#39;s diets, you know, asking them to record what they eat and</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="106.0" data-end="110.5" data-q="1:45">▶ 1:45</button><span>maybe linking it to their state of health.</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="109.0" data-end="118.5" data-q="1:48">▶ 1:48</button><span>Let&#39;s think. So your methodology would involve the children recording what they eat, okay?</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="117.0" data-end="124.5" data-q="1:56">▶ 1:56</button><span>But you&#39;d also need to have access to the children&#39;s medical records and I don&#39;t think people would</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="123.0" data-end="130.7" data-q="2:02">▶ 2:02</button><span>be happy about that confidentiality would be an issue. If you could get the right data,</span></div>
+<div class="tr-line" id="tr-line-17"><button type="button" class="clip-chip" data-start="129.2" data-end="135.7" data-q="2:09">▶ 2:09</button><span>the conclusions might be significant but I suspect it&#39;s not going to be easy.</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="134.2" data-end="136.7" data-q="2:14">▶ 2:14</button><span>Right.</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="135.2" data-end="139.7" data-q="2:15">▶ 2:15</button><span>Have you thought about doing an experiment using animals?</span></div>
+<div class="tr-line" id="tr-line-20"><button type="button" class="clip-chip" data-start="138.2" data-end="142.7" data-q="2:18">▶ 2:18</button><span>Wouldn&#39;t that be upsetting for the children?</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="141.2" data-end="148.7" data-q="2:21">▶ 2:21</button><span>Well, the animals don&#39;t have to be harmed in any way. It could just be an experiment where</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="147.2" data-end="152.7" data-q="2:27">▶ 2:27</button><span>they&#39;re given a certain diet and the effects are observed.</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="151.2" data-end="155.7" data-q="2:31">▶ 2:31</button><span>Would I have to get permission to use animals?</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="154.2" data-end="162.7" data-q="2:34">▶ 2:34</button><span>Yes. You&#39;d have to submit an outline of the experiment and fill in a form but it&#39;s quite</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="161.2" data-end="163.7" data-q="2:41">▶ 2:41</button><span>straightforward.</span></div>
+<div class="tr-line" id="tr-line-26"><button type="button" class="clip-chip" data-start="162.2" data-end="169.7" data-q="2:42">▶ 2:42</button><span>But if we found out that, say, a particular diet affects the health of animals, the same thing</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="168.2" data-end="171.7" data-q="2:48">▶ 2:48</button><span>wouldn&#39;t necessarily be true for people, would it?</span></div>
+<div class="tr-line" id="tr-line-28"><button type="button" class="clip-chip" data-start="170.2" data-end="177.7" data-q="2:50">▶ 2:50</button><span>No, that&#39;s true. But the findings for any experiment are going to be limited. It&#39;s inevitable.</span></div>
+<div class="tr-line" id="tr-line-29"><button type="button" class="clip-chip" data-start="176.2" data-end="184.7" data-q="2:56">▶ 2:56</button><span>I suppose so. So what animals could I use to investigate the effects of diet?</span></div>
+<div class="tr-line" id="tr-line-30"><button type="button" class="clip-chip" data-start="183.2" data-end="185.7" data-q="3:03">▶ 3:03</button><span>Mice?</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="184.2" data-end="193.2" data-q="3:04">▶ 3:04</button><span>Yes. You&#39;d need experimental mice, ones that have been specially bred for experiments.</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="191.7" data-end="198.2" data-q="3:11">▶ 3:11</button><span>Okay, so what will your experiment be investigating exactly?</span></div>
+<div class="tr-line" id="tr-line-33"><button type="button" class="clip-chip" data-start="196.7" data-end="204.2" data-q="3:16">▶ 3:16</button><span>Well, something to do with nutrition. So maybe we could look at food supplements, things like</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="202.7" data-end="208.2" data-q="3:22">▶ 3:22</button><span>extra iron and extra protein and their impact on health.</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="206.7" data-end="216.2" data-q="3:26">▶ 3:26</button><span>That might be rather broad. Maybe just look at the effects of one supplement, like sugar,</span></div>
+<div class="tr-line" id="tr-line-36"><button type="button" class="clip-chip" data-start="214.7" data-end="218.2" data-q="3:34">▶ 3:34</button><span>on the health of the mice?</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="216.7" data-end="223.2" data-q="3:36">▶ 3:36</button><span>In fact, maybe the focus could be on whether mice can control their own diet.</span></div>
+<div class="tr-line" id="tr-line-38"><button type="button" class="clip-chip" data-start="221.7" data-end="228.2" data-q="3:41">▶ 3:41</button><span>So what happens when they have access to more sugar that they don&#39;t really need?</span></div>
+<div class="tr-line" id="tr-line-39"><button type="button" class="clip-chip" data-start="226.7" data-end="232.2" data-q="3:46">▶ 3:46</button><span>Exactly. Do they eat it or do they decide to leave it?</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="230.7" data-end="238.2" data-q="3:50">▶ 3:50</button><span>Right. Then later on you could do a follow-up experiment, adding another variable.</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="236.7" data-end="244.2" data-q="3:56">▶ 3:56</button><span>Like you could give some of the mice the chance to be more active, running on a wheel or something.</span></div>
+<div class="tr-line" id="tr-line-42"><button type="button" class="clip-chip" data-start="242.7" data-end="248.2" data-q="4:02">▶ 4:02</button><span>And the others just sit around and don&#39;t do much.</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="246.7" data-end="256.2" data-q="4:06">▶ 4:06</button><span>Or I could repeat the experiment, but change the type of food I provided, or use mice with a different genetic structure.</span></div>
+<div class="tr-line" id="tr-line-44"><button type="button" class="clip-chip" data-start="254.7" data-end="262.3" data-q="4:14">▶ 4:14</button><span>But I think your idea would be more interesting. I might think about that some more.</span></div>
+<div class="tr-line" id="tr-line-45"><button type="button" class="clip-chip" data-start="260.8" data-end="272.1" data-q="4:20">▶ 4:20</button><span>Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.</span></div>
+<div class="tr-line" id="tr-line-46"><button type="button" class="clip-chip" data-start="270.6" data-end="301.6" data-q="4:30">▶ 4:30</button><span>Now listen and answer questions 26 to 30.</span></div>
+<div class="tr-line" id="tr-line-47"><button type="button" class="clip-chip" data-start="300.1" data-end="310.5" data-q="5:00">▶ 5:00</button><span>So can I talk through a possible procedure for the experiment where mice are given a sugar supplement?</span></div>
+<div class="tr-line" id="tr-line-48"><button type="button" class="clip-chip" data-start="309.0" data-end="313.5" data-q="5:08">▶ 5:08</button><span>Sure. I did a similar experiment in college actually.</span></div>
+<div class="tr-line" id="tr-line-49"><button type="button" class="clip-chip" data-start="312.0" data-end="317.5" data-q="5:11">▶ 5:11</button><span>Great. So how many mice would I need?</span></div>
+<div class="tr-line" id="tr-line-50"><button type="button" class="clip-chip" data-start="316.0" data-end="323.5" data-q="5:15">▶ 5:15</button><span>I&#39;d say about 12 and all young ones, not a mixture of old and young.</span></div>
+<div class="tr-line" id="tr-line-51"><button type="button" class="clip-chip" data-start="322.0" data-end="330.5" data-q="5:21">▶ 5:21</button><span>Okay. And I&#39;d need two groups of equal sizes, so six in each group.</span></div>
+<div class="tr-line" id="tr-line-52"><button type="button" class="clip-chip" data-start="329.0" data-end="338.5" data-q="5:28">▶ 5:28</button><span>And how would I tell them apart? I suppose I could put some sort of tag on one group or just mark them in some way.</span></div>
+<div class="tr-line" id="tr-line-53"><button type="button" class="clip-chip" data-start="337.0" data-end="341.5" data-q="5:36">▶ 5:36</button><span>You could use food colouring. That wouldn&#39;t hurt them.</span></div>
+<div class="tr-line" id="tr-line-54"><button type="button" class="clip-chip" data-start="340.0" data-end="350.5" data-q="5:39">▶ 5:39</button><span>Perfect. Then each group would go into a separate cage and one group, let&#39;s call them group A, would be the control group.</span></div>
+<div class="tr-line" id="tr-line-55"><button type="button" class="clip-chip" data-start="349.0" data-end="355.5" data-q="5:48">▶ 5:48</button><span>So they&#39;d just have ordinary mouse food. I suppose you can buy that.</span></div>
+<div class="tr-line" id="tr-line-56"><button type="button" class="clip-chip" data-start="354.0" data-end="357.5" data-q="5:53">▶ 5:53</button><span>Yes, it comes in dry pellets.</span></div>
+<div class="tr-line" id="tr-line-57"><button type="button" class="clip-chip" data-start="356.0" data-end="362.5" data-q="5:55">▶ 5:55</button><span>And the other group would have the same as the first group, but they&#39;d also have the extra sugar.</span></div>
+<div class="tr-line" id="tr-line-58"><button type="button" class="clip-chip" data-start="361.0" data-end="365.5" data-q="6:00">▶ 6:00</button><span>Would you just give them straight sugar?</span></div>
+<div class="tr-line" id="tr-line-59"><button type="button" class="clip-chip" data-start="364.0" data-end="368.5" data-q="6:03">▶ 6:03</button><span>It might be better to give them something like cereal with it.</span></div>
+<div class="tr-line" id="tr-line-60"><button type="button" class="clip-chip" data-start="368.0" data-end="376.5" data-q="6:07">▶ 6:07</button><span>Then you&#39;d need to weigh the mice, I should think, once a week. And you&#39;d need an electronic balance.</span></div>
+<div class="tr-line" id="tr-line-61"><button type="button" class="clip-chip" data-start="375.0" data-end="380.5" data-q="6:14">▶ 6:14</button><span>But we can&#39;t hold them on the balance or it&#39;d affect the reading.</span></div>
+<div class="tr-line" id="tr-line-62"><button type="button" class="clip-chip" data-start="379.0" data-end="393.5" data-q="6:18">▶ 6:18</button><span>Exactly. So you need something called a weighing chamber to stop the mice from running away. It sounds complicated, but actually you can just use a plastic box with holes in the top.</span></div>
+<div class="tr-line" id="tr-line-63"><button type="button" class="clip-chip" data-start="392.0" data-end="402.5" data-q="6:31">▶ 6:31</button><span>Okay. So once we&#39;ve measured the weight gain of each mouse, we can work out the average for each group, as well as the standard deviation.</span></div>
+<div class="tr-line" id="tr-line-64"><button type="button" class="clip-chip" data-start="401.0" data-end="408.8" data-q="6:40">▶ 6:40</button><span>And then see where we go from there. That sounds cool. I think the students will enjoy it.</span></div>
+<div class="tr-line" id="tr-line-65"><button type="button" class="clip-chip" data-start="407.3" data-end="411.8" data-q="6:47">▶ 6:47</button><span>Yes. One thing you must remember.</span></div>
+<div class="tr-line" id="tr-line-66"><button type="button" class="clip-chip" data-start="410.3" data-end="422.7" data-q="6:50">▶ 6:50</button><span>That is the end of part three. You now have 30 seconds to check your answers to part three.</span></div>
+</div>
+<div class="ev-card">
               <div class="ev-head">
                 <span class="ev-q">Câu 21: <strong>C</strong></span>
                 <button type="button" class="clip-chip" data-start="70.0" data-end="92.0" data-q="21">▶ Nghe đoạn Q21</button>
@@ -534,6 +761,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

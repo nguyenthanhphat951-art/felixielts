@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -81,7 +81,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -198,6 +198,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-q { font-size: 13.5px; }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
 </style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -233,9 +391,9 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     <div class="card-head">
       <h2>Đề bài &amp; Trả lời</h2>
     </div>
-    <div class="q-content"><h4 class="q-sub">Questions 31-40</h4>
+    <div class="q-content"><h4 class="q-sub"><strong>Questions 31–40</strong></h4>
 <p class="q-inst">Complete the notes below.</p>
-<p class="q-inst">Write ONE WORD ONLY for each answer.</p>
+<p class="q-inst">Write <strong>ONE WORD ONLY</strong> for each answer.</p>
 <p>Boar and Red Deer</p>
 <p>Boar</p>
 <p>● Boar is not a 31______________ species.</p>
@@ -244,13 +402,13 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 <p>● Law was passed regarding banning use of 34______________ in killing boars.</p>
 <p>● Measures should be taken to keep the boars in the 35______________ away from people in</p>
 <p>urban areas.</p>
-<p>● The early 1990s witnessed a signiﬁcant population rise of boars due to their escape</p>
+<p>● The early 1990s witnessed a significant population rise of boars due to their escape</p>
 <p>from 36______________</p>
 <p>Red Deer</p>
 <p>● Red deer can also damage agricultural produce, such as grain and 37______________</p>
 <p>● In winter the red deer come out to the villages for 38______________</p>
 <p>● The number of deer remains stable for 39______________</p>
-<p>● Deer can have a devastating eﬀect on the local 40______________</p></div>
+<p>● Deer can have a devastating effect on the local 40______________</p></div>
     <div class="ans-list">
       
         <div class="ans-row" data-q="31">
@@ -318,7 +476,67 @@ audio { flex: 1; min-width: 260px; height: 40px; }
       <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
     </div>
     <div class="tr-body" id="trBody">
-      <p class="muted-note">Tài liệu gốc không kèm transcript; bảng đáp án chính thức của phần này:</p><div class="ak-grid">
+      <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="1.9" data-end="12.8" data-q="0:01">▶ 0:01</button><span>Practice 1. You will hear a lecture about the situation of wild animals, especially wild</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="11.3" data-end="72.3" data-q="0:11">▶ 0:11</button><span>boar. First you have some time to look at questions 1 to 10. Now listen carefully and answer</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="70.8" data-end="77.2" data-q="1:10">▶ 1:10</button><span>questions 1 to 10.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="75.7" data-end="84.4" data-q="1:15">▶ 1:15</button><span>Good morning. My name is Jim Robinson and today we are going to look at the control of wild</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="82.9" data-end="92.9" data-q="1:22">▶ 1:22</button><span>animals, specifically wild boar. Now boar have been natural inhabitants of western Europe for</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="91.4" data-end="100.8" data-q="1:31">▶ 1:31</button><span>thousands of years but in recent years there has been a surge in boar activity that poses real threat.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-6"><button type="button" class="clip-chip" data-start="100.1" data-end="108.3" data-q="1:40">▶ 1:40</button><span>Boars are not currently on the protected animals list which is perhaps why there has been a spike</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="106.8" data-end="116.5" data-q="1:46">▶ 1:46</button><span>in their breeding activity. Boars are an indigenous species and are particularly plentiful in rural</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-8"><button type="button" class="clip-chip" data-start="115.0" data-end="124.4" data-q="1:55">▶ 1:55</button><span>France and the Bavarian uplands of Germany. Boar hunting is a European tradition that goes back</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="122.9" data-end="132.7" data-q="2:02">▶ 2:02</button><span>to Roman times and became particularly popular among courtiers during the Middle Ages. Even during</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-10"><button type="button" class="clip-chip" data-start="131.2" data-end="140.7" data-q="2:11">▶ 2:11</button><span>the 20th century boar hunting was seen as an integral part of rural life. The decline in boar</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-11"><button type="button" class="clip-chip" data-start="139.2" data-end="148.1" data-q="2:19">▶ 2:19</button><span>hunting has obviously led to a rise in the boar populations of Europe and the situation has reached</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-12"><button type="button" class="clip-chip" data-start="146.6" data-end="156.7" data-q="2:26">▶ 2:26</button><span>a critical point with boar posing a critical threat to the environment. Proponents of boar hunting</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="155.2" data-end="166.2" data-q="2:35">▶ 2:35</button><span>cite this factor as a major reason why boar populations should be contained. Boar also pose a threat to</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="164.7" data-end="173.9" data-q="2:44">▶ 2:44</button><span>humans too with countless reports of people being injured during boar attacks. The origins of the</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="172.4" data-end="181.0" data-q="2:52">▶ 2:52</button><span>wild boar have roots in Germanic and this perhaps explains their prevalence in Germany. The problems</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="179.5" data-end="188.1" data-q="2:59">▶ 2:59</button><span>with the boar population Germany have ramifications for the rest of Europe as boar packs migrate</span></div>
+<div class="tr-line" id="tr-line-17"><button type="button" class="clip-chip" data-start="186.6" data-end="196.0" data-q="3:06">▶ 3:06</button><span>towards Central and Eastern Europe. One of the main issues that is of great concern is the transmission</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-18"><button type="button" class="clip-chip" data-start="194.5" data-end="203.5" data-q="3:14">▶ 3:14</button><span>of diseases that infect other species. Dairy farmers in France are particularly concerned as</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="202.0" data-end="210.5" data-q="3:22">▶ 3:22</button><span>many of them have seen their herds depleted by infections. The methods for containing boar</span></div>
+<div class="tr-line" id="tr-line-20"><button type="button" class="clip-chip" data-start="209.0" data-end="218.0" data-q="3:29">▶ 3:29</button><span>populations have been looked at in great detail and numerous options are available. One is to</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-21"><button type="button" class="clip-chip" data-start="216.5" data-end="225.8" data-q="3:36">▶ 3:36</button><span>encourage more boar hunting in wild regions such as mountains and forests. Hunters would be given</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-22"><button type="button" class="clip-chip" data-start="224.3" data-end="233.7" data-q="3:44">▶ 3:44</button><span>licenses to hunt either for food or sport. Of course boar do pose a threat to human life</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="232.7" data-end="240.9" data-q="3:52">▶ 3:52</button><span>so this possibility must be looked at with caution. One method that must be ruled out</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-24"><button type="button" class="clip-chip" data-start="239.4" data-end="248.7" data-q="3:59">▶ 3:59</button><span>is poison as legislation has been introduced prohibiting this. Such methods were tried with</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-25"><button type="button" class="clip-chip" data-start="247.2" data-end="256.3" data-q="4:07">▶ 4:07</button><span>rabbits in the 1960s and this had a disastrous impact on the food chain. The introduction of</span></div>
+<div class="tr-line" id="tr-line-26"><button type="button" class="clip-chip" data-start="254.8" data-end="263.7" data-q="4:14">▶ 4:14</button><span>natural predators into the ecosystem is also an option that can&#39;t be considered. The only known</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="262.2" data-end="271.6" data-q="4:22">▶ 4:22</button><span>predators of boar in the world are wild cats like lions and tigers. Obviously there&#39;s no way</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-28"><button type="button" class="clip-chip" data-start="270.1" data-end="278.1" data-q="4:30">▶ 4:30</button><span>such animals can be allowed to roam the mountains and forests of Europe. Given the threat that boars</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-29"><button type="button" class="clip-chip" data-start="276.6" data-end="285.7" data-q="4:36">▶ 4:36</button><span>pose to humans it is imperative that forest-dwelling boar are kept well away from people in cities.</span></div>
+<div class="tr-line" id="tr-line-30"><button type="button" class="clip-chip" data-start="284.9" data-end="293.1" data-q="4:44">▶ 4:44</button><span>This is absolutely essential as human safety must be the main priority of policy makers.</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="292.2" data-end="300.6" data-q="4:52">▶ 4:52</button><span>The 11th century boars in several European countries were becoming increasingly rare in</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-32"><button type="button" class="clip-chip" data-start="299.1" data-end="307.8" data-q="4:59">▶ 4:59</button><span>Great Britain. King Charles attempted to reintroduce boars in the new forest area of the country.</span></div>
+<div class="tr-line" id="tr-line-33"><button type="button" class="clip-chip" data-start="306.3" data-end="314.1" data-q="5:06">▶ 5:06</button><span>Yet the entire population was almost wiped out during the battles of the English Civil War</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-34"><button type="button" class="clip-chip" data-start="312.6" data-end="322.6" data-q="5:12">▶ 5:12</button><span>when roaming soldiers hunted them for food. During the 1980s wild boar rearing was encouraged</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="321.2" data-end="331.1" data-q="5:21">▶ 5:21</button><span>and boar populations began to rise again. By the 1990s there was a huge rise in the number of boar</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-36"><button type="button" class="clip-chip" data-start="329.6" data-end="337.3" data-q="5:29">▶ 5:29</button><span>across England due in large part to the species no longer forced to live in captivity.</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="336.4" data-end="344.1" data-q="5:36">▶ 5:36</button><span>Many boar have broken free from farms across England and are breeding at a rapid rate.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-38"><button type="button" class="clip-chip" data-start="347.9" data-end="356.2" data-q="5:47">▶ 5:47</button><span>Aside from their environmental threats boars also pose a problem for farmers growing crops and</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-39"><button type="button" class="clip-chip" data-start="354.7" data-end="364.4" data-q="5:54">▶ 5:54</button><span>vegetables. Other species such as red deer are a threat to farm produce like grain and potatoes</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="362.9" data-end="371.2" data-q="6:02">▶ 6:02</button><span>but boars certainly present the most serious risk. The damage done to the farming industry</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="369.7" data-end="378.8" data-q="6:09">▶ 6:09</button><span>is estimated to cost millions of pounds and insurance payments as a result of this have spiked in</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-42"><button type="button" class="clip-chip" data-start="377.3" data-end="387.5" data-q="6:17">▶ 6:17</button><span>the last decade. Red deer are predominantly confined to forest areas and it is unusual to see them</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="386.0" data-end="395.2" data-q="6:25">▶ 6:25</button><span>outside their habitats during the summer months. However as the weather gets colder they can be seen</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-44"><button type="button" class="clip-chip" data-start="393.7" data-end="403.5" data-q="6:33">▶ 6:33</button><span>looking for food around local villages and fields. Red deer have their origins in Asia and a ruminant</span></div>
+<div class="tr-line" id="tr-line-45"><button type="button" class="clip-chip" data-start="402.0" data-end="410.4" data-q="6:41">▶ 6:41</button><span>species which means they have a stomach that consists of four compartments much like cows.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-46"><button type="button" class="clip-chip" data-start="409.9" data-end="417.6" data-q="6:49">▶ 6:49</button><span>They are slaughtered for food and their meat is sold as venison and is increasingly popular</span></div>
+<div class="tr-line" id="tr-line-47"><button type="button" class="clip-chip" data-start="416.1" data-end="425.4" data-q="6:56">▶ 6:56</button><span>among consumers. There are nine subspecies of red deer with three of them on the endangered species</span></div>
+<div class="tr-line" id="tr-line-48"><button type="button" class="clip-chip" data-start="423.9" data-end="433.0" data-q="7:03">▶ 7:03</button><span>list. The deer population doesn&#39;t pose the same threat as the boar population but it certainly</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-49"><button type="button" class="clip-chip" data-start="431.6" data-end="440.8" data-q="7:11">▶ 7:11</button><span>needs to be addressed. Forest areas are their main habitats and they are now breeding at a much</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-50"><button type="button" class="clip-chip" data-start="439.3" data-end="449.4" data-q="7:19">▶ 7:19</button><span>higher rate than in previous years. Of course deer are an important part of the food chain and</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-51"><button type="button" class="clip-chip" data-start="447.9" data-end="455.9" data-q="7:27">▶ 7:27</button><span>are an important part of the hunting traditions of the UK so it is important that their population</span></div>
+<div class="tr-line" id="tr-line-52"><button type="button" class="clip-chip" data-start="454.4" data-end="462.5" data-q="7:34">▶ 7:34</button><span>is kept stable for this reason. Though the real concern is the problems that deer present for</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-53"><button type="button" class="clip-chip" data-start="461.0" data-end="469.7" data-q="7:41">▶ 7:41</button><span>farmers who have seen their crops suffer in devastating ways. Protection needs to be offered</span></div>
+<div class="tr-line" id="tr-line-54"><button type="button" class="clip-chip" data-start="468.2" data-end="477.7" data-q="7:48">▶ 7:48</button><span>and many farmers report building large perimeter fences around their fields to keep deer out which</span></div>
+<div class="tr-line" id="tr-line-55"><button type="button" class="clip-chip" data-start="476.2" data-end="485.1" data-q="7:56">▶ 7:56</button><span>cost them a huge amount of money. Government funding is so far inadequate to offer the protection</span></div>
+<div class="tr-line" id="tr-line-56"><button type="button" class="clip-chip" data-start="483.6" data-end="491.3" data-q="8:03">▶ 8:03</button><span>farmers need but ways are being looked at to provide subsidies through other means.</span></div>
+<div class="tr-line" id="tr-line-57"><button type="button" class="clip-chip" data-start="489.8" data-end="502.1" data-q="8:09">▶ 8:09</button><span>That is the end of practice one. You now have half a minute to check your answers.</span></div>
+</div>
+<p class="muted-note">Transcript tự động từ file audio (faster-whisper) — đối chiếu cùng bảng đáp án chính thức:</p><div class="ak-grid">
         <div class="ev-card">
           <div class="ev-head">
             <span class="ev-q">Câu 31: <strong>protected</strong></span>
@@ -481,6 +699,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

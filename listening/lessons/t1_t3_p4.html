@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -81,7 +81,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -198,6 +198,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-q { font-size: 13.5px; }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
 </style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -305,7 +463,55 @@ audio { flex: 1; min-width: 260px; height: 40px; }
       <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
     </div>
     <div class="tr-body" id="trBody">
-      <p class="muted-note">Tài liệu gốc không kèm transcript; bảng đáp án chính thức của phần này:</p><div class="ak-grid">
+      <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="1.0" data-end="9.5" data-q="0:01">▶ 0:01</button><span>Part 4. You will hear an archaeology student giving a presentation on an important site</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="8.0" data-end="82.8" data-q="0:08">▶ 0:08</button><span>in Ireland called the KG Fields. First you have some time to look at questions 31-40.</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="81.3" data-end="90.8" data-q="1:21">▶ 1:21</button><span>Now listen carefully and answer questions 31-40.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="89.3" data-end="98.7" data-q="1:29">▶ 1:29</button><span>For my presentation today, I&#39;m going to talk about the KG Fields in the northwest of Ireland,</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="97.2" data-end="105.8" data-q="1:37">▶ 1:37</button><span>one of the largest Neolithic sites in the world. I recently visited this site and observed the</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="104.3" data-end="111.2" data-q="1:44">▶ 1:44</button><span>work that is currently being done by a team of archaeologists there. The site was first</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="109.7" data-end="118.4" data-q="1:49">▶ 1:49</button><span>discovered in the 1930s by a local teacher, Patrick Corfield. He noticed that when local</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="116.9" data-end="123.4" data-q="1:56">▶ 1:56</button><span>people were digging in the bog, they were constantly hitting against what seemed to be</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-8"><button type="button" class="clip-chip" data-start="121.9" data-end="130.7" data-q="2:01">▶ 2:01</button><span>rows of stones. He realised that these must be walls and that they must be thousands of</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="129.2" data-end="137.0" data-q="2:09">▶ 2:09</button><span>years old for them to predate the bog which subsequently grew over them. He wrote to the</span></div>
+<div class="tr-line" id="tr-line-10"><button type="button" class="clip-chip" data-start="135.5" data-end="142.4" data-q="2:15">▶ 2:15</button><span>National Museum in Dublin to ask them to investigate, but no one took him seriously.</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-11"><button type="button" class="clip-chip" data-start="140.9" data-end="149.1" data-q="2:20">▶ 2:20</button><span>It wasn&#39;t until 40 years later when Patrick Corfield&#39;s son, Seamus, who would become an</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="147.6" data-end="157.4" data-q="2:27">▶ 2:27</button><span>archaeologist by then began to explore further. He inserted iron probes into the bog to map</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="155.9" data-end="162.8" data-q="2:35">▶ 2:35</button><span>the formation of the stones, a traditional method which local people had always used for</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-14"><button type="button" class="clip-chip" data-start="161.3" data-end="169.4" data-q="2:41">▶ 2:41</button><span>finding fuel buried in the bog for thousands of years. Carbon dating later proved that the</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="167.9" data-end="178.3" data-q="2:47">▶ 2:47</button><span>site was over 5,000 years old and was the largest Neolithic site in Ireland. Thanks to the bog</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="176.8" data-end="184.6" data-q="2:56">▶ 2:56</button><span>which covers the area, the remains of the settlement at KG Fields, which is over 5,000</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-17"><button type="button" class="clip-chip" data-start="183.1" data-end="193.9" data-q="3:03">▶ 3:03</button><span>years old, are extremely well preserved. A bog is 90% water. It&#39;s soil so saturated that</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="192.4" data-end="199.7" data-q="3:12">▶ 3:12</button><span>when the grasses and heathers that grow on its surface die, they don&#39;t fully decay but</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="198.2" data-end="205.7" data-q="3:18">▶ 3:18</button><span>accumulate in the layers. Objects remain so well preserved in these conditions because</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-20"><button type="button" class="clip-chip" data-start="204.2" data-end="214.1" data-q="3:24">▶ 3:24</button><span>of the acidity of the peat and the deficiency of oxygen. At least 175 days of rain a year</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="212.6" data-end="226.7" data-q="3:32">▶ 3:32</button><span>are required for this to happen. This part of Ireland gets an average of 225 days. The</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="225.2" data-end="233.6" data-q="3:45">▶ 3:45</button><span>Neolithic farmers at KG would have enjoyed several centuries of relative peace and stability.</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="232.1" data-end="238.2" data-q="3:52">▶ 3:52</button><span>Neolithic farmers generally lived in larger communities than their predecessors, with</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="236.7" data-end="245.4" data-q="3:56">▶ 3:56</button><span>a number of houses built around a community building. As they lived in permanent settlements,</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="243.9" data-end="250.6" data-q="4:03">▶ 4:03</button><span>Neolithic farmers were able to build bigger houses. These weren&#39;t round, as people often</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-26"><button type="button" class="clip-chip" data-start="249.1" data-end="258.2" data-q="4:09">▶ 4:09</button><span>assume, but rectangular, with a small hole in the roof that allowed smoke to escape. This</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="256.7" data-end="263.8" data-q="4:16">▶ 4:16</button><span>is one of many innovations and indicates that the Neolithic farmers were the first people</span></div>
+<div class="tr-line" id="tr-line-28"><button type="button" class="clip-chip" data-start="262.3" data-end="271.8" data-q="4:22">▶ 4:22</button><span>to cook indoors. Another new technology that Neolithic settlers brought to Ireland was pottery.</span></div>
+<div class="tr-line" id="tr-line-29"><button type="button" class="clip-chip" data-start="270.3" data-end="277.7" data-q="4:30">▶ 4:30</button><span>Fragments of Neolithic pots have been found in KG and elsewhere in Ireland. The pots were</span></div>
+<div class="tr-line" id="tr-line-30"><button type="button" class="clip-chip" data-start="276.2" data-end="283.7" data-q="4:36">▶ 4:36</button><span>used for many things, as well as for storing food, pots were filled with a small amount</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-31"><button type="button" class="clip-chip" data-start="282.2" data-end="291.7" data-q="4:42">▶ 4:42</button><span>of fat, and when this was set alight, they served as lamps. It&#39;s thought that the KG fields</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="290.2" data-end="298.5" data-q="4:50">▶ 4:50</button><span>were mainly used as paddocks for animals to graze in. Evidence from the KG fields suggests</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-33"><button type="button" class="clip-chip" data-start="297.0" data-end="304.8" data-q="4:57">▶ 4:57</button><span>that each plot of land was of a suitable size to sustain an extended family. They may have</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="303.3" data-end="311.2" data-q="5:03">▶ 5:03</button><span>used a system of rotational grazing in order to prevent over-grazing and to allow for plant</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="309.7" data-end="316.9" data-q="5:09">▶ 5:09</button><span>recovery and regrowth. This must have been a year-round activity, as no structures have</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-36"><button type="button" class="clip-chip" data-start="315.4" data-end="323.1" data-q="5:15">▶ 5:15</button><span>been found which would have been used to shelter animals in the winter. However, archaeologists</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="321.6" data-end="331.9" data-q="5:21">▶ 5:21</button><span>believe that this way of life at KG ceased abruptly. Why was this? Well, several factors</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-38"><button type="button" class="clip-chip" data-start="330.4" data-end="337.5" data-q="5:30">▶ 5:30</button><span>may have contributed to the changing circumstances. The soil would have become less productive</span></div>
+<div class="tr-line" id="tr-line-39"><button type="button" class="clip-chip" data-start="336.0" data-end="343.4" data-q="5:36">▶ 5:36</button><span>and led to the abandonment of farming. The crop rotation system was partly responsible</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="341.9" data-end="349.1" data-q="5:41">▶ 5:41</button><span>for this, as it would have been very intensive and was not sustainable. But there were also</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="347.6" data-end="355.4" data-q="5:47">▶ 5:47</button><span>climatic pressures too. The farmers at KG would have enjoyed a relatively dry period, but</span></div>
+<div class="tr-line tr-has-ans" id="tr-line-42"><button type="button" class="clip-chip" data-start="353.9" data-end="362.0" data-q="5:53">▶ 5:53</button><span>this began to change and the conditions became wetter as there was a lot more rain. It was</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="360.5" data-end="368.8" data-q="6:00">▶ 6:00</button><span>these conditions that encouraged the bog to form over the area which survives today. So</span></div>
+<div class="tr-line" id="tr-line-44"><button type="button" class="clip-chip" data-start="367.4" data-end="378.5" data-q="6:07">▶ 6:07</button><span>now I&#39;d like to show you some. That is the end of part 4. You now have one minute to check</span></div>
+<div class="tr-line" id="tr-line-45"><button type="button" class="clip-chip" data-start="377.0" data-end="380.1" data-q="6:16">▶ 6:16</button><span>your answers to part 4.</span></div>
+</div>
+<p class="muted-note">Transcript tự động từ file audio (faster-whisper) — đối chiếu cùng bảng đáp án chính thức:</p><div class="ak-grid">
         <div class="ev-card">
           <div class="ev-head">
             <span class="ev-q">Câu 31: <strong>walls</strong></span>
@@ -468,6 +674,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

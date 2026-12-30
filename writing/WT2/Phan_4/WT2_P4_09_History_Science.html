@@ -9,15 +9,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f6f8fb;
+    --bg: #f6f8fe;
     --card: #ffffff;
-    --text: #1e293b;
+    --text: #172554;
     --muted: #64748b;
-    --border: #dbe3ee;
-    --accent: #0f766e;
-    --accent-soft: #e6f6f4;
-    --tr-bg: #dbeafe; --tr-fg: #1e40af;
-    --cc-bg: #f3e8ff; --cc-fg: #6b21a8;
+    --border: #dce4f5;
+    --accent: #0d52de;
+    --accent-soft: #eef3fe;
+    --tr-bg: #eef3fe; --tr-fg: #0a41b3;
+    --cc-bg: #fdf2f6; --cc-fg: #9d174d;
     --lr-bg: #fef3c7; --lr-fg: #92400e;
     --gra-bg: #ffe4e6; --gra-fg: #9f1239;
   }
@@ -42,7 +42,7 @@
     font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 6px;
     background: #eef2f6; color: #334155;
   }
-  .tag-type { background: #e0f2fe; color: #075985; }
+  .tag-type { background: #fdf2f6; color: #9d174d; }
   .timer-box {
     display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600;
   }
@@ -55,7 +55,7 @@
   .btn-primary {
     background: var(--accent); color: #fff; border-color: var(--accent);
   }
-  .btn-primary:hover { background: #115e59; }
+  .btn-primary:hover { background: #0a41b3; }
   .container { max-width: 980px; margin: 18px auto 48px; padding: 0 16px; }
   .prompt-card {
     background: var(--card); border: 1px solid var(--border); border-left: 5px solid var(--accent);
@@ -104,7 +104,7 @@
     width: 100%; font-family: inherit; font-size: 14px; padding: 9px 11px;
     border: 1px solid #cbd5e1; border-radius: 8px; resize: vertical; color: var(--text);
   }
-  textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(15,118,110,0.12); }
+  textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(13,82,222,0.12); }
   .drill-feedback { font-size: 12.5px; margin-top: 6px; color: #334155; }
   .ol-table { width: 100%; border-collapse: collapse; }
   .ol-table td { border: 1px solid var(--border); padding: 10px; vertical-align: top; }
@@ -400,7 +400,7 @@ document.getElementById('checkStep1').addEventListener('click', () => {
     if (/\b(don't|can't|won't|isn't|aren't|doesn't|didn't)\b/i.test(val)) tips.push("Tránh viết tắt (don't, can't...) trong văn viết học thuật.");
     fb.innerHTML = tips.length
       ? '<span style="color:#92400e;">Gợi ý chỉnh: ' + tips.join(' ') + '</span>'
-      : '<span style="color:#0f766e;">Ổn về hình thức (' + wc + ' từ).</span>';
+      : '<span style="color:#0d52de;">Ổn về hình thức (' + wc + ' từ).</span>';
   });
 });
 

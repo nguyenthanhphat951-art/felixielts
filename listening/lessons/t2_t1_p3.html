@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -81,7 +81,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -198,6 +198,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-q { font-size: 13.5px; }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
 </style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -233,48 +391,48 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     <div class="card-head">
       <h2>Đề bài &amp; Trả lời</h2>
     </div>
-    <div class="q-content"><h4 class="q-sub">Questions 21-24</h4>
+    <div class="q-content"><h4 class="q-sub"><strong>Questions 21–24</strong></h4>
 <p class="q-inst">Choose the correct letter, A, B or C.</p>
 <p>Dolphin presentation</p>
 <p>Questions Notes</p>
-<p>21 What is the students' purpose in mentioning the way</p>
+<p><strong>21</strong> What is the students' purpose in mentioning the way</p>
 <p>dolphins make sounds?</p>
 <p>A. To show comparison with human speech</p>
 <p>B. To show the unusual anatomy of a dolphin's head</p>
 <p>C. To show recent developments in understanding the</p>
 <p>meaning of the sounds</p>
-<p>22 According to Fran, Hector's dolphins are unaﬀected</p>
+<p><strong>22</strong> According to Fran, Hector's dolphins are unaffected</p>
 <p>by</p>
 <p>A. tourist numbers.</p>
-<p>B. the threat from ﬁshing nets.</p>
+<p>B. the threat from fishing nets.</p>
 <p>C. their slow breeding rate.</p>
-<p>23 The New Zealand Government set up a marine</p>
+<p><strong>23</strong> The New Zealand Government set up a marine</p>
 <p>sanctuary</p>
 <p>A. because of public pressure.</p>
-<p>B. as a result of scientiﬁc research.</p>
+<p>B. as a result of scientific research.</p>
 <p>C. to protect a dolphin feeding ground.</p>
-<p>24 Where is the largest population of Hector's dolphins</p>
+<p><strong>24</strong> Where is the largest population of Hector's dolphins</p>
 <p>in New Zealand?</p>
 <p>A. The east coast</p>
 <p>B. Southland</p>
 <p>C. The west coast</p>
-<h4 class="q-sub">Questions 25-30</h4>
+<h4 class="q-sub"><strong>Questions 25–30</strong></h4>
 <p class="q-inst">Write the correct letter, A-H.</p>
 <p>Which special characteristic does each of the following types of dolphin have?</p>
 <p>Ttypes of Dolphins Characteristics</p>
-<p>25 Common dolphins A. swim along behind boats</p>
+<p><strong>25</strong> Common dolphins A. swim along behind boats</p>
 <p>B. swim in unusually large groups</p>
 <p>C. live along New Zealand's entire coastline</p>
 <p>D. swim beneath slow-moving boats</p>
 <p>E. tend to be solitary</p>
-<p>F. live only oﬀ New Zealand's northwest coast</p>
+<p>F. live only off New Zealand's northwest coast</p>
 <p>G. are the second largest dolphin species in New Zealand</p>
 <p>H. are seen mostly in Kaikoura</p>
-<p>26 Dusky dolphins</p>
-<p>27 Hector's dolphins</p>
-<p>28 Maui's dolphins</p>
-<p>29 Orcas</p>
-<p>30 Bottle-nose dolphins</p>
+<p><strong>26</strong> Dusky dolphins</p>
+<p><strong>27</strong> Hector's dolphins</p>
+<p><strong>28</strong> Maui's dolphins</p>
+<p><strong>29</strong> Orcas</p>
+<p><strong>30</strong> Bottle-nose dolphins</p>
 <p>Classroom notes:</p>
 <p>_____________________________________________________________________________________________________________</p>
 <p>_____________________________________________________________________________________________________________</p>
@@ -354,7 +512,54 @@ audio { flex: 1; min-width: 260px; height: 40px; }
       <button type="button" class="btn btn-sm" id="btnToggleTr">Ẩn Transcript</button>
     </div>
     <div class="tr-body" id="trBody">
-      <p class="muted-note">Tài liệu gốc không kèm transcript; bảng đáp án chính thức của phần này:</p><div class="ak-grid">
+      <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="0.2" data-end="9.7" data-q="0:00">▶ 0:00</button><span>Section 3. You will hear a discussion between two students called Mark and Fran about their</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="8.2" data-end="17.1" data-q="0:08">▶ 0:08</button><span>presentation on some dolphins which are unique to New Zealand. First, you have some time to</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="15.6" data-end="56.5" data-q="0:15">▶ 0:15</button><span>look at questions 21 to 24 on page 5. Now listen carefully and answer questions 21 to 24.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="55.0" data-end="66.0" data-q="0:54">▶ 0:54</button><span>Hi Mark, thanks for coming around. Hi Fran, no problem. We need to try and get this presentation</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="64.5" data-end="72.0" data-q="1:04">▶ 1:04</button><span>finished. Mark, let&#39;s start with the way dolphins make sounds. Well, we all know that dolphins</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="70.5" data-end="77.7" data-q="1:10">▶ 1:10</button><span>make clicking noises to communicate. Yes, they have tongues and luring scissors humans do,</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="76.2" data-end="83.2" data-q="1:16">▶ 1:16</button><span>but what&#39;s really strange about the dolphin is that the sounds are focused through an extraordinary</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="81.9" data-end="89.7" data-q="1:21">▶ 1:21</button><span>organ called the melon, which most other sea mammals don&#39;t have. So shall I take over from</span></div>
+<div class="tr-line" id="tr-line-8"><button type="button" class="clip-chip" data-start="88.2" data-end="95.2" data-q="1:28">▶ 1:28</button><span>there and speak about the different dolphin types? I want to share what we found out about</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="93.7" data-end="100.9" data-q="1:33">▶ 1:33</button><span>those rare dolphins that are special just to New Zealand in particular. Yeah, great. Put</span></div>
+<div class="tr-line" id="tr-line-10"><button type="button" class="clip-chip" data-start="99.4" data-end="106.2" data-q="1:39">▶ 1:39</button><span>the emphasis on them. The rarest of all is the Hector&#39;s dolphin, isn&#39;t it? They are</span></div>
+<div class="tr-line" id="tr-line-11"><button type="button" class="clip-chip" data-start="104.7" data-end="111.8" data-q="1:44">▶ 1:44</button><span>endangered, aren&#39;t they? I think that&#39;s mainly because so many of them get tangled up in fishing</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="110.3" data-end="117.5" data-q="1:50">▶ 1:50</button><span>gear, especially gill nets and die. I know that some conservationists are worried about</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="116.0" data-end="122.2" data-q="1:55">▶ 1:55</button><span>the impact of the tourism industry on dolphin numbers, but I don&#39;t think that&#39;s a problem</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="120.7" data-end="128.9" data-q="2:00">▶ 2:00</button><span>yet here. Also, remember that this species has a very long reproductive cycle, so their</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="127.4" data-end="134.6" data-q="2:07">▶ 2:07</button><span>numbers don&#39;t get replenished quickly. Yeah, that&#39;s really sad. But at least the New Zealand</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="133.1" data-end="140.0" data-q="2:13">▶ 2:13</button><span>government established a sanctuary for them, didn&#39;t it? The fishing industry was against</span></div>
+<div class="tr-line" id="tr-line-17"><button type="button" class="clip-chip" data-start="138.5" data-end="145.4" data-q="2:18">▶ 2:18</button><span>it, but I remember reading that the general public were very supportive of the decision.</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="143.9" data-end="150.8" data-q="2:23">▶ 2:23</button><span>It was a consequence of a study done by some marine biologists. Having a protected breeding</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="149.3" data-end="156.3" data-q="2:29">▶ 2:29</button><span>area has made a big difference to the dolphin population already. Yeah, I think their numbers</span></div>
+<div class="tr-line" id="tr-line-20"><button type="button" class="clip-chip" data-start="154.8" data-end="161.7" data-q="2:34">▶ 2:34</button><span>have swelled to over 7,000 in total, with a tiny group of just 89 living down off South</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="160.2" data-end="166.8" data-q="2:40">▶ 2:40</button><span>Land, nearly 2,000 living near Christchurch on the East Coast and the biggest group surviving</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="165.3" data-end="172.1" data-q="2:45">▶ 2:45</button><span>off the West Coast. It&#39;s pretty wild country over there, so I guess there aren&#39;t as many</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="170.6" data-end="180.7" data-q="2:50">▶ 2:50</button><span>tourists and fishermen to disturb them. Before you hear the rest of the discussion, you have</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="179.2" data-end="219.3" data-q="2:59">▶ 2:59</button><span>some time to look at questions 25 to 30 on page 6. Now listen and answer questions 25 to</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="217.8" data-end="228.9" data-q="3:37">▶ 3:37</button><span>30. Okay, so how do you suggest I structure my part of the talk? Well, you could start</span></div>
+<div class="tr-line" id="tr-line-26"><button type="button" class="clip-chip" data-start="227.4" data-end="233.7" data-q="3:47">▶ 3:47</button><span>with the common dolphin, which inhabits the whole of the sea around New Zealand. And once</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="232.2" data-end="238.5" data-q="3:52">▶ 3:52</button><span>you&#39;ve covered everything to do with them, feeding and so on, you could go on to the more</span></div>
+<div class="tr-line" id="tr-line-28"><button type="button" class="clip-chip" data-start="237.0" data-end="244.1" data-q="3:56">▶ 3:56</button><span>unusual types. The dusky dolphin is especially interesting because you know how all the dolphins</span></div>
+<div class="tr-line" id="tr-line-29"><button type="button" class="clip-chip" data-start="242.6" data-end="249.8" data-q="4:02">▶ 4:02</button><span>travel in small social groups called pods? Well, the dusky dolphins travel in pods as big</span></div>
+<div class="tr-line" id="tr-line-30"><button type="button" class="clip-chip" data-start="248.3" data-end="256.2" data-q="4:08">▶ 4:08</button><span>as 800 members. And I think the dusky&#39;s like to travel along beside fishing and tourist boats,</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="254.7" data-end="261.6" data-q="4:14">▶ 4:14</button><span>don&#39;t they? Whereas the hectares dolphins are different in that they prefer to go in</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="260.1" data-end="268.0" data-q="4:20">▶ 4:20</button><span>the wake of boats, that is coming along in the rear. Yeah, they do. But they also dive</span></div>
+<div class="tr-line" id="tr-line-33"><button type="button" class="clip-chip" data-start="266.5" data-end="274.2" data-q="4:26">▶ 4:26</button><span>down deep to avoid fast boats. Oh, let&#39;s not forget the Maui because they are endangered</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="272.7" data-end="280.5" data-q="4:32">▶ 4:32</button><span>too, aren&#39;t they? There are only 150 of them left and they inhabit only the western coastal</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="279.0" data-end="286.2" data-q="4:39">▶ 4:39</button><span>waters off the North Island of New Zealand. Yeah, it&#39;s a pity. They also face problems</span></div>
+<div class="tr-line" id="tr-line-36"><button type="button" class="clip-chip" data-start="284.7" data-end="293.6" data-q="4:44">▶ 4:44</button><span>because of their tiny size. Now the orca is actually a dolphin too, right? Yes, surprisingly.</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="292.1" data-end="298.9" data-q="4:52">▶ 4:52</button><span>So I&#39;ll include that in my talk. People call them killer whales, but in fact they&#39;re not</span></div>
+<div class="tr-line" id="tr-line-38"><button type="button" class="clip-chip" data-start="297.4" data-end="305.3" data-q="4:57">▶ 4:57</button><span>whales. They&#39;re a huge and very fierce type of dolphin. In New Zealand, Kakura in the South</span></div>
+<div class="tr-line" id="tr-line-39"><button type="button" class="clip-chip" data-start="303.8" data-end="310.9" data-q="5:03">▶ 5:03</button><span>Island is the best place to spot orcas swimming by. So people mistakenly think that&#39;s where</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="309.4" data-end="316.5" data-q="5:09">▶ 5:09</button><span>they live, but actually orcas cover vast distances. Let&#39;s not forget to mention the</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="315.0" data-end="322.1" data-q="5:14">▶ 5:14</button><span>bottlenose. It&#39;s bigger than nearly all the other dolphins, even the common dolphin. Oh,</span></div>
+<div class="tr-line" id="tr-line-42"><button type="button" class="clip-chip" data-start="320.6" data-end="327.6" data-q="5:20">▶ 5:20</button><span>but still not as big as the orca, right? That&#39;s right. Well, I think that&#39;s our presentation</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="326.1" data-end="367.5" data-q="5:26">▶ 5:26</button><span>done now. That is the end of section three. You now have half a minute to check your answers.</span></div>
+<div class="tr-line" id="tr-line-44"><button type="button" class="clip-chip" data-start="366.0" data-end="370.5" data-q="6:05">▶ 6:05</button><span>I&#39;ll turn to section four on page seven.</span></div>
+</div>
+<p class="muted-note">Transcript tự động từ file audio (faster-whisper) — đối chiếu cùng bảng đáp án chính thức:</p><div class="ak-grid">
         <div class="ev-card">
           <div class="ev-head">
             <span class="ev-q">Câu 21: <strong>B</strong></span>
@@ -517,6 +722,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>

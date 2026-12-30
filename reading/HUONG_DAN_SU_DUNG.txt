@@ -1,10 +1,10 @@
-HUONG DAN SU DUNG CONG THU VIEN IELTS ACADEMIC READING (671 BAI DOC)
+HUONG DAN SU DUNG CONG THU VIEN IELTS ACADEMIC READING (664 BAI DOC)
 ====================================================================
 
 1. Giai nen toan bo thu muc (hoac cac phan ZIP chia nho vao cung 1 thu muc chung).
 2. Mo tep index.html o thu muc goc bang trinh duyet (Chrome, Edge, Safari, Firefox).
 3. Su dung thanh tim kiem va bo loc de chon bai theo:
-   - Chu de (31 chu de)
+   - Chu de (30 chu de)
    - Trang thai dap an (Co dap an tu cham / Luyen doc tu do)
    - Pham vi Passage (Q1-13 / Q14-26 / Q27-40)
    - Tien do lam bai (tu dong dong bo qua bo nho trinh duyet)

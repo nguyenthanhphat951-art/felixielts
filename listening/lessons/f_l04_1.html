@@ -9,13 +9,13 @@
 <style>
 
 :root {
-  --bg: #f8fafc;
+  --bg: #f6f8fe;
   --surface: #ffffff;
-  --ink: #0f172a;
+  --ink: #172554;
   --muted: #475569;
-  --border: #e2e8f0;
-  --accent: #1d4ed8;
-  --accent-soft: #eff6ff;
+  --border: #dce4f5;
+  --accent: #0d52de;
+  --accent-soft: #eef3fe;
   --ok: #15803d;
   --ok-bg: #f0fdf4;
   --bad: #b91c1c;
@@ -78,7 +78,7 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
 .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-.btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+.btn-primary:hover { background: #0a41b3; border-color: #0a41b3; }
 .btn-sm { padding: 4px 10px; font-size: 12px; border-radius: 6px; }
 .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
@@ -159,14 +159,14 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .tr-body { max-height: 75vh; overflow-y: auto; padding-right: 4px; }
 .tr-body.hidden { display: none; }
 .tr-line { padding: 7px 10px; border-radius: 8px; margin-bottom: 6px; font-size: 14px; }
-.tr-has-ans { background: #eff6ff; border-left: 3px solid var(--accent); }
+.tr-has-ans { background: #eef3fe; border-left: 3px solid var(--accent); }
 .spk { color: var(--ink); }
 .clip-chip {
   display: inline-block;
   margin-right: 8px;
   padding: 2px 8px;
   border-radius: 999px;
-  border: 1px solid #bfdbfe;
+  border: 1px solid #bdd2fb;
   background: #fff;
   color: var(--accent);
   font-family: inherit;
@@ -187,6 +187,164 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .ev-quote { margin: 6px 0 0; font-size: 13.5px; color: var(--ink); font-style: italic; }
 .ev-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
 .muted-note { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+</style>
+<style id="cd-ielts-css">
+.cd-gap-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 0 3px;
+}
+.cd-qnum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--accent, #0d52de);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.cd-gap-input {
+  width: 140px;
+  max-width: 48vw;
+  height: 28px;
+  padding: 2px 8px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink, #172554);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.cd-gap-input.cd-short {
+  width: 58px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.cd-gap-input:focus {
+  outline: none;
+  border-color: var(--accent, #0d52de);
+  box-shadow: 0 0 0 3px rgba(13,82,222,0.14);
+}
+.cd-gap-input.ok { border-color: var(--ok, #15803d); background: var(--ok-bg, #f0fdf4); color: var(--ok, #15803d); }
+.cd-gap-input.bad { border-color: var(--bad, #b91c1c); background: var(--bad-bg, #fef2f2); color: var(--bad, #b91c1c); }
+.cd-inline-fb {
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+.cd-inline-fb.ok { color: var(--ok, #15803d); }
+.cd-inline-fb.bad { color: var(--bad, #b91c1c); }
+.cd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #bdd2fb;
+  background: var(--accent-soft, #eef3fe);
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-mcq-block {
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #fbfcff;
+}
+.cd-mcq-block.ok { border-color: var(--ok, #15803d); background: #f7fef9; }
+.cd-mcq-block.bad { border-color: var(--bad, #b91c1c); background: #fefafa; }
+.cd-mcq-stem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--ink, #172554);
+  margin-bottom: 8px;
+}
+.cd-mcq-stem-text { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.cd-opt-list { display: flex; flex-direction: column; gap: 5px; }
+.cd-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background .12s, border-color .12s;
+}
+.cd-opt:hover { background: var(--accent-soft, #eef3fe); border-color: #bdd2fb; }
+.cd-opt.selected { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); font-weight: 600; }
+.cd-opt input[type="radio"], .cd-opt input[type="checkbox"] {
+  accent-color: var(--accent, #0d52de);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cd-opt-letter {
+  font-weight: 700;
+  color: var(--accent, #0d52de);
+  min-width: 16px;
+}
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb.ok { color: var(--ok, #15803d); }
+.cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
+.cd-match-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px;
+  margin: 5px 0;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 8px;
+  background: #fbfcff;
+  flex-wrap: wrap;
+}
+.cd-match-label { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; }
+.cd-divider { border: none; border-top: 1px solid var(--border, #dce4f5); margin: 12px 0; }
+.cd-hidden { display: none !important; }
+.q-content p { line-height: 1.8; }
+.q-content .cd-gap-line { margin: 7px 0; }
+
+.q-group-title, .q-content h4.q-sub {
+  margin: 16px 0 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--ink, #172554);
+  letter-spacing: -0.01em;
+}
+.q-inst { font-style: normal; color: var(--muted, #475569); }
+.q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
+.q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
 </style>
 </head>
 <body>
@@ -222,44 +380,44 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     <div class="card-head">
       <h2>Đề bài &amp; Nghe theo câu</h2>
     </div>
-    <div class="q-content"><p class="q-inst">Questions 11-16</p>
+    <div class="q-content"><p class="q-group-title"><strong>Questions 11–16</strong></p>
 <p class="q-inst">Choose the correct letter, A, B or C.</p>
 <p class="q-line">Working as a makeup trainee</p>
-<p class="q-line">11  What should trainees always expect to get when working on low budget short films?</p>
+<p class="q-line"><strong>11</strong>  What should trainees always expect to get when working on low budget short films?</p>
 <p class="q-line">A   travel expenses</p>
 <p class="q-line">B   a minimum wage</p>
 <p class="q-line">C   meals</p>
-<p class="q-line">12  According to the speaker, on big budget films trainees may get experience of</p>
+<p class="q-line"><strong>12</strong>  According to the speaker, on big budget films trainees may get experience of</p>
 <p class="q-line">A   makeup for special effects.</p>
 <p class="q-line">B   working with different ethnicities.</p>
 <p class="q-line">C   creating a variety of hair styles.</p>
-<p class="q-line">13  The speaker says a problem for makeup artists is</p>
+<p class="q-line"><strong>13</strong>  The speaker says a problem for makeup artists is</p>
 <p class="q-line">A   dealing with difficult directors.</p>
 <p class="q-line">B   being shouted at by their supervisor.</p>
 <p class="q-line">C   waiting around for hours doing nothing.</p>
-<p class="q-line">14  How did the speaker feel when she met famous actors for the first time?</p>
+<p class="q-line"><strong>14</strong>  How did the speaker feel when she met famous actors for the first time?</p>
 <p class="q-line">A   very shy</p>
 <p class="q-line">B   very proud</p>
 <p class="q-line">C   very disappointed</p>
-<p class="q-line">15  What advice does the speaker give about makeup kits?</p>
+<p class="q-line"><strong>15</strong>  What advice does the speaker give about makeup kits?</p>
 <p class="q-line">A   Always carry a basic kit with you.</p>
 <p class="q-line">B   Only buy the best products for a makeup kit.</p>
 <p class="q-line">C   Ask other makeup artists to check your kit.</p>
-<p class="q-line">16  What advice does the speaker give about creating a portfolio?</p>
+<p class="q-line"><strong>16</strong>  What advice does the speaker give about creating a portfolio?</p>
 <p class="q-line">A   Keep print and digital photos.</p>
 <p class="q-line">B   Only include a small selection of photos.</p>
 <p class="q-line">C   Get permission to use photos.</p>
-<p class="q-inst">Questions 17-20</p>
+<p class="q-group-title"><strong>Questions 17–20</strong></p>
 <p class="q-inst">What ability is required for each of the following duties?</p>
 <p class="q-inst">Write the correct letter, A, B, or C, next to Questions 17-20.</p>
 <p class="q-line">A   being well-organised</p>
 <p class="q-line">B   being flexible</p>
 <p class="q-line">C   working quickly</p>
 <p class="q-line">Duties</p>
-<p class="q-line">17  Prepping an actor   ……………</p>
-<p class="q-line">18  Continuity   ……………</p>
-<p class="q-line">19  General   ……………</p>
-<p class="q-line">20  Applying makeup   ……………</p></div>
+<p class="q-line"><strong>17</strong>  Prepping an actor   ……………</p>
+<p class="q-line"><strong>18</strong>  Continuity   ……………</p>
+<p class="q-line"><strong>19</strong>  General   ……………</p>
+<p class="q-line"><strong>20</strong>  Applying makeup   ……………</p></div>
     <div class="clip-bar"><button type="button" class="btn btn-sm clip-btn" data-start="81.9" data-end="103.9" data-q="11">▶ Q11</button><button type="button" class="btn btn-sm clip-btn" data-start="112.8" data-end="134.8" data-q="12">▶ Q12</button><button type="button" class="btn btn-sm clip-btn" data-start="143.7" data-end="165.7" data-q="13">▶ Q13</button><button type="button" class="btn btn-sm clip-btn" data-start="174.6" data-end="196.6" data-q="14">▶ Q14</button><button type="button" class="btn btn-sm clip-btn" data-start="205.5" data-end="227.5" data-q="15">▶ Q15</button><button type="button" class="btn btn-sm clip-btn" data-start="236.5" data-end="258.5" data-q="16">▶ Q16</button><button type="button" class="btn btn-sm clip-btn" data-start="310.1" data-end="332.1" data-q="17">▶ Q17</button><button type="button" class="btn btn-sm clip-btn" data-start="332.9" data-end="354.9" data-q="18">▶ Q18</button><button type="button" class="btn btn-sm clip-btn" data-start="355.6" data-end="377.6" data-q="19">▶ Q19</button><button type="button" class="btn btn-sm clip-btn" data-start="378.4" data-end="400.4" data-q="20">▶ Q20</button></div>
     <div class="ans-list">
       
@@ -339,7 +497,55 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     </div>
     <div class="tr-body hidden" id="trBody">
       
-            <div class="ev-card">
+            <div class="tr-section cd-auto-tr" data-source="whisper-base.en">
+<div class="tr-line" id="tr-line-0"><button type="button" class="clip-chip" data-start="0.9" data-end="11.5" data-q="0:00">▶ 0:00</button><span>Part 2. You will hear a woman giving advice on a podcast about how to become a makeup artist</span></div>
+<div class="tr-line" id="tr-line-1"><button type="button" class="clip-chip" data-start="10.0" data-end="70.7" data-q="0:09">▶ 0:09</button><span>in the film industry. First, you have some time to look at questions 11 to 16. Now listen</span></div>
+<div class="tr-line" id="tr-line-2"><button type="button" class="clip-chip" data-start="69.2" data-end="79.0" data-q="1:09">▶ 1:09</button><span>carefully and answer questions 11 to 16.</span></div>
+<div class="tr-line" id="tr-line-3"><button type="button" class="clip-chip" data-start="77.5" data-end="85.4" data-q="1:17">▶ 1:17</button><span>Hello and welcome to the Filmmaking Podcast. In this week&#39;s episode, Claire Lamar talks</span></div>
+<div class="tr-line" id="tr-line-4"><button type="button" class="clip-chip" data-start="83.9" data-end="90.5" data-q="1:23">▶ 1:23</button><span>to us about how to become a makeup artist. Claire has been working as a makeup artist</span></div>
+<div class="tr-line" id="tr-line-5"><button type="button" class="clip-chip" data-start="89.0" data-end="97.7" data-q="1:29">▶ 1:29</button><span>in the film industry for over 20 years and has lots of useful advice about how to get started.</span></div>
+<div class="tr-line" id="tr-line-6"><button type="button" class="clip-chip" data-start="96.2" data-end="104.0" data-q="1:36">▶ 1:36</button><span>Thanks, Ian. Well, before you can become a makeup artist on films, you have to spend</span></div>
+<div class="tr-line" id="tr-line-7"><button type="button" class="clip-chip" data-start="102.5" data-end="110.9" data-q="1:42">▶ 1:42</button><span>about two years working as a makeup trainee. A good place to get your first job would be</span></div>
+<div class="tr-line" id="tr-line-8"><button type="button" class="clip-chip" data-start="109.4" data-end="116.8" data-q="1:49">▶ 1:49</button><span>on a low-budget short film. Of course, this means that you&#39;ll be working for free, but</span></div>
+<div class="tr-line" id="tr-line-9"><button type="button" class="clip-chip" data-start="115.3" data-end="123.7" data-q="1:55">▶ 1:55</button><span>it&#39;s often worth it for the experience. Make sure your transport costs are covered, and remember,</span></div>
+<div class="tr-line" id="tr-line-10"><button type="button" class="clip-chip" data-start="122.2" data-end="132.5" data-q="2:02">▶ 2:02</button><span>there&#39;s very unlikely to be any catering provided, so bring plenty of food. If you&#39;re lucky, you</span></div>
+<div class="tr-line" id="tr-line-11"><button type="button" class="clip-chip" data-start="131.0" data-end="139.4" data-q="2:11">▶ 2:11</button><span>might start out on a big-budget film where you&#39;ll get the most useful experience. On productions</span></div>
+<div class="tr-line" id="tr-line-12"><button type="button" class="clip-chip" data-start="137.9" data-end="145.4" data-q="2:17">▶ 2:17</button><span>like this, makeup and hairstyling are separate departments, so you won&#39;t need to bring your</span></div>
+<div class="tr-line" id="tr-line-13"><button type="button" class="clip-chip" data-start="143.9" data-end="152.0" data-q="2:23">▶ 2:23</button><span>curling tongs. But you&#39;re likely to get the opportunity to work with a range of age groups,</span></div>
+<div class="tr-line" id="tr-line-14"><button type="button" class="clip-chip" data-start="150.5" data-end="159.1" data-q="2:30">▶ 2:30</button><span>as well as different ethnicities. Doing makeup for special effects is highly specialized, so</span></div>
+<div class="tr-line" id="tr-line-15"><button type="button" class="clip-chip" data-start="157.6" data-end="165.6" data-q="2:37">▶ 2:37</button><span>don&#39;t expect to be offered any practical experience in that. One problem with working</span></div>
+<div class="tr-line" id="tr-line-16"><button type="button" class="clip-chip" data-start="164.1" data-end="171.7" data-q="2:44">▶ 2:44</button><span>in the makeup department is that it&#39;s a high-pressure environment. There are very few times when you&#39;ll</span></div>
+<div class="tr-line" id="tr-line-17"><button type="button" class="clip-chip" data-start="170.2" data-end="178.3" data-q="2:50">▶ 2:50</button><span>be bored or have nothing to do. It can be stressful, but you&#39;ll see that the top makeup</span></div>
+<div class="tr-line" id="tr-line-18"><button type="button" class="clip-chip" data-start="176.8" data-end="184.2" data-q="2:56">▶ 2:56</button><span>artists are very professional, even when they&#39;re having to work with directors who are impatient</span></div>
+<div class="tr-line" id="tr-line-19"><button type="button" class="clip-chip" data-start="182.7" data-end="191.4" data-q="3:02">▶ 3:02</button><span>or unhappy with the makeup artist&#39;s work. Follow your supervisor&#39;s lead and try to remain calm</span></div>
+<div class="tr-line" id="tr-line-20"><button type="button" class="clip-chip" data-start="189.9" data-end="198.7" data-q="3:09">▶ 3:09</button><span>at all times. I&#39;ve worked with many very famous actors over the years. At first, I found it</span></div>
+<div class="tr-line" id="tr-line-21"><button type="button" class="clip-chip" data-start="197.2" data-end="206.2" data-q="3:17">▶ 3:17</button><span>overwhelming and could hardly speak. I was so in awe. That&#39;s preferable, by the way, to becoming too</span></div>
+<div class="tr-line" id="tr-line-22"><button type="button" class="clip-chip" data-start="204.7" data-end="213.2" data-q="3:24">▶ 3:24</button><span>excited and asking for selfies. Now, meeting the talent is just a normal part of the job,</span></div>
+<div class="tr-line" id="tr-line-23"><button type="button" class="clip-chip" data-start="211.7" data-end="220.3" data-q="3:31">▶ 3:31</button><span>and to be honest, most actors don&#39;t look that special without all the makeup. Every makeup trainee</span></div>
+<div class="tr-line" id="tr-line-24"><button type="button" class="clip-chip" data-start="218.8" data-end="227.2" data-q="3:38">▶ 3:38</button><span>will need a makeup kit, which they&#39;ll be expected to have with them at all times. Just the essentials</span></div>
+<div class="tr-line" id="tr-line-25"><button type="button" class="clip-chip" data-start="225.7" data-end="233.4" data-q="3:45">▶ 3:45</button><span>will do for the kinds of tasks you&#39;ll be given. It won&#39;t be anything complicated. It&#39;s worth looking</span></div>
+<div class="tr-line" id="tr-line-26"><button type="button" class="clip-chip" data-start="231.9" data-end="239.2" data-q="3:51">▶ 3:51</button><span>at what the other makeup artists have in their kits, but whatever you do, don&#39;t borrow anything</span></div>
+<div class="tr-line" id="tr-line-27"><button type="button" class="clip-chip" data-start="237.7" data-end="247.5" data-q="3:57">▶ 3:57</button><span>without asking first. It&#39;s very important to build your portfolio. You should take photos of all the</span></div>
+<div class="tr-line" id="tr-line-28"><button type="button" class="clip-chip" data-start="246.0" data-end="254.6" data-q="4:06">▶ 4:06</button><span>work you do, and ideally show the different stages of makeup application if you can. But remember,</span></div>
+<div class="tr-line" id="tr-line-29"><button type="button" class="clip-chip" data-start="253.1" data-end="260.6" data-q="4:13">▶ 4:13</button><span>you&#39;ll need to get approval from the makeup designer in charge of the department. As you&#39;ll be sending</span></div>
+<div class="tr-line" id="tr-line-30"><button type="button" class="clip-chip" data-start="259.1" data-end="270.1" data-q="4:19">▶ 4:19</button><span>your portfolio digitally, you won&#39;t need to get photos printed. Before you hear the rest of the</span></div>
+<div class="tr-line" id="tr-line-31"><button type="button" class="clip-chip" data-start="268.6" data-end="307.6" data-q="4:28">▶ 4:28</button><span>podcast, you have some time to look at questions 17 to 20. Now listen and answer questions 17 to 20.</span></div>
+<div class="tr-line" id="tr-line-32"><button type="button" class="clip-chip" data-start="306.4" data-end="316.7" data-q="5:06">▶ 5:06</button><span>So what does a makeup trainee actually do? You need to think about whether you&#39;re the right kind</span></div>
+<div class="tr-line" id="tr-line-33"><button type="button" class="clip-chip" data-start="315.2" data-end="324.0" data-q="5:15">▶ 5:15</button><span>of person to do the job, and whether you&#39;d enjoy it. So to give you some idea, here are some of the</span></div>
+<div class="tr-line" id="tr-line-34"><button type="button" class="clip-chip" data-start="322.5" data-end="331.8" data-q="5:22">▶ 5:22</button><span>things you might be required to do. You may be asked to help prep an actor ready for makeup. Some actors</span></div>
+<div class="tr-line" id="tr-line-35"><button type="button" class="clip-chip" data-start="330.3" data-end="339.2" data-q="5:30">▶ 5:30</button><span>will arrive having already cleansed and moisturized their skin. But sometimes you&#39;ll need to step in</span></div>
+<div class="tr-line" id="tr-line-36"><button type="button" class="clip-chip" data-start="337.8" data-end="345.4" data-q="5:37">▶ 5:37</button><span>and get this done without wasting any time. Otherwise, the makeup artist will get behind schedule.</span></div>
+<div class="tr-line" id="tr-line-37"><button type="button" class="clip-chip" data-start="345.5" data-end="354.0" data-q="5:45">▶ 5:45</button><span>Trainees play a useful role in continuity. It will be your responsibility to take photos,</span></div>
+<div class="tr-line" id="tr-line-38"><button type="button" class="clip-chip" data-start="352.5" data-end="361.4" data-q="5:52">▶ 5:52</button><span>log them digitally, and print out a hard copy to put in each actor&#39;s file. This information needs</span></div>
+<div class="tr-line" id="tr-line-39"><button type="button" class="clip-chip" data-start="359.9" data-end="369.7" data-q="5:59">▶ 5:59</button><span>to be kept in good order, as a reshoot can mean replicating makeup months later. General duties mean</span></div>
+<div class="tr-line" id="tr-line-40"><button type="button" class="clip-chip" data-start="368.2" data-end="376.8" data-q="6:08">▶ 6:08</button><span>doing anything from getting the teas and coffees to putting on a wash. Having a positive attitude</span></div>
+<div class="tr-line" id="tr-line-41"><button type="button" class="clip-chip" data-start="375.3" data-end="383.2" data-q="6:15">▶ 6:15</button><span>and being willing to do whatever is asked of you will help you get your next film job. You won&#39;t be</span></div>
+<div class="tr-line" id="tr-line-42"><button type="button" class="clip-chip" data-start="381.7" data-end="389.9" data-q="6:21">▶ 6:21</button><span>asked to apply makeup to any of the principal cast, only the extras. If there are dozens of extras</span></div>
+<div class="tr-line" id="tr-line-43"><button type="button" class="clip-chip" data-start="388.4" data-end="396.6" data-q="6:28">▶ 6:28</button><span>involved, you&#39;ll need to keep up a swift pace and not spend too long on each person. It takes quite</span></div>
+<div class="tr-line" id="tr-line-44"><button type="button" class="clip-chip" data-start="395.1" data-end="403.0" data-q="6:35">▶ 6:35</button><span>a lot of confidence to be able to do this well. Okay, now about terms and conditions.</span></div>
+<div class="tr-line" id="tr-line-45"><button type="button" class="clip-chip" data-start="405.7" data-end="415.4" data-q="6:45">▶ 6:45</button><span>That is the end of part two. You now have 30 seconds to check your answers to part two.</span></div>
+</div>
+<div class="ev-card">
               <div class="ev-head">
                 <span class="ev-q">Câu 11: <strong>A</strong></span>
                 <button type="button" class="clip-chip" data-start="81.9" data-end="103.9" data-q="11">▶ Nghe đoạn Q11</button>
@@ -536,6 +742,361 @@ document.getElementById('btnReset').addEventListener('click', () => {
   });
   document.getElementById('scorePill').textContent = '';
 });
+</script>
+<script id="cd-ielts-js">
+(function () {
+  if (typeof ANSWERS === 'undefined') return;
+  const qContent = document.querySelector('.q-content');
+  if (!qContent) return;
+
+  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
+  qContent.querySelectorAll('.q-inst').forEach(el => {
+    if (!/<strong\b/i.test(el.innerHTML)) {
+      el.innerHTML = el.innerHTML.replace(wlRe, '<strong>$1</strong>');
+    }
+  });
+  qContent.querySelectorAll('p').forEach(p => {
+    const t = (p.textContent || '').trim();
+    if (/^_{20,}$/.test(t)) {
+      const hr = document.createElement('hr');
+      hr.className = 'cd-divider';
+      p.replaceWith(hr);
+    }
+  });
+
+  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  const clips = {};
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+    const q = String(btn.dataset.q).trim();
+    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+  });
+
+  function makePlayBtn(qKey) {
+    const c = clips[String(qKey)];
+    if (!c) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-play';
+    b.title = 'Nghe câu ' + qKey;
+    b.setAttribute('aria-label', 'Nghe câu ' + qKey);
+    b.textContent = '▶';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+    });
+    return b;
+  }
+
+  const inlinedQs = new Set();
+  const syncFns = [];
+
+  function hideOrigRow(qKey) {
+    const row = document.querySelector('.ans-row[data-q="' + qKey + '"]');
+    if (row) row.classList.add('cd-hidden');
+  }
+
+  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
+  const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+    const html = el.innerHTML;
+    if (!gapRe.test(html)) return;
+    gapRe.lastIndex = 0;
+    let changed = false;
+    const newHtml = html.replace(gapRe, (match, qStrong, qPlain, prefix) => {
+      const q = qStrong || qPlain;
+      if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return match;
+      if (!document.getElementById('in-' + q)) return match;
+      inlinedQs.add(q);
+      changed = true;
+      const cleanPrefix = (prefix || '').trim();
+      const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+      const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+      return '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+        '<span class="cd-qnum">' + q + '</span>' +
+        (cleanPrefix ? '<span>' + cleanPrefix + '</span>' : '') +
+        '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
+        playMarkup +
+        '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    });
+    if (changed) {
+      el.innerHTML = newHtml;
+      el.classList.add('cd-gap-line');
+    }
+  });
+
+  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
+  const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
+  qContent.querySelectorAll('p, li, td').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
+    const raw = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const mm = raw.match(matchGapRe);
+    if (!mm) return;
+    const q = mm[1];
+    const label = mm[2].trim();
+    if (!label || !Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const isLetter = /^[A-J]$/i.test(String(ANSWERS[q] || '').trim());
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    el.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      '</span>';
+    const lblSpan = el.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (el.tagName !== 'TD') el.classList.add('cd-match-line');
+    else el.style.whiteSpace = 'nowrap';
+  });
+
+  // Wire up inline gap inputs two-way with original #in-{q}
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  // Wire up inline play buttons
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    const c = clips[String(q)];
+    if (!c) return;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof playClip === 'function') playClip(c.start, c.end, q);
+    });
+  });
+
+  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
+  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
+  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
+  const children = Array.from(qContent.children);
+
+  for (let i = 0; i < children.length; i++) {
+    const el = children[i];
+    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+
+    // 4a. Multi-select: "Questions 11 and 12"
+    const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
+    if (multiMatch) {
+      const qKey = multiMatch[1] + '-' + multiMatch[2];
+      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
+        const orig = document.getElementById('in-' + qKey);
+        if (orig) {
+          let j = i + 1;
+          let promptEl = null;
+          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
+            j++;
+          }
+          const optEls = [];
+          while (j < children.length && children[j].tagName === 'P') {
+            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+            const om = ot.match(optRegex);
+            if (!om) break;
+            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+            j++;
+          }
+          if (optEls.length >= 4) {
+            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
+            const block = document.createElement('div');
+            block.className = 'cd-mcq-block';
+            const stem = document.createElement('div');
+            stem.className = 'cd-mcq-stem';
+            const stemText = document.createElement('div');
+            stemText.className = 'cd-mcq-stem-text';
+            const badge = document.createElement('span');
+            badge.className = 'cd-qnum';
+            badge.textContent = qKey;
+            stemText.appendChild(badge);
+            const stSpan = document.createElement('span');
+            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
+            stemText.appendChild(stSpan);
+            stem.appendChild(stemText);
+            const pb = makePlayBtn(qKey);
+            if (pb) stem.appendChild(pb);
+            block.appendChild(stem);
+
+            const list = document.createElement('div');
+            list.className = 'cd-opt-list';
+            const boxes = [];
+            optEls.forEach(o => {
+              const lbl = document.createElement('label');
+              lbl.className = 'cd-opt';
+              const cb = document.createElement('input');
+              cb.type = 'checkbox';
+              cb.value = o.letter;
+              cb.addEventListener('change', () => {
+                const picked = boxes.filter(b => b.checked).map(b => b.value);
+                if (picked.length > maxPick) { cb.checked = false; return; }
+                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
+                orig.value = finalPicked.join(', ');
+                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+              });
+              boxes.push(cb);
+              const lSpan = document.createElement('span');
+              lSpan.className = 'cd-opt-letter';
+              lSpan.textContent = o.letter;
+              const tSpan = document.createElement('span');
+              tSpan.textContent = o.text;
+              lbl.append(cb, lSpan, tSpan);
+              list.appendChild(lbl);
+            });
+            block.appendChild(list);
+
+            const fbDiv = document.createElement('div');
+            fbDiv.className = 'cd-mcq-fb';
+            block.appendChild(fbDiv);
+
+            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
+            optEls.forEach(o => o.el.remove());
+            if (promptEl) promptEl.remove();
+
+            const origFb = document.getElementById('fb-' + qKey);
+            syncFns.push(() => {
+              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
+              boxes.forEach(b => {
+                b.checked = vals.includes(b.value);
+                b.closest('.cd-opt').classList.toggle('selected', b.checked);
+              });
+              block.classList.toggle('ok', orig.classList.contains('ok'));
+              block.classList.toggle('bad', orig.classList.contains('bad'));
+              if (origFb) {
+                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+                fbDiv.textContent = origFb.textContent;
+              }
+            });
+            inlinedQs.add(qKey);
+            hideOrigRow(qKey);
+            i = j - 1;
+            continue;
+          }
+        }
+      }
+    }
+
+    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (!qMatch) continue;
+    const q = qMatch[1];
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
+    const orig = document.getElementById('in-' + q);
+    if (!orig) continue;
+
+    const optEls = [];
+    let j = i + 1;
+    while (j < children.length && children[j].tagName === 'P') {
+      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+      const om = ot.match(singleOptRegex);
+      if (!om) break;
+      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
+      j++;
+    }
+    if (optEls.length < 3) continue;
+
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = q;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = qMatch[2].trim();
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(q);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const radios = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const rd = document.createElement('input');
+      rd.type = 'radio';
+      rd.name = 'cd-mcq-' + q;
+      rd.value = o.letter;
+      rd.addEventListener('change', () => {
+        orig.value = o.letter;
+        radios.forEach(r => r.closest('.cd-opt').classList.toggle('selected', r.checked));
+      });
+      radios.push(rd);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(rd, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    block.appendChild(fbDiv);
+
+    el.parentNode.insertBefore(block, el);
+    el.remove();
+    optEls.forEach(o => o.el.remove());
+
+    const origFb = document.getElementById('fb-' + q);
+    syncFns.push(() => {
+      const val = (orig.value || '').trim().toUpperCase();
+      radios.forEach(r => {
+        r.checked = (r.value === val);
+        r.closest('.cd-opt').classList.toggle('selected', r.checked);
+      });
+      block.classList.toggle('ok', orig.classList.contains('ok'));
+      block.classList.toggle('bad', orig.classList.contains('bad'));
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        fbDiv.textContent = origFb.textContent;
+      }
+    });
+    inlinedQs.add(q);
+    hideOrigRow(q);
+    i = j - 1;
+  }
+
+  // 5. Hide redundant clip-bar if any question has inline clip button
+  const clipBar = document.querySelector('.clip-bar');
+  if (clipBar && inlinedQs.size > 0) {
+    clipBar.classList.add('cd-hidden');
+  }
+
+  // 6. Hook Check / Show / Reset buttons
+  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  });
+})();
 </script>
 </body>
 </html>
