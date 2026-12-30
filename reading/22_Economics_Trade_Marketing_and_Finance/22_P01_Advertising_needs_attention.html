@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeconds":1200,"topPill":"File 22 · Practice 1 · Q1–13","kicker":"22. Economics, Trade, Marketing & Finance (Kinh tế, Thương mại, Marketing & Tài chính) · Practice 1 · Questions 1–13 · Đáp án chờ cập nhật","title":"Advertising needs attention","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The harder advertisers try to get your attention, the more your brain ignores them."}]},{"label":"","sentences":[{"id":"s2","text":"Jane Raymond, a consumer psychologist at the University of Wales in Bangor, is carefully holding and gazing at a bottle of Chillz mineral water like a baby."},{"id":"s3","text":"Despite being made of clear plastic it looks as if it has been carved from ice."},{"id":"s4","text":"This simple feature means shoppers are drawn to this bottle over the others on the shelf and cannot resist picking it up, Raymond says."},{"id":"s5","text":"She studies the subtle factors that motivate us to buy what we buy, and advises big companies on how powerful an advertisement is, and how it could be designed to stick more firmly in a consumer's memory."},{"id":"s6","text":"Most of all she works out how to attract your attention."}]},{"label":"","sentences":[{"id":"s7","text":"In today’s fast-paced consumer world, attention is in short supply."},{"id":"s8","text":"Whether we are taking our time shopping in a mall, surfing the internet for information, or just watching television as a form of passive entertainment, consumers are surrounded by messages—experiencing one every 15 seconds of our waking lives, according to some estimates."},{"id":"s9","text":"Last year, companies worldwide spent $401 billion on advertising, according to the independent World Advertising Research Centre in the UK."},{"id":"s10","text":"But as the graveyard of failed products shows, they usually get it wrong."},{"id":"s11","text":"Nine out of ten new products meet an early death, says Jamie Rayner, director of research at ID Magasin, a UK consultancy specializing in consumer behaviour."},{"id":"s12","text":"And the reason, he explains, is simple: conventional advertising has ceased to work."}]},{"label":"","sentences":[{"id":"s13","text":"Rayner and his colleagues have measured how consumers, in particular regular commuters, react to advertising, and their conclusion should alarm many executives."},{"id":"s14","text":"They used a camera embedded in a pair of glasses to record their gaze as they glanced at advertisements on their journey to and from work."},{"id":"s15","text":"After analysing the recordings and questioning the subjects, they found that most of the advertisements made no impression at all: only about one per cent could be recalled without prompting."},{"id":"s16","text":"It seems that although we may be looking at brands and advertisements all day long, most of the time we’re not taking anything in."}]},{"label":"","sentences":[{"id":"s17","text":"Raymond thinks she knows why."},{"id":"s18","text":"Her move from research in visual processing into consumer psychology began in the early 1990s, when she discovered some strange behaviour in the brain’s attentional system."},{"id":"s19","text":"She showed people a stream of letters and numbers on a screen and asked them to look out for a white letter or an X."},{"id":"s20","text":"When she asked her volunteers afterwards what they had seen, she found that if the X appeared up to half a second or so after the white letter, or vice versa, people failed to see it."},{"id":"s21","text":"She concluded that if something catches your attention, your brain is blind to anything else for a short period afterwards."},{"id":"s22","text":"She called this effect the “attentional blink”."},{"id":"s23","text":"In short, the reason most advertising doesn’t work is that we’re in a severe state of attentional overload."},{"id":"s24","text":"Unless advertising is presented in a way the brain can absorb, it is simply not seen, Raymond says."}]},{"label":"","sentences":[{"id":"s25","text":"So what does this mean for advertisers?"},{"id":"s26","text":"A typical television advertisement consists of a series of attention-grabbing images interspersed with the product."},{"id":"s27","text":"But unless the scenes in the advertisement are cut to take account of attentional blink, the brain is likely to ignore the information the advertiser wants to get across."},{"id":"s28","text":"The same applies to magazine advertisements, where viewers often register the main image but fail to pick up on the secondary images—the bits advertisers often desperately want us to see."},{"id":"s29","text":"Raymond says advertisers consistently fail to consider how easily the brain misses the point."},{"id":"s30","text":"It’s not that they haven’t realised that the space and time they have to get their message across has shrunk."},{"id":"s31","text":"But advertisers respond by cramming in ever more complex information."},{"id":"s32","text":"Raymond is opposed to this and her advice is simple: deliver your message in a straightforward manner and do so slowly, gently and concisely."}]},{"label":"","sentences":[{"id":"s33","text":"After her research on the attentional blink, she wondered whether attention would be linked to other processes in the brain, particularly emotion."},{"id":"s34","text":"Could our attentional state influence whether we like or dislike a brand, for example?"},{"id":"s35","text":"Today, companies are hugely interested in the emotional value of their brand as they want their products to make us feel good."},{"id":"s36","text":"It is well known that if something elicits positive emotions then you are more likely to take notice of it."},{"id":"s37","text":"But Raymond’s further research also demonstrated that if people are distracted by an image or a brand when performing an intellectually demanding task they tend to instantly dislike the brand, regardless of its emotional value."},{"id":"s38","text":"So for example, if you are reading a web page when a banner advertisement starts flashing, or are watching a film with intrusive product placement, it is probable you will come to dislike the brand whatever it is."}]},{"label":"","sentences":[{"id":"s39","text":"This contradicts the more-exposure-the-better rule most of the industry follows, says Raymond, and means that advertising can backfire horribly."},{"id":"s40","text":"Advertisers tend to buy as much exposure for a product as they can, through television and radio commercials, billboards, whatever they think will attract their target audience, but again Raymond has found that this doesn’t necessarily work in their favour."},{"id":"s41","text":"Perhaps the most dangerous time, says Raymond, is the holiday season when advertisers are madly competing to grab people’s attention."},{"id":"s42","text":"“Marketers don’t realise that humans digest information like they do food."},{"id":"s43","text":"Once they are full, if they are shown any more food, they’re disgusted,” she says."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–7 on your answer sheet, write:","items":[{"q":1,"text":"Jane Raymond states that Chillz mineral water is packaged in a way that is unattractive to consumers."},{"q":2,"text":"Consumers are still exposed to more advertising through television commercials than through the medium of the internet."},{"q":3,"text":"According to Jamie Rayner, the reason that most products are discontinued is that advertising fails to attract consumers."},{"q":4,"text":"Jamie Rayner shows that people are no longer influenced by traditional advertisements."},{"q":5,"text":"Jane Raymond believes that commercials should be simpler in their content."},{"q":6,"text":"Advertisements showing unfamiliar brands affect a person’s concentration more than ones with familiar brands."},{"q":7,"text":"Jane Raymond suggests that a product should be advertised in as many ways as possible."}]},{"type":"short_answer","title":"Questions 8–13","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN THREE WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 8–13 on your answer sheet.","placeholder":"Type answer...","items":[{"q":8,"text":"What group of consumers were specifically targeted in Jamie Rayner’s research?"},{"q":9,"text":"What subject did Jane Raymond use to study before focusing on the behaviour of consumers?"},{"q":10,"text":"According to the writer, what important aspect of an advertisement in print do many people fail to notice?"},{"q":11,"text":"According to the writer, what do companies today want their products to have in order to make consumers feel positive about themselves?"},{"q":12,"text":"What does Jane Raymond say will annoy someone watching a movie?"},{"q":13,"text":"According to Jane Raymond, when do advertisers promote their products most fiercely?"}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s3","s4"],"note":"Bao bì chai Chillz rất thu hút khiến khách hàng không thể cưỡng lại việc cầm lên."},"2":{"ans":["NOT GIVEN"],"sents":["s8"],"note":"Bài không so sánh mức độ tiếp xúc quảng cáo giữa TV và internet."},"3":{"ans":["TRUE"],"sents":["s11","s12"],"note":"Jamie Rayner nói 9/10 sản phẩm mới sớm thất bại vì quảng cáo truyền thống hết tác dụng."},"4":{"ans":["TRUE"],"sents":["s12","s15"],"note":"Nghiên cứu cho thấy chỉ khoảng 1% quảng cáo được nhớ lại khi không gợi ý."},"5":{"ans":["TRUE"],"sents":["s31","s32"],"note":"Jane Raymond khuyên truyền đạt thông điệp một cách đơn giản, chậm rãi và ngắn gọn."},"6":{"ans":["NOT GIVEN"],"sents":["s37","s38"],"note":"Bài không so sánh ảnh hưởng đến sự tập trung giữa thương hiệu lạ và quen."},"7":{"ans":["FALSE"],"sents":["s39","s40"],"note":"Raymond phản đối quy tắc xuất hiện càng nhiều càng tốt vì có thể phản tác dụng."},"8":{"ans":["regular commuters"],"sents":["s13"],"note":"Nghiên cứu nhắm vào những người đi lại làm việc thường xuyên (regular commuters)."},"9":{"ans":["visual processing"],"sents":["s18"],"note":"Trước đó bà nghiên cứu về xử lý thị giác (visual processing)."},"10":{"ans":["secondary images"],"sents":["s28"],"note":"Người đọc tạp chí thường bỏ sót các hình ảnh phụ (secondary images)."},"11":{"ans":["emotional value"],"sents":["s35"],"note":"Doanh nghiệp muốn sản phẩm mang giá trị cảm xúc (emotional value) tạo cảm giác tích cực."},"12":{"ans":["intrusive product placement"],"sents":["s38"],"note":"Quảng cáo lồng ghép phản cảm (intrusive product placement) khiến người xem phim khó chịu."},"13":{"ans":["the holiday season"],"sents":["s41"],"note":"Thời điểm quảng cáo cạnh tranh khốc liệt nhất là mùa lễ hội (the holiday season)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":false,"timerSeconds":1200,"topPill":"File 22 · Practice 1 · Q1–13","kicker":"22. Economics, Trade, Marketing & Finance (Kinh tế, Thương mại, Marketing & Tài chính) · Practice 1 · Questions 1–13","title":"Advertising needs attention","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The harder advertisers try to get your attention, the more your brain ignores them."}]},{"label":"","sentences":[{"id":"s2","text":"Jane Raymond, a consumer psychologist at the University of Wales in Bangor, is carefully holding and gazing at a bottle of Chillz mineral water like a baby."},{"id":"s3","text":"Despite being made of clear plastic it looks as if it has been carved from ice."},{"id":"s4","text":"This simple feature means shoppers are drawn to this bottle over the others on the shelf and cannot resist picking it up, Raymond says."},{"id":"s5","text":"She studies the subtle factors that motivate us to buy what we buy, and advises big companies on how powerful an advertisement is, and how it could be designed to stick more firmly in a consumer's memory."},{"id":"s6","text":"Most of all she works out how to attract your attention."}]},{"label":"","sentences":[{"id":"s7","text":"In today’s fast-paced consumer world, attention is in short supply."},{"id":"s8","text":"Whether we are taking our time shopping in a mall, surfing the internet for information, or just watching television as a form of passive entertainment, consumers are surrounded by messages—experiencing one every 15 seconds of our waking lives, according to some estimates."},{"id":"s9","text":"Last year, companies worldwide spent $401 billion on advertising, according to the independent World Advertising Research Centre in the UK."},{"id":"s10","text":"But as the graveyard of failed products shows, they usually get it wrong."},{"id":"s11","text":"Nine out of ten new products meet an early death, says Jamie Rayner, director of research at ID Magasin, a UK consultancy specializing in consumer behaviour."},{"id":"s12","text":"And the reason, he explains, is simple: conventional advertising has ceased to work."}]},{"label":"","sentences":[{"id":"s13","text":"Rayner and his colleagues have measured how consumers, in particular regular commuters, react to advertising, and their conclusion should alarm many executives."},{"id":"s14","text":"They used a camera embedded in a pair of glasses to record their gaze as they glanced at advertisements on their journey to and from work."},{"id":"s15","text":"After analysing the recordings and questioning the subjects, they found that most of the advertisements made no impression at all: only about one per cent could be recalled without prompting."},{"id":"s16","text":"It seems that although we may be looking at brands and advertisements all day long, most of the time we’re not taking anything in."}]},{"label":"","sentences":[{"id":"s17","text":"Raymond thinks she knows why."},{"id":"s18","text":"Her move from research in visual processing into consumer psychology began in the early 1990s, when she discovered some strange behaviour in the brain’s attentional system."},{"id":"s19","text":"She showed people a stream of letters and numbers on a screen and asked them to look out for a white letter or an X."},{"id":"s20","text":"When she asked her volunteers afterwards what they had seen, she found that if the X appeared up to half a second or so after the white letter, or vice versa, people failed to see it."},{"id":"s21","text":"She concluded that if something catches your attention, your brain is blind to anything else for a short period afterwards."},{"id":"s22","text":"She called this effect the “attentional blink”."},{"id":"s23","text":"In short, the reason most advertising doesn’t work is that we’re in a severe state of attentional overload."},{"id":"s24","text":"Unless advertising is presented in a way the brain can absorb, it is simply not seen, Raymond says."}]},{"label":"","sentences":[{"id":"s25","text":"So what does this mean for advertisers?"},{"id":"s26","text":"A typical television advertisement consists of a series of attention-grabbing images interspersed with the product."},{"id":"s27","text":"But unless the scenes in the advertisement are cut to take account of attentional blink, the brain is likely to ignore the information the advertiser wants to get across."},{"id":"s28","text":"The same applies to magazine advertisements, where viewers often register the main image but fail to pick up on the secondary images—the bits advertisers often desperately want us to see."},{"id":"s29","text":"Raymond says advertisers consistently fail to consider how easily the brain misses the point."},{"id":"s30","text":"It’s not that they haven’t realised that the space and time they have to get their message across has shrunk."},{"id":"s31","text":"But advertisers respond by cramming in ever more complex information."},{"id":"s32","text":"Raymond is opposed to this and her advice is simple: deliver your message in a straightforward manner and do so slowly, gently and concisely."}]},{"label":"","sentences":[{"id":"s33","text":"After her research on the attentional blink, she wondered whether attention would be linked to other processes in the brain, particularly emotion."},{"id":"s34","text":"Could our attentional state influence whether we like or dislike a brand, for example?"},{"id":"s35","text":"Today, companies are hugely interested in the emotional value of their brand as they want their products to make us feel good."},{"id":"s36","text":"It is well known that if something elicits positive emotions then you are more likely to take notice of it."},{"id":"s37","text":"But Raymond’s further research also demonstrated that if people are distracted by an image or a brand when performing an intellectually demanding task they tend to instantly dislike the brand, regardless of its emotional value."},{"id":"s38","text":"So for example, if you are reading a web page when a banner advertisement starts flashing, or are watching a film with intrusive product placement, it is probable you will come to dislike the brand whatever it is."}]},{"label":"","sentences":[{"id":"s39","text":"This contradicts the more-exposure-the-better rule most of the industry follows, says Raymond, and means that advertising can backfire horribly."},{"id":"s40","text":"Advertisers tend to buy as much exposure for a product as they can, through television and radio commercials, billboards, whatever they think will attract their target audience, but again Raymond has found that this doesn’t necessarily work in their favour."},{"id":"s41","text":"Perhaps the most dangerous time, says Raymond, is the holiday season when advertisers are madly competing to grab people’s attention."},{"id":"s42","text":"“Marketers don’t realise that humans digest information like they do food."},{"id":"s43","text":"Once they are full, if they are shown any more food, they’re disgusted,” she says."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–7 on your answer sheet, write:","items":[{"q":1,"text":"Jane Raymond states that Chillz mineral water is packaged in a way that is unattractive to consumers."},{"q":2,"text":"Consumers are still exposed to more advertising through television commercials than through the medium of the internet."},{"q":3,"text":"According to Jamie Rayner, the reason that most products are discontinued is that advertising fails to attract consumers."},{"q":4,"text":"Jamie Rayner shows that people are no longer influenced by traditional advertisements."},{"q":5,"text":"Jane Raymond believes that commercials should be simpler in their content."},{"q":6,"text":"Advertisements showing unfamiliar brands affect a person’s concentration more than ones with familiar brands."},{"q":7,"text":"Jane Raymond suggests that a product should be advertised in as many ways as possible."}]},{"type":"short_answer","title":"Questions 8–13","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN THREE WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 8–13 on your answer sheet.","placeholder":"Type answer...","items":[{"q":8,"text":"What group of consumers were specifically targeted in Jamie Rayner’s research?"},{"q":9,"text":"What subject did Jane Raymond use to study before focusing on the behaviour of consumers?"},{"q":10,"text":"According to the writer, what important aspect of an advertisement in print do many people fail to notice?"},{"q":11,"text":"According to the writer, what do companies today want their products to have in order to make consumers feel positive about themselves?"},{"q":12,"text":"What does Jane Raymond say will annoy someone watching a movie?"},{"q":13,"text":"According to Jane Raymond, when do advertisers promote their products most fiercely?"}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s3","s4"],"note":"Bao bì chai Chillz rất thu hút khiến khách hàng không thể cưỡng lại việc cầm lên."},"2":{"ans":["NOT GIVEN"],"sents":["s8"],"note":"Bài không so sánh mức độ tiếp xúc quảng cáo giữa TV và internet."},"3":{"ans":["TRUE"],"sents":["s11","s12"],"note":"Jamie Rayner nói 9/10 sản phẩm mới sớm thất bại vì quảng cáo truyền thống hết tác dụng."},"4":{"ans":["TRUE"],"sents":["s12","s15"],"note":"Nghiên cứu cho thấy chỉ khoảng 1% quảng cáo được nhớ lại khi không gợi ý."},"5":{"ans":["TRUE"],"sents":["s31","s32"],"note":"Jane Raymond khuyên truyền đạt thông điệp một cách đơn giản, chậm rãi và ngắn gọn."},"6":{"ans":["NOT GIVEN"],"sents":["s37","s38"],"note":"Bài không so sánh ảnh hưởng đến sự tập trung giữa thương hiệu lạ và quen."},"7":{"ans":["FALSE"],"sents":["s39","s40"],"note":"Raymond phản đối quy tắc xuất hiện càng nhiều càng tốt vì có thể phản tác dụng."},"8":{"ans":["regular commuters"],"sents":["s13"],"note":"Nghiên cứu nhắm vào những người đi lại làm việc thường xuyên (regular commuters)."},"9":{"ans":["visual processing"],"sents":["s18"],"note":"Trước đó bà nghiên cứu về xử lý thị giác (visual processing)."},"10":{"ans":["secondary images"],"sents":["s28"],"note":"Người đọc tạp chí thường bỏ sót các hình ảnh phụ (secondary images)."},"11":{"ans":["emotional value"],"sents":["s35"],"note":"Doanh nghiệp muốn sản phẩm mang giá trị cảm xúc (emotional value) tạo cảm giác tích cực."},"12":{"ans":["intrusive product placement"],"sents":["s38"],"note":"Quảng cáo lồng ghép phản cảm (intrusive product placement) khiến người xem phim khó chịu."},"13":{"ans":["the holiday season"],"sents":["s41"],"note":"Thời điểm quảng cáo cạnh tranh khốc liệt nhất là mùa lễ hội (the holiday season)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_22_p01","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

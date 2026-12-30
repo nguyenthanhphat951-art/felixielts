@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeconds":1200,"topPill":"File 24 · Practice 12 · Q27–40","kicker":"24. Space, Astronomy & Aviation (Vũ trụ, Thiên văn & Hàng không) · Practice 12 · Questions 27–40 · Đáp án chờ cập nhật","title":"Theories of planet formation questioned","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The traditional view of astronomy has been that planets form slowly as material congeals within the disk of gas, dust and ice known to surround young stars."},{"id":"s2","text":"First, gravity gathers together bits of dust that merge to form boulder-sized bodies, which themselves coalesce into bigger and bigger objects."},{"id":"s3","text":"In about a million years, these form rocky planets like Earth and Mars."},{"id":"s4","text":"Over the next few million years, gas from the disk settles around some of these solid bodies and they grow far larger, becoming giants like gaseous Saturn and Jupiter."},{"id":"s5","text":"This theory of planet formation is known as the core-accretion model."},{"id":"s6","text":"However, several astronomers now say that this model for making planets may not be entirely correct."}]},{"label":"B","sentences":[{"id":"s7","text":"These astronomers have devised an alternative theory in which planets as massive as Jupiter, whether orbiting our sun or a distant star, would form completely within a few hundred years, rather than millions of years as previously believed."},{"id":"s8","text":"Both theories for planet formation start with the same reservoir of planet-making materials."},{"id":"s9","text":"The spinning cloud of gas, dust and ice rapidly flattens into disk-like shapes known as proto-planetary disks, and, as time goes by, gravity causes material in these disks to clump into planet-sized objects."},{"id":"s10","text":"However, it is the speed of the clustering, and the size of the initial clumps, that provide the disparity in the two models for planet formation."}]},{"label":"C","sentences":[{"id":"s11","text":"According to the core-accretion model, the making of Jupiter required the initial formation of a solid core five to ten times Earth’s mass."},{"id":"s12","text":"It would have taken about a million years to achieve this."},{"id":"s13","text":"Most astronomers believe that the large core then had enough gravity to attract a huge amount of gas from the proto-planetary disk to create a planet of the massive proportions of Jupiter."},{"id":"s14","text":"In this core-accretion model, these “gas giants” may take as long as ten million years to form."}]},{"label":"D","sentences":[{"id":"s15","text":"That is several million years too long in the opinion of Lucio Mayer of Zurich University."},{"id":"s16","text":"Direct telescope sightings suggest that the proto-planetary disks do not last more than about seven million years, and studies of the environment in which stars form suggest that many disks may evaporate in much less time."},{"id":"s17","text":"Mayer asserts that most stars in the Milky Way form in dense clouds of gas, dust and ice."},{"id":"s18","text":"Their temperatures are very intense and the ultraviolet light they send into space can evaporate a proto-planetary disk in less than 100,000 years."},{"id":"s19","text":"In the core-accretion model, that is not enough time for a Jupiter-like planet to form."}]},{"label":"E","sentences":[{"id":"s20","text":"Recent computer simulations show that when individual stars form, the gravitational pull between them can result in the outer gaseous parts of the proto-planetary disks being destroyed in 100,000 years or less."},{"id":"s21","text":"Thus, Thomas Quinn of the University of Washington concludes that if a “gas giant” planet cannot form quickly, it will probably never form."},{"id":"s22","text":"He also asserts that if the core-accretion model is correct, gas giant planets like Jupiter should be rare."},{"id":"s23","text":"However, since 1995, astronomers have found more than one hundred planets as large as Jupiter outside our solar system."}]},{"label":"F","sentences":[{"id":"s24","text":"Quinn and his colleagues recently analysed the standard core-accretion model of planet formation and investigated whether or not giant planets could form quickly."},{"id":"s25","text":"They looked at the work of Gerard Kuiper, who, in the 1950s, proposed that they could."},{"id":"s26","text":"Alan P."},{"id":"s27","text":"Boss of the Carnegie Institute did more extensive work on the subject in the late 1980s."},{"id":"s28","text":"Using computer simulations, he was surprised to find that gravity could cause a proto-planetary disk, after a few orbits of its parent star, to break into clumps as big as an average-sized planet."},{"id":"s29","text":"The clumps would continue to pull in gas, ice and dust."},{"id":"s30","text":"This is called the gravitational-instability model of planet formation."}]},{"label":"G","sentences":[{"id":"s31","text":"Recent calculations have suggested that many of the solid bodies that might be the rocky core for Jupiter-size planets in the traditional theory would spin into the parent star before the massive planet could form."},{"id":"s32","text":"Moreover, further analysis has shown that other effects could also cause a proto-planetary disk to become unstable and split into large fragments."},{"id":"s33","text":"For instance, within the disk, electrically charged material might accumulate, leading to fragmentation of the disk."},{"id":"s34","text":"Or a powerful gravitational disturbance, such as the pull of a star passing nearby, could produce instability in the proto-planetary disk."}]},{"label":"H","sentences":[{"id":"s35","text":"Nevertheless, the gravitational-instability model has problems of its own, as it is mathematically complicated and requires sophisticated computer use."},{"id":"s36","text":"Therefore, no one has studied the simulations long enough to establish conclusively that the model allows for the formation of massive planets."}]},{"label":"I","sentences":[{"id":"s37","text":"In response, Mayer says that he and his team have described the results of an extensive simulation based on the gravitational-instability model."},{"id":"s38","text":"They spent two years refining calculations to track what would happen to a proto-planetary disk over one thousand years, which is more than any other simulation had done."},{"id":"s39","text":"In addition, over a decade previously Mayer and his team had made simulations of the formation and evolution of galaxies."},{"id":"s40","text":"In doing this, they had already developed a fast computer code that could run in parallel on machines with hundreds of processors, and this knowledge assisted them in investigating their gravitational-instability theory."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–32","instructionsHtml":"Reading Passage 3 has nine paragraphs, A–I.<br/>Which paragraph contains the following information?<br/>Write the correct letter, A–I, in boxes 27–32 on your answer sheet.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H","I"],"items":[{"q":27,"text":"the significance of recent discoveries of a large number of massive planets"},{"q":28,"text":"an explanation of the difference between the theories of planet creation"},{"q":29,"text":"the difficulties of proving that the more recent theory of planet creation is correct"},{"q":30,"text":"reasons why Mayer claims he was able to develop his theory"},{"q":31,"text":"a detailed explanation of the long-held theory of planet creation"},{"q":32,"text":"description of the destructive effect of heat in space"}]},{"type":"matching_matrix","title":"Questions 33–37","instructionsHtml":"Complete each sentence with the correct ending, A–G, below.<br/>Write the correct letter, A–G, in boxes 33–37 on your answer sheet.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F","G"],"items":[{"q":33,"text":"Traditionally astronomers have believed that …"},{"q":34,"text":"Lucio Mayer physically observed that …"},{"q":35,"text":"Thomas Quinn believes that …"},{"q":36,"text":"Gerard Kuiper was the first to suggest that …"},{"q":37,"text":"Alan P. Boss discovered that …"}],"boxTitle":"List of Endings","boxItems":[{"k":"A","t":"gaseous planets form before smaller rocky planets."},{"k":"B","t":"large planets take millions of years to form."},{"k":"C","t":"large planets must form fast or not at all."},{"k":"D","t":"large planets had the potential to develop relatively fast."},{"k":"E","t":"gravity could cause planet-sized pieces to break off quickly."},{"k":"F","t":"hot clumps of gas, dust and ice were destroyed relatively quickly."},{"k":"G","t":"computer studies of planets are too mathematically complex."}]},{"type":"rich_completion","title":"Questions 38–40","instructionsHtml":"Complete the summary using the list of words, A–F, below.<br/>Write the correct letter, A–F, in boxes 38–40 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The core-accretion model","isHeading":true},{"text":"A hard centre becomes larger and this produces enough gravity to draw gas from the {{Q38}} around.","isHeading":false},{"text":"The gravitational-instability model","isHeading":true},{"text":"Stars can break up the outer gaseous parts which surround objects in the sky because the attraction of the {{Q39}}from stars is very powerful. Heat caused by {{Q40}} can also destroy the material surrounding the objects in a relatively short time. Planet-sized segments may split away from the main body following several orbits of the parent star.","isHeading":false}]}],"answerKey":{"27":{"ans":["E"],"sents":["s22","s23"],"note":"Đoạn E nêu ý nghĩa việc phát hiện hơn 100 hành tinh cỡ sao Mộc từ năm 1995."},"28":{"ans":["B"],"sents":["s10"],"note":"Đoạn B giải thích khác biệt giữa hai mô hình nằm ở tốc độ kết tụ và kích cỡ khối ban đầu."},"29":{"ans":["H"],"sents":["s35","s36"],"note":"Đoạn H trình bày độ phức tạp toán học và tính toán khiến khó chứng minh mô hình mới."},"30":{"ans":["I"],"sents":["s38","s40"],"note":"Đoạn I giải thích lý do Mayer phát triển được mô hình nhờ 2 năm tinh chỉnh và mã máy tính nhanh."},"31":{"ans":["A"],"sents":["s1","s2","s3","s4"],"note":"Đoạn A giải thích chi tiết từng bước của mô hình bồi tụ lõi truyền thống."},"32":{"ans":["D"],"sents":["s18"],"note":"Đoạn D mô tả nhiệt độ cao và tia UV làm bốc hơi đĩa tiền hành tinh rất nhanh."},"33":{"ans":["B"],"sents":["s4","s14"],"note":"Truyền thống tin rằng các hành tinh lớn mất hàng triệu năm để hình thành."},"34":{"ans":["F"],"sents":["s16","s17","s18"],"note":"Lucio Mayer chỉ ra các đĩa/đám khí nóng có thể bị phá hủy khá nhanh."},"35":{"ans":["C"],"sents":["s21"],"note":"Thomas Quinn cho rằng hành tinh khí khổng lồ phải hình thành nhanh hoặc không bao giờ."},"36":{"ans":["D"],"sents":["s24","s25"],"note":"Gerard Kuiper là người đầu tiên đề xuất hành tinh khổng lồ có thể hình thành nhanh."},"37":{"ans":["E"],"sents":["s28"],"note":"Alan P. Boss phát hiện trọng lực có thể khiến đĩa vỡ thành các mảnh cỡ hành tinh."},"38":{"ans":["F"],"sents":["s13"],"note":"Lõi rắn đủ lực hút kéo khí từ đĩa (F: disk) xung quanh."},"39":{"ans":["A"],"sents":["s20"],"note":"Lực hấp dẫn (A: gravitational pull) từ các ngôi sao phá vỡ phần khí ngoài."},"40":{"ans":["D"],"sents":["s18"],"note":"Nhiệt do tia cực tím (D: ultraviolet light) có thể phá hủy vật chất xung quanh."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":false,"timerSeconds":1200,"topPill":"File 24 · Practice 12 · Q27–40","kicker":"24. Space, Astronomy & Aviation (Vũ trụ, Thiên văn & Hàng không) · Practice 12 · Questions 27–40","title":"Theories of planet formation questioned","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The traditional view of astronomy has been that planets form slowly as material congeals within the disk of gas, dust and ice known to surround young stars."},{"id":"s2","text":"First, gravity gathers together bits of dust that merge to form boulder-sized bodies, which themselves coalesce into bigger and bigger objects."},{"id":"s3","text":"In about a million years, these form rocky planets like Earth and Mars."},{"id":"s4","text":"Over the next few million years, gas from the disk settles around some of these solid bodies and they grow far larger, becoming giants like gaseous Saturn and Jupiter."},{"id":"s5","text":"This theory of planet formation is known as the core-accretion model."},{"id":"s6","text":"However, several astronomers now say that this model for making planets may not be entirely correct."}]},{"label":"B","sentences":[{"id":"s7","text":"These astronomers have devised an alternative theory in which planets as massive as Jupiter, whether orbiting our sun or a distant star, would form completely within a few hundred years, rather than millions of years as previously believed."},{"id":"s8","text":"Both theories for planet formation start with the same reservoir of planet-making materials."},{"id":"s9","text":"The spinning cloud of gas, dust and ice rapidly flattens into disk-like shapes known as proto-planetary disks, and, as time goes by, gravity causes material in these disks to clump into planet-sized objects."},{"id":"s10","text":"However, it is the speed of the clustering, and the size of the initial clumps, that provide the disparity in the two models for planet formation."}]},{"label":"C","sentences":[{"id":"s11","text":"According to the core-accretion model, the making of Jupiter required the initial formation of a solid core five to ten times Earth’s mass."},{"id":"s12","text":"It would have taken about a million years to achieve this."},{"id":"s13","text":"Most astronomers believe that the large core then had enough gravity to attract a huge amount of gas from the proto-planetary disk to create a planet of the massive proportions of Jupiter."},{"id":"s14","text":"In this core-accretion model, these “gas giants” may take as long as ten million years to form."}]},{"label":"D","sentences":[{"id":"s15","text":"That is several million years too long in the opinion of Lucio Mayer of Zurich University."},{"id":"s16","text":"Direct telescope sightings suggest that the proto-planetary disks do not last more than about seven million years, and studies of the environment in which stars form suggest that many disks may evaporate in much less time."},{"id":"s17","text":"Mayer asserts that most stars in the Milky Way form in dense clouds of gas, dust and ice."},{"id":"s18","text":"Their temperatures are very intense and the ultraviolet light they send into space can evaporate a proto-planetary disk in less than 100,000 years."},{"id":"s19","text":"In the core-accretion model, that is not enough time for a Jupiter-like planet to form."}]},{"label":"E","sentences":[{"id":"s20","text":"Recent computer simulations show that when individual stars form, the gravitational pull between them can result in the outer gaseous parts of the proto-planetary disks being destroyed in 100,000 years or less."},{"id":"s21","text":"Thus, Thomas Quinn of the University of Washington concludes that if a “gas giant” planet cannot form quickly, it will probably never form."},{"id":"s22","text":"He also asserts that if the core-accretion model is correct, gas giant planets like Jupiter should be rare."},{"id":"s23","text":"However, since 1995, astronomers have found more than one hundred planets as large as Jupiter outside our solar system."}]},{"label":"F","sentences":[{"id":"s24","text":"Quinn and his colleagues recently analysed the standard core-accretion model of planet formation and investigated whether or not giant planets could form quickly."},{"id":"s25","text":"They looked at the work of Gerard Kuiper, who, in the 1950s, proposed that they could."},{"id":"s26","text":"Alan P."},{"id":"s27","text":"Boss of the Carnegie Institute did more extensive work on the subject in the late 1980s."},{"id":"s28","text":"Using computer simulations, he was surprised to find that gravity could cause a proto-planetary disk, after a few orbits of its parent star, to break into clumps as big as an average-sized planet."},{"id":"s29","text":"The clumps would continue to pull in gas, ice and dust."},{"id":"s30","text":"This is called the gravitational-instability model of planet formation."}]},{"label":"G","sentences":[{"id":"s31","text":"Recent calculations have suggested that many of the solid bodies that might be the rocky core for Jupiter-size planets in the traditional theory would spin into the parent star before the massive planet could form."},{"id":"s32","text":"Moreover, further analysis has shown that other effects could also cause a proto-planetary disk to become unstable and split into large fragments."},{"id":"s33","text":"For instance, within the disk, electrically charged material might accumulate, leading to fragmentation of the disk."},{"id":"s34","text":"Or a powerful gravitational disturbance, such as the pull of a star passing nearby, could produce instability in the proto-planetary disk."}]},{"label":"H","sentences":[{"id":"s35","text":"Nevertheless, the gravitational-instability model has problems of its own, as it is mathematically complicated and requires sophisticated computer use."},{"id":"s36","text":"Therefore, no one has studied the simulations long enough to establish conclusively that the model allows for the formation of massive planets."}]},{"label":"I","sentences":[{"id":"s37","text":"In response, Mayer says that he and his team have described the results of an extensive simulation based on the gravitational-instability model."},{"id":"s38","text":"They spent two years refining calculations to track what would happen to a proto-planetary disk over one thousand years, which is more than any other simulation had done."},{"id":"s39","text":"In addition, over a decade previously Mayer and his team had made simulations of the formation and evolution of galaxies."},{"id":"s40","text":"In doing this, they had already developed a fast computer code that could run in parallel on machines with hundreds of processors, and this knowledge assisted them in investigating their gravitational-instability theory."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–32","instructionsHtml":"Reading Passage 3 has nine paragraphs, A–I.<br/>Which paragraph contains the following information?<br/>Write the correct letter, A–I, in boxes 27–32 on your answer sheet.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H","I"],"items":[{"q":27,"text":"the significance of recent discoveries of a large number of massive planets"},{"q":28,"text":"an explanation of the difference between the theories of planet creation"},{"q":29,"text":"the difficulties of proving that the more recent theory of planet creation is correct"},{"q":30,"text":"reasons why Mayer claims he was able to develop his theory"},{"q":31,"text":"a detailed explanation of the long-held theory of planet creation"},{"q":32,"text":"description of the destructive effect of heat in space"}]},{"type":"matching_matrix","title":"Questions 33–37","instructionsHtml":"Complete each sentence with the correct ending, A–G, below.<br/>Write the correct letter, A–G, in boxes 33–37 on your answer sheet.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F","G"],"items":[{"q":33,"text":"Traditionally astronomers have believed that …"},{"q":34,"text":"Lucio Mayer physically observed that …"},{"q":35,"text":"Thomas Quinn believes that …"},{"q":36,"text":"Gerard Kuiper was the first to suggest that …"},{"q":37,"text":"Alan P. Boss discovered that …"}],"boxTitle":"List of Endings","boxItems":[{"k":"A","t":"gaseous planets form before smaller rocky planets."},{"k":"B","t":"large planets take millions of years to form."},{"k":"C","t":"large planets must form fast or not at all."},{"k":"D","t":"large planets had the potential to develop relatively fast."},{"k":"E","t":"gravity could cause planet-sized pieces to break off quickly."},{"k":"F","t":"hot clumps of gas, dust and ice were destroyed relatively quickly."},{"k":"G","t":"computer studies of planets are too mathematically complex."}]},{"type":"rich_completion","title":"Questions 38–40","instructionsHtml":"Complete the summary using the list of words, A–F, below.<br/>Write the correct letter, A–F, in boxes 38–40 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The core-accretion model","isHeading":true},{"text":"A hard centre becomes larger and this produces enough gravity to draw gas from the {{Q38}} around.","isHeading":false},{"text":"The gravitational-instability model","isHeading":true},{"text":"Stars can break up the outer gaseous parts which surround objects in the sky because the attraction of the {{Q39}}from stars is very powerful. Heat caused by {{Q40}} can also destroy the material surrounding the objects in a relatively short time. Planet-sized segments may split away from the main body following several orbits of the parent star.","isHeading":false}]}],"answerKey":{"27":{"ans":["E"],"sents":["s22","s23"],"note":"Đoạn E nêu ý nghĩa việc phát hiện hơn 100 hành tinh cỡ sao Mộc từ năm 1995."},"28":{"ans":["B"],"sents":["s10"],"note":"Đoạn B giải thích khác biệt giữa hai mô hình nằm ở tốc độ kết tụ và kích cỡ khối ban đầu."},"29":{"ans":["H"],"sents":["s35","s36"],"note":"Đoạn H trình bày độ phức tạp toán học và tính toán khiến khó chứng minh mô hình mới."},"30":{"ans":["I"],"sents":["s38","s40"],"note":"Đoạn I giải thích lý do Mayer phát triển được mô hình nhờ 2 năm tinh chỉnh và mã máy tính nhanh."},"31":{"ans":["A"],"sents":["s1","s2","s3","s4"],"note":"Đoạn A giải thích chi tiết từng bước của mô hình bồi tụ lõi truyền thống."},"32":{"ans":["D"],"sents":["s18"],"note":"Đoạn D mô tả nhiệt độ cao và tia UV làm bốc hơi đĩa tiền hành tinh rất nhanh."},"33":{"ans":["B"],"sents":["s4","s14"],"note":"Truyền thống tin rằng các hành tinh lớn mất hàng triệu năm để hình thành."},"34":{"ans":["F"],"sents":["s16","s17","s18"],"note":"Lucio Mayer chỉ ra các đĩa/đám khí nóng có thể bị phá hủy khá nhanh."},"35":{"ans":["C"],"sents":["s21"],"note":"Thomas Quinn cho rằng hành tinh khí khổng lồ phải hình thành nhanh hoặc không bao giờ."},"36":{"ans":["D"],"sents":["s24","s25"],"note":"Gerard Kuiper là người đầu tiên đề xuất hành tinh khổng lồ có thể hình thành nhanh."},"37":{"ans":["E"],"sents":["s28"],"note":"Alan P. Boss phát hiện trọng lực có thể khiến đĩa vỡ thành các mảnh cỡ hành tinh."},"38":{"ans":["F"],"sents":["s13"],"note":"Lõi rắn đủ lực hút kéo khí từ đĩa (F: disk) xung quanh."},"39":{"ans":["A"],"sents":["s20"],"note":"Lực hấp dẫn (A: gravitational pull) từ các ngôi sao phá vỡ phần khí ngoài."},"40":{"ans":["D"],"sents":["s18"],"note":"Nhiệt do tia cực tím (D: ultraviolet light) có thể phá hủy vật chất xung quanh."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_24_p12","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

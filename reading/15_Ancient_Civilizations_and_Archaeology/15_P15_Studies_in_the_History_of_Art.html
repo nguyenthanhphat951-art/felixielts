@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeconds":1200,"topPill":"File 15 · Practice 15 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 15 · Questions 1–13 · Đáp án chờ cập nhật","title":"Studies in the History of Art","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Studies in the History of Art and Visual Culture"}]},{"label":"","sentences":[{"id":"s2","text":"General Information"}]},{"label":"","sentences":[{"id":"s3","text":"The Department of the History of Art, which operates within the Faculty of history, offers a one-year postgraduate course in the History of Art and Visual culture."},{"id":"s4","text":"We welcome applicants from a broad range of backgrounds and do not require students to have a first degree in art history."},{"id":"s5","text":"In addition to a compulsory course on Theory and Methods, students take two one-term optional courses, and write a 15,000-word dissertation on a topic of their choice."},{"id":"s6","text":"The course aims to redefine art history and includes a broader range of objects and visual media than other art history courses."},{"id":"s7","text":"Images and objects produced in many contexts- ranging from the scientific to the popular- have been brought together to show how visual styles at different periods and in different places can be understood in relation to the aesthetic, intellectual and social facets of various cultures."}]},{"label":"","sentences":[{"id":"s8","text":"Theory and Methods"}]},{"label":"","sentences":[{"id":"s9","text":"This core course provides an advanced introduction to the major methodological issues and traditions of art history."},{"id":"s10","text":"The course is organised around a series of issues that relate to the production of art and people's responses to it."},{"id":"s11","text":"Students will discuss these issues and assigned readings in small weekly classes."},{"id":"s12","text":"In lectures, the tutors will consider works of art from a variety of cultures in order to demonstrate that context and artistic method are important aspects of art history."}]},{"label":"","sentences":[{"id":"s13","text":"Choosing Courses"}]},{"label":"","sentences":[{"id":"s14","text":"The optional courses listed below are not available every year and prospective students are advised to check on the availability of specific courses."},{"id":"s15","text":"Students should also note there may be some restrictions on combining particular courses within their degree programme."},{"id":"s16","text":"Students wishing to take a course that does not appear in the list but is offered by the Faculty of History will need to get permission from the relevant Course Tutor."},{"id":"s17","text":"An application should then be made by the candidate's supervisor."}]},{"label":"A","sentences":[{"id":"s18","text":"Authenticity and Replication"}]},{"label":"","sentences":[{"id":"s19","text":"The course is designed to give students exposure to a central issue of the visual arts in an explicitly inter-disciplinary and cross-cultural framework."},{"id":"s20","text":"It will use a series of case studies to explore the idea of ‘the real’ or 'the authentic ‘in both images and objects."},{"id":"s21","text":"The historical and geographical contexts to be addressed will range widely, from ancient Greece and Rome, to early modern China and to contemporary art, including works seen as genuine as well as works regarded as fraudulent."},{"id":"s22","text":"The course will make particularly extensive use of trips to museums to view actual objects and Images."}]},{"label":"B","sentences":[{"id":"s23","text":"French Painting 1880-1912"}]},{"label":"","sentences":[{"id":"s24","text":"The course examines the development of Post-impressionist painting between 1880 and 1912, at which point Cubism began to have a major impact on the thinking of French artists."},{"id":"s25","text":"Rather than tracing a history of styles or individuals, we consider how artistic practices were closely linked to contemporary developments."},{"id":"s26","text":"The rise of new forms of image distribution, including cinema, will be addressed, as well as the changing role of painting in the public sphere."},{"id":"s27","text":"The writings of artists and their contemporaries will be examined alongside recent arthistorical work."}]},{"label":"C","sentences":[{"id":"s28","text":"Medieval European Art"}]},{"label":"","sentences":[{"id":"s29","text":"This course addresses two problems central to the history of art: the roots of artistic invention, and suitable methods for instructing on technique."},{"id":"s30","text":"During this period, young, would-be artists acted as assistants to a master painter in his workshop."},{"id":"s31","text":"With this type of training, what was the scope for originality, and how was stylistic change encouraged?"},{"id":"s32","text":"These issues are brought into sharp focus by the changing visual culture of late-medieval Europe, between the twelfth and the fifteenth centuries."},{"id":"s33","text":"The available literature on these themes is rich, yet inconsistent: the course therefore addresses questions that are very much open."}]},{"label":"D","sentences":[{"id":"s34","text":"Reception of Classical European Art"}]},{"label":"","sentences":[{"id":"s35","text":"From the fourteenth century the discovery of classical antiquities inspired contemporary artists, some copied closely, some restored the ancient in a contemporary style, while others reinterpreted freely."},{"id":"s36","text":"The course focuses on sculpture, painting and architecture in Britain, with a selection of other European works."},{"id":"s37","text":"Sculpture is examined in life-size marble statues, and in miniature with porcelain figurines."},{"id":"s38","text":"Painting is studied through the designs painted on vases, particularly Athenian and South Italian Architecture is examined through the ancient Greek temples that were excavated in the nineteenth century and also replicated in miniature for sale to travelers."}]},{"label":"E","sentences":[{"id":"s39","text":"Women, Art and Culture in Early Modern Europe"}]},{"label":"","sentences":[{"id":"s40","text":"This course will explore the various roles played by women in the production and reception of art and architecture in fifteenth-to seventeenth-century Europe."},{"id":"s41","text":"After many decades of relative neglect, the significance of the way women contributed to the art and culture of Early Modern Europe has come to light."},{"id":"s42","text":"By drawing on this wealth of new research, the course will examine the careers of professional women artists working in Northern and Southern Europe."},{"id":"s43","text":"We also consider how famous women patrons, such as Isabella d'Este and Catherine de Medici, influenced the careers of artists and wider perceptions about art."},{"id":"s44","text":"Another topic that will be addressed is the representation of women in the visual arts, for example as sitters for state portraits and marriage paintings."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading","items":[{"q":1,"text":"Applicants to the department must have previously studied art history."},{"q":2,"text":"Students can choose two optional courses instead of the Theory and Methods course."},{"q":3,"text":"The course organisers had more problems collecting art objects from some historical periods than others."},{"q":4,"text":"The Theory and Methods course focuses on the way art is made and perceived"},{"q":5,"text":"Students will be able to do any of the optional courses that are listed."},{"q":6,"text":"Students may be able to take an unlisted course if they get the appropriate approval."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Optional courses","isHeading":true},{"text":"Authenticity and Replication ● genuine art is studied in addition to that considered {{Q7}} ● art objects are studied in {{Q8}}","isHeading":false},{"text":"French Painting 1880-1912 ● the course covers the period up to when {{Q9}}started to be prominent ● the course looks at the connections between art and new developments such as {{Q10}}","isHeading":false},{"text":"Medieval European Art ● the course looks at two issues: artistic creativity and processes for teaching technique ● the course considers how artists could be original when taught by an expert in a {{Q11}}","isHeading":false},{"text":"Reception of Classical European Art ● life-sized and miniature sculpture is examined ● painting is examined by looking at the decoration of {{Q12}} ● architecture is assessed by studying 19th century models bought by {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s4"],"note":"Khoa không yêu cầu ứng viên phải có bằng cử nhân lịch sử nghệ thuật."},"2":{"ans":["FALSE"],"sents":["s5"],"note":"Môn Theory and Methods là bắt buộc, học thêm hai môn tự chọn chứ không thay thế."},"3":{"ans":["NOT GIVEN"],"sents":["s7"],"note":"Bài không đề cập khó khăn khi thu thập hiện vật theo từng giai đoạn lịch sử."},"4":{"ans":["TRUE"],"sents":["s10"],"note":"Khóa học xoay quanh cách nghệ thuật được tạo ra và phản ứng của người xem."},"5":{"ans":["FALSE"],"sents":["s14"],"note":"Các khóa tự chọn không mở đều đặn mỗi năm và có thể bị hạn chế kết hợp."},"6":{"ans":["TRUE"],"sents":["s16"],"note":"Sinh viên có thể học môn ngoài danh sách nếu xin phép Course Tutor liên quan."},"7":{"ans":["fraudulent"],"sents":["s21"],"note":"Nghiên cứu cả tác phẩm thật và tác phẩm bị coi là giả mạo (fraudulent)."},"8":{"ans":["museums"],"sents":["s22"],"note":"Tham quan các bảo tàng (museums) để quan sát hiện vật thực tế."},"9":{"ans":["Cubism"],"sents":["s24"],"note":"Giai đoạn kéo dài đến khi trường phái Lập thể (Cubism) bắt đầu ảnh hưởng lớn."},"10":{"ans":["cinema"],"sents":["s26"],"note":"Các hình thức phân phối hình ảnh mới bao gồm điện ảnh (cinema)."},"11":{"ans":["workshop"],"sents":["s30"],"note":"Học việc cùng họa sĩ bậc thầy trong xưởng (workshop) của ông ta."},"12":{"ans":["vases"],"sents":["s38"],"note":"Hội họa được nghiên cứu qua hoa văn trên các bình gốm (vases)."},"13":{"ans":["travelers"],"sents":["s38"],"note":"Các mô hình thu nhỏ bán cho du khách (travelers)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":false,"timerSeconds":1200,"topPill":"File 15 · Practice 15 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 15 · Questions 1–13","title":"Studies in the History of Art","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Studies in the History of Art and Visual Culture"}]},{"label":"","sentences":[{"id":"s2","text":"General Information"}]},{"label":"","sentences":[{"id":"s3","text":"The Department of the History of Art, which operates within the Faculty of history, offers a one-year postgraduate course in the History of Art and Visual culture."},{"id":"s4","text":"We welcome applicants from a broad range of backgrounds and do not require students to have a first degree in art history."},{"id":"s5","text":"In addition to a compulsory course on Theory and Methods, students take two one-term optional courses, and write a 15,000-word dissertation on a topic of their choice."},{"id":"s6","text":"The course aims to redefine art history and includes a broader range of objects and visual media than other art history courses."},{"id":"s7","text":"Images and objects produced in many contexts- ranging from the scientific to the popular- have been brought together to show how visual styles at different periods and in different places can be understood in relation to the aesthetic, intellectual and social facets of various cultures."}]},{"label":"","sentences":[{"id":"s8","text":"Theory and Methods"}]},{"label":"","sentences":[{"id":"s9","text":"This core course provides an advanced introduction to the major methodological issues and traditions of art history."},{"id":"s10","text":"The course is organised around a series of issues that relate to the production of art and people's responses to it."},{"id":"s11","text":"Students will discuss these issues and assigned readings in small weekly classes."},{"id":"s12","text":"In lectures, the tutors will consider works of art from a variety of cultures in order to demonstrate that context and artistic method are important aspects of art history."}]},{"label":"","sentences":[{"id":"s13","text":"Choosing Courses"}]},{"label":"","sentences":[{"id":"s14","text":"The optional courses listed below are not available every year and prospective students are advised to check on the availability of specific courses."},{"id":"s15","text":"Students should also note there may be some restrictions on combining particular courses within their degree programme."},{"id":"s16","text":"Students wishing to take a course that does not appear in the list but is offered by the Faculty of History will need to get permission from the relevant Course Tutor."},{"id":"s17","text":"An application should then be made by the candidate's supervisor."}]},{"label":"A","sentences":[{"id":"s18","text":"Authenticity and Replication"}]},{"label":"","sentences":[{"id":"s19","text":"The course is designed to give students exposure to a central issue of the visual arts in an explicitly inter-disciplinary and cross-cultural framework."},{"id":"s20","text":"It will use a series of case studies to explore the idea of ‘the real’ or 'the authentic ‘in both images and objects."},{"id":"s21","text":"The historical and geographical contexts to be addressed will range widely, from ancient Greece and Rome, to early modern China and to contemporary art, including works seen as genuine as well as works regarded as fraudulent."},{"id":"s22","text":"The course will make particularly extensive use of trips to museums to view actual objects and Images."}]},{"label":"B","sentences":[{"id":"s23","text":"French Painting 1880-1912"}]},{"label":"","sentences":[{"id":"s24","text":"The course examines the development of Post-impressionist painting between 1880 and 1912, at which point Cubism began to have a major impact on the thinking of French artists."},{"id":"s25","text":"Rather than tracing a history of styles or individuals, we consider how artistic practices were closely linked to contemporary developments."},{"id":"s26","text":"The rise of new forms of image distribution, including cinema, will be addressed, as well as the changing role of painting in the public sphere."},{"id":"s27","text":"The writings of artists and their contemporaries will be examined alongside recent arthistorical work."}]},{"label":"C","sentences":[{"id":"s28","text":"Medieval European Art"}]},{"label":"","sentences":[{"id":"s29","text":"This course addresses two problems central to the history of art: the roots of artistic invention, and suitable methods for instructing on technique."},{"id":"s30","text":"During this period, young, would-be artists acted as assistants to a master painter in his workshop."},{"id":"s31","text":"With this type of training, what was the scope for originality, and how was stylistic change encouraged?"},{"id":"s32","text":"These issues are brought into sharp focus by the changing visual culture of late-medieval Europe, between the twelfth and the fifteenth centuries."},{"id":"s33","text":"The available literature on these themes is rich, yet inconsistent: the course therefore addresses questions that are very much open."}]},{"label":"D","sentences":[{"id":"s34","text":"Reception of Classical European Art"}]},{"label":"","sentences":[{"id":"s35","text":"From the fourteenth century the discovery of classical antiquities inspired contemporary artists, some copied closely, some restored the ancient in a contemporary style, while others reinterpreted freely."},{"id":"s36","text":"The course focuses on sculpture, painting and architecture in Britain, with a selection of other European works."},{"id":"s37","text":"Sculpture is examined in life-size marble statues, and in miniature with porcelain figurines."},{"id":"s38","text":"Painting is studied through the designs painted on vases, particularly Athenian and South Italian Architecture is examined through the ancient Greek temples that were excavated in the nineteenth century and also replicated in miniature for sale to travelers."}]},{"label":"E","sentences":[{"id":"s39","text":"Women, Art and Culture in Early Modern Europe"}]},{"label":"","sentences":[{"id":"s40","text":"This course will explore the various roles played by women in the production and reception of art and architecture in fifteenth-to seventeenth-century Europe."},{"id":"s41","text":"After many decades of relative neglect, the significance of the way women contributed to the art and culture of Early Modern Europe has come to light."},{"id":"s42","text":"By drawing on this wealth of new research, the course will examine the careers of professional women artists working in Northern and Southern Europe."},{"id":"s43","text":"We also consider how famous women patrons, such as Isabella d'Este and Catherine de Medici, influenced the careers of artists and wider perceptions about art."},{"id":"s44","text":"Another topic that will be addressed is the representation of women in the visual arts, for example as sitters for state portraits and marriage paintings."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading","items":[{"q":1,"text":"Applicants to the department must have previously studied art history."},{"q":2,"text":"Students can choose two optional courses instead of the Theory and Methods course."},{"q":3,"text":"The course organisers had more problems collecting art objects from some historical periods than others."},{"q":4,"text":"The Theory and Methods course focuses on the way art is made and perceived"},{"q":5,"text":"Students will be able to do any of the optional courses that are listed."},{"q":6,"text":"Students may be able to take an unlisted course if they get the appropriate approval."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Optional courses","isHeading":true},{"text":"Authenticity and Replication","isHeading":true},{"text":"• genuine art is studied in addition to that considered {{Q7}}","isHeading":false},{"text":"• art objects are studied in {{Q8}}","isHeading":false},{"text":"French Painting 1880-1912","isHeading":true},{"text":"• the course covers the period up to when {{Q9}}started to be prominent","isHeading":false},{"text":"• the course looks at the connections between art and new developments such as {{Q10}}","isHeading":false},{"text":"Medieval European Art","isHeading":true},{"text":"• the course looks at two issues: artistic creativity and processes for teaching technique","isHeading":false},{"text":"• the course considers how artists could be original when taught by an expert in a {{Q11}}","isHeading":false},{"text":"Reception of Classical European Art","isHeading":true},{"text":"• life-sized and miniature sculpture is examined","isHeading":false},{"text":"• painting is examined by looking at the decoration of {{Q12}}","isHeading":false},{"text":"• architecture is assessed by studying 19th century models bought by {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s4"],"note":"Khoa không yêu cầu ứng viên phải có bằng cử nhân lịch sử nghệ thuật."},"2":{"ans":["FALSE"],"sents":["s5"],"note":"Môn Theory and Methods là bắt buộc, học thêm hai môn tự chọn chứ không thay thế."},"3":{"ans":["NOT GIVEN"],"sents":["s7"],"note":"Bài không đề cập khó khăn khi thu thập hiện vật theo từng giai đoạn lịch sử."},"4":{"ans":["TRUE"],"sents":["s10"],"note":"Khóa học xoay quanh cách nghệ thuật được tạo ra và phản ứng của người xem."},"5":{"ans":["FALSE"],"sents":["s14"],"note":"Các khóa tự chọn không mở đều đặn mỗi năm và có thể bị hạn chế kết hợp."},"6":{"ans":["TRUE"],"sents":["s16"],"note":"Sinh viên có thể học môn ngoài danh sách nếu xin phép Course Tutor liên quan."},"7":{"ans":["fraudulent"],"sents":["s21"],"note":"Nghiên cứu cả tác phẩm thật và tác phẩm bị coi là giả mạo (fraudulent)."},"8":{"ans":["museums"],"sents":["s22"],"note":"Tham quan các bảo tàng (museums) để quan sát hiện vật thực tế."},"9":{"ans":["Cubism"],"sents":["s24"],"note":"Giai đoạn kéo dài đến khi trường phái Lập thể (Cubism) bắt đầu ảnh hưởng lớn."},"10":{"ans":["cinema"],"sents":["s26"],"note":"Các hình thức phân phối hình ảnh mới bao gồm điện ảnh (cinema)."},"11":{"ans":["workshop"],"sents":["s30"],"note":"Học việc cùng họa sĩ bậc thầy trong xưởng (workshop) của ông ta."},"12":{"ans":["vases"],"sents":["s38"],"note":"Hội họa được nghiên cứu qua hoa văn trên các bình gốm (vases)."},"13":{"ans":["travelers"],"sents":["s38"],"note":"Các mô hình thu nhỏ bán cho du khách (travelers)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p15","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

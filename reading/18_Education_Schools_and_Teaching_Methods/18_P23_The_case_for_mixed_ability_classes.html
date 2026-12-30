@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeconds":1200,"topPill":"File 18 · Practice 23 · Q27–40","kicker":"18. Education, Schools & Teaching Methods (Giáo dục, Trường học & Giảng dạy) · Practice 23 · Questions 27–40 · Đáp án chờ cập nhật","title":"The case for mixed-ability classes","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Picture this scene."},{"id":"s2","text":"It’s an English literature lesson in a UK school, and the teacher has just read an extract from Shakespeare’s Romeo and Juliet with a class of 15-year-olds."},{"id":"s3","text":"He’s given some of the students copies of No Fear Shakespeare , a kid-friendly translation of the original."},{"id":"s4","text":"For three students, even these literacy demands are beyond them."},{"id":"s5","text":"Another girl simply can’t focus and he gives her pens and paper to draw with."},{"id":"s6","text":"The teacher can ask the No Fear group to identify the key characters and maybe provide a tentative plot summary."},{"id":"s7","text":"He can ask most of the class about character development, and five of them might be able to support their statements with textual evidence."},{"id":"s8","text":"Now two curious students are wondering whether Shakespeare advocates living a life of moderation or one of passionate engagement."}]},{"label":"","sentences":[{"id":"s9","text":"As a teacher myself, I’d think my lesson would be going rather well if the discussion went as described above."},{"id":"s10","text":"But wouldn’t this kind of class work better if there weren’t such a huge gap between the top and the bottom?"},{"id":"s11","text":"If we put all the kids who needed literacy support into one class, and all the students who want to discuss the virtue of moderation into another?"}]},{"label":"","sentences":[{"id":"s12","text":"The practice of ‘streaming’, or ‘tracking’, involves separating students into classes depending on their diagnosed levels of attainment."},{"id":"s13","text":"At a macro level, it requires the establishment of academically selective schools for the brightest students, and comprehensive schools for the rest."},{"id":"s14","text":"Within schools, it means selecting students into a ‘stream’ of general ability, or ‘sets’ of subject-specific ability."},{"id":"s15","text":"The practice is intuitively appealing to almost every stakeholder."},{"id":"s16","text":"I have heard the mixed-ability model attacked by way of analogy: a group hike."},{"id":"s17","text":"The fittest in the group take the lead and set a brisk pace, only to have to stop and wait every 20 minutes."},{"id":"s18","text":"This is frustrating, and their enthusiasm wanes."},{"id":"s19","text":"Meanwhile, the slowest ones are not only embarrassed but physically struggling to keep up."},{"id":"s20","text":"What’s worse, they never get a long enough break."},{"id":"s21","text":"They honestly just want to quit."},{"id":"s22","text":"Hiking, they feel, is not for them."}]},{"label":"","sentences":[{"id":"s23","text":"Mixed-ability classes bore students, frustrate parents and bum out teachers."},{"id":"s24","text":"The brightest ones will never summit Mount Qomolangma, and the stragglers won’t enjoy the lovely stroll in the park they are perhaps more suited to."},{"id":"s25","text":"Individuals suffer at the demands of the collective, mediocrity prevails."},{"id":"s26","text":"So: is learning like hiking?"}]},{"label":"","sentences":[{"id":"s27","text":"The current pedagogical paradigm is arguably that of constructivism, which emerged out of the work of psychologist Lev Vygotsky."},{"id":"s28","text":"In the 1930s, Vygotsky emphasised the importance of targeting a student’s specific ‘zone of proximal development’ (ZPD)."},{"id":"s29","text":"This i s the gap between what they can achieve only with support – teachers, textbooks, worked examples, parents and so on – and what they can achieve independently."},{"id":"s30","text":"The purpose of teaching is to provide and then gradually remove this ‘scaffolding’ until they are autonomous."},{"id":"s31","text":"If we accept this model, it follows that streaming students with similar ZPDs would be an efficient and effective solution."},{"id":"s32","text":"And that forcing everyone on the same hike – regardless of aptitude – would be madness."},{"id":"s33","text":"Despite all this, there is limited empirical evidence to suggest that streaming results in better outcomes for students."},{"id":"s34","text":"Professor John Hattie, director of the Melbourne Education Research Institute, notes that ‘tracking has minimal effects on learning outcomes’."},{"id":"s35","text":"What is more, streaming appears to significantly – and negatively – affect those students assigned to the lowest sets."},{"id":"s36","text":"These students tend to have much higher representation of low socioeconomic class."},{"id":"s37","text":"Less significant is the small benefit for those lucky clever students in the higher sets."},{"id":"s38","text":"The overall result is that the smart stay smart and the dumb get dumber, further entrenching the social divide."}]},{"label":"","sentences":[{"id":"s39","text":"In the latest update of Hattie’s influential meta-analysis of factors influencing student achievement, one of the most significant factors is the teachers’ estimate of achievement."},{"id":"s40","text":"Streaming students by diagnosed achievement automatically limits what the teacher feels the student is capable of."},{"id":"s41","text":"Meanwhile, in a mixed environment, teachers’ estimates need to be more diverse and flexible."}]},{"label":"","sentences":[{"id":"s42","text":"While streaming might seem to help teachers effectively target a student’s ZPD, it can underestimate the importance of peer-to-peer learning."},{"id":"s43","text":"A crucial aspect of constructivist theory is the role of the MKO – ‘more knowledgeable other’ – in knowledge construction."},{"id":"s44","text":"While teachers are traditionally the MKOs in classrooms, the value of knowledgeable student peers must not go unrecognised either."}]},{"label":"","sentences":[{"id":"s45","text":"I find it amazing to watch students get over an idea to their peers in ways that I would never think of."},{"id":"s46","text":"They operate with different language tools and different social tools from teachers and, having just learnt it themselves, they possess similar cognitive structures to their struggling classmates."},{"id":"s47","text":"There is also something exciting about passing on skills and knowledge that you yourself have just mastered –"},{"id":"s48","text":"a certain pride and zeal, a certain freshness to the interaction between ‘teacher’ and ‘learner’ tha t is often lost by the expert for whom the steps are obvious and the joy of discovery forgotten."}]},{"label":"","sentences":[{"id":"s49","text":"Having a variety of different abilities in a collaborative learning environment provides valuable resources for helping students meet their learning needs, not to mention improving their communication and social skills."},{"id":"s50","text":"And today, more than ever, we need the many to flourish – not suffer at the expense of a few bright stars."},{"id":"s51","text":"Once a year, I go on a hike with my class, a mixed bunch of students."},{"id":"s52","text":"It is challenging."},{"id":"s53","text":"The fittest students realise they need to encourage the reluctant."},{"id":"s54","text":"There are lookouts who report back, and extra items to carry for others."},{"id":"s55","text":"We make it – together."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–30","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 27-30 on your answer sheet.","items":[{"q":27,"text":"The writer describes the Romeo and Juliet lesson in order to demonstrate","opts":[{"k":"A","t":"how few students are interested in literature."},{"k":"B","t":"how a teacher handles a range of learning needs."},{"k":"C","t":"how unsuitable Shakespeare is for most teenagers."},{"k":"D","t":"how weaker students can disrupt their classmates’ learning."}]},{"q":28,"text":"What does the writer say about streaming in the third paragraph?","opts":[{"k":"A","t":"It has a very broad appeal."},{"k":"B","t":"It favours cleverer students."},{"k":"C","t":"It is relatively simple to implement."},{"k":"D","t":"It works better in some schools than others."}]},{"q":29,"text":"What idea is suggested by the reference to Mount Qomolangma in the fifth paragraph?","opts":[{"k":"A","t":"students following unsuitable paths"},{"k":"B","t":"students attempting interesting tasks"},{"k":"C","t":"students not achieving their full potential"},{"k":"D","t":"students not being aware of their limitations"}]},{"q":30,"text":"What does the word ‘scaffolding’ in the sixth paragraph refer to?","opts":[{"k":"A","t":"the factors which prevent a student from learning effectively"},{"k":"B","t":"the environment where most of a student’s learning takes place"},{"k":"C","t":"the assistance given to a student in their initial stages of learning"},{"k":"D","t":"the setting of appropriate learning targets for a student’s aptitude"}]}]},{"type":"rich_completion","title":"Questions 31–35","instructionsHtml":"Complete the summary using the list of phrases, A-l , below.<br/>Write the correct letter, A-l , in boxes 31-35 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Is streaming effective? According to Professor John Hattie of the Melbourne Education Research Institute there is very little indication that streaming leads to {{Q31}} . He points out that, in schools which use streaming, the","isHeading":false},{"text":"most significant impact is on those students placed in the {{Q32}}, especially where a large proportion of them have {{Q33}} . Meanwhile, for the {{Q34}}, there appears to be only minimal advantage. A further issue is that teachers tend to have {{Q35}} of students in streamed groups.","isHeading":false},{"text":"A wrong classes B lower expectations","isHeading":true},{"text":"I positive impressions","isHeading":true}],"wordBankTitle":"Word Bank / Options","wordBank":["C — average learners D bottom sets","E — brightest pupils F disadvantaged backgrounds","G — weaker students H higher achievements"]},{"type":"ynng","title":"Questions 36–40","instructionsHtml":"Do the following statements agree with the views of the writer in Reading Passage 3?<br/>In boxes 36-40 on your answer sheet, write","items":[{"q":36,"text":"The Vygotsky model of education supports the concept of a mixed-ability class."},{"q":37,"text":"Some teachers are uncertain about allowing students to take on MKO roles in the classroom."},{"q":38,"text":"It can be rewarding to teach knowledge which you have only recently acquired."},{"q":39,"text":"The priority should be to ensure that the highest-achieving students attain their goals."},{"q":40,"text":"Taking part in collaborative outdoor activities with teachers and classmates can improve student outcomes in the classroom."}]}],"answerKey":{"27":{"ans":["B"],"sents":["s3","s5","s6","s7","s8"],"note":"Đoạn mở đầu minh họa cách giáo viên đáp ứng nhiều nhu cầu học tập khác nhau trong cùng một lớp."},"28":{"ans":["A"],"sents":["s15"],"note":"Phân lớp theo năng lực có sức hấp dẫn trực quan với hầu hết các bên liên quan."},"29":{"ans":["C"],"sents":["s24"],"note":"Hình ảnh không bao giờ lên đỉnh Everest hàm ý học sinh giỏi nhất không đạt hết tiềm năng."},"30":{"ans":["C"],"sents":["s29","s30"],"note":"'Scaffolding' là sự hỗ trợ ban đầu được rút dần cho đến khi học sinh tự lập."},"31":{"ans":["H"],"sents":["s33","s34"],"note":"Hattie cho thấy ít bằng chứng việc phân lớp đem lại thành tích cao hơn (higher achievements)."},"32":{"ans":["D"],"sents":["s35"],"note":"Tác động tiêu cực rõ nhất xảy ra ở nhóm học sinh lớp thấp nhất (bottom sets = lowest sets)."},"33":{"ans":["F"],"sents":["s36"],"note":"Nhóm này có tỷ lệ cao học sinh xuất thân khó khăn (disadvantaged backgrounds = low socioeconomic class)."},"34":{"ans":["E"],"sents":["s37"],"note":"Nhóm học sinh giỏi nhất (brightest pupils) chỉ hưởng lợi ích rất nhỏ."},"35":{"ans":["B"],"sents":["s40"],"note":"Phân lớp tự động giới hạn kỳ vọng (lower expectations) của giáo viên về năng lực học sinh."},"36":{"ans":["NO"],"sents":["s31"],"note":"Tác giả viết nếu chấp nhận mô hình Vygotsky thì phân lớp theo ZPD tương đồng mới là giải pháp hợp lý."},"37":{"ans":["NOT GIVEN"],"sents":["s44"],"note":"Bài không nói một số giáo viên e ngại việc cho học sinh đóng vai trò MKO."},"38":{"ans":["YES"],"sents":["s47","s48"],"note":"Truyền đạt kiến thức mình vừa nắm vững mang lại niềm tự hào, hứng khởi và tươi mới."},"39":{"ans":["NO"],"sents":["s50"],"note":"Tác giả cho rằng cần để số đông cùng phát triển chứ không hy sinh vì vài ngôi sao sáng."},"40":{"ans":["NOT GIVEN"],"sents":["s51","s55"],"note":"Bài kể chuyến đi bộ dã ngoại như hình ảnh ẩn dụ, không kết luận nó cải thiện kết quả học trên lớp."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":false,"timerSeconds":1200,"topPill":"File 18 · Practice 23 · Q27–40","kicker":"18. Education, Schools & Teaching Methods (Giáo dục, Trường học & Giảng dạy) · Practice 23 · Questions 27–40","title":"The case for mixed-ability classes","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Picture this scene."},{"id":"s2","text":"It’s an English literature lesson in a UK school, and the teacher has just read an extract from Shakespeare’s Romeo and Juliet with a class of 15-year-olds."},{"id":"s3","text":"He’s given some of the students copies of No Fear Shakespeare , a kid-friendly translation of the original."},{"id":"s4","text":"For three students, even these literacy demands are beyond them."},{"id":"s5","text":"Another girl simply can’t focus and he gives her pens and paper to draw with."},{"id":"s6","text":"The teacher can ask the No Fear group to identify the key characters and maybe provide a tentative plot summary."},{"id":"s7","text":"He can ask most of the class about character development, and five of them might be able to support their statements with textual evidence."},{"id":"s8","text":"Now two curious students are wondering whether Shakespeare advocates living a life of moderation or one of passionate engagement."}]},{"label":"","sentences":[{"id":"s9","text":"As a teacher myself, I’d think my lesson would be going rather well if the discussion went as described above."},{"id":"s10","text":"But wouldn’t this kind of class work better if there weren’t such a huge gap between the top and the bottom?"},{"id":"s11","text":"If we put all the kids who needed literacy support into one class, and all the students who want to discuss the virtue of moderation into another?"}]},{"label":"","sentences":[{"id":"s12","text":"The practice of ‘streaming’, or ‘tracking’, involves separating students into classes depending on their diagnosed levels of attainment."},{"id":"s13","text":"At a macro level, it requires the establishment of academically selective schools for the brightest students, and comprehensive schools for the rest."},{"id":"s14","text":"Within schools, it means selecting students into a ‘stream’ of general ability, or ‘sets’ of subject-specific ability."},{"id":"s15","text":"The practice is intuitively appealing to almost every stakeholder."},{"id":"s16","text":"I have heard the mixed-ability model attacked by way of analogy: a group hike."},{"id":"s17","text":"The fittest in the group take the lead and set a brisk pace, only to have to stop and wait every 20 minutes."},{"id":"s18","text":"This is frustrating, and their enthusiasm wanes."},{"id":"s19","text":"Meanwhile, the slowest ones are not only embarrassed but physically struggling to keep up."},{"id":"s20","text":"What’s worse, they never get a long enough break."},{"id":"s21","text":"They honestly just want to quit."},{"id":"s22","text":"Hiking, they feel, is not for them."}]},{"label":"","sentences":[{"id":"s23","text":"Mixed-ability classes bore students, frustrate parents and bum out teachers."},{"id":"s24","text":"The brightest ones will never summit Mount Qomolangma, and the stragglers won’t enjoy the lovely stroll in the park they are perhaps more suited to."},{"id":"s25","text":"Individuals suffer at the demands of the collective, mediocrity prevails."},{"id":"s26","text":"So: is learning like hiking?"}]},{"label":"","sentences":[{"id":"s27","text":"The current pedagogical paradigm is arguably that of constructivism, which emerged out of the work of psychologist Lev Vygotsky."},{"id":"s28","text":"In the 1930s, Vygotsky emphasised the importance of targeting a student’s specific ‘zone of proximal development’ (ZPD)."},{"id":"s29","text":"This i s the gap between what they can achieve only with support – teachers, textbooks, worked examples, parents and so on – and what they can achieve independently."},{"id":"s30","text":"The purpose of teaching is to provide and then gradually remove this ‘scaffolding’ until they are autonomous."},{"id":"s31","text":"If we accept this model, it follows that streaming students with similar ZPDs would be an efficient and effective solution."},{"id":"s32","text":"And that forcing everyone on the same hike – regardless of aptitude – would be madness."},{"id":"s33","text":"Despite all this, there is limited empirical evidence to suggest that streaming results in better outcomes for students."},{"id":"s34","text":"Professor John Hattie, director of the Melbourne Education Research Institute, notes that ‘tracking has minimal effects on learning outcomes’."},{"id":"s35","text":"What is more, streaming appears to significantly – and negatively – affect those students assigned to the lowest sets."},{"id":"s36","text":"These students tend to have much higher representation of low socioeconomic class."},{"id":"s37","text":"Less significant is the small benefit for those lucky clever students in the higher sets."},{"id":"s38","text":"The overall result is that the smart stay smart and the dumb get dumber, further entrenching the social divide."}]},{"label":"","sentences":[{"id":"s39","text":"In the latest update of Hattie’s influential meta-analysis of factors influencing student achievement, one of the most significant factors is the teachers’ estimate of achievement."},{"id":"s40","text":"Streaming students by diagnosed achievement automatically limits what the teacher feels the student is capable of."},{"id":"s41","text":"Meanwhile, in a mixed environment, teachers’ estimates need to be more diverse and flexible."}]},{"label":"","sentences":[{"id":"s42","text":"While streaming might seem to help teachers effectively target a student’s ZPD, it can underestimate the importance of peer-to-peer learning."},{"id":"s43","text":"A crucial aspect of constructivist theory is the role of the MKO – ‘more knowledgeable other’ – in knowledge construction."},{"id":"s44","text":"While teachers are traditionally the MKOs in classrooms, the value of knowledgeable student peers must not go unrecognised either."}]},{"label":"","sentences":[{"id":"s45","text":"I find it amazing to watch students get over an idea to their peers in ways that I would never think of."},{"id":"s46","text":"They operate with different language tools and different social tools from teachers and, having just learnt it themselves, they possess similar cognitive structures to their struggling classmates."},{"id":"s47","text":"There is also something exciting about passing on skills and knowledge that you yourself have just mastered –"},{"id":"s48","text":"a certain pride and zeal, a certain freshness to the interaction between ‘teacher’ and ‘learner’ tha t is often lost by the expert for whom the steps are obvious and the joy of discovery forgotten."}]},{"label":"","sentences":[{"id":"s49","text":"Having a variety of different abilities in a collaborative learning environment provides valuable resources for helping students meet their learning needs, not to mention improving their communication and social skills."},{"id":"s50","text":"And today, more than ever, we need the many to flourish – not suffer at the expense of a few bright stars."},{"id":"s51","text":"Once a year, I go on a hike with my class, a mixed bunch of students."},{"id":"s52","text":"It is challenging."},{"id":"s53","text":"The fittest students realise they need to encourage the reluctant."},{"id":"s54","text":"There are lookouts who report back, and extra items to carry for others."},{"id":"s55","text":"We make it – together."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–30","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 27-30 on your answer sheet.","items":[{"q":27,"text":"The writer describes the Romeo and Juliet lesson in order to demonstrate","opts":[{"k":"A","t":"how few students are interested in literature."},{"k":"B","t":"how a teacher handles a range of learning needs."},{"k":"C","t":"how unsuitable Shakespeare is for most teenagers."},{"k":"D","t":"how weaker students can disrupt their classmates’ learning."}]},{"q":28,"text":"What does the writer say about streaming in the third paragraph?","opts":[{"k":"A","t":"It has a very broad appeal."},{"k":"B","t":"It favours cleverer students."},{"k":"C","t":"It is relatively simple to implement."},{"k":"D","t":"It works better in some schools than others."}]},{"q":29,"text":"What idea is suggested by the reference to Mount Qomolangma in the fifth paragraph?","opts":[{"k":"A","t":"students following unsuitable paths"},{"k":"B","t":"students attempting interesting tasks"},{"k":"C","t":"students not achieving their full potential"},{"k":"D","t":"students not being aware of their limitations"}]},{"q":30,"text":"What does the word ‘scaffolding’ in the sixth paragraph refer to?","opts":[{"k":"A","t":"the factors which prevent a student from learning effectively"},{"k":"B","t":"the environment where most of a student’s learning takes place"},{"k":"C","t":"the assistance given to a student in their initial stages of learning"},{"k":"D","t":"the setting of appropriate learning targets for a student’s aptitude"}]}]},{"type":"rich_completion","title":"Questions 31–35","instructionsHtml":"Complete the summary using the list of phrases, A-l , below.<br/>Write the correct letter, A-l , in boxes 31-35 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Is streaming effective? According to Professor John Hattie of the Melbourne Education Research Institute there is very little indication that streaming leads to {{Q31}} . He points out that, in schools which use streaming, the","isHeading":false},{"text":"most significant impact is on those students placed in the {{Q32}}, especially where a large proportion of them have {{Q33}} . Meanwhile, for the {{Q34}}, there appears to be only minimal advantage. A further issue is that teachers tend to have {{Q35}} of students in streamed groups.","isHeading":false}],"wordBankTitle":"Word Bank / Options","wordBank":["A — wrong classes","B — lower expectations","C — average learners","D — bottom sets","E — brightest pupils","F — disadvantaged backgrounds","G — weaker students","H — higher achievements","I — positive impressions"]},{"type":"ynng","title":"Questions 36–40","instructionsHtml":"Do the following statements agree with the views of the writer in Reading Passage 3?<br/>In boxes 36-40 on your answer sheet, write","items":[{"q":36,"text":"The Vygotsky model of education supports the concept of a mixed-ability class."},{"q":37,"text":"Some teachers are uncertain about allowing students to take on MKO roles in the classroom."},{"q":38,"text":"It can be rewarding to teach knowledge which you have only recently acquired."},{"q":39,"text":"The priority should be to ensure that the highest-achieving students attain their goals."},{"q":40,"text":"Taking part in collaborative outdoor activities with teachers and classmates can improve student outcomes in the classroom."}]}],"answerKey":{"27":{"ans":["B"],"sents":["s3","s5","s6","s7","s8"],"note":"Đoạn mở đầu minh họa cách giáo viên đáp ứng nhiều nhu cầu học tập khác nhau trong cùng một lớp."},"28":{"ans":["A"],"sents":["s15"],"note":"Phân lớp theo năng lực có sức hấp dẫn trực quan với hầu hết các bên liên quan."},"29":{"ans":["C"],"sents":["s24"],"note":"Hình ảnh không bao giờ lên đỉnh Everest hàm ý học sinh giỏi nhất không đạt hết tiềm năng."},"30":{"ans":["C"],"sents":["s29","s30"],"note":"'Scaffolding' là sự hỗ trợ ban đầu được rút dần cho đến khi học sinh tự lập."},"31":{"ans":["H"],"sents":["s33","s34"],"note":"Hattie cho thấy ít bằng chứng việc phân lớp đem lại thành tích cao hơn (higher achievements)."},"32":{"ans":["D"],"sents":["s35"],"note":"Tác động tiêu cực rõ nhất xảy ra ở nhóm học sinh lớp thấp nhất (bottom sets = lowest sets)."},"33":{"ans":["F"],"sents":["s36"],"note":"Nhóm này có tỷ lệ cao học sinh xuất thân khó khăn (disadvantaged backgrounds = low socioeconomic class)."},"34":{"ans":["E"],"sents":["s37"],"note":"Nhóm học sinh giỏi nhất (brightest pupils) chỉ hưởng lợi ích rất nhỏ."},"35":{"ans":["B"],"sents":["s40"],"note":"Phân lớp tự động giới hạn kỳ vọng (lower expectations) của giáo viên về năng lực học sinh."},"36":{"ans":["NO"],"sents":["s31"],"note":"Tác giả viết nếu chấp nhận mô hình Vygotsky thì phân lớp theo ZPD tương đồng mới là giải pháp hợp lý."},"37":{"ans":["NOT GIVEN"],"sents":["s44"],"note":"Bài không nói một số giáo viên e ngại việc cho học sinh đóng vai trò MKO."},"38":{"ans":["YES"],"sents":["s47","s48"],"note":"Truyền đạt kiến thức mình vừa nắm vững mang lại niềm tự hào, hứng khởi và tươi mới."},"39":{"ans":["NO"],"sents":["s50"],"note":"Tác giả cho rằng cần để số đông cùng phát triển chứ không hy sinh vì vài ngôi sao sáng."},"40":{"ans":["NOT GIVEN"],"sents":["s51","s55"],"note":"Bài kể chuyến đi bộ dã ngoại như hình ảnh ẩn dụ, không kết luận nó cải thiện kết quả học trên lớp."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p23","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

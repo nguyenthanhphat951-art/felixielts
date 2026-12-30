@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeconds":1200,"topPill":"File 21 · Practice 9 · Q27–40","kicker":"21. Workplace, Management & Career (Môi trường làm việc, Quản trị & Nghề nghiệp) · Practice 9 · Questions 27–40 · Đáp án chờ cập nhật","title":"The hazards of multitasking","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Doing more than one thing at once – is it always a good idea?"}]},{"label":"","sentences":[{"id":"s2","text":"You arrive at the office, review your to-do list and start to feel a headache coming on."},{"id":"s3","text":"You resolve to tackle the items as quickly as possible."},{"id":"s4","text":"While you return calls, you sort email and other letters."},{"id":"s5","text":"You begin keying in slides for tomorrow's presentation."},{"id":"s6","text":"Then your manager comes in wanting an immediate update on sales figures."},{"id":"s7","text":"You have just opened the spreadsheet when a very important customer calls."},{"id":"s8","text":"With the receiver held between your shoulder and your ear, you continue adding up the sales totals until, 15 minutes later, you finally manage, politely, to get rid of the client."},{"id":"s9","text":"You've been multitasking again."},{"id":"s10","text":"You may believe that anyone who wants to get ahead today should master the art of multitasking."},{"id":"s11","text":"However, a recent study by the Families and Work Institute in New York City has found that 45 per cent of US workers believe that they are asked or expected to work on too many tasks at once."},{"id":"s12","text":"Managers may be surprised to learn that they are actually wasting their workers' time."},{"id":"s13","text":"As it turns out, the human brain cannot really master the computer's art of crunching data in the background while moving between process windows."},{"id":"s14","text":"Instead, a growing number of studies show that trying to juggle jobs rather than completing them sequentially can take longer, and leave workers with a reduced ability to perform each task."},{"id":"s15","text":"In addition, the stress associated with multitasking may contribute to short-term memory difficulties."},{"id":"s16","text":"The combination results in inefficiency, careless thinking and mistakes – not to mention the possible dangers of divided attention for drivers, air traffic controllers, and others who handle machinery."},{"id":"s17","text":"How can a time management strategy that has become part of the common wisdom actually be so wrong?"},{"id":"s18","text":"Exploring that question requires a closer look at an area of consciousness research that examines how the brain focuses attention."},{"id":"s19","text":"One of the modern foundations of current knowledge of multitasking was laid in 1935, when the American – psychologist John Ridley Stroop reported that processing information from one task could cause interference with another."},{"id":"s20","text":"Stroop noticed that when study participants were asked to name the colour of a word – such as 'green' – printed in a different colour – red, for example they experienced difficulty saying the name of the colour."},{"id":"s21","text":"This phenomenon is thought to occur when two tasks get tangled: the brain must suppress one that has been learned so well that it has become automatic (reading), to attend to a second task that requires concentration (naming the colour)."},{"id":"s22","text":"During the past couple of decades, psychologists have probed more deeply into the nature and limitations of multitasking."},{"id":"s23","text":"Psychologist and brain researcher Ernst Pöppel, of the Ludwig Maximilian University in Munich, believes that it is impossible to carry out two or three different tasks simultaneously with the same degree of concentration."},{"id":"s24","text":"He says that seemingly"},{"id":"s25","text":"simultaneous awareness and processing of information actually takes place in 'three-second windows'."},{"id":"s26","text":"In these three- second segments, the brain takes in, as a block, all the data about the environment streaming in from the sensory systems; subsequent events are processed in the next window."},{"id":"s27","text":"So a person can concentrate on a conversation for three seconds, then for three seconds on a crying child, and three seconds on a computer screen."},{"id":"s28","text":"While one subject at a time occupies the foreground of consciousness, the others stay in the background until they, in turn, are given access to the central processor."},{"id":"s29","text":"Another experiment by psychologist David E Meyer, of the University of Michigan, quantified just how much time we can lose when we shuttle between tasks."},{"id":"s30","text":"The researchers asked test participants to write a report and check their email at the same time."},{"id":"s31","text":"Those individuals who constantly jumped back and forth between the two tasks took about one and a half times as long to finish as those who completed one job before turning to the other."},{"id":"s32","text":"Each switchover from one task to another meant rethinking, and thus involved additional neural resources."},{"id":"s33","text":"In effect, the brain needs time to shut off the rules for one task and to turn on the rules for another. 'Multitasking saves time only when it is a matter of relaxed, routine tasks,' Meyer says."},{"id":"s34","text":"It also takes the brain longer to adapt when switching rapidly back to an interrupted task, rather than waiting longer before switching back."},{"id":"s35","text":"By its nature multitasking is stressful, and the area in the brain most involved with multitasking is also most affected by the resulting stress."},{"id":"s36","text":"Located behind the forehead, the prefrontal cortex, which neuroscientists call the 'executive' part of the brain, helps us to assess tasks, prioritise them and assign mental resources."},{"id":"s37","text":"It also 'marks' the spot at which a task has been interrupted, so that we can return to it later."},{"id":"s38","text":"This stress can also affect brain cells in another region, the hippocampus, which is important for forming new memories; damage in that area also makes it difficult for a person to acquire new skills."},{"id":"s39","text":"Psychiatrists Edward Halliwell and John Ratey, of Harvard University, say that multitasking can bring about a brain condition that causes sufferers to constantly seek new information while having difficulties concentrating on its content."},{"id":"s40","text":"All in all, it may be wise to let the email wait while you work on your presentation."},{"id":"s41","text":"You will save time and perform each task better."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–31","instructionsHtml":"Look at the following theories (Questions 27–31) and the list of people below.<br/>Match each theory with the correct person or people, A, B, C or D.<br/>Choose the correct letter, A, B, C or D, in boxes 27–31.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":27,"text":"Less attention will be paid to each task when more than one task is attempted at the same time."},{"q":28,"text":"Repeated changes of task mean that the brain will take a while to adjust."},{"q":29,"text":"Using the skills required for one task may make performing another one more difficult."},{"q":30,"text":"When multitasking, the brain can only focus on single tasks for very short periods."},{"q":31,"text":"Multitasking can lead to a medical problem."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"John Ridley"},{"k":"B","t":"Stroop Ernst Pöppel"},{"k":"C","t":"David E Meyer"},{"k":"D","t":"Edward Halliwell & John Ratey"}]},{"type":"mcq","title":"Questions 32–34","instructionsHtml":"Choose the correct answer.","items":[{"q":32,"text":"What is suggested about the worker in the opening paragraph?","opts":[{"k":"A","t":"Anxiety deprived him of sleep the previous night."},{"k":"B","t":"He feels overwhelmed by his workload."},{"k":"C","t":"His manager has expressed disapproval."},{"k":"D","t":"He finds his work dull and uninteresting."}]},{"q":33,"text":"Drivers and air traffic controllers are mentioned in the passage because they","opts":[{"k":"A","t":"need to perform several tasks at once."},{"k":"B","t":"are unable to maintain concentration."},{"k":"C","t":"use their time efficiently."},{"k":"D","t":"cannot afford to make mistakes."}]},{"q":34,"text":"In John Ridley Stroop’s experiment, participants found it difficult to","opts":[{"k":"A","t":"tell one colour from another."},{"k":"B","t":"match up pairs of similar colours."},{"k":"C","t":"read out the name of one colour printed in another colour."},{"k":"D","t":"decide what colour looks most appropriate for a particular word."}]}]},{"type":"rich_completion","title":"Questions 35–39","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN TWO WORDS from the passage for each answer. Multitasking and its effects on the brain The stressful nature of multitasking has been shown to affect parts of the brain. The area most affected is the prefrontal cortex, which is found to the rear of the {{Q35}} It is the part of the brain which judges tasks, then puts them in order of importance and allocates {{Q36}}; it also enables a worker to resume a task which has been put to one side.","isHeading":false},{"text":"A second area, the hippocampus, may also be affected by the stress of multitasking. If any {{Q37}} in the hippocampus are affected, people may have problems with storing {{Q38}}, as well as learning {{Q39}}","isHeading":false}]},{"type":"mcq","title":"Question 40","instructionsHtml":"Choose the correct answer.","items":[{"q":40,"text":"The main aim of this passage is to","opts":[{"k":"A","t":"describe areas where multitasking is useful."},{"k":"B","t":"challenge widely held opinions on multitasking."},{"k":"C","t":"show the physical damage that multitasking can cause."},{"k":"D","t":"call for better psychological experiments on multitasking."}]}]}],"answerKey":{"27":{"ans":["B"],"sents":["s23"],"note":"Ernst Pöppel cho rằng không thể làm nhiều việc cùng lúc với cùng mức độ tập trung."},"28":{"ans":["C"],"sents":["s33","s34"],"note":"David E Meyer chỉ ra não cần thời gian thích nghi khi chuyển đổi nhiệm vụ nhanh."},"29":{"ans":["A"],"sents":["s19","s21"],"note":"John Ridley Stroop chứng minh kỹ năng tự động ở việc này gây nhiễu cho việc khác."},"30":{"ans":["B"],"sents":["s25","s27"],"note":"Ernst Pöppel cho rằng não chỉ tập trung từng nhiệm vụ trong các cửa sổ ba giây."},"31":{"ans":["D"],"sents":["s39"],"note":"Halliwell & Ratey nói đa nhiệm có thể gây ra một tình trạng bệnh lý của não."},"32":{"ans":["B"],"sents":["s2","s4","s6","s7"],"note":"Nhân viên đau đầu vì phải xử lý dồn dập quá nhiều công việc cùng lúc."},"33":{"ans":["D"],"sents":["s16"],"note":"Tài xế và kiểm soát viên không lưu được nhắc đến vì sai sót có thể gây nguy hiểm."},"34":{"ans":["C"],"sents":["s20"],"note":"Người tham gia gặp khó khi đọc tên màu của từ được in bằng màu khác."},"35":{"ans":["forehead"],"sents":["s36"],"note":"Vỏ não trước trán nằm ở phía sau trán (forehead)."},"36":{"ans":["mental resources"],"sents":["s36"],"note":"Vùng này giúp phân bổ các nguồn lực tinh thần (mental resources)."},"37":{"ans":["brain cells"],"sents":["s38"],"note":"Căng thẳng có thể ảnh hưởng đến các tế bào não (brain cells) ở hồi hải mã."},"38":{"ans":["new memories"],"sents":["s38"],"note":"Tổn thương vùng này gây khó khăn cho việc hình thành ký ức mới (new memories)."},"39":{"ans":["new skills"],"sents":["s38"],"note":"Tổn thương hồi hải mã cũng làm khó tiếp thu kỹ năng mới (new skills)."},"40":{"ans":["B"],"sents":["s17","s40","s41"],"note":"Mục đích chính là phản bác quan niệm phổ biến về lợi ích của đa nhiệm."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":false,"timerSeconds":1200,"topPill":"File 21 · Practice 9 · Q27–40","kicker":"21. Workplace, Management & Career (Môi trường làm việc, Quản trị & Nghề nghiệp) · Practice 9 · Questions 27–40","title":"The hazards of multitasking","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Doing more than one thing at once – is it always a good idea?"}]},{"label":"","sentences":[{"id":"s2","text":"You arrive at the office, review your to-do list and start to feel a headache coming on."},{"id":"s3","text":"You resolve to tackle the items as quickly as possible."},{"id":"s4","text":"While you return calls, you sort email and other letters."},{"id":"s5","text":"You begin keying in slides for tomorrow's presentation."},{"id":"s6","text":"Then your manager comes in wanting an immediate update on sales figures."},{"id":"s7","text":"You have just opened the spreadsheet when a very important customer calls."},{"id":"s8","text":"With the receiver held between your shoulder and your ear, you continue adding up the sales totals until, 15 minutes later, you finally manage, politely, to get rid of the client."},{"id":"s9","text":"You've been multitasking again."},{"id":"s10","text":"You may believe that anyone who wants to get ahead today should master the art of multitasking."},{"id":"s11","text":"However, a recent study by the Families and Work Institute in New York City has found that 45 per cent of US workers believe that they are asked or expected to work on too many tasks at once."},{"id":"s12","text":"Managers may be surprised to learn that they are actually wasting their workers' time."},{"id":"s13","text":"As it turns out, the human brain cannot really master the computer's art of crunching data in the background while moving between process windows."},{"id":"s14","text":"Instead, a growing number of studies show that trying to juggle jobs rather than completing them sequentially can take longer, and leave workers with a reduced ability to perform each task."},{"id":"s15","text":"In addition, the stress associated with multitasking may contribute to short-term memory difficulties."},{"id":"s16","text":"The combination results in inefficiency, careless thinking and mistakes – not to mention the possible dangers of divided attention for drivers, air traffic controllers, and others who handle machinery."},{"id":"s17","text":"How can a time management strategy that has become part of the common wisdom actually be so wrong?"},{"id":"s18","text":"Exploring that question requires a closer look at an area of consciousness research that examines how the brain focuses attention."},{"id":"s19","text":"One of the modern foundations of current knowledge of multitasking was laid in 1935, when the American – psychologist John Ridley Stroop reported that processing information from one task could cause interference with another."},{"id":"s20","text":"Stroop noticed that when study participants were asked to name the colour of a word – such as 'green' – printed in a different colour – red, for example they experienced difficulty saying the name of the colour."},{"id":"s21","text":"This phenomenon is thought to occur when two tasks get tangled: the brain must suppress one that has been learned so well that it has become automatic (reading), to attend to a second task that requires concentration (naming the colour)."},{"id":"s22","text":"During the past couple of decades, psychologists have probed more deeply into the nature and limitations of multitasking."},{"id":"s23","text":"Psychologist and brain researcher Ernst Pöppel, of the Ludwig Maximilian University in Munich, believes that it is impossible to carry out two or three different tasks simultaneously with the same degree of concentration."},{"id":"s24","text":"He says that seemingly"},{"id":"s25","text":"simultaneous awareness and processing of information actually takes place in 'three-second windows'."},{"id":"s26","text":"In these three- second segments, the brain takes in, as a block, all the data about the environment streaming in from the sensory systems; subsequent events are processed in the next window."},{"id":"s27","text":"So a person can concentrate on a conversation for three seconds, then for three seconds on a crying child, and three seconds on a computer screen."},{"id":"s28","text":"While one subject at a time occupies the foreground of consciousness, the others stay in the background until they, in turn, are given access to the central processor."},{"id":"s29","text":"Another experiment by psychologist David E Meyer, of the University of Michigan, quantified just how much time we can lose when we shuttle between tasks."},{"id":"s30","text":"The researchers asked test participants to write a report and check their email at the same time."},{"id":"s31","text":"Those individuals who constantly jumped back and forth between the two tasks took about one and a half times as long to finish as those who completed one job before turning to the other."},{"id":"s32","text":"Each switchover from one task to another meant rethinking, and thus involved additional neural resources."},{"id":"s33","text":"In effect, the brain needs time to shut off the rules for one task and to turn on the rules for another. 'Multitasking saves time only when it is a matter of relaxed, routine tasks,' Meyer says."},{"id":"s34","text":"It also takes the brain longer to adapt when switching rapidly back to an interrupted task, rather than waiting longer before switching back."},{"id":"s35","text":"By its nature multitasking is stressful, and the area in the brain most involved with multitasking is also most affected by the resulting stress."},{"id":"s36","text":"Located behind the forehead, the prefrontal cortex, which neuroscientists call the 'executive' part of the brain, helps us to assess tasks, prioritise them and assign mental resources."},{"id":"s37","text":"It also 'marks' the spot at which a task has been interrupted, so that we can return to it later."},{"id":"s38","text":"This stress can also affect brain cells in another region, the hippocampus, which is important for forming new memories; damage in that area also makes it difficult for a person to acquire new skills."},{"id":"s39","text":"Psychiatrists Edward Halliwell and John Ratey, of Harvard University, say that multitasking can bring about a brain condition that causes sufferers to constantly seek new information while having difficulties concentrating on its content."},{"id":"s40","text":"All in all, it may be wise to let the email wait while you work on your presentation."},{"id":"s41","text":"You will save time and perform each task better."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–31","instructionsHtml":"Look at the following theories (Questions 27–31) and the list of people below.<br/>Match each theory with the correct person or people, A, B, C or D.<br/>Choose the correct letter, A, B, C or D, in boxes 27–31.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":27,"text":"Less attention will be paid to each task when more than one task is attempted at the same time."},{"q":28,"text":"Repeated changes of task mean that the brain will take a while to adjust."},{"q":29,"text":"Using the skills required for one task may make performing another one more difficult."},{"q":30,"text":"When multitasking, the brain can only focus on single tasks for very short periods."},{"q":31,"text":"Multitasking can lead to a medical problem."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"John Ridley"},{"k":"B","t":"Stroop Ernst Pöppel"},{"k":"C","t":"David E Meyer"},{"k":"D","t":"Edward Halliwell & John Ratey"}]},{"type":"mcq","title":"Questions 32–34","instructionsHtml":"Choose the correct answer.","items":[{"q":32,"text":"What is suggested about the worker in the opening paragraph?","opts":[{"k":"A","t":"Anxiety deprived him of sleep the previous night."},{"k":"B","t":"He feels overwhelmed by his workload."},{"k":"C","t":"His manager has expressed disapproval."},{"k":"D","t":"He finds his work dull and uninteresting."}]},{"q":33,"text":"Drivers and air traffic controllers are mentioned in the passage because they","opts":[{"k":"A","t":"need to perform several tasks at once."},{"k":"B","t":"are unable to maintain concentration."},{"k":"C","t":"use their time efficiently."},{"k":"D","t":"cannot afford to make mistakes."}]},{"q":34,"text":"In John Ridley Stroop’s experiment, participants found it difficult to","opts":[{"k":"A","t":"tell one colour from another."},{"k":"B","t":"match up pairs of similar colours."},{"k":"C","t":"read out the name of one colour printed in another colour."},{"k":"D","t":"decide what colour looks most appropriate for a particular word."}]}]},{"type":"rich_completion","title":"Questions 35–39","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN TWO WORDS from the passage for each answer. Multitasking and its effects on the brain The stressful nature of multitasking has been shown to affect parts of the brain. The area most affected is the prefrontal cortex, which is found to the rear of the {{Q35}} It is the part of the brain which judges tasks, then puts them in order of importance and allocates {{Q36}}; it also enables a worker to resume a task which has been put to one side.","isHeading":false},{"text":"A second area, the hippocampus, may also be affected by the stress of multitasking. If any {{Q37}} in the hippocampus are affected, people may have problems with storing {{Q38}}, as well as learning {{Q39}}","isHeading":false}]},{"type":"mcq","title":"Question 40","instructionsHtml":"Choose the correct answer.","items":[{"q":40,"text":"The main aim of this passage is to","opts":[{"k":"A","t":"describe areas where multitasking is useful."},{"k":"B","t":"challenge widely held opinions on multitasking."},{"k":"C","t":"show the physical damage that multitasking can cause."},{"k":"D","t":"call for better psychological experiments on multitasking."}]}]}],"answerKey":{"27":{"ans":["B"],"sents":["s23"],"note":"Ernst Pöppel cho rằng không thể làm nhiều việc cùng lúc với cùng mức độ tập trung."},"28":{"ans":["C"],"sents":["s33","s34"],"note":"David E Meyer chỉ ra não cần thời gian thích nghi khi chuyển đổi nhiệm vụ nhanh."},"29":{"ans":["A"],"sents":["s19","s21"],"note":"John Ridley Stroop chứng minh kỹ năng tự động ở việc này gây nhiễu cho việc khác."},"30":{"ans":["B"],"sents":["s25","s27"],"note":"Ernst Pöppel cho rằng não chỉ tập trung từng nhiệm vụ trong các cửa sổ ba giây."},"31":{"ans":["D"],"sents":["s39"],"note":"Halliwell & Ratey nói đa nhiệm có thể gây ra một tình trạng bệnh lý của não."},"32":{"ans":["B"],"sents":["s2","s4","s6","s7"],"note":"Nhân viên đau đầu vì phải xử lý dồn dập quá nhiều công việc cùng lúc."},"33":{"ans":["D"],"sents":["s16"],"note":"Tài xế và kiểm soát viên không lưu được nhắc đến vì sai sót có thể gây nguy hiểm."},"34":{"ans":["C"],"sents":["s20"],"note":"Người tham gia gặp khó khi đọc tên màu của từ được in bằng màu khác."},"35":{"ans":["forehead"],"sents":["s36"],"note":"Vỏ não trước trán nằm ở phía sau trán (forehead)."},"36":{"ans":["mental resources"],"sents":["s36"],"note":"Vùng này giúp phân bổ các nguồn lực tinh thần (mental resources)."},"37":{"ans":["brain cells"],"sents":["s38"],"note":"Căng thẳng có thể ảnh hưởng đến các tế bào não (brain cells) ở hồi hải mã."},"38":{"ans":["new memories"],"sents":["s38"],"note":"Tổn thương vùng này gây khó khăn cho việc hình thành ký ức mới (new memories)."},"39":{"ans":["new skills"],"sents":["s38"],"note":"Tổn thương hồi hải mã cũng làm khó tiếp thu kỹ năng mới (new skills)."},"40":{"ans":["B"],"sents":["s17","s40","s41"],"note":"Mục đích chính là phản bác quan niệm phổ biến về lợi ích của đa nhiệm."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p09","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

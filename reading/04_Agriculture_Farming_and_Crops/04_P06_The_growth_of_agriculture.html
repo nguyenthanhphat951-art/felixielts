@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeconds":1200,"topPill":"File 04 · Practice 6 · Q1–13","kicker":"04. Agriculture, Farming & Crops (Nông nghiệp & Cây trồng) · Practice 6 · Questions 1–13 · Đáp án chờ cập nhật","title":"The growth of agriculture","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Some developments in Western agriculture from prehistory to the nineteenth century"}]},{"label":"","sentences":[{"id":"s2","text":"Agriculture is the art and science of cultivating the sol, growing crops and raising livestock."},{"id":"s3","text":"It includes the preparation of plant and animal products for people to use and their distribution to markets."}]},{"label":"","sentences":[{"id":"s4","text":"Before agriculture became widespread. prehistoric people spent most of their lives prehistoric people spent most of their lives animals and gathered wild plants."},{"id":"s5","text":"Then about 11,500 years ago, people gradually learned how to cultivate plants for food use and settled down to a life based on farming."},{"id":"s6","text":"Scholars are unsure why this shift to farming took place, but it may have occurred because of climate change."},{"id":"s7","text":"The earliest crop was most likely to have been rice, com, or similar types of cereals."},{"id":"s8","text":"At around the same time, people also began herding and breeding animals."},{"id":"s9","text":"Sheep and goats were probably domesticated first followed by cattle and pigs Eventually. people started keeping animals such as oxen for ploughing and transportation."}]},{"label":"","sentences":[{"id":"s10","text":"Agriculture enabled people to produce a surplus of food which could be eaten when crops failed or swapped for other goods."},{"id":"s11","text":"This exchange of goods was how trade began, and this in turn allowed people to work at other tasks unrelated to farming."},{"id":"s12","text":"Agriculture also kept formerly nomadic people near their fields and led to the establishment of permanent villages which became linked through trade."},{"id":"s13","text":"This development was so successful in some areas that cities emerged, and eventual entire civilisations arose."},{"id":"s14","text":"The earliest of these developed near the Tigriis and Euphrates rivers in Mesopotamianow Iraq -and along the River Nile in Egypt eventually spreading to Europe, Asia and beyond."},{"id":"s15","text":"For thousands of years, agricultural development was very slow."},{"id":"s16","text":"Farmers cultivated small plots of land by hand using axes to clear away trees and sticks to break up and till the soil."},{"id":"s17","text":"However, over time, improved farming tools of bone stone, bronze, and iron were developed."},{"id":"s18","text":"Around 7, 500 years ago. farmers in Mesopotamia developed simple irrigation systems."},{"id":"s19","text":"By channeling water from streams onto their fields, farmers were able to settle in areas once thought to be unsuited to agriculture."},{"id":"s20","text":"In Mesopotamia and later in Egypt. people organized themselves and worked together to build themselves and worked together to build then as the Roman empire expanded, the Romans adapted the best agricultural methods of the people they conquered."},{"id":"s21","text":"They even wrote manuals about the farming techniques they observed in Africa be left unplanted, or fallow."},{"id":"s22","text":"This system preserved nutrients in the soil."},{"id":"s23","text":"So, and Asia, and Europe."},{"id":"s24","text":"By 2,000 years ago much of the them to land in Earth's population was reliant on agriculture."}]},{"label":"","sentences":[{"id":"s25","text":"In medieval times, European farmers adopted an open-field system of planting in which one field would be planted in spring, another in autumn. and one would be left unplanted, or fallow."},{"id":"s26","text":"This system preserved nutrients in the soil."},{"id":"s27","text":"So increasing crop production."},{"id":"s28","text":"Later in the 15th and 16th centuries."},{"id":"s29","text":"Explorers travelling to Africa, Asia and the Americas began to introduce new varieties of plants into Europe From the Americas, for example, they brought back agriculture products such as potatoes, tomatoes, maize and beans, which eventually became staple crops and an integral part of the European diet."}]},{"label":"","sentences":[{"id":"s30","text":"A period of major agricultural development began in the early 1700s for Great Britain and northern Europe."},{"id":"s31","text":"One of the most important of these developments was the horsedrawn seed drill, invented in England by Jethro Tull."},{"id":"s32","text":"Until that time, farmers sowed seeds by hand."},{"id":"s33","text":"Tull's invention made rows of holes for the seeds and dropped them into the holes thus greatly improving the speed and efficiency of the process by the end of the 18th century, seed drilling was widely practiced in many countries across Europe."}]},{"label":"","sentences":[{"id":"s34","text":"Along with new machines. there were several other important advances in farming methods."},{"id":"s35","text":"By selectively breeding their livestock-deliberately breeding animals with a certain combination of desirable qualities from chosen parent animals -farmers increased both the size of their herds and the productivity of their livestock."},{"id":"s36","text":"An early example of this is the Leicester sheep, an animal selectively bred in England for its quality meat and long, coarse wool."},{"id":"s37","text":"Then, in Austria in 1866."},{"id":"s38","text":"A monk and science teacher by the name of Gregor Mendel published his studies of heredity, which were the first to show how traits are passed from one generation of plants to the next."},{"id":"s39","text":"Mendel is widely recognised as the founder of the science of genetics, and his experiments paved the way for the selective breeding of plants and the improvement of crops through genetics"}]},{"label":"","sentences":[{"id":"s40","text":"Another major agricultural breakthrough came from the field of chemistry."},{"id":"s41","text":"For thousands of years, farmers had relied on natural fertiliser- materials such as animal or bird waste, wood ash, or ground bones to replenish or increase nutrients in the soil."},{"id":"s42","text":"Then, in the early 1800s, scientists discovered which elements were most essential to plant growth: nitrogen, phosphorus, and potassium."},{"id":"s43","text":"This led to the manufacture of chemical fertilisers based on nitrates and phosphates, which greatly increased crop yields."},{"id":"s44","text":"With the population of Europe doubling during the 1800s-from around 200 million at the beginning of the century to around 400 million mouths to feed at its end-farming had finally become big business."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–7","instructionsHtml":"Complete the notes below<br/>Choose ONE WORD AND/ OR A NUMBER from the passage for each answer<br/>Write your answers in boxes 1-7 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Farming in the ancient world","isHeading":true},{"text":" prehistoric time s - people collected wild plants, and {{Q1}} to get meat","isHeading":false},{"text":" 11,500 years ago - people began growing crops, probably {{Q2}} e.g. nice or com- people started to domesticate various types of animals.","isHeading":false},{"text":" creation of a 3 people started to domesticate various types of animals.","isHeading":false},{"text":" led to the exchange of goods and the beginnings of trade, which resulted in the emergence of cities and the growth of {{Q4}}","isHeading":false},{"text":" farmers gradually began using better {{Q5}} made from different materials","isHeading":false},{"text":"● systems of providing fields with a supply of {{Q6}}were invented in Mesopotamia","isHeading":false},{"text":"{{Q7}}years ago. a large proportion of people worldwide had become dependent on farming","isHeading":false},{"text":"Question 3: {{Q3}}","isHeading":false}]},{"type":"tfng","title":"Questions 8–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 12?<br/>In boxes 8-13 on your answer sheet write","items":[{"q":8,"text":"The Romans adapted their own farming methods for use in Africa and Asia."},{"q":9,"text":"The medieval open-field system increased food production by allowing European farmers to have crops growing continuously in all their fields"},{"q":10,"text":"European eating habits changed as a result of international exploration in the 15th and 16th centuries"},{"q":11,"text":"During the 18th century many European countries created their own versions of the seed drill."},{"q":12,"text":"Selective breeding methods helped European farmers to produce more animals"},{"q":13,"text":"Many farmers continued to use natural methods of fertilising their land, even after the development of chemical fertilisers"}]}],"answerKey":{"1":{"ans":["hunted"],"sents":["s4"],"note":"Người tiền sử hái lượm thực vật và săn bắn (hunted) để có thịt."},"2":{"ans":["cereals"],"sents":["s7"],"note":"Cây trồng sớm nhất có thể là lúa, ngô hoặc các loại ngũ cốc (cereals) tương tự."},"3":{"ans":["surplus"],"sents":["s10"],"note":"Tạo ra lượng lương thực dư thừa (surplus)."},"4":{"ans":["civilisations"],"sents":["s13"],"note":"Thành phố xuất hiện và toàn bộ các nền văn minh (civilisations) phát triển."},"5":{"ans":["tools"],"sents":["s17"],"note":"Cải tiến công cụ (tools) bằng xương, đá, đồng, sắt."},"6":{"ans":["water"],"sents":["s19"],"note":"Hệ thống dẫn nước (water) từ suối vào đồng ruộng."},"7":{"ans":["2,000"],"sents":["s24"],"note":"Khoảng 2.000 năm trước phần lớn dân số phụ thuộc nông nghiệp."},"8":{"ans":["FALSE"],"sents":["s20"],"note":"Người La Mã học theo phương pháp tốt nhất của các dân tộc bị chinh phục."},"9":{"ans":["FALSE"],"sents":["s25"],"note":"Một cánh đồng được để trống/bỏ hóa (fallow), không trồng liên tục tất cả."},"10":{"ans":["TRUE"],"sents":["s29"],"note":"Cây trồng từ châu Mỹ trở thành phần thiết yếu trong chế độ ăn châu Âu."},"11":{"ans":["NOT GIVEN"],"sents":["s33"],"note":"Bài chỉ nói gieo hạt bằng máy phổ biến, không nói các nước tự tạo phiên bản riêng."},"12":{"ans":["TRUE"],"sents":["s35"],"note":"Nhân giống chọn lọc giúp tăng quy mô đàn vật nuôi."},"13":{"ans":["NOT GIVEN"],"sents":["s41","s43"],"note":"Bài không nói nhiều nông dân vẫn tiếp tục dùng phân bón tự nhiên sau đó."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":false,"timerSeconds":1200,"topPill":"File 04 · Practice 6 · Q1–13","kicker":"04. Agriculture, Farming & Crops (Nông nghiệp & Cây trồng) · Practice 6 · Questions 1–13","title":"The growth of agriculture","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Some developments in Western agriculture from prehistory to the nineteenth century"}]},{"label":"","sentences":[{"id":"s2","text":"Agriculture is the art and science of cultivating the sol, growing crops and raising livestock."},{"id":"s3","text":"It includes the preparation of plant and animal products for people to use and their distribution to markets."}]},{"label":"","sentences":[{"id":"s4","text":"Before agriculture became widespread. prehistoric people spent most of their lives prehistoric people spent most of their lives animals and gathered wild plants."},{"id":"s5","text":"Then about 11,500 years ago, people gradually learned how to cultivate plants for food use and settled down to a life based on farming."},{"id":"s6","text":"Scholars are unsure why this shift to farming took place, but it may have occurred because of climate change."},{"id":"s7","text":"The earliest crop was most likely to have been rice, com, or similar types of cereals."},{"id":"s8","text":"At around the same time, people also began herding and breeding animals."},{"id":"s9","text":"Sheep and goats were probably domesticated first followed by cattle and pigs Eventually. people started keeping animals such as oxen for ploughing and transportation."}]},{"label":"","sentences":[{"id":"s10","text":"Agriculture enabled people to produce a surplus of food which could be eaten when crops failed or swapped for other goods."},{"id":"s11","text":"This exchange of goods was how trade began, and this in turn allowed people to work at other tasks unrelated to farming."},{"id":"s12","text":"Agriculture also kept formerly nomadic people near their fields and led to the establishment of permanent villages which became linked through trade."},{"id":"s13","text":"This development was so successful in some areas that cities emerged, and eventual entire civilisations arose."},{"id":"s14","text":"The earliest of these developed near the Tigriis and Euphrates rivers in Mesopotamianow Iraq -and along the River Nile in Egypt eventually spreading to Europe, Asia and beyond."},{"id":"s15","text":"For thousands of years, agricultural development was very slow."},{"id":"s16","text":"Farmers cultivated small plots of land by hand using axes to clear away trees and sticks to break up and till the soil."},{"id":"s17","text":"However, over time, improved farming tools of bone stone, bronze, and iron were developed."},{"id":"s18","text":"Around 7, 500 years ago. farmers in Mesopotamia developed simple irrigation systems."},{"id":"s19","text":"By channeling water from streams onto their fields, farmers were able to settle in areas once thought to be unsuited to agriculture."},{"id":"s20","text":"In Mesopotamia and later in Egypt. people organized themselves and worked together to build themselves and worked together to build then as the Roman empire expanded, the Romans adapted the best agricultural methods of the people they conquered."},{"id":"s21","text":"They even wrote manuals about the farming techniques they observed in Africa be left unplanted, or fallow."},{"id":"s22","text":"This system preserved nutrients in the soil."},{"id":"s23","text":"So, and Asia, and Europe."},{"id":"s24","text":"By 2,000 years ago much of the them to land in Earth's population was reliant on agriculture."}]},{"label":"","sentences":[{"id":"s25","text":"In medieval times, European farmers adopted an open-field system of planting in which one field would be planted in spring, another in autumn. and one would be left unplanted, or fallow."},{"id":"s26","text":"This system preserved nutrients in the soil."},{"id":"s27","text":"So increasing crop production."},{"id":"s28","text":"Later in the 15th and 16th centuries."},{"id":"s29","text":"Explorers travelling to Africa, Asia and the Americas began to introduce new varieties of plants into Europe From the Americas, for example, they brought back agriculture products such as potatoes, tomatoes, maize and beans, which eventually became staple crops and an integral part of the European diet."}]},{"label":"","sentences":[{"id":"s30","text":"A period of major agricultural development began in the early 1700s for Great Britain and northern Europe."},{"id":"s31","text":"One of the most important of these developments was the horsedrawn seed drill, invented in England by Jethro Tull."},{"id":"s32","text":"Until that time, farmers sowed seeds by hand."},{"id":"s33","text":"Tull's invention made rows of holes for the seeds and dropped them into the holes thus greatly improving the speed and efficiency of the process by the end of the 18th century, seed drilling was widely practiced in many countries across Europe."}]},{"label":"","sentences":[{"id":"s34","text":"Along with new machines. there were several other important advances in farming methods."},{"id":"s35","text":"By selectively breeding their livestock-deliberately breeding animals with a certain combination of desirable qualities from chosen parent animals -farmers increased both the size of their herds and the productivity of their livestock."},{"id":"s36","text":"An early example of this is the Leicester sheep, an animal selectively bred in England for its quality meat and long, coarse wool."},{"id":"s37","text":"Then, in Austria in 1866."},{"id":"s38","text":"A monk and science teacher by the name of Gregor Mendel published his studies of heredity, which were the first to show how traits are passed from one generation of plants to the next."},{"id":"s39","text":"Mendel is widely recognised as the founder of the science of genetics, and his experiments paved the way for the selective breeding of plants and the improvement of crops through genetics"}]},{"label":"","sentences":[{"id":"s40","text":"Another major agricultural breakthrough came from the field of chemistry."},{"id":"s41","text":"For thousands of years, farmers had relied on natural fertiliser- materials such as animal or bird waste, wood ash, or ground bones to replenish or increase nutrients in the soil."},{"id":"s42","text":"Then, in the early 1800s, scientists discovered which elements were most essential to plant growth: nitrogen, phosphorus, and potassium."},{"id":"s43","text":"This led to the manufacture of chemical fertilisers based on nitrates and phosphates, which greatly increased crop yields."},{"id":"s44","text":"With the population of Europe doubling during the 1800s-from around 200 million at the beginning of the century to around 400 million mouths to feed at its end-farming had finally become big business."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–7","instructionsHtml":"Complete the notes below<br/>Choose ONE WORD AND/ OR A NUMBER from the passage for each answer<br/>Write your answers in boxes 1-7 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Farming in the ancient world","isHeading":true},{"text":" prehistoric time s - people collected wild plants, and {{Q1}} to get meat","isHeading":false},{"text":" 11,500 years ago - people began growing crops, probably {{Q2}} e.g. nice or com- people started to domesticate various types of animals.","isHeading":false},{"text":" creation of a 3 people started to domesticate various types of animals.","isHeading":false},{"text":" led to the exchange of goods and the beginnings of trade, which resulted in the emergence of cities and the growth of {{Q4}}","isHeading":false},{"text":" farmers gradually began using better {{Q5}} made from different materials","isHeading":false},{"text":"● systems of providing fields with a supply of {{Q6}}were invented in Mesopotamia","isHeading":false},{"text":"{{Q7}}years ago. a large proportion of people worldwide had become dependent on farming","isHeading":false},{"text":"Question 3: {{Q3}}","isHeading":false}]},{"type":"tfng","title":"Questions 8–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 12?<br/>In boxes 8-13 on your answer sheet write","items":[{"q":8,"text":"The Romans adapted their own farming methods for use in Africa and Asia."},{"q":9,"text":"The medieval open-field system increased food production by allowing European farmers to have crops growing continuously in all their fields"},{"q":10,"text":"European eating habits changed as a result of international exploration in the 15th and 16th centuries"},{"q":11,"text":"During the 18th century many European countries created their own versions of the seed drill."},{"q":12,"text":"Selective breeding methods helped European farmers to produce more animals"},{"q":13,"text":"Many farmers continued to use natural methods of fertilising their land, even after the development of chemical fertilisers"}]}],"answerKey":{"1":{"ans":["hunted"],"sents":["s4"],"note":"Người tiền sử hái lượm thực vật và săn bắn (hunted) để có thịt."},"2":{"ans":["cereals"],"sents":["s7"],"note":"Cây trồng sớm nhất có thể là lúa, ngô hoặc các loại ngũ cốc (cereals) tương tự."},"3":{"ans":["surplus"],"sents":["s10"],"note":"Tạo ra lượng lương thực dư thừa (surplus)."},"4":{"ans":["civilisations"],"sents":["s13"],"note":"Thành phố xuất hiện và toàn bộ các nền văn minh (civilisations) phát triển."},"5":{"ans":["tools"],"sents":["s17"],"note":"Cải tiến công cụ (tools) bằng xương, đá, đồng, sắt."},"6":{"ans":["water"],"sents":["s19"],"note":"Hệ thống dẫn nước (water) từ suối vào đồng ruộng."},"7":{"ans":["2,000"],"sents":["s24"],"note":"Khoảng 2.000 năm trước phần lớn dân số phụ thuộc nông nghiệp."},"8":{"ans":["FALSE"],"sents":["s20"],"note":"Người La Mã học theo phương pháp tốt nhất của các dân tộc bị chinh phục."},"9":{"ans":["FALSE"],"sents":["s25"],"note":"Một cánh đồng được để trống/bỏ hóa (fallow), không trồng liên tục tất cả."},"10":{"ans":["TRUE"],"sents":["s29"],"note":"Cây trồng từ châu Mỹ trở thành phần thiết yếu trong chế độ ăn châu Âu."},"11":{"ans":["NOT GIVEN"],"sents":["s33"],"note":"Bài chỉ nói gieo hạt bằng máy phổ biến, không nói các nước tự tạo phiên bản riêng."},"12":{"ans":["TRUE"],"sents":["s35"],"note":"Nhân giống chọn lọc giúp tăng quy mô đàn vật nuôi."},"13":{"ans":["NOT GIVEN"],"sents":["s41","s43"],"note":"Bài không nói nhiều nông dân vẫn tiếp tục dùng phân bón tự nhiên sau đó."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_04_p06","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

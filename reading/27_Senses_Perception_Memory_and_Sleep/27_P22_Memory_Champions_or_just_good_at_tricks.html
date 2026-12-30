@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeconds":1200,"topPill":"File 27 · Practice 22 · Q27–40","kicker":"27. Senses, Perception, Memory & Sleep (Giác quan, Nhận thức, Trí nhớ & Giấc ngủ) · Practice 22 · Questions 27–40 · Đáp án chờ cập nhật","title":"Memory Champions … or just good at tricks","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The Examinations School at Oxford University is where, last August, 34 contestants gathered at the World Memory Championships."},{"id":"s2","text":"It is an impressive historical venue, known for its austere yet grandiose setting of oak-paneled rooms, large Gothic windows, and looming portraits of eminent dukes and earls."},{"id":"s3","text":"It is here that generations of Oxford students have been tested in their final exams on their memory and knowledge, and it is here that these contestants were challenged to demonstrate their exceptional mnemonic abilities."},{"id":"s4","text":"Reciting poems, memorizing digit sequences, and recalling faces from photographs are just a few of the tasks that test the limits of human memory in this competitive setting."}]},{"label":"B","sentences":[{"id":"s5","text":"They are using a technique known as the loci method, reportedly originating in 477 BC with the Greek poet Simonides of Ceos."},{"id":"s6","text":"He was able to memorize the guest list at a dinner by closing his eyes and recalling each individual around the table."},{"id":"s7","text":"The loci method, which was rediscovered and popularized by Simonides, has become an integral part of historical and modern memory training."},{"id":"s8","text":"This method involves associating items to be remembered with specific physical locations, creating"},{"id":"s9","text":"a mental map that facilitates recall."},{"id":"s10","text":"After Simonides's discovery, the loci method became widely embraced across ancient Greece, serving as a fundamental technique for orators and scholars."},{"id":"s11","text":"It was so effective that it was incorporated into educational curricula and became a cornerstone of rhetorical training."},{"id":"s12","text":"Aristotle wrote favorably about it, recognizing its value and effectiveness."},{"id":"s13","text":"Later,"},{"id":"s14","text":"a number of treatises on the art of memory were published in Rome, further cementing its importance and utility in memory training."},{"id":"s15","text":"This method not only aids in memorization but also enhances the ability to retrieve information by navigating through these mental loci, effectively walking through a structured memory palace."}]},{"label":"C","sentences":[{"id":"s16","text":"One memory champion, Ed Cooke, can memorize the order of ten decks of playing cards in less than one hour or one deck of cards in less than one minute."},{"id":"s17","text":"Psychologists Elizabeth Valentine and John Wilding have teamed up with Eleanor Maguire to study how memory champions like Cooke operate differently from average individuals."},{"id":"s18","text":"Their collaboration aims to explore the neural underpinnings that might explain the exceptional memory skills exhibited by competitors in highpressure environments such as memory championships."},{"id":"s19","text":"When the researchers analyzed the brain scans from the number memorization, they found that the memory champions were activating some brain regions that were different from those the control subjects were using."},{"id":"s20","text":"These regions are known to be involved in visual memory and spatial navigation."}]},{"label":"D","sentences":[{"id":"s21","text":"To enable himself to memorize quickly, Ed Cooke has memorized a specific human being, verb, and object that he associates with every card in the deck."},{"id":"s22","text":"This detailed and highly personalized system allows him to rapidly encode and decode information during competitions."},{"id":"s23","text":"When Cooke commits a deck to memory, he does it three cards in one go, with every three-card group forming a composite picture of a person doing something to an object."},{"id":"s24","text":"This method not only enhances the memorization process but also makes the recall process faster and more efficient."},{"id":"s25","text":"He then places those images along a specific familiar path in his mind, creating a vivid mental journey that he can"},{"id":"s26","text":"easily traverse."},{"id":"s27","text":"When it comes to recall, Cooke takes a mental walk along his route and translates the images into cards, effectively and efficiently converting his vivid mental images back into the specific order of the deck."},{"id":"s28","text":"This innovative approach to memory exercises showcases the extraordinary capabilities of mental athletes and the sophisticated strategies they employ to achieve their remarkable feats."}]},{"label":"E","sentences":[{"id":"s29","text":"The term 'photographic memory' is frequently used to describe people with exceptional recall."},{"id":"s30","text":"Yet, most researchers agree there is no proof that such a memory truly exists."},{"id":"s31","text":"If it is indeed a myth, it highlights how learned strategies are often more effective than natural talent."},{"id":"s32","text":"The belief in 'photographic memory' remains a point of contention among the public and scientists alike."},{"id":"s33","text":"Despite the absence of solid scientific evidence, this myth endures, reflecting how society’s fascination with remarkable memory tends to ignore the practical techniques and training that genuinely drive mnemonic success."}]},{"label":"F","sentences":[{"id":"s34","text":"The most renowned of the naturals was the Russian journalist S.V."},{"id":"s35","text":"Shereshevski, who could remember long sequences of numbers learned decades before, as well as poems, strings of meaningless syllables, and nearly anything else he was asked to recall."},{"id":"s36","text":"Shereshevski also experienced synesthesia, a rare sensory condition where the senses are interconnected, which significantly improved his memorization ability."},{"id":"s37","text":"His skills were not limited to these accomplishments; his remarkable memory covered an almost endless range of information, making him a figure of great interest and study."},{"id":"s38","text":"This synesthetic trait not only made his memorization tasks easier but also more vivid and long-lasting."},{"id":"s39","text":"His case has been extensively examined, as it offers deep insights into the potential of human memory when enhanced by neurological variations."}]},{"label":"G","sentences":[{"id":"s40","text":"K.Anders Ericsson, a well-known psychologist, claims that anyone can develop memory abilities comparable to those of memory champions through consistent practice and proper techniques."},{"id":"s41","text":"During two years of experimentation, S.V. increased his ability to recall numbers from seven to over eighty."},{"id":"s42","text":"This study led Ericsson to conclude that there is no such thing as an innately superior memory."},{"id":"s43","text":"When he revisited original case reports of natural memorizers, he discovered that their remarkable abilities were actually based on the use of specific techniques — sometimes unconsciously — combined with extensive practice."},{"id":"s44","text":"Strategists are usually outstanding at remembering only certain kinds of material, whereas naturals exhibit strong memory across many types of tasks and can retain those memories more easily."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–32","instructionsHtml":"Reading Passage 3 has seven paragraphs, A-G.<br/>Which paragraph contains the following information?","colHeader":"Information","letters":["A","B","C","D","E","F","G"],"items":[{"q":27,"text":"a description of how a contestant remembers complex sequences"},{"q":28,"text":"an example of how one person’s memory was improved over time"},{"q":29,"text":"a description of a memorizing competition"},{"q":30,"text":"a commonly held belief about memory that many experts say is unproven"},{"q":31,"text":"a reference to the first recorded use of memorizing through location"},{"q":32,"text":"a reference to an unusual condition which results in improved memory"}]},{"type":"rich_completion","title":"Questions 33–36","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN THREE WORDS from the passage for each answer. Using visual imagery and spatial navigation to remember numbers are investigated and explained. A {{Q33}} , an action, and a thing are assigned to consecutive cards in the pack. Combining these images allows Cooke to memorise {{Q34}} at a time. The mind pictures are then positioned on a. {{Q35}} The pack of cards is remembered by going for a {{Q36}} While the pictures are converted back into cards.","isHeading":false}]},{"type":"matching_matrix","title":"Questions 37–40","instructionsHtml":"Complete each sentence with the correct ending, A-F, below.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F"],"items":[{"q":37,"text":"Valentine, Wilding and Maguire’s experiment shows that the memory Contestants ________"},{"q":38,"text":"After Simonides discovered the loci method in 477 BC, it was ________"},{"q":39,"text":"According to Valentine and Wilding, natural memorisers are better than strategic memorisers at ________"},{"q":40,"text":"According to K. Anders Ericson, Shereshevski’s skills were ________"}],"boxTitle":"List of Options","boxItems":[{"k":"A","t":"used mainly for educational purposes."},{"k":"B","t":"activated brain areas associated with visual and spatial memory."},{"k":"C","t":"became widespread in ancient Greece for memorizing speeches and texts."},{"k":"D","t":"the result of techniques and extensive practice."},{"k":"E","t":"retaining a wide variety of tasks."},{"k":"F","t":"benefited from additional cognitive abilities."}]}],"answerKey":{"27":{"ans":["D"],"sents":["s21","s23","s25"],"note":"Đoạn D mô tả chi tiết cách Ed Cooke ghi nhớ thứ tự cả bộ bài."},"28":{"ans":["G"],"sents":["s41"],"note":"Đoạn G nêu ví dụ sau hai năm thử nghiệm, khả năng nhớ số tăng từ 7 lên hơn 80."},"29":{"ans":["A"],"sents":["s1","s4"],"note":"Đoạn A mô tả cuộc thi Giải vô địch Trí nhớ Thế giới tại Đại học Oxford."},"30":{"ans":["E"],"sents":["s29","s30"],"note":"Đoạn E đề cập quan niệm trí nhớ chụp ảnh mà giới nghiên cứu đồng ý là chưa có bằng chứng."},"31":{"ans":["B"],"sents":["s5","s6"],"note":"Đoạn B nhắc đến nguồn gốc phương pháp loci năm 477 TCN gắn với Simonides."},"32":{"ans":["F"],"sents":["s36"],"note":"Đoạn F đề cập chứng cảm giác kèm (synesthesia) giúp tăng cường trí nhớ đáng kể."},"33":{"ans":["human being"],"sents":["s21"],"note":"Cooke gán một con người, động từ và đồ vật cho mỗi lá bài."},"34":{"ans":["three cards"],"sents":["s23"],"note":"Anh ghi nhớ theo từng nhóm ba lá bài một lúc."},"35":{"ans":["familiar path","specific familiar path"],"sents":["s25"],"note":"Các hình ảnh được đặt dọc theo một con đường quen thuộc trong tâm trí."},"36":{"ans":["mental walk"],"sents":["s27"],"note":"Khi nhớ lại, anh đi dạo trong tâm trí dọc lộ trình đó và dịch hình ảnh thành lá bài."},"37":{"ans":["B"],"sents":["s19","s20"],"note":"Thí nghiệm quét não cho thấy các thí sinh kích hoạt vùng não thị giác và không gian."},"38":{"ans":["C"],"sents":["s10","s11"],"note":"Phương pháp loci được phổ biến rộng rãi ở Hy Lạp cổ đại để học thuộc diễn văn."},"39":{"ans":["E"],"sents":["s44"],"note":"Người nhớ bẩm sinh giỏi ở nhiều loại nhiệm vụ và dễ lưu giữ ký ức hơn."},"40":{"ans":["D"],"sents":["s43"],"note":"Ericsson phát hiện khả năng siêu phàm bắt nguồn từ kỹ thuật và sự luyện tập lâu dài."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":false,"timerSeconds":1200,"topPill":"File 27 · Practice 22 · Q27–40","kicker":"27. Senses, Perception, Memory & Sleep (Giác quan, Nhận thức, Trí nhớ & Giấc ngủ) · Practice 22 · Questions 27–40","title":"Memory Champions … or just good at tricks","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The Examinations School at Oxford University is where, last August, 34 contestants gathered at the World Memory Championships."},{"id":"s2","text":"It is an impressive historical venue, known for its austere yet grandiose setting of oak-paneled rooms, large Gothic windows, and looming portraits of eminent dukes and earls."},{"id":"s3","text":"It is here that generations of Oxford students have been tested in their final exams on their memory and knowledge, and it is here that these contestants were challenged to demonstrate their exceptional mnemonic abilities."},{"id":"s4","text":"Reciting poems, memorizing digit sequences, and recalling faces from photographs are just a few of the tasks that test the limits of human memory in this competitive setting."}]},{"label":"B","sentences":[{"id":"s5","text":"They are using a technique known as the loci method, reportedly originating in 477 BC with the Greek poet Simonides of Ceos."},{"id":"s6","text":"He was able to memorize the guest list at a dinner by closing his eyes and recalling each individual around the table."},{"id":"s7","text":"The loci method, which was rediscovered and popularized by Simonides, has become an integral part of historical and modern memory training."},{"id":"s8","text":"This method involves associating items to be remembered with specific physical locations, creating"},{"id":"s9","text":"a mental map that facilitates recall."},{"id":"s10","text":"After Simonides's discovery, the loci method became widely embraced across ancient Greece, serving as a fundamental technique for orators and scholars."},{"id":"s11","text":"It was so effective that it was incorporated into educational curricula and became a cornerstone of rhetorical training."},{"id":"s12","text":"Aristotle wrote favorably about it, recognizing its value and effectiveness."},{"id":"s13","text":"Later,"},{"id":"s14","text":"a number of treatises on the art of memory were published in Rome, further cementing its importance and utility in memory training."},{"id":"s15","text":"This method not only aids in memorization but also enhances the ability to retrieve information by navigating through these mental loci, effectively walking through a structured memory palace."}]},{"label":"C","sentences":[{"id":"s16","text":"One memory champion, Ed Cooke, can memorize the order of ten decks of playing cards in less than one hour or one deck of cards in less than one minute."},{"id":"s17","text":"Psychologists Elizabeth Valentine and John Wilding have teamed up with Eleanor Maguire to study how memory champions like Cooke operate differently from average individuals."},{"id":"s18","text":"Their collaboration aims to explore the neural underpinnings that might explain the exceptional memory skills exhibited by competitors in highpressure environments such as memory championships."},{"id":"s19","text":"When the researchers analyzed the brain scans from the number memorization, they found that the memory champions were activating some brain regions that were different from those the control subjects were using."},{"id":"s20","text":"These regions are known to be involved in visual memory and spatial navigation."}]},{"label":"D","sentences":[{"id":"s21","text":"To enable himself to memorize quickly, Ed Cooke has memorized a specific human being, verb, and object that he associates with every card in the deck."},{"id":"s22","text":"This detailed and highly personalized system allows him to rapidly encode and decode information during competitions."},{"id":"s23","text":"When Cooke commits a deck to memory, he does it three cards in one go, with every three-card group forming a composite picture of a person doing something to an object."},{"id":"s24","text":"This method not only enhances the memorization process but also makes the recall process faster and more efficient."},{"id":"s25","text":"He then places those images along a specific familiar path in his mind, creating a vivid mental journey that he can"},{"id":"s26","text":"easily traverse."},{"id":"s27","text":"When it comes to recall, Cooke takes a mental walk along his route and translates the images into cards, effectively and efficiently converting his vivid mental images back into the specific order of the deck."},{"id":"s28","text":"This innovative approach to memory exercises showcases the extraordinary capabilities of mental athletes and the sophisticated strategies they employ to achieve their remarkable feats."}]},{"label":"E","sentences":[{"id":"s29","text":"The term 'photographic memory' is frequently used to describe people with exceptional recall."},{"id":"s30","text":"Yet, most researchers agree there is no proof that such a memory truly exists."},{"id":"s31","text":"If it is indeed a myth, it highlights how learned strategies are often more effective than natural talent."},{"id":"s32","text":"The belief in 'photographic memory' remains a point of contention among the public and scientists alike."},{"id":"s33","text":"Despite the absence of solid scientific evidence, this myth endures, reflecting how society’s fascination with remarkable memory tends to ignore the practical techniques and training that genuinely drive mnemonic success."}]},{"label":"F","sentences":[{"id":"s34","text":"The most renowned of the naturals was the Russian journalist S.V."},{"id":"s35","text":"Shereshevski, who could remember long sequences of numbers learned decades before, as well as poems, strings of meaningless syllables, and nearly anything else he was asked to recall."},{"id":"s36","text":"Shereshevski also experienced synesthesia, a rare sensory condition where the senses are interconnected, which significantly improved his memorization ability."},{"id":"s37","text":"His skills were not limited to these accomplishments; his remarkable memory covered an almost endless range of information, making him a figure of great interest and study."},{"id":"s38","text":"This synesthetic trait not only made his memorization tasks easier but also more vivid and long-lasting."},{"id":"s39","text":"His case has been extensively examined, as it offers deep insights into the potential of human memory when enhanced by neurological variations."}]},{"label":"G","sentences":[{"id":"s40","text":"K.Anders Ericsson, a well-known psychologist, claims that anyone can develop memory abilities comparable to those of memory champions through consistent practice and proper techniques."},{"id":"s41","text":"During two years of experimentation, S.V. increased his ability to recall numbers from seven to over eighty."},{"id":"s42","text":"This study led Ericsson to conclude that there is no such thing as an innately superior memory."},{"id":"s43","text":"When he revisited original case reports of natural memorizers, he discovered that their remarkable abilities were actually based on the use of specific techniques — sometimes unconsciously — combined with extensive practice."},{"id":"s44","text":"Strategists are usually outstanding at remembering only certain kinds of material, whereas naturals exhibit strong memory across many types of tasks and can retain those memories more easily."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–32","instructionsHtml":"Reading Passage 3 has seven paragraphs, A-G.<br/>Which paragraph contains the following information?","colHeader":"Information","letters":["A","B","C","D","E","F","G"],"items":[{"q":27,"text":"a description of how a contestant remembers complex sequences"},{"q":28,"text":"an example of how one person’s memory was improved over time"},{"q":29,"text":"a description of a memorizing competition"},{"q":30,"text":"a commonly held belief about memory that many experts say is unproven"},{"q":31,"text":"a reference to the first recorded use of memorizing through location"},{"q":32,"text":"a reference to an unusual condition which results in improved memory"}]},{"type":"rich_completion","title":"Questions 33–36","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN THREE WORDS from the passage for each answer. Using visual imagery and spatial navigation to remember numbers are investigated and explained. A {{Q33}} , an action, and a thing are assigned to consecutive cards in the pack. Combining these images allows Cooke to memorise {{Q34}} at a time. The mind pictures are then positioned on a. {{Q35}} The pack of cards is remembered by going for a {{Q36}} While the pictures are converted back into cards.","isHeading":false}]},{"type":"matching_matrix","title":"Questions 37–40","instructionsHtml":"Complete each sentence with the correct ending, A-F, below.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F"],"items":[{"q":37,"text":"Valentine, Wilding and Maguire’s experiment shows that the memory Contestants ________"},{"q":38,"text":"After Simonides discovered the loci method in 477 BC, it was ________"},{"q":39,"text":"According to Valentine and Wilding, natural memorisers are better than strategic memorisers at ________"},{"q":40,"text":"According to K. Anders Ericson, Shereshevski’s skills were ________"}],"boxTitle":"List of Options","boxItems":[{"k":"A","t":"used mainly for educational purposes."},{"k":"B","t":"activated brain areas associated with visual and spatial memory."},{"k":"C","t":"became widespread in ancient Greece for memorizing speeches and texts."},{"k":"D","t":"the result of techniques and extensive practice."},{"k":"E","t":"retaining a wide variety of tasks."},{"k":"F","t":"benefited from additional cognitive abilities."}]}],"answerKey":{"27":{"ans":["D"],"sents":["s21","s23","s25"],"note":"Đoạn D mô tả chi tiết cách Ed Cooke ghi nhớ thứ tự cả bộ bài."},"28":{"ans":["G"],"sents":["s41"],"note":"Đoạn G nêu ví dụ sau hai năm thử nghiệm, khả năng nhớ số tăng từ 7 lên hơn 80."},"29":{"ans":["A"],"sents":["s1","s4"],"note":"Đoạn A mô tả cuộc thi Giải vô địch Trí nhớ Thế giới tại Đại học Oxford."},"30":{"ans":["E"],"sents":["s29","s30"],"note":"Đoạn E đề cập quan niệm trí nhớ chụp ảnh mà giới nghiên cứu đồng ý là chưa có bằng chứng."},"31":{"ans":["B"],"sents":["s5","s6"],"note":"Đoạn B nhắc đến nguồn gốc phương pháp loci năm 477 TCN gắn với Simonides."},"32":{"ans":["F"],"sents":["s36"],"note":"Đoạn F đề cập chứng cảm giác kèm (synesthesia) giúp tăng cường trí nhớ đáng kể."},"33":{"ans":["human being"],"sents":["s21"],"note":"Cooke gán một con người, động từ và đồ vật cho mỗi lá bài."},"34":{"ans":["three cards"],"sents":["s23"],"note":"Anh ghi nhớ theo từng nhóm ba lá bài một lúc."},"35":{"ans":["familiar path","specific familiar path"],"sents":["s25"],"note":"Các hình ảnh được đặt dọc theo một con đường quen thuộc trong tâm trí."},"36":{"ans":["mental walk"],"sents":["s27"],"note":"Khi nhớ lại, anh đi dạo trong tâm trí dọc lộ trình đó và dịch hình ảnh thành lá bài."},"37":{"ans":["B"],"sents":["s19","s20"],"note":"Thí nghiệm quét não cho thấy các thí sinh kích hoạt vùng não thị giác và không gian."},"38":{"ans":["C"],"sents":["s10","s11"],"note":"Phương pháp loci được phổ biến rộng rãi ở Hy Lạp cổ đại để học thuộc diễn văn."},"39":{"ans":["E"],"sents":["s44"],"note":"Người nhớ bẩm sinh giỏi ở nhiều loại nhiệm vụ và dễ lưu giữ ký ức hơn."},"40":{"ans":["D"],"sents":["s43"],"note":"Ericsson phát hiện khả năng siêu phàm bắt nguồn từ kỹ thuật và sự luyện tập lâu dài."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p22","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeconds":1200,"topPill":"File 02 · Practice 1 · Q1–13","kicker":"02. Travel, Tourism & Exploration (Du lịch & Thám hiểm) · Practice 1 · Questions 1–13 · Đáp án chờ cập nhật","title":"Bondi","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Bondi is Australia's most famous beach, but how did this come about?"}]},{"label":"","sentences":[{"id":"s2","text":"Australians have not always valued the beach landscape."},{"id":"s3","text":"Until the end of the 19th century, it was the desert interior that stirred the settlers’ imagination."},{"id":"s4","text":"The visual image of Australia was based on stories of explorers searching in the dry red centre for an inland sea, of men driving cattle vast distances, or shearing sheep in hot dusty sheds."},{"id":"s5","text":"It was a cultural myth, in a landscape developed in hardship and tragedy."}]},{"label":"","sentences":[{"id":"s6","text":"Before the British settlement, there had been a strong traditional connection to the coast among Aboriginal people, the indigenous inhabitants of Australia, and evidence of this connection can still be seen."},{"id":"s7","text":"In 1788 Governor Phillip, who established the first British settlement on the eastern coast of Australia, estimated that there were approximately 1,500 Aboriginal people living within a 10-mile radius of Sydney Harbour."},{"id":"s8","text":"But by the 1820s the local Aboriginal population had largely disappeared as a result of contact with the diseases brought by the settlers."}]},{"label":"","sentences":[{"id":"s9","text":"In the minds of the new settlers, Aboriginal culture would come to be predominantly associated with the inland desert."},{"id":"s10","text":"The cultural associations that formed around Australia’s beach landscape would, in turn, be almost entirely European in nature."},{"id":"s11","text":"Compared with the ‘ancient’ and bicultural mythology of Australia’s interior, its beach culture would be depicted as being wholly modern and Western."}]},{"label":"","sentences":[{"id":"s12","text":"At the end of the 19th century, the beach emerged in art and literature as an alternative cultural landscape to the mythology of the interior."},{"id":"s13","text":"The two settings were similar in that they shared an idea of purity because of their association with nature, but otherwise they represented vastly different qualities."},{"id":"s14","text":"The interior of the country represented hard work and suffering, while the coast evoked images of health, leisure, and egalitarianism."}]},{"label":"","sentences":[{"id":"s15","text":"In Britain, the association of beaches with health received royal blessing in 1783 when a prominent member of the royal family attended the health spas at Brighton Beach on the English coast, and built a pavilion there."},{"id":"s16","text":"With its entertainment, hotels, and weekend villas, Brighton became the model for beaches throughout Britain’s colonies."},{"id":"s17","text":"Reflecting the English resort’s influence, seven Sydney beach suburbs still have a Brighton Street."},{"id":"s18","text":"Sydney’s beach suburbs, rising to prominence in the late 19th century, shared Brighton’s association with health."},{"id":"s19","text":"The perception of the city’s beaches as places of purity and well-being was strengthened by contrast with the increasingly polluted city centre."}]},{"label":"","sentences":[{"id":"s20","text":"By the end of the 19th century, Sydney’s beaches had begun to differ in their socio-economic characteristics."},{"id":"s21","text":"The beach in the suburb of Coogee was the first ocean beach to become accessible by tram from the city."},{"id":"s22","text":"Promoted as a garden suburb, Coogee became a recreational meeting place for the city’s middle class."},{"id":"s23","text":"The suburb of Manly, with its beach and esplanade, copied the British resort model, and attracted the city’s wealthy class living in the northern suburbs as well as holiday-makers from farms in the countryside."}]},{"label":"","sentences":[{"id":"s24","text":"The suburb of Bondi was developed after Coogee and Manly and took on a character distinct from the city’s other beach suburbs."},{"id":"s25","text":"With the extension of the tramline to Bondi in the 1890s, a number of substantial properties were built there."},{"id":"s26","text":"Property developers, expecting continued middle-class development, subdivided the area into house-sized plots."},{"id":"s27","text":"However, a sudden demand for housing in the first decade of the 20th century saw the plans for houses put aside, and investors built blocks of flats instead."},{"id":"s28","text":"A treeless plain of red-roofed apartments began to spread its way across Bondi."},{"id":"s29","text":"Built with cheap local bricks, the size and quality of the apartments were generally more modest than those in neighbouring suburbs, and quickly attracted a population of rent-paying, working-class tenants."}]},{"label":"","sentences":[{"id":"s30","text":"With tram access extended all the way to the beach, Bondi also became the most accessible ocean beach to people living in the inner city, who were mostly working class."},{"id":"s31","text":"The pleasures of the sun, sea and surf were not only for the wealthy, but free to all."},{"id":"s32","text":"The Australian notion of beaches as places of social equality became established, and Bondi exemplified this precisely."}]},{"label":"","sentences":[{"id":"s33","text":"Bondi’s status as a working-class suburb began to change in the 1950s."},{"id":"s34","text":"The suburb and its beach first came to international attention in 1954 when Queen Elizabeth of England and her husband Prince Philip attended a surf carnival there."},{"id":"s35","text":"Since then, Bondi has become one of Sydney’s most used sites for large-scale public events."},{"id":"s36","text":"The film industry quickly built on the fame that Bondi Beach acquired as a result of the surf carnival, and since then it has been the location of many Australian films."},{"id":"s37","text":"With the expanding use of Bondi as a media setting, the suburb became home to a community of artists as well as film and television workers."},{"id":"s38","text":"Since the 1970s, Bondi has become the almost inevitable backdrop for any artistic or commercial project in Sydney that requires a beach setting."},{"id":"s39","text":"Bondi is now famous simply for being famous."}]},{"label":"","sentences":[{"id":"s40","text":"In the preparations for the 2000 Olympic Games, Bondi was nominated to host the 10,000-seat beach volleyball stadium."},{"id":"s41","text":"Some people in the Bondi community did not support the proposal because of concerns for the environment, but the opposition was dismissed by the Olympics Organising Committee."},{"id":"s42","text":"There were good practical reasons for the Committee to support Bondi’s hosting of the event, but the main reason the Committee insisted the stadium be built there was the international expectation that Bondi, as Australia’s best-known beach, would be the stadium’s scenic backdrop."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"Bondi Beach has been popular since the arrival of the first British settlers in Australia."},{"q":2,"text":"Aborigines in the centre of Australia had a different culture from those on the coast."},{"q":3,"text":"Contemporary Australian beach culture reflects Aboriginal traditions."},{"q":4,"text":"At the end of the 19th century, some parts of Australia were associated with a difficult lifestyle."},{"q":5,"text":"Sydney’s beach suburbs were influenced by a seaside town in England."},{"q":6,"text":"At the end of the 19th century, Sydney’s beaches were regarded as unhealthy places to be."}]},{"type":"short_answer","title":"Questions 7–13","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","items":[{"q":7,"text":"What form of public transport could people use to get to the beach at the end of the 19th century?"},{"q":8,"text":"Which beachside suburb was popular with people from rural areas?"},{"q":9,"text":"Which suburb helped to meet the needs of Sydney’s accommodation shortage?"},{"q":10,"text":"When did British royalty visit Bondi?"},{"q":11,"text":"Which industry is Bondi now associated with?"},{"q":12,"text":"What sporting event at the 2000 Olympic Games was held at Bondi?"},{"q":13,"text":"What did people think could be damaged by building a stadium on Bondi Beach?"}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2","s3"],"note":"Mãi đến cuối thế kỷ 19, người định cư Úc vẫn chuộng vùng sa mạc nội địa hơn cảnh biển."},"2":{"ans":["NOT GIVEN"],"sents":["s6","s9"],"note":"Bài chỉ nói người định cư liên tưởng văn hóa thổ dân với sa mạc, không so sánh hai nền văn hóa thực tế."},"3":{"ans":["FALSE"],"sents":["s10","s11"],"note":"Văn hóa biển Úc gần như hoàn toàn mang tính châu Âu, hiện đại và phương Tây."},"4":{"ans":["TRUE"],"sents":["s14"],"note":"Vùng nội địa Úc gắn liền với lao động cực nhọc và đau khổ."},"5":{"ans":["TRUE"],"sents":["s16","s17","s18"],"note":"Các vùng ngoại ô ven biển Sydney chịu ảnh hưởng mô hình khu nghỉ dưỡng Brighton ở Anh."},"6":{"ans":["FALSE"],"sents":["s18","s19"],"note":"Các bãi biển Sydney được xem là nơi trong lành và tốt cho sức khỏe."},"7":{"ans":["tram"],"sents":["s21","s25"],"note":"Cuối thế kỷ 19, người dân có thể đi tàu điện (tram) đến bãi biển."},"8":{"ans":["Manly"],"sents":["s23"],"note":"Manly thu hút cả khách nghỉ mát từ các trang trại ở vùng nông thôn."},"9":{"ans":["Bondi"],"sents":["s24","s27"],"note":"Bondi chuyển từ nhà riêng sang xây các khu căn hộ đáp ứng nhu cầu nhà ở đột ngột."},"10":{"ans":["1954"],"sents":["s34"],"note":"Nữ hoàng Elizabeth và Hoàng thân Philip đến thăm Bondi năm 1954."},"11":{"ans":["film industry"],"sents":["s36"],"note":"Ngành công nghiệp điện ảnh (film industry) nhanh chóng gắn bó với danh tiếng của Bondi."},"12":{"ans":["beach volleyball"],"sents":["s40"],"note":"Bondi được chọn làm nơi tổ chức môn bóng chuyền bãi biển (beach volleyball) tại Olympic 2000."},"13":{"ans":["the environment"],"sents":["s41"],"note":"Một số người dân phản đối dự án vì lo ngại cho môi trường (the environment)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":false,"timerSeconds":1200,"topPill":"File 02 · Practice 1 · Q1–13","kicker":"02. Travel, Tourism & Exploration (Du lịch & Thám hiểm) · Practice 1 · Questions 1–13","title":"Bondi","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Bondi is Australia's most famous beach, but how did this come about?"}]},{"label":"","sentences":[{"id":"s2","text":"Australians have not always valued the beach landscape."},{"id":"s3","text":"Until the end of the 19th century, it was the desert interior that stirred the settlers’ imagination."},{"id":"s4","text":"The visual image of Australia was based on stories of explorers searching in the dry red centre for an inland sea, of men driving cattle vast distances, or shearing sheep in hot dusty sheds."},{"id":"s5","text":"It was a cultural myth, in a landscape developed in hardship and tragedy."}]},{"label":"","sentences":[{"id":"s6","text":"Before the British settlement, there had been a strong traditional connection to the coast among Aboriginal people, the indigenous inhabitants of Australia, and evidence of this connection can still be seen."},{"id":"s7","text":"In 1788 Governor Phillip, who established the first British settlement on the eastern coast of Australia, estimated that there were approximately 1,500 Aboriginal people living within a 10-mile radius of Sydney Harbour."},{"id":"s8","text":"But by the 1820s the local Aboriginal population had largely disappeared as a result of contact with the diseases brought by the settlers."}]},{"label":"","sentences":[{"id":"s9","text":"In the minds of the new settlers, Aboriginal culture would come to be predominantly associated with the inland desert."},{"id":"s10","text":"The cultural associations that formed around Australia’s beach landscape would, in turn, be almost entirely European in nature."},{"id":"s11","text":"Compared with the ‘ancient’ and bicultural mythology of Australia’s interior, its beach culture would be depicted as being wholly modern and Western."}]},{"label":"","sentences":[{"id":"s12","text":"At the end of the 19th century, the beach emerged in art and literature as an alternative cultural landscape to the mythology of the interior."},{"id":"s13","text":"The two settings were similar in that they shared an idea of purity because of their association with nature, but otherwise they represented vastly different qualities."},{"id":"s14","text":"The interior of the country represented hard work and suffering, while the coast evoked images of health, leisure, and egalitarianism."}]},{"label":"","sentences":[{"id":"s15","text":"In Britain, the association of beaches with health received royal blessing in 1783 when a prominent member of the royal family attended the health spas at Brighton Beach on the English coast, and built a pavilion there."},{"id":"s16","text":"With its entertainment, hotels, and weekend villas, Brighton became the model for beaches throughout Britain’s colonies."},{"id":"s17","text":"Reflecting the English resort’s influence, seven Sydney beach suburbs still have a Brighton Street."},{"id":"s18","text":"Sydney’s beach suburbs, rising to prominence in the late 19th century, shared Brighton’s association with health."},{"id":"s19","text":"The perception of the city’s beaches as places of purity and well-being was strengthened by contrast with the increasingly polluted city centre."}]},{"label":"","sentences":[{"id":"s20","text":"By the end of the 19th century, Sydney’s beaches had begun to differ in their socio-economic characteristics."},{"id":"s21","text":"The beach in the suburb of Coogee was the first ocean beach to become accessible by tram from the city."},{"id":"s22","text":"Promoted as a garden suburb, Coogee became a recreational meeting place for the city’s middle class."},{"id":"s23","text":"The suburb of Manly, with its beach and esplanade, copied the British resort model, and attracted the city’s wealthy class living in the northern suburbs as well as holiday-makers from farms in the countryside."}]},{"label":"","sentences":[{"id":"s24","text":"The suburb of Bondi was developed after Coogee and Manly and took on a character distinct from the city’s other beach suburbs."},{"id":"s25","text":"With the extension of the tramline to Bondi in the 1890s, a number of substantial properties were built there."},{"id":"s26","text":"Property developers, expecting continued middle-class development, subdivided the area into house-sized plots."},{"id":"s27","text":"However, a sudden demand for housing in the first decade of the 20th century saw the plans for houses put aside, and investors built blocks of flats instead."},{"id":"s28","text":"A treeless plain of red-roofed apartments began to spread its way across Bondi."},{"id":"s29","text":"Built with cheap local bricks, the size and quality of the apartments were generally more modest than those in neighbouring suburbs, and quickly attracted a population of rent-paying, working-class tenants."}]},{"label":"","sentences":[{"id":"s30","text":"With tram access extended all the way to the beach, Bondi also became the most accessible ocean beach to people living in the inner city, who were mostly working class."},{"id":"s31","text":"The pleasures of the sun, sea and surf were not only for the wealthy, but free to all."},{"id":"s32","text":"The Australian notion of beaches as places of social equality became established, and Bondi exemplified this precisely."}]},{"label":"","sentences":[{"id":"s33","text":"Bondi’s status as a working-class suburb began to change in the 1950s."},{"id":"s34","text":"The suburb and its beach first came to international attention in 1954 when Queen Elizabeth of England and her husband Prince Philip attended a surf carnival there."},{"id":"s35","text":"Since then, Bondi has become one of Sydney’s most used sites for large-scale public events."},{"id":"s36","text":"The film industry quickly built on the fame that Bondi Beach acquired as a result of the surf carnival, and since then it has been the location of many Australian films."},{"id":"s37","text":"With the expanding use of Bondi as a media setting, the suburb became home to a community of artists as well as film and television workers."},{"id":"s38","text":"Since the 1970s, Bondi has become the almost inevitable backdrop for any artistic or commercial project in Sydney that requires a beach setting."},{"id":"s39","text":"Bondi is now famous simply for being famous."}]},{"label":"","sentences":[{"id":"s40","text":"In the preparations for the 2000 Olympic Games, Bondi was nominated to host the 10,000-seat beach volleyball stadium."},{"id":"s41","text":"Some people in the Bondi community did not support the proposal because of concerns for the environment, but the opposition was dismissed by the Olympics Organising Committee."},{"id":"s42","text":"There were good practical reasons for the Committee to support Bondi’s hosting of the event, but the main reason the Committee insisted the stadium be built there was the international expectation that Bondi, as Australia’s best-known beach, would be the stadium’s scenic backdrop."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"Bondi Beach has been popular since the arrival of the first British settlers in Australia."},{"q":2,"text":"Aborigines in the centre of Australia had a different culture from those on the coast."},{"q":3,"text":"Contemporary Australian beach culture reflects Aboriginal traditions."},{"q":4,"text":"At the end of the 19th century, some parts of Australia were associated with a difficult lifestyle."},{"q":5,"text":"Sydney’s beach suburbs were influenced by a seaside town in England."},{"q":6,"text":"At the end of the 19th century, Sydney’s beaches were regarded as unhealthy places to be."}]},{"type":"short_answer","title":"Questions 7–13","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","items":[{"q":7,"text":"What form of public transport could people use to get to the beach at the end of the 19th century?"},{"q":8,"text":"Which beachside suburb was popular with people from rural areas?"},{"q":9,"text":"Which suburb helped to meet the needs of Sydney’s accommodation shortage?"},{"q":10,"text":"When did British royalty visit Bondi?"},{"q":11,"text":"Which industry is Bondi now associated with?"},{"q":12,"text":"What sporting event at the 2000 Olympic Games was held at Bondi?"},{"q":13,"text":"What did people think could be damaged by building a stadium on Bondi Beach?"}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2","s3"],"note":"Mãi đến cuối thế kỷ 19, người định cư Úc vẫn chuộng vùng sa mạc nội địa hơn cảnh biển."},"2":{"ans":["NOT GIVEN"],"sents":["s6","s9"],"note":"Bài chỉ nói người định cư liên tưởng văn hóa thổ dân với sa mạc, không so sánh hai nền văn hóa thực tế."},"3":{"ans":["FALSE"],"sents":["s10","s11"],"note":"Văn hóa biển Úc gần như hoàn toàn mang tính châu Âu, hiện đại và phương Tây."},"4":{"ans":["TRUE"],"sents":["s14"],"note":"Vùng nội địa Úc gắn liền với lao động cực nhọc và đau khổ."},"5":{"ans":["TRUE"],"sents":["s16","s17","s18"],"note":"Các vùng ngoại ô ven biển Sydney chịu ảnh hưởng mô hình khu nghỉ dưỡng Brighton ở Anh."},"6":{"ans":["FALSE"],"sents":["s18","s19"],"note":"Các bãi biển Sydney được xem là nơi trong lành và tốt cho sức khỏe."},"7":{"ans":["tram"],"sents":["s21","s25"],"note":"Cuối thế kỷ 19, người dân có thể đi tàu điện (tram) đến bãi biển."},"8":{"ans":["Manly"],"sents":["s23"],"note":"Manly thu hút cả khách nghỉ mát từ các trang trại ở vùng nông thôn."},"9":{"ans":["Bondi"],"sents":["s24","s27"],"note":"Bondi chuyển từ nhà riêng sang xây các khu căn hộ đáp ứng nhu cầu nhà ở đột ngột."},"10":{"ans":["1954"],"sents":["s34"],"note":"Nữ hoàng Elizabeth và Hoàng thân Philip đến thăm Bondi năm 1954."},"11":{"ans":["film industry"],"sents":["s36"],"note":"Ngành công nghiệp điện ảnh (film industry) nhanh chóng gắn bó với danh tiếng của Bondi."},"12":{"ans":["beach volleyball"],"sents":["s40"],"note":"Bondi được chọn làm nơi tổ chức môn bóng chuyền bãi biển (beach volleyball) tại Olympic 2000."},"13":{"ans":["the environment"],"sents":["s41"],"note":"Một số người dân phản đối dự án vì lo ngại cho môi trường (the environment)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p01","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

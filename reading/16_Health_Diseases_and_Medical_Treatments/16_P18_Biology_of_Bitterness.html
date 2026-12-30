@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeconds":1200,"topPill":"File 16 · Practice 18 · Q27–40","kicker":"16. Health, Diseases & Medical Treatments (Sức khỏe, Bệnh lý & Điều trị y tế) · Practice 18 · Questions 27–40 · Đáp án chờ cập nhật","title":"Biology of Bitterness","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"BiologyofBitterness"}]},{"label":"","sentences":[{"id":"s2","text":"To many people, grapefruit is palatable only when doused in sugar."},{"id":"s3","text":"Bitter Blockers like adenosine monophosphate could change that."}]},{"label":"A","sentences":[{"id":"s4","text":"There is a reason why grapefruit juice is served in little glasses: most people don’t want to drink more than a few ounces at a time."},{"id":"s5","text":"Naringin, a natural chemical compound found in grapefruit, tastes bitter."},{"id":"s6","text":"Some people like that bitterness in small doses and believe it enhances the general flavor, but others would rather avoid it altogether."},{"id":"s7","text":"So juice packagers often select grapefruit with low naringin though the compound has antioxidant properties that some nutritionists contend may help prevent cancer and arteriosclerosis."}]},{"label":"B","sentences":[{"id":"s8","text":"It is possible, however, to get the goodness of grapefruit juice without the bitter taste."},{"id":"s9","text":"I found that out by participating in a test conducted at the Linguagen Corporation, a biotechnology company in Cranbury, New Jersey."},{"id":"s10","text":"Sets of two miniature white paper cups, labeled 304and 305, were placed before five people seated around a conference table."},{"id":"s11","text":"Each of us drank from one cup and then the other, cleansing our palates between tastes with water and a soda cracker."},{"id":"s12","text":"Even the smallest sip of 304 had grapefruit ‘s unmistakable bitter bite."},{"id":"s13","text":"But 305 was smoother; there was the sour taste of citrus but none of the bitterness of naringin."},{"id":"s14","text":"This juice had been treated with adenosine monophosphate, or AMP, a compound that blocks the bitterness in foods without making them less nutritious."}]},{"label":"C","sentences":[{"id":"s15","text":"Taste research is a booming business these days, with scientists delving into all five basicssweet, bitter, sour, salty, and umami, the savory taste of protein."},{"id":"s16","text":"Bitterness is of special interest to industry because of its untapped potential in food."},{"id":"s17","text":"There are thousands of bitter -tasting compounds in nature."},{"id":"s18","text":"They defend plants by warning animals away and protect animals by letting them know when a plant may be poisonous."},{"id":"s19","text":"But the system isn’t foolproof."},{"id":"s20","text":"Grapefruit and cruciferous vegetable like Brussels sprouts and kale are nutritious despite-and sometimes because of-their bitter-tasting components."},{"id":"s21","text":"Over time, many people have learned to love them, at least in small doses."},{"id":"s22","text":"“Humans are the only species that enjoys bitter taste,” says Charles Zuker, a neuroscientist at the University of California School of Medicine at San Diego."},{"id":"s23","text":"“Every other species is averse to bitter because it means bad news."},{"id":"s24","text":"But we have learned to enjoy it."},{"id":"s25","text":"We drink coffee, which is bitter, and quinine [in tonic water] too."},{"id":"s26","text":"We enjoy having that spice in our lives.”"},{"id":"s27","text":"Because bitterness can be pleasing in small quantities but repellent when intense, bitter blockers like AMP could make a whole range of foods, drinks, and medicines more palatable-and therefore more profitable."}]},{"label":"D","sentences":[{"id":"s28","text":"People have varying capacities for tasting bitterness, and the differences appear to be genetic."},{"id":"s29","text":"About 75 percent of people are sensitive to the taste of the bitter compounds phenylthiocarbamide and 6-n-propylthiouracil. and 25 percent are insensitive."},{"id":"s30","text":"Those who are sensitive to phenylthiocarbamide seem to be less likely than others to eat cruciferous vegetables, according to Stephen Wooding, a geneticist at the University of Utah."},{"id":"s31","text":"Some people, known as supertasters, are especially sensitive to 6-n-propylthiouraci because they have an unusually high"},{"id":"s32","text":"number of taste buds."},{"id":"s33","text":"Supertasters tend to shun all kinds of bitter- tasting things, including vegetable, coffee, and dark chocolate."},{"id":"s34","text":"Perhaps as a result, they tend to be thin."},{"id":"s35","text":"They’re also less fond of alcoholic drinks, which are often slightly bitter."},{"id":"s36","text":"Dewar’s scotch, for instance, tastes somewhat sweet to most people. ” But a supertaster tastes no sweetness at all, only bitterness,” says Valerie Duffy, an associate professor of dietetics at the University of Connecticut at Storrs."}]},{"label":"E","sentences":[{"id":"s37","text":"In one recent study, Duffy found that supertasters consume alcoholic beverages, on average, only two to three times a week, compared with five or six times for the average nontasters."},{"id":"s38","text":"Each taste bud, which looks like an onion, consists of 50 to 100 elongated cells running from the top of the bud to the bottom."},{"id":"s39","text":"At the top is a little clump of receptors that capture the taste molecules, known as tastants, in food and drink."},{"id":"s40","text":"The receptors function much like those for sight and smell."},{"id":"s41","text":"Once a bitter signal has been received, it is relayed via proteins known as G proteins."},{"id":"s42","text":"The G protein involved in the perception of bitterness, sweetness, and umami was identified in the early 1990s by Linguagen’s founder, Robert Margolskee, at Mount Sinai School of Medicine in New York City."},{"id":"s43","text":"Known as gustducin, the protein triggers a cascade of chemical reactions that lead to changes in ion concentrations within the cell."},{"id":"s44","text":"Ultimately, this delivers a signal to the brain that registers as bitter."},{"id":"s45","text":"“The signaling system is like a bucket brigade,” Margolskee says."},{"id":"s46","text":"“It goes from the G protein to other proteins.”"}]},{"label":"F","sentences":[{"id":"s47","text":"In 2000 Zuker and others found some 30 different kinds of genes that code for bitter- taste receptors."},{"id":"s48","text":"“We knew the number would have to be large because there is such a large universe of bitter tastants,” Zuker says."},{"id":"s49","text":"Yet no matter which tastant enters the mouth or which receptor it attaches to, bitter always tastes the same to us."},{"id":"s50","text":"The only variation derives from its intensity and the ways in which it can be flavored by the sense of smell."},{"id":"s51","text":"“Taste cells are like a light switch,” Zuker says."},{"id":"s52","text":"“They are either on or off.”"}]},{"label":"G","sentences":[{"id":"s53","text":"Once they figured put the taste mechanism, scientists began to think of ways to interfere with it."},{"id":"s54","text":"They tried AMP, an organic compound found in breast milk and other substances, which is created as cells break down food."},{"id":"s55","text":"Amp has no bitterness of its own, but when put it in foods, Margolskee and his colleagues discovered, it attaches to bitter- taste receptors."},{"id":"s56","text":"As effective as it is, AMP may not be able to dampen every type pf bitter taste, because it probably doesn’t attach to all 30 bitter-taste receptors."},{"id":"s57","text":"So Linguagen has scaled up the hunt for other bitter blockers with"},{"id":"s58","text":"a technology called high-throughput screening."},{"id":"s59","text":"Researchers start by coaxing cells in culture to activate bitter-taste receptors."},{"id":"s60","text":"Then candidate substances, culled from chemical compound libraries, are dropped onto the receptors, and scientists look for evidence of a reaction."}]},{"label":"H","sentences":[{"id":"s61","text":"in time, some taste researchers believe, compounds like AMP will help make processed foods less unhealthy."},{"id":"s62","text":"Consider, for example, that a single cup of Campbell’s chicken noodle soup contains 850 milligrams of sodium chloride, or table salt-more than a third of the recommended daily allowance."},{"id":"s63","text":"The salt masks the bitterness created by the high temperatures used in the canning process, which cause sugars and amino acids to react."},{"id":"s64","text":"Part of the salt could be replaced by another salt, potassium chloride, which tends to be scarce in some people’s diets."},{"id":"s65","text":"Potassium chloride has a bitter aftertaste, but that could be eliminated with a dose of AMP."},{"id":"s66","text":"Bitter blockers could also be used in place of cherry or grape flavoring to take the harshness out of children’s"},{"id":"s67","text":"cough syrup, and they could dampen the bitterness of antihistamines, antibiotics, certain HIV drugs, and other medications."}]},{"label":"I","sentences":[{"id":"s68","text":"A number of foodmakers have already begun to experiment with AMP in their products, and other bitter blockers are being developed by rival firms such as Senomyx in La Jolla, California."},{"id":"s69","text":"In a few years, perhaps, after food companies have taken the bitterness from canned soup and TV dinners, they can set their sights on something more useful: a bitter blocker in a bottle that any of us can sprinkle on our brussels sprouts or stir into our grapefruit juice."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–34","instructionsHtml":"Answer the questions below.","placeholder":"Type answer...","lines":[{"text":"The Reading Passage 3 has seven paragraphs A-I. Which paragraph contains the following information?","isHeading":false},{"text":"Choose the correct letter, A-I, in boxes 27-34.","isHeading":false},{"text":"27\tExperiment on bitterness conducted {{Q27}}","isHeading":false},{"text":"28\tLook into the future application {{Q28}}","isHeading":false},{"text":"29\tBitterness means different information for human and animals {{Q29}}","isHeading":false},{"text":"30\tSpread process of bitterness inside of body {{Q30}}","isHeading":false},{"text":"31\tHow AMP blocks bitterness {{Q31}}","isHeading":false},{"text":"32\tSome bitterness blocker may help lower unhealthy impact {{Q32}}","isHeading":false},{"text":"33\tBitterness introduced from a fruit {{Q33}}","isHeading":false},{"text":"34\tGenetic feature determines sensitivity {{Q34}}","isHeading":false}]},{"type":"rich_completion","title":"Questions 35–38","instructionsHtml":"Answer the questions below.","placeholder":"Type answer...","lines":[{"text":"Complete the following summary of the paragraphs of Reading Passage 3. WriteNO MORE THANTWO WORDS for each answer. The reason why grapefruit tastes bitter is because of a substance called {{Q35}} contained in it. However, bitterness plays a significant role for plants. It gives a signal that certain plant is {{Q36}}. For human beings, different person carries various genetic abilities of tasting bitterness. According to a scientist at the University of Utah, {{Q37}} have exceptionally plenty of{{Q38}}, which allows them to perceive bitter compounds.","isHeading":false}]},{"type":"mcq","title":"Questions 39–40","instructionsHtml":"Answer the questions below.","items":[{"q":39,"text":"What is the main feature of AMP according to this passage?","opts":[{"k":"A","t":"offset bitter flavour in food"},{"k":"B","t":"only exist in 304 cup"},{"k":"C","t":"tastes like citrus"},{"k":"D","t":"chemical reaction when meets biscuit"}]},{"q":40,"text":"What is the main function of G protein?","opts":[{"k":"A","t":"collecting taste molecule"},{"k":"B","t":"identifying different flavors elements"},{"k":"C","t":"resolving large molecules"},{"k":"D","t":"transmitting bitter signals to the brain"}]}]}],"answerKey":{"27":{"ans":["B"],"sents":["s9","s10","s11"],"note":"Đoạn B mô tả thí nghiệm nếm nước bưởi trong cốc 304 và 305 tại Linguagen."},"28":{"ans":["I"],"sents":["s69"],"note":"Đoạn I dự đoán ứng dụng tương lai như lọ chất chặn vị đắng cho mỗi gia đình."},"29":{"ans":["C"],"sents":["s22","s23"],"note":"Đoạn C nói con người là loài duy nhất thích vị đắng, còn động vật khác tránh xa nó."},"30":{"ans":["E"],"sents":["s41","s43","s44"],"note":"Đoạn E mô tả cách tín hiệu đắng được truyền qua protein G đến não."},"31":{"ans":["G"],"sents":["s55"],"note":"Đoạn G giải thích AMP bám vào thụ thể vị đắng để chặn vị đắng."},"32":{"ans":["H"],"sents":["s61","s64","s65"],"note":"Đoạn H nói chất chặn vị đắng giúp thực phẩm chế biến sẵn bớt có hại bằng cách thay thế muối."},"33":{"ans":["A"],"sents":["s4","s5"],"note":"Đoạn A giới thiệu vị đắng từ hợp chất naringin trong quả bưởi."},"34":{"ans":["D"],"sents":["s28"],"note":"Đoạn D khẳng định sự khác biệt về độ nhạy vị đắng do yếu tố di truyền."},"35":{"ans":["naringin"],"sents":["s5"],"note":"Naringin là hợp chất hóa học tự nhiên tạo vị đắng trong bưởi."},"36":{"ans":["poisonous"],"sents":["s18"],"note":"Vị đắng cảnh báo động vật khi một loài cây có thể có độc."},"37":{"ans":["supertasters"],"sents":["s31"],"note":"Những người gọi là supertasters đặc biệt nhạy cảm với vị đắng."},"38":{"ans":["taste buds"],"sents":["s31","s32"],"note":"Supertasters có số lượng gai vị giác cao bất thường."},"39":{"ans":["A"],"sents":["s69"],"note":"Đáp án: A (offset bitter flavour in food)."},"40":{"ans":["D"],"sents":["s8"],"note":"Đáp án: D (transmitting bitter signals to the brain)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":false,"timerSeconds":1200,"topPill":"File 16 · Practice 18 · Q27–40","kicker":"16. Health, Diseases & Medical Treatments (Sức khỏe, Bệnh lý & Điều trị y tế) · Practice 18 · Questions 27–40","title":"Biology of Bitterness","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"BiologyofBitterness"}]},{"label":"","sentences":[{"id":"s2","text":"To many people, grapefruit is palatable only when doused in sugar."},{"id":"s3","text":"Bitter Blockers like adenosine monophosphate could change that."}]},{"label":"A","sentences":[{"id":"s4","text":"There is a reason why grapefruit juice is served in little glasses: most people don’t want to drink more than a few ounces at a time."},{"id":"s5","text":"Naringin, a natural chemical compound found in grapefruit, tastes bitter."},{"id":"s6","text":"Some people like that bitterness in small doses and believe it enhances the general flavor, but others would rather avoid it altogether."},{"id":"s7","text":"So juice packagers often select grapefruit with low naringin though the compound has antioxidant properties that some nutritionists contend may help prevent cancer and arteriosclerosis."}]},{"label":"B","sentences":[{"id":"s8","text":"It is possible, however, to get the goodness of grapefruit juice without the bitter taste."},{"id":"s9","text":"I found that out by participating in a test conducted at the Linguagen Corporation, a biotechnology company in Cranbury, New Jersey."},{"id":"s10","text":"Sets of two miniature white paper cups, labeled 304and 305, were placed before five people seated around a conference table."},{"id":"s11","text":"Each of us drank from one cup and then the other, cleansing our palates between tastes with water and a soda cracker."},{"id":"s12","text":"Even the smallest sip of 304 had grapefruit ‘s unmistakable bitter bite."},{"id":"s13","text":"But 305 was smoother; there was the sour taste of citrus but none of the bitterness of naringin."},{"id":"s14","text":"This juice had been treated with adenosine monophosphate, or AMP, a compound that blocks the bitterness in foods without making them less nutritious."}]},{"label":"C","sentences":[{"id":"s15","text":"Taste research is a booming business these days, with scientists delving into all five basicssweet, bitter, sour, salty, and umami, the savory taste of protein."},{"id":"s16","text":"Bitterness is of special interest to industry because of its untapped potential in food."},{"id":"s17","text":"There are thousands of bitter -tasting compounds in nature."},{"id":"s18","text":"They defend plants by warning animals away and protect animals by letting them know when a plant may be poisonous."},{"id":"s19","text":"But the system isn’t foolproof."},{"id":"s20","text":"Grapefruit and cruciferous vegetable like Brussels sprouts and kale are nutritious despite-and sometimes because of-their bitter-tasting components."},{"id":"s21","text":"Over time, many people have learned to love them, at least in small doses."},{"id":"s22","text":"“Humans are the only species that enjoys bitter taste,” says Charles Zuker, a neuroscientist at the University of California School of Medicine at San Diego."},{"id":"s23","text":"“Every other species is averse to bitter because it means bad news."},{"id":"s24","text":"But we have learned to enjoy it."},{"id":"s25","text":"We drink coffee, which is bitter, and quinine [in tonic water] too."},{"id":"s26","text":"We enjoy having that spice in our lives.”"},{"id":"s27","text":"Because bitterness can be pleasing in small quantities but repellent when intense, bitter blockers like AMP could make a whole range of foods, drinks, and medicines more palatable-and therefore more profitable."}]},{"label":"D","sentences":[{"id":"s28","text":"People have varying capacities for tasting bitterness, and the differences appear to be genetic."},{"id":"s29","text":"About 75 percent of people are sensitive to the taste of the bitter compounds phenylthiocarbamide and 6-n-propylthiouracil. and 25 percent are insensitive."},{"id":"s30","text":"Those who are sensitive to phenylthiocarbamide seem to be less likely than others to eat cruciferous vegetables, according to Stephen Wooding, a geneticist at the University of Utah."},{"id":"s31","text":"Some people, known as supertasters, are especially sensitive to 6-n-propylthiouraci because they have an unusually high"},{"id":"s32","text":"number of taste buds."},{"id":"s33","text":"Supertasters tend to shun all kinds of bitter- tasting things, including vegetable, coffee, and dark chocolate."},{"id":"s34","text":"Perhaps as a result, they tend to be thin."},{"id":"s35","text":"They’re also less fond of alcoholic drinks, which are often slightly bitter."},{"id":"s36","text":"Dewar’s scotch, for instance, tastes somewhat sweet to most people. ” But a supertaster tastes no sweetness at all, only bitterness,” says Valerie Duffy, an associate professor of dietetics at the University of Connecticut at Storrs."}]},{"label":"E","sentences":[{"id":"s37","text":"In one recent study, Duffy found that supertasters consume alcoholic beverages, on average, only two to three times a week, compared with five or six times for the average nontasters."},{"id":"s38","text":"Each taste bud, which looks like an onion, consists of 50 to 100 elongated cells running from the top of the bud to the bottom."},{"id":"s39","text":"At the top is a little clump of receptors that capture the taste molecules, known as tastants, in food and drink."},{"id":"s40","text":"The receptors function much like those for sight and smell."},{"id":"s41","text":"Once a bitter signal has been received, it is relayed via proteins known as G proteins."},{"id":"s42","text":"The G protein involved in the perception of bitterness, sweetness, and umami was identified in the early 1990s by Linguagen’s founder, Robert Margolskee, at Mount Sinai School of Medicine in New York City."},{"id":"s43","text":"Known as gustducin, the protein triggers a cascade of chemical reactions that lead to changes in ion concentrations within the cell."},{"id":"s44","text":"Ultimately, this delivers a signal to the brain that registers as bitter."},{"id":"s45","text":"“The signaling system is like a bucket brigade,” Margolskee says."},{"id":"s46","text":"“It goes from the G protein to other proteins.”"}]},{"label":"F","sentences":[{"id":"s47","text":"In 2000 Zuker and others found some 30 different kinds of genes that code for bitter- taste receptors."},{"id":"s48","text":"“We knew the number would have to be large because there is such a large universe of bitter tastants,” Zuker says."},{"id":"s49","text":"Yet no matter which tastant enters the mouth or which receptor it attaches to, bitter always tastes the same to us."},{"id":"s50","text":"The only variation derives from its intensity and the ways in which it can be flavored by the sense of smell."},{"id":"s51","text":"“Taste cells are like a light switch,” Zuker says."},{"id":"s52","text":"“They are either on or off.”"}]},{"label":"G","sentences":[{"id":"s53","text":"Once they figured put the taste mechanism, scientists began to think of ways to interfere with it."},{"id":"s54","text":"They tried AMP, an organic compound found in breast milk and other substances, which is created as cells break down food."},{"id":"s55","text":"Amp has no bitterness of its own, but when put it in foods, Margolskee and his colleagues discovered, it attaches to bitter- taste receptors."},{"id":"s56","text":"As effective as it is, AMP may not be able to dampen every type pf bitter taste, because it probably doesn’t attach to all 30 bitter-taste receptors."},{"id":"s57","text":"So Linguagen has scaled up the hunt for other bitter blockers with"},{"id":"s58","text":"a technology called high-throughput screening."},{"id":"s59","text":"Researchers start by coaxing cells in culture to activate bitter-taste receptors."},{"id":"s60","text":"Then candidate substances, culled from chemical compound libraries, are dropped onto the receptors, and scientists look for evidence of a reaction."}]},{"label":"H","sentences":[{"id":"s61","text":"in time, some taste researchers believe, compounds like AMP will help make processed foods less unhealthy."},{"id":"s62","text":"Consider, for example, that a single cup of Campbell’s chicken noodle soup contains 850 milligrams of sodium chloride, or table salt-more than a third of the recommended daily allowance."},{"id":"s63","text":"The salt masks the bitterness created by the high temperatures used in the canning process, which cause sugars and amino acids to react."},{"id":"s64","text":"Part of the salt could be replaced by another salt, potassium chloride, which tends to be scarce in some people’s diets."},{"id":"s65","text":"Potassium chloride has a bitter aftertaste, but that could be eliminated with a dose of AMP."},{"id":"s66","text":"Bitter blockers could also be used in place of cherry or grape flavoring to take the harshness out of children’s"},{"id":"s67","text":"cough syrup, and they could dampen the bitterness of antihistamines, antibiotics, certain HIV drugs, and other medications."}]},{"label":"I","sentences":[{"id":"s68","text":"A number of foodmakers have already begun to experiment with AMP in their products, and other bitter blockers are being developed by rival firms such as Senomyx in La Jolla, California."},{"id":"s69","text":"In a few years, perhaps, after food companies have taken the bitterness from canned soup and TV dinners, they can set their sights on something more useful: a bitter blocker in a bottle that any of us can sprinkle on our brussels sprouts or stir into our grapefruit juice."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–34","instructionsHtml":"Answer the questions below.","placeholder":"Type answer...","lines":[{"text":"The Reading Passage 3 has seven paragraphs A-I. Which paragraph contains the following information?","isHeading":false},{"text":"Choose the correct letter, A-I, in boxes 27-34.","isHeading":false},{"text":"27\tExperiment on bitterness conducted {{Q27}}","isHeading":false},{"text":"28\tLook into the future application {{Q28}}","isHeading":false},{"text":"29\tBitterness means different information for human and animals {{Q29}}","isHeading":false},{"text":"30\tSpread process of bitterness inside of body {{Q30}}","isHeading":false},{"text":"31\tHow AMP blocks bitterness {{Q31}}","isHeading":false},{"text":"32\tSome bitterness blocker may help lower unhealthy impact {{Q32}}","isHeading":false},{"text":"33\tBitterness introduced from a fruit {{Q33}}","isHeading":false},{"text":"34\tGenetic feature determines sensitivity {{Q34}}","isHeading":false}]},{"type":"rich_completion","title":"Questions 35–38","instructionsHtml":"Answer the questions below.","placeholder":"Type answer...","lines":[{"text":"Complete the following summary of the paragraphs of Reading Passage 3. WriteNO MORE THANTWO WORDS for each answer. The reason why grapefruit tastes bitter is because of a substance called {{Q35}} contained in it. However, bitterness plays a significant role for plants. It gives a signal that certain plant is {{Q36}}. For human beings, different person carries various genetic abilities of tasting bitterness. According to a scientist at the University of Utah, {{Q37}} have exceptionally plenty of{{Q38}}, which allows them to perceive bitter compounds.","isHeading":false}]},{"type":"mcq","title":"Questions 39–40","instructionsHtml":"Answer the questions below.","items":[{"q":39,"text":"What is the main feature of AMP according to this passage?","opts":[{"k":"A","t":"offset bitter flavour in food"},{"k":"B","t":"only exist in 304 cup"},{"k":"C","t":"tastes like citrus"},{"k":"D","t":"chemical reaction when meets biscuit"}]},{"q":40,"text":"What is the main function of G protein?","opts":[{"k":"A","t":"collecting taste molecule"},{"k":"B","t":"identifying different flavors elements"},{"k":"C","t":"resolving large molecules"},{"k":"D","t":"transmitting bitter signals to the brain"}]}]}],"answerKey":{"27":{"ans":["B"],"sents":["s9","s10","s11"],"note":"Đoạn B mô tả thí nghiệm nếm nước bưởi trong cốc 304 và 305 tại Linguagen."},"28":{"ans":["I"],"sents":["s69"],"note":"Đoạn I dự đoán ứng dụng tương lai như lọ chất chặn vị đắng cho mỗi gia đình."},"29":{"ans":["C"],"sents":["s22","s23"],"note":"Đoạn C nói con người là loài duy nhất thích vị đắng, còn động vật khác tránh xa nó."},"30":{"ans":["E"],"sents":["s41","s43","s44"],"note":"Đoạn E mô tả cách tín hiệu đắng được truyền qua protein G đến não."},"31":{"ans":["G"],"sents":["s55"],"note":"Đoạn G giải thích AMP bám vào thụ thể vị đắng để chặn vị đắng."},"32":{"ans":["H"],"sents":["s61","s64","s65"],"note":"Đoạn H nói chất chặn vị đắng giúp thực phẩm chế biến sẵn bớt có hại bằng cách thay thế muối."},"33":{"ans":["A"],"sents":["s4","s5"],"note":"Đoạn A giới thiệu vị đắng từ hợp chất naringin trong quả bưởi."},"34":{"ans":["D"],"sents":["s28"],"note":"Đoạn D khẳng định sự khác biệt về độ nhạy vị đắng do yếu tố di truyền."},"35":{"ans":["naringin"],"sents":["s5"],"note":"Naringin là hợp chất hóa học tự nhiên tạo vị đắng trong bưởi."},"36":{"ans":["poisonous"],"sents":["s18"],"note":"Vị đắng cảnh báo động vật khi một loài cây có thể có độc."},"37":{"ans":["supertasters"],"sents":["s31"],"note":"Những người gọi là supertasters đặc biệt nhạy cảm với vị đắng."},"38":{"ans":["taste buds"],"sents":["s31","s32"],"note":"Supertasters có số lượng gai vị giác cao bất thường."},"39":{"ans":["A"],"sents":["s69"],"note":"Đáp án: A (offset bitter flavour in food)."},"40":{"ans":["D"],"sents":["s8"],"note":"Đáp án: D (transmitting bitter signals to the brain)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p18","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

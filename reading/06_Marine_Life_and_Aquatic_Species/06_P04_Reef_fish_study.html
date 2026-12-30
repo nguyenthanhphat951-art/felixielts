@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeconds":1200,"topPill":"File 06 · Practice 4 · Q1–13","kicker":"06. Marine Life & Aquatic Species (Sinh vật biển & Thủy sinh) · Practice 4 · Questions 1–13 · Đáp án chờ cập nhật","title":"Reef fish study","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Tom Holmes examines the relationship between size and survival in fish on Australia's Great Barrier Reef It is a widely held belief among those who study animals that larger size conveys some form of advantage throughout life."},{"id":"s2","text":"The idea that certain body characteristics may influence a prey's ability to survive when being attacked by a predator has received considerable attention in the past, and has been applied to a wide range of both animals and habitats."},{"id":"s3","text":"Body size, weight, growth rate, overall condition, sensory development and escape speed have all been linked to survival."},{"id":"s4","text":"Of these, body size has received the most attention from researchers, which has subsequently led to the development of a number of theories on how this characteristic may influence the predator-prey relationship."},{"id":"s5","text":"One of the most popular of these is known as the 'bigger is better' hypothesis."},{"id":"s6","text":"This theory predicts that larger body size should increase an individual's ability to escape from a predator due to the characteristics associated with this, such as overall strength and visual development."},{"id":"s7","text":"Bigger is thought to be better, but is this always the case?"},{"id":"s8","text":"Compared with other habitats and ecosystems, not a great deal is known about predator-prey relationships within tropical reef communities."},{"id":"s9","text":"What we do know is largely limited to predator identity and, to some extent, to what these predators eat."},{"id":"s10","text":"But what drives these interactions and how does body size influence the outcome?"},{"id":"s11","text":"How would fish populations respond to the removal of certain predators from a reef fish community?"},{"id":"s12","text":"It is precisely these questions that have led our research team to Lizard Island, in the northern sector of the Great Barrier Reef."},{"id":"s13","text":"We want to examine the predator-prey relationship during the 'early juvenile' or larval phase of tropical fish, and determine whether a predator's choice of prey is influenced by factors such as the prey's size, weight and swimming speed, as these characteristics vary from individual to individual at the beginning of the juvenile stage."},{"id":"s14","text":"Most coral reef fish have a life cycle consisting of an open ocean larval phase followed by a juvenile to adult phase near the reef."},{"id":"s15","text":"The transition between the two stages is marked by rapid and dramatic changes in the body of the fish, and a sudden move from the open ocean to coral reef habitats."},{"id":"s16","text":"This point is commonly known as 'settlement'."},{"id":"s17","text":"Not surprisingly, it is also characterised by increased levels of mortality in the first 48 hours following settlement, as individuals are forced to adapt to life not only on the reef but also with a previously unknown set of predators."},{"id":"s18","text":"However, studying the interactions between predators and prey during this phase is no easy task."},{"id":"s19","text":"On the northern Great Barrier Reef, coral reef fish settlement usually occurs within 2-3 days of a new moon during the warmer summer months."},{"id":"s20","text":"These short windows of opportunity, combined with the difficulties associated with working underwater, transporting fish and adapting them to the laboratory, often make research a daunting task."},{"id":"s21","text":"These obstacles are overcome using a combination of innovative techniques, long working hours and a measure of sheer persistence."},{"id":"s22","text":"We collect the larval fish immediately prior to settlement using purpose-built traps that use artificial light to attract and contain fish of this life stage only."},{"id":"s23","text":"These fish are subsequently"},{"id":"s24","text":"transported to an aquarium, along with predatory fish, before being used in a series of aquarium and field-based trials."},{"id":"s25","text":"According to the 'bigger is better' hypothesis, being larger at the time of settlement should result in an increased chance of surviving an attack by a predator during the period immediately following settlement."},{"id":"s26","text":"However, our initial research shows that this is not always true."},{"id":"s27","text":"There may be several reasons for this."},{"id":"s28","text":"Communities of reef-based predators can differ considerably over quite small distances."},{"id":"s29","text":"Species that are abundant in one location may be particularly rare in a similar habitat just 100 metres away."},{"id":"s30","text":"In the same way that different predators prefer different types of prey, so too do they prefer different sizes of prey."},{"id":"s31","text":"This relationship is driven by physical characteristics of predators, such as mouth size, and behavioural differences between different predator species."},{"id":"s32","text":"As a result, the predator community into which a reef fish settles may very well determine which individuals survive."},{"id":"s33","text":"So why don't larger individuals survive more often than smaller fish over this period?"},{"id":"s34","text":"The"},{"id":"s35","text":"answer may well lie in an alternative hypothesis known as 'optimal foraging theory'."},{"id":"s36","text":"According"},{"id":"s37","text":"to this theory, being either very large or very small in size should assist prey to escape during a predatory encounter."},{"id":"s38","text":"The theory predicts that a predator should prefer those individuals that provide the greatest energy return."},{"id":"s39","text":"This is generally a trade-off between the potential energy intake from eating a fish and the amount of energy required to catch it."},{"id":"s40","text":"Larger prey provide a higher energy return but smaller prey generally require less energy to catch."},{"id":"s41","text":"This usually results in a preference for medium-sized prey."},{"id":"s42","text":"At the time of settlement, juvenile reef fish vary in the characteristics that can help them survive"},{"id":"s43","text":"a predatory attack."},{"id":"s44","text":"However, these characteristics are not strongly associated with body size."},{"id":"s45","text":"For example, larger individuals are not necessarily faster."},{"id":"s46","text":"This means that they may be easier to catch than smaller prey."},{"id":"s47","text":"If this is the case then, according to the optimal foraging theory, predators should prefer larger prey because of their greater energy return."},{"id":"s48","text":"Consequently, larger prey individuals may be targeted by some predators at the time of settlement."},{"id":"s49","text":"Our research hopes to show that larger size may, in fact, be a distinct disadvantage during certain life stages."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–4","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Research to date has concentrated on the importance of escape speed in surviving an attack by a predator."},{"q":2,"text":"According to the 'bigger is better' hypothesis, larger animals have better eyesight."},{"q":3,"text":"Early-juvenile reef fish share similar characteristics."},{"q":4,"text":"Fully developed reef fish have a slower swimming speed than juveniles."}]},{"type":"rich_completion","title":"Questions 5–7","instructionsHtml":"Complete the flow-chart below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN TWO WORDS from the passage for each answer. Life cycle of fish in the Lizard Island study Phase 1: Larval stage takes place in the {{Q5}} ↓ Phase 2: Juvenile stage takes place close to the {{Q6}} the move from one habitat to another is called settlement {{Q7}} rates are high in the early part of this stage ↓ Phase 3: Adult stage","isHeading":false}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the notes below.<br/>Write <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer. Lizard Island study Aim:  to study the relationship between predator and prey in juvenile reef fish Problems:","placeholder":"Type answer...","lines":[{"text":"i) time-change of habitat takes place in summer and is linked to the {{Q8}} ii) working conditions iii) adaptation-difficult to move and settle fish into the {{Q9}} Method:  larval fish are drawn into a special trap with the aid of {{Q10}}  {{Q11}} are also collected  both undergo trials Possible reasons why 'bigger' is not always 'better':  the number and type of predatory fish on the reef can vary from place to place  physical features (e.g. {{Q12}}) affect which prey a predator can eat  optimal foraging theory suggests that the most common choice of prey should be {{Q13}} in size  large juvenile fish may swim slowly and so may be targeted more often","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s25"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): FALSE."},"2":{"ans":["TRUE"],"sents":["s25"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): TRUE."},"3":{"ans":["FALSE"],"sents":["s13"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): FALSE."},"4":{"ans":["NOT GIVEN"],"sents":["s13"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): NOT GIVEN."},"5":{"ans":["open ocean"],"sents":["s14"],"note":"Giai đoạn ấu trùng diễn ra ngoài đại dương rộng mở (open ocean)."},"6":{"ans":["reef"],"sents":["s14"],"note":"Giai đoạn cá con đến trưởng thành diễn ra gần rạn san hô (reef)."},"7":{"ans":["mortality"],"sents":["s17"],"note":"Tỷ lệ tử vong (mortality) tăng cao trong 48 giờ đầu sau khi định cư."},"8":{"ans":["new moon"],"sents":["s19"],"note":"Quá trình định cư thường xảy ra trong 2-3 ngày quanh trăng non (new moon)."},"9":{"ans":["laboratory"],"sents":["s20"],"note":"Khó khăn khi vận chuyển cá và cho chúng thích nghi với phòng thí nghiệm (laboratory)."},"10":{"ans":["artificial light"],"sents":["s22"],"note":"Bẫy chuyên dụng sử dụng ánh sáng nhân tạo (artificial light) để thu hút ấu trùng cá."},"11":{"ans":["predatory fish"],"sents":["s24"],"note":"Cá săn mồi (predatory fish) cũng được thu thập cùng vào bể cá."},"12":{"ans":["mouth size"],"sents":["s31"],"note":"Đặc điểm thể chất của kẻ săn mồi như kích thước miệng (mouth size)."},"13":{"ans":["medium"],"sents":["s41"],"note":"Theo thuyết kiếm ăn tối ưu, con mồi được ưa chuộng nhất là cỡ trung bình (medium)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":false,"timerSeconds":1200,"topPill":"File 06 · Practice 4 · Q1–13","kicker":"06. Marine Life & Aquatic Species (Sinh vật biển & Thủy sinh) · Practice 4 · Questions 1–13","title":"Reef fish study","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Tom Holmes examines the relationship between size and survival in fish on Australia's Great Barrier Reef It is a widely held belief among those who study animals that larger size conveys some form of advantage throughout life."},{"id":"s2","text":"The idea that certain body characteristics may influence a prey's ability to survive when being attacked by a predator has received considerable attention in the past, and has been applied to a wide range of both animals and habitats."},{"id":"s3","text":"Body size, weight, growth rate, overall condition, sensory development and escape speed have all been linked to survival."},{"id":"s4","text":"Of these, body size has received the most attention from researchers, which has subsequently led to the development of a number of theories on how this characteristic may influence the predator-prey relationship."},{"id":"s5","text":"One of the most popular of these is known as the 'bigger is better' hypothesis."},{"id":"s6","text":"This theory predicts that larger body size should increase an individual's ability to escape from a predator due to the characteristics associated with this, such as overall strength and visual development."},{"id":"s7","text":"Bigger is thought to be better, but is this always the case?"},{"id":"s8","text":"Compared with other habitats and ecosystems, not a great deal is known about predator-prey relationships within tropical reef communities."},{"id":"s9","text":"What we do know is largely limited to predator identity and, to some extent, to what these predators eat."},{"id":"s10","text":"But what drives these interactions and how does body size influence the outcome?"},{"id":"s11","text":"How would fish populations respond to the removal of certain predators from a reef fish community?"},{"id":"s12","text":"It is precisely these questions that have led our research team to Lizard Island, in the northern sector of the Great Barrier Reef."},{"id":"s13","text":"We want to examine the predator-prey relationship during the 'early juvenile' or larval phase of tropical fish, and determine whether a predator's choice of prey is influenced by factors such as the prey's size, weight and swimming speed, as these characteristics vary from individual to individual at the beginning of the juvenile stage."},{"id":"s14","text":"Most coral reef fish have a life cycle consisting of an open ocean larval phase followed by a juvenile to adult phase near the reef."},{"id":"s15","text":"The transition between the two stages is marked by rapid and dramatic changes in the body of the fish, and a sudden move from the open ocean to coral reef habitats."},{"id":"s16","text":"This point is commonly known as 'settlement'."},{"id":"s17","text":"Not surprisingly, it is also characterised by increased levels of mortality in the first 48 hours following settlement, as individuals are forced to adapt to life not only on the reef but also with a previously unknown set of predators."},{"id":"s18","text":"However, studying the interactions between predators and prey during this phase is no easy task."},{"id":"s19","text":"On the northern Great Barrier Reef, coral reef fish settlement usually occurs within 2-3 days of a new moon during the warmer summer months."},{"id":"s20","text":"These short windows of opportunity, combined with the difficulties associated with working underwater, transporting fish and adapting them to the laboratory, often make research a daunting task."},{"id":"s21","text":"These obstacles are overcome using a combination of innovative techniques, long working hours and a measure of sheer persistence."},{"id":"s22","text":"We collect the larval fish immediately prior to settlement using purpose-built traps that use artificial light to attract and contain fish of this life stage only."},{"id":"s23","text":"These fish are subsequently"},{"id":"s24","text":"transported to an aquarium, along with predatory fish, before being used in a series of aquarium and field-based trials."},{"id":"s25","text":"According to the 'bigger is better' hypothesis, being larger at the time of settlement should result in an increased chance of surviving an attack by a predator during the period immediately following settlement."},{"id":"s26","text":"However, our initial research shows that this is not always true."},{"id":"s27","text":"There may be several reasons for this."},{"id":"s28","text":"Communities of reef-based predators can differ considerably over quite small distances."},{"id":"s29","text":"Species that are abundant in one location may be particularly rare in a similar habitat just 100 metres away."},{"id":"s30","text":"In the same way that different predators prefer different types of prey, so too do they prefer different sizes of prey."},{"id":"s31","text":"This relationship is driven by physical characteristics of predators, such as mouth size, and behavioural differences between different predator species."},{"id":"s32","text":"As a result, the predator community into which a reef fish settles may very well determine which individuals survive."},{"id":"s33","text":"So why don't larger individuals survive more often than smaller fish over this period?"},{"id":"s34","text":"The"},{"id":"s35","text":"answer may well lie in an alternative hypothesis known as 'optimal foraging theory'."},{"id":"s36","text":"According"},{"id":"s37","text":"to this theory, being either very large or very small in size should assist prey to escape during a predatory encounter."},{"id":"s38","text":"The theory predicts that a predator should prefer those individuals that provide the greatest energy return."},{"id":"s39","text":"This is generally a trade-off between the potential energy intake from eating a fish and the amount of energy required to catch it."},{"id":"s40","text":"Larger prey provide a higher energy return but smaller prey generally require less energy to catch."},{"id":"s41","text":"This usually results in a preference for medium-sized prey."},{"id":"s42","text":"At the time of settlement, juvenile reef fish vary in the characteristics that can help them survive"},{"id":"s43","text":"a predatory attack."},{"id":"s44","text":"However, these characteristics are not strongly associated with body size."},{"id":"s45","text":"For example, larger individuals are not necessarily faster."},{"id":"s46","text":"This means that they may be easier to catch than smaller prey."},{"id":"s47","text":"If this is the case then, according to the optimal foraging theory, predators should prefer larger prey because of their greater energy return."},{"id":"s48","text":"Consequently, larger prey individuals may be targeted by some predators at the time of settlement."},{"id":"s49","text":"Our research hopes to show that larger size may, in fact, be a distinct disadvantage during certain life stages."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–4","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Research to date has concentrated on the importance of escape speed in surviving an attack by a predator."},{"q":2,"text":"According to the 'bigger is better' hypothesis, larger animals have better eyesight."},{"q":3,"text":"Early-juvenile reef fish share similar characteristics."},{"q":4,"text":"Fully developed reef fish have a slower swimming speed than juveniles."}]},{"type":"rich_completion","title":"Questions 5–7","instructionsHtml":"Complete the flow-chart below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN TWO WORDS from the passage for each answer. Life cycle of fish in the Lizard Island study Phase 1: Larval stage takes place in the {{Q5}} ↓ Phase 2: Juvenile stage takes place close to the {{Q6}} the move from one habitat to another is called settlement {{Q7}} rates are high in the early part of this stage ↓ Phase 3: Adult stage","isHeading":false}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the notes below.<br/>Write <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer. Lizard Island study Aim:  to study the relationship between predator and prey in juvenile reef fish Problems:","placeholder":"Type answer...","lines":[{"text":"i) time-change of habitat takes place in summer and is linked to the {{Q8}} ii) working conditions iii) adaptation-difficult to move and settle fish into the {{Q9}} Method:  larval fish are drawn into a special trap with the aid of {{Q10}}  {{Q11}} are also collected  both undergo trials Possible reasons why 'bigger' is not always 'better':  the number and type of predatory fish on the reef can vary from place to place  physical features (e.g. {{Q12}}) affect which prey a predator can eat  optimal foraging theory suggests that the most common choice of prey should be {{Q13}} in size  large juvenile fish may swim slowly and so may be targeted more often","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s25"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): FALSE."},"2":{"ans":["TRUE"],"sents":["s25"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): TRUE."},"3":{"ans":["FALSE"],"sents":["s13"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): FALSE."},"4":{"ans":["NOT GIVEN"],"sents":["s13"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): NOT GIVEN."},"5":{"ans":["open ocean"],"sents":["s14"],"note":"Giai đoạn ấu trùng diễn ra ngoài đại dương rộng mở (open ocean)."},"6":{"ans":["reef"],"sents":["s14"],"note":"Giai đoạn cá con đến trưởng thành diễn ra gần rạn san hô (reef)."},"7":{"ans":["mortality"],"sents":["s17"],"note":"Tỷ lệ tử vong (mortality) tăng cao trong 48 giờ đầu sau khi định cư."},"8":{"ans":["new moon"],"sents":["s19"],"note":"Quá trình định cư thường xảy ra trong 2-3 ngày quanh trăng non (new moon)."},"9":{"ans":["laboratory"],"sents":["s20"],"note":"Khó khăn khi vận chuyển cá và cho chúng thích nghi với phòng thí nghiệm (laboratory)."},"10":{"ans":["artificial light"],"sents":["s22"],"note":"Bẫy chuyên dụng sử dụng ánh sáng nhân tạo (artificial light) để thu hút ấu trùng cá."},"11":{"ans":["predatory fish"],"sents":["s24"],"note":"Cá săn mồi (predatory fish) cũng được thu thập cùng vào bể cá."},"12":{"ans":["mouth size"],"sents":["s31"],"note":"Đặc điểm thể chất của kẻ săn mồi như kích thước miệng (mouth size)."},"13":{"ans":["medium"],"sents":["s41"],"note":"Theo thuyết kiếm ăn tối ưu, con mồi được ưa chuộng nhất là cỡ trung bình (medium)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_06_p04","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

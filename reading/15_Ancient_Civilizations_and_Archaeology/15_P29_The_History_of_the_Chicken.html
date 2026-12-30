@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeconds":1200,"topPill":"File 15 · Practice 29 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 29 · Questions 1–13 · Đáp án chờ cập nhật","title":"The History of the Chicken","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The story begins 10,000 years ago in a jungle in Asia and ends today in kitchens all over the world"}]},{"label":"","sentences":[{"id":"s2","text":"Chicken is the universal food of our era, crossing cultural boundaries with ease."},{"id":"s3","text":"With its mild taste and uniform texture, chicken presents a blank canvas for the national flavours of almost any cuisine."},{"id":"s4","text":"However, until the introduction of large-scale industrial production in the 20th century, the economic and nutritional contribution of chickens was small."},{"id":"s5","text":"Chickens were considered as domestic birds that were useful to humanity, but unlike other animals such as the horse or the ox, they did little to change the course of history."},{"id":"s6","text":"Nonetheless, the chicken has inspired contributions to culture, art, cuisine, science and religion over the millennia."},{"id":"s7","text":"Chickens were, and still are, a sacred animal in some cultures."},{"id":"s8","text":"The hen is a worldwide symbol of nurturing and fertility."},{"id":"s9","text":"The rooster is a universal sign of masculinity."}]},{"label":"","sentences":[{"id":"s10","text":"The domesticated chicken has a complicated family tree, stretching back 10,000 years."},{"id":"s11","text":"Recent DNA testing has shown that the chicken's wild ancestor is the red junglefowl."},{"id":"s12","text":"The bird's resemblance to modern chickens is seen in the red feathers on top of its head, the red flesh around its mouth, and its distinctive call in the morning."},{"id":"s13","text":"The females of this breed protect their eggs in the same way modern-day chickens do, and they make the same clucking sounds."},{"id":"s14","text":"In its habitat, which stretches from north-eastern India to the Philippines, the red junglefowl looks on the forest floor for insects, seeds and fruit, and flies up to nest in the trees at night."},{"id":"s15","text":"That's about as much flying as it can manage, a trail that made it relatively easy for humans to capture and domesticate it."},{"id":"s16","text":"But the red junglefowl is not the sole ancestor of the modern chicken."},{"id":"s17","text":"Scientists have identified three closely related species that might have bred with the red junglefowl."},{"id":"s18","text":"Precisely how much genetic material these other birds contributed to the DNA of domesticated chickens is unknown."},{"id":"s19","text":"However, recent research suggests that modern chickens inherited at least one trait, their yellow skin, from the grey junglefowl of southern India."}]},{"label":"","sentences":[{"id":"s20","text":"Once chickens were domesticated, cultural contacts, trade, migration and territorial conquest resulted in their introduction to different regions around the world over several thousand years."},{"id":"s21","text":"Chickens arrived in Egypt in around 1750 BC, as fighting birds and additions to zoos."},{"id":"s22","text":"Drawings of the birds decorated royal tombs, which contained the treasures that the kings and queens would take to the afterlife."},{"id":"s23","text":"Yet it would be another 100 years before the bird became popular among ordinary Egyptians."}]},{"label":"","sentences":[{"id":"s24","text":"It was in that era that Egyptians mastered the technique of artificial incubation, which freed hens to lay more eggs."},{"id":"s25","text":"This was not easy."},{"id":"s26","text":"Most chicken eggs will hatch in three weeks, but only if the temperature remains at around 38 degrees Celsius."},{"id":"s27","text":"The eggs must also be turned three to five times a day, and the humidity must remain stable at about 55 percent, otherwise physical deformities can result, or the eggs won't hatch The Egyptians constructed vast complexes of large rooms, which were essentially ovens, and these were connected to a series of corridors and vents that allowed attendants to regulate the heat from fires."},{"id":"s28","text":"The egg attendants kept their methods a secret from outsiders for centuries."}]},{"label":"","sentences":[{"id":"s29","text":"Around the Mediterranean, archaeologists have uncovered chicken bones from about 800 BC."},{"id":"s30","text":"Chickens were a delicacy among the Romans, whose culinary innovations included the omelette, and the practice of stuffing birds for cooking."},{"id":"s31","text":"European farmers began developing methods to fatten the birds, such as feeding them bread which had been soaked in wine."},{"id":"s32","text":"But the chicken’s status in Europe appears to have diminished with the collapse of Rome."},{"id":"s33","text":"In the period after the fall of the Roman Empire, chicken farms vanished and the birds returned to the size they had been 1,000 years earlier."}]},{"label":"","sentences":[{"id":"s34","text":"Well into the 20th century chickens, although valued as a source of eggs, played a relatively minor role in diet and the economy."},{"id":"s35","text":"Long after cattle had entered the industrial age of centralized and mechanized large-scale production, chicken production was still a small-scale, local enterprise."},{"id":"s36","text":"The breakthrough that made today’s huge bird farms was the inclusion of antibiotics, along with a mixture of different vitamins, in the food chickens ate."},{"id":"s37","text":"This allowed chickens to be raised indoors and be protected from cold temperatures and heavy rain as well as predators."},{"id":"s38","text":"This factory farming represents the chicken’s final step in its transformation into a big protein-producing business."}]},{"label":"","sentences":[{"id":"s39","text":"Factory farms turning out an increasing amount of chicken have resulted in an increasing demand."},{"id":"s40","text":"Modern chickens are cogs in a system designed to convert grain into protein with staggering efficiency."},{"id":"s41","text":"It takes less than 1 kilogram of feed to produce 400 grams of chicken."},{"id":"s42","text":"By comparison, around 3 kilograms of feed are required to produce 400 grams of beef."},{"id":"s43","text":"A day-old chick can be turned into a 2 kilogram bird in six week – half the time it took two generations ago."}]},{"label":"","sentences":[{"id":"s44","text":"Chickens also make wonderful pets, as breeders will tell you."},{"id":"s45","text":"They are as colourful as tropical fish but more affectionate, as cute as guinea pigs and better catching mice than cats."},{"id":"s46","text":"In the USA, exotic and heritage breeds of chicken are being sold for a considerable source of money as the fashion for keeping chickens in the backyards becomes more popular."}]},{"label":"","sentences":[{"id":"s47","text":"All in all, the globe-spanning chicken is an epic story of evolutionary, agricultural and culinary success, outnumbering human beings on the planet by nearly three to one."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Chicken is globally popular because it can be used for different styles of cooking."},{"q":2,"text":"Chickens have poor capacity for flight compared to Junglefowl."},{"q":3,"text":"Scientists believe that the domestic chicken has more than one ancestor."},{"q":4,"text":"A modem chicken has th\te same skin colour as the grey junglefowl."},{"q":5,"text":"After the Roman Empire ended, chicken consumption in Europe declined."},{"q":6,"text":"Some people criticise the methods involved in factory farming chickens."},{"q":7,"text":"In the USA, fewer people are keeping expensive breeds of chicken at home."}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the notes below<br/>Write <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"The domestication and farming of chickens","isHeading":true},{"text":"Egypt","isHeading":true},{"text":"• In 1750 BC the first chickens were seen in Egyptian {{Q8}} and used in fights.","isHeading":false},{"text":"• Pictures of chickens were used on the {{Q9}} of kings and queens","isHeading":false},{"text":"• Egyptians developed a method of egg {{Q10}} that didn't involve hens.","isHeading":false},{"text":"• For eggs to hatch, heat and {{Q11}} levels had to stay the same.","isHeading":false},{"text":"• The eggs were hatched in rooms that functioned as {{Q12}}","isHeading":false},{"text":"Romans","isHeading":true},{"text":"• Farmers gave chickens a mixture of bread and wine to make them bigger.","isHeading":false},{"text":"20th-century farming","isHeading":true},{"text":"• Farmers started adding antibiotics and vitamins to chicken feed.","isHeading":false},{"text":"• Chickens were kept inside, safe from bad weather and {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s2","s3"],"note":"Thịt gà phổ biến toàn cầu vì hợp với hương vị của hầu hết mọi nền ẩm thực."},"2":{"ans":["NOT GIVEN"],"sents":["s14","s15"],"note":"Bài không so sánh khả năng bay giữa gà hiện đại và gà rừng."},"3":{"ans":["TRUE"],"sents":["s16","s19"],"note":"Gà rừng đỏ không phải tổ tiên duy nhất của gà nhà hiện đại."},"4":{"ans":["TRUE"],"sents":["s19"],"note":"Gà hiện đại thừa hưởng màu da vàng từ gà rừng xám."},"5":{"ans":["NOT GIVEN"],"sents":["s32","s33"],"note":"Bài nói địa vị giảm và trang trại biến mất, không khẳng định trực tiếp mức tiêu thụ giảm."},"6":{"ans":["NOT GIVEN"],"sents":["s38","s39"],"note":"Bài không đề cập ai chỉ trích phương pháp chăn nuôi công nghiệp."},"7":{"ans":["FALSE"],"sents":["s46"],"note":"Trào lưu nuôi gà quý hiếm ở sân sau tại Mỹ đang ngày càng phổ biến."},"8":{"ans":["zoos"],"sents":["s21"],"note":"Gà xuất hiện ở Ai Cập năm 1750 TCN làm gà chọi và nuôi trong sở thú (zoos)."},"9":{"ans":["tombs"],"sents":["s22"],"note":"Hình vẽ gà trang trí lăng mộ (tombs) hoàng gia."},"10":{"ans":["incubation"],"sents":["s24"],"note":"Người Ai Cập làm chủ kỹ thuật ấp trứng nhân tạo (incubation)."},"11":{"ans":["humidity"],"sents":["s27"],"note":"Nhiệt độ và độ ẩm (humidity) phải giữ ổn định."},"12":{"ans":["ovens"],"sents":["s27"],"note":"Các phòng lớn dùng ấp trứng về cơ bản là lò nướng (ovens)."},"13":{"ans":["predators"],"sents":["s37"],"note":"Nuôi trong nhà giúp bảo vệ gà khỏi thời tiết xấu và thú săn mồi (predators)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":false,"timerSeconds":1200,"topPill":"File 15 · Practice 29 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 29 · Questions 1–13","title":"The History of the Chicken","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The story begins 10,000 years ago in a jungle in Asia and ends today in kitchens all over the world"}]},{"label":"","sentences":[{"id":"s2","text":"Chicken is the universal food of our era, crossing cultural boundaries with ease."},{"id":"s3","text":"With its mild taste and uniform texture, chicken presents a blank canvas for the national flavours of almost any cuisine."},{"id":"s4","text":"However, until the introduction of large-scale industrial production in the 20th century, the economic and nutritional contribution of chickens was small."},{"id":"s5","text":"Chickens were considered as domestic birds that were useful to humanity, but unlike other animals such as the horse or the ox, they did little to change the course of history."},{"id":"s6","text":"Nonetheless, the chicken has inspired contributions to culture, art, cuisine, science and religion over the millennia."},{"id":"s7","text":"Chickens were, and still are, a sacred animal in some cultures."},{"id":"s8","text":"The hen is a worldwide symbol of nurturing and fertility."},{"id":"s9","text":"The rooster is a universal sign of masculinity."}]},{"label":"","sentences":[{"id":"s10","text":"The domesticated chicken has a complicated family tree, stretching back 10,000 years."},{"id":"s11","text":"Recent DNA testing has shown that the chicken's wild ancestor is the red junglefowl."},{"id":"s12","text":"The bird's resemblance to modern chickens is seen in the red feathers on top of its head, the red flesh around its mouth, and its distinctive call in the morning."},{"id":"s13","text":"The females of this breed protect their eggs in the same way modern-day chickens do, and they make the same clucking sounds."},{"id":"s14","text":"In its habitat, which stretches from north-eastern India to the Philippines, the red junglefowl looks on the forest floor for insects, seeds and fruit, and flies up to nest in the trees at night."},{"id":"s15","text":"That's about as much flying as it can manage, a trail that made it relatively easy for humans to capture and domesticate it."},{"id":"s16","text":"But the red junglefowl is not the sole ancestor of the modern chicken."},{"id":"s17","text":"Scientists have identified three closely related species that might have bred with the red junglefowl."},{"id":"s18","text":"Precisely how much genetic material these other birds contributed to the DNA of domesticated chickens is unknown."},{"id":"s19","text":"However, recent research suggests that modern chickens inherited at least one trait, their yellow skin, from the grey junglefowl of southern India."}]},{"label":"","sentences":[{"id":"s20","text":"Once chickens were domesticated, cultural contacts, trade, migration and territorial conquest resulted in their introduction to different regions around the world over several thousand years."},{"id":"s21","text":"Chickens arrived in Egypt in around 1750 BC, as fighting birds and additions to zoos."},{"id":"s22","text":"Drawings of the birds decorated royal tombs, which contained the treasures that the kings and queens would take to the afterlife."},{"id":"s23","text":"Yet it would be another 100 years before the bird became popular among ordinary Egyptians."}]},{"label":"","sentences":[{"id":"s24","text":"It was in that era that Egyptians mastered the technique of artificial incubation, which freed hens to lay more eggs."},{"id":"s25","text":"This was not easy."},{"id":"s26","text":"Most chicken eggs will hatch in three weeks, but only if the temperature remains at around 38 degrees Celsius."},{"id":"s27","text":"The eggs must also be turned three to five times a day, and the humidity must remain stable at about 55 percent, otherwise physical deformities can result, or the eggs won't hatch The Egyptians constructed vast complexes of large rooms, which were essentially ovens, and these were connected to a series of corridors and vents that allowed attendants to regulate the heat from fires."},{"id":"s28","text":"The egg attendants kept their methods a secret from outsiders for centuries."}]},{"label":"","sentences":[{"id":"s29","text":"Around the Mediterranean, archaeologists have uncovered chicken bones from about 800 BC."},{"id":"s30","text":"Chickens were a delicacy among the Romans, whose culinary innovations included the omelette, and the practice of stuffing birds for cooking."},{"id":"s31","text":"European farmers began developing methods to fatten the birds, such as feeding them bread which had been soaked in wine."},{"id":"s32","text":"But the chicken’s status in Europe appears to have diminished with the collapse of Rome."},{"id":"s33","text":"In the period after the fall of the Roman Empire, chicken farms vanished and the birds returned to the size they had been 1,000 years earlier."}]},{"label":"","sentences":[{"id":"s34","text":"Well into the 20th century chickens, although valued as a source of eggs, played a relatively minor role in diet and the economy."},{"id":"s35","text":"Long after cattle had entered the industrial age of centralized and mechanized large-scale production, chicken production was still a small-scale, local enterprise."},{"id":"s36","text":"The breakthrough that made today’s huge bird farms was the inclusion of antibiotics, along with a mixture of different vitamins, in the food chickens ate."},{"id":"s37","text":"This allowed chickens to be raised indoors and be protected from cold temperatures and heavy rain as well as predators."},{"id":"s38","text":"This factory farming represents the chicken’s final step in its transformation into a big protein-producing business."}]},{"label":"","sentences":[{"id":"s39","text":"Factory farms turning out an increasing amount of chicken have resulted in an increasing demand."},{"id":"s40","text":"Modern chickens are cogs in a system designed to convert grain into protein with staggering efficiency."},{"id":"s41","text":"It takes less than 1 kilogram of feed to produce 400 grams of chicken."},{"id":"s42","text":"By comparison, around 3 kilograms of feed are required to produce 400 grams of beef."},{"id":"s43","text":"A day-old chick can be turned into a 2 kilogram bird in six week – half the time it took two generations ago."}]},{"label":"","sentences":[{"id":"s44","text":"Chickens also make wonderful pets, as breeders will tell you."},{"id":"s45","text":"They are as colourful as tropical fish but more affectionate, as cute as guinea pigs and better catching mice than cats."},{"id":"s46","text":"In the USA, exotic and heritage breeds of chicken are being sold for a considerable source of money as the fashion for keeping chickens in the backyards becomes more popular."}]},{"label":"","sentences":[{"id":"s47","text":"All in all, the globe-spanning chicken is an epic story of evolutionary, agricultural and culinary success, outnumbering human beings on the planet by nearly three to one."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Chicken is globally popular because it can be used for different styles of cooking."},{"q":2,"text":"Chickens have poor capacity for flight compared to Junglefowl."},{"q":3,"text":"Scientists believe that the domestic chicken has more than one ancestor."},{"q":4,"text":"A modem chicken has th\te same skin colour as the grey junglefowl."},{"q":5,"text":"After the Roman Empire ended, chicken consumption in Europe declined."},{"q":6,"text":"Some people criticise the methods involved in factory farming chickens."},{"q":7,"text":"In the USA, fewer people are keeping expensive breeds of chicken at home."}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the notes below<br/>Write <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"The domestication and farming of chickens","isHeading":true},{"text":"Egypt","isHeading":true},{"text":"• In 1750 BC the first chickens were seen in Egyptian {{Q8}} and used in fights.","isHeading":false},{"text":"• Pictures of chickens were used on the {{Q9}} of kings and queens","isHeading":false},{"text":"• Egyptians developed a method of egg {{Q10}} that didn't involve hens.","isHeading":false},{"text":"• For eggs to hatch, heat and {{Q11}} levels had to stay the same.","isHeading":false},{"text":"• The eggs were hatched in rooms that functioned as {{Q12}}","isHeading":false},{"text":"Romans","isHeading":true},{"text":"• Farmers gave chickens a mixture of bread and wine to make them bigger.","isHeading":false},{"text":"20th-century farming","isHeading":true},{"text":"• Farmers started adding antibiotics and vitamins to chicken feed.","isHeading":false},{"text":"• Chickens were kept inside, safe from bad weather and {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s2","s3"],"note":"Thịt gà phổ biến toàn cầu vì hợp với hương vị của hầu hết mọi nền ẩm thực."},"2":{"ans":["NOT GIVEN"],"sents":["s14","s15"],"note":"Bài không so sánh khả năng bay giữa gà hiện đại và gà rừng."},"3":{"ans":["TRUE"],"sents":["s16","s19"],"note":"Gà rừng đỏ không phải tổ tiên duy nhất của gà nhà hiện đại."},"4":{"ans":["TRUE"],"sents":["s19"],"note":"Gà hiện đại thừa hưởng màu da vàng từ gà rừng xám."},"5":{"ans":["NOT GIVEN"],"sents":["s32","s33"],"note":"Bài nói địa vị giảm và trang trại biến mất, không khẳng định trực tiếp mức tiêu thụ giảm."},"6":{"ans":["NOT GIVEN"],"sents":["s38","s39"],"note":"Bài không đề cập ai chỉ trích phương pháp chăn nuôi công nghiệp."},"7":{"ans":["FALSE"],"sents":["s46"],"note":"Trào lưu nuôi gà quý hiếm ở sân sau tại Mỹ đang ngày càng phổ biến."},"8":{"ans":["zoos"],"sents":["s21"],"note":"Gà xuất hiện ở Ai Cập năm 1750 TCN làm gà chọi và nuôi trong sở thú (zoos)."},"9":{"ans":["tombs"],"sents":["s22"],"note":"Hình vẽ gà trang trí lăng mộ (tombs) hoàng gia."},"10":{"ans":["incubation"],"sents":["s24"],"note":"Người Ai Cập làm chủ kỹ thuật ấp trứng nhân tạo (incubation)."},"11":{"ans":["humidity"],"sents":["s27"],"note":"Nhiệt độ và độ ẩm (humidity) phải giữ ổn định."},"12":{"ans":["ovens"],"sents":["s27"],"note":"Các phòng lớn dùng ấp trứng về cơ bản là lò nướng (ovens)."},"13":{"ans":["predators"],"sents":["s37"],"note":"Nuôi trong nhà giúp bảo vệ gà khỏi thời tiết xấu và thú săn mồi (predators)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p29","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

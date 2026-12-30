@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeconds":1200,"topPill":"File 08 · Practice 40 · Q27–40","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 40 · Questions 27–40 · Đáp án chờ cập nhật","title":"How a prehistoric predator took to the skies","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Is that a bird in the sky?"},{"id":"s2","text":"A plane?"},{"id":"s3","text":"No, it’s a pterosaur."},{"id":"s4","text":"Kate Thomas meets Professor Matthew Wilkinson, who built a life-size model to find out how this prehistoric predator ever got off the ground."}]},{"label":"","sentences":[{"id":"s5","text":"Pterosaurs existed from the Triassic period, 220 million years ago, to the end of the Cretaceous period, 65 million years ago, when South America pulled away from Africa and the South Atlantic was formed."},{"id":"s6","text":"They are among the least understood of all the extinct reptiles that once spent their lives in the skies while the dinosaurs dominated the land."}]},{"label":"","sentences":[{"id":"s7","text":"Pterosaurs had no feathers, but at least part of their bodies was covered in hair, not unlike bats."},{"id":"s8","text":"Some believe this is an indication they were warm-blooded."},{"id":"s9","text":"Researchers also debate whether pterosaurs travelled on the ground by walking on their hind legs, like birds, or by using all fours, relying on their three-toed front feet as well as their four-toed rear feet."}]},{"label":"","sentences":[{"id":"s10","text":"Pterosaurs were vertebrates, meaning they were the first species possessing backbones to become airborne, but scientists have never quite understood their flight technique."},{"id":"s11","text":"How, they wondered, did such a heavy creature ever manage to take off?"},{"id":"s12","text":"How could a wing that appears to have been supported by fine, hollow bones have carried one into the sky?"},{"id":"s13","text":"Then came the discovery of a site in Brazil’s Araripe basin."},{"id":"s14","text":"Here, not only were hundreds of fossils of amphibians and other reptiles found, but archaeologists unearthed a number of very well-preserved pterosaurs."},{"id":"s15","text":"The anhanguera – a fish-eating sub-species of pterosaur that ruled the skies in the Cretaceous period – was among them."},{"id":"s16","text":"With a wingspan of up to 12 metres, they would have made an amazing sight in the sky – had any human been there to witness it."}]},{"label":"","sentences":[{"id":"s17","text":"“I’ve been studying pterosaurs for about eight years now,” says Dr Matthew Wilkinson, a professor of zoology at Cambridge University."},{"id":"s18","text":"With an anhanguera fossil as his model, Wilkinson began gradually reconstructing its skeletal structure in his Cambridge studio."},{"id":"s19","text":"The probability of finding three-dimensional pterosaur fossils anywhere is slim."},{"id":"s20","text":"“That was quite a find,” he says."},{"id":"s21","text":"“Their bones are usually crushed to dust.”"},{"id":"s22","text":"Once the structure was complete, it inspired him to make a robot version as a way to understand the animal’s locomotion."},{"id":"s23","text":"With a team of model-makers, he has built a remote-controlled pterosaur in his studio."},{"id":"s24","text":"“Fossils show just how large these creatures were."},{"id":"s25","text":"I’ve always been interested in how they managed to launch themselves, so I thought the real test would be to actually build one and fly it.”"}]},{"label":"","sentences":[{"id":"s26","text":"Wilkinson hasn’t been alone in his desire to recreate a prehistoric beast."},{"id":"s27","text":"Swiss scientists recently announced they had built an amphibious robot that could walk on land and swim in water using the sort of backbone movements that must have been employed by the first creatures to crawl from the sea."},{"id":"s28","text":"But Wilkinson had the added complication of working out his beast’s flight technique."},{"id":"s29","text":"Unlike those of bats or flying squirrels, pterosaur wings – soft, stretchy membranes of skin tissue – are thought to have reached from the chest right to the ankle, reinforced by fibres that stiffened the wing and prevented tearing."},{"id":"s30","text":"Smaller subspecies flapped their wings during takeoff."},{"id":"s31","text":"That may have explained the creatures’ flexibility, but it did not answer the most pressing question: how did such heavy animals manage to launch themselves into the sky?"},{"id":"s32","text":"Working with researchers in London and Berlin, Wilkinson began to piece together the puzzle."}]},{"label":"","sentences":[{"id":"s33","text":"It emerged that the anhanguera had an elongated limb called the pteroid."},{"id":"s34","text":"It had previously been thought the pteroid pointed towards the shoulder of the creature and supported a soft forewing in front of the arm."},{"id":"s35","text":"But if that were the case, the forewing would have been too small and ineffectual for flight."},{"id":"s36","text":"However, to the surprise of many scientists, fossils from the Araripe basin showed the pteroid possibly faced the opposite way, creating a much greater forewing that would have caught the air, working in the same way as the flaps on the wings of an aeroplane."},{"id":"s37","text":"So, with both feet on the ground, the anhanguera might have simply faced into the wind, spread its wings and risen up into the sky."},{"id":"s38","text":"Initial trials in wind tunnels proved the point – models of pterosaurs with forward-facing pteroids were not only adept at gliding, but were agile flyers in spite of their size."}]},{"label":"","sentences":[{"id":"s39","text":"“This high-lift capability would have significantly reduced the minimum flight speed, allowing even the largest forms to take off without difficulty,” Wilkinson says."},{"id":"s40","text":"“It would have enabled them to glide very slowly and may have been instrumental in the evolution of large size by the pterosaurs.”"}]},{"label":"","sentences":[{"id":"s41","text":"Resting in the grass at the test site near Cambridge, the robot-model’s wings ripple in the wind."},{"id":"s42","text":"In flight, the flexible membrane, while much stiffer than the real thing, allows for a smooth takeoff and landing."},{"id":"s43","text":"But the model has been troubled by other mechanical problems."},{"id":"s44","text":"“Unlike an aircraft, which is stabilised by the tail wing at the back, the model is stabilised by its head, which means it can start spinning around."},{"id":"s45","text":"That’s the most problematic bit as far as we’re concerned,” Wilkinson says."},{"id":"s46","text":"“We’ve had to take it flying without the head so far.”"},{"id":"s47","text":"When it flies with its head attached, Wilkinson will finally have proved his point."}]},{"label":"","sentences":[{"id":"s48","text":"So what’s next for the zoologist – perhaps a full-size Tyrannosaurus rex?"},{"id":"s49","text":"“No,” he tells me: “We’re desperate to build really big pterosaurs."},{"id":"s50","text":"I’m talking creatures with even greater wingspans, weighing a quarter of a ton."},{"id":"s51","text":"But,” he adds, just as one begins to fear for the safety and stress levels of pilots landing nearby at Cambridge City Airport, “it’s more likely we’ll start off with one of the smaller, flapping pterosaurs.”"},{"id":"s52","text":"This is certainly more reassuring."},{"id":"s53","text":"Let’s hope he is content to leave it at that."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–32","instructionsHtml":"Complete the summary using the list of words, A–L, below.<br/>Write the correct letter, A–L, in boxes 27–32 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Pterosaurs are believed to have existed until the end of the Cretaceous period. They are classed as {{Q27}} which were capable of flight, although, unlike modern species, they had some {{Q28}}, which is evidence of their having had warm blood. There are two theories as to how they moved on land: perhaps with all their feet or by using their {{Q29}} only.","isHeading":false},{"text":"Another mystery has concerned the ability of the pterosaur to fly despite its immense {{Q30}}, and the fact that the bones making up the wing did not have great {{Q31}} Thanks to reptile fossils found in Brazil, we now know that the subspecies known as anhanguera had wings that were 12 metres across and that it mainly survived on {{Q32}}","isHeading":false}]},{"type":"ynng","title":"Questions 33–36","instructionsHtml":"Do the following statements agree with the claims of the writer in Reading Passage 3?<br/>In boxes 33–36 on your answer sheet, write:","items":[{"q":33,"text":"It is rare to find a fossil of a pterosaur that clearly shows its skeleton."},{"q":34,"text":"The reason for building the model was to prove pterosaurs flew for long distances."},{"q":35,"text":"It is possible that pterosaur species achieved their wing size as a result of the pteroid."},{"q":36,"text":"Wilkinson has made several unsuccessful replicas of the pterosaur’s head."}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct letter, A, B, C or D.<br/>Write the correct letter in boxes 37–40 on your answer sheet.","items":[{"q":37,"text":"What was Professor Wilkinson’s main problem, according to the third paragraph?","opts":[{"k":"A","t":"Early amphibians had a more complex structure than pterosaurs."},{"k":"B","t":"Pterosaur wings could easily be damaged while on the ground."},{"k":"C","t":"Flying squirrels and bats were better adapted to flying than pterosaurs."},{"k":"D","t":"Large pterosaurs were not able to take off like other flying animals."}]},{"q":38,"text":"What did Professor Wilkinson discover about a bone in pterosaurs called a pteroid?","opts":[{"k":"A","t":"It was in an unexpected position."},{"k":"B","t":"It existed only in large species of pterosaurs."},{"k":"C","t":"It allowed pterosaurs to glide rather than fly."},{"k":"D","t":"It increased the speed pterosaurs could reach in the air."}]},{"q":39,"text":"According to the writer, the main problem with the remote-controlled pterosaur is that","opts":[{"k":"A","t":"it has been unable to leave the ground so far."},{"k":"B","t":"it cannot be controlled when its head is attached."},{"k":"C","t":"its wing material is not flexible enough."},{"k":"D","t":"the force of the wind may affect its test results."}]},{"q":40,"text":"What does ‘it’ in the last sentence refer to?","opts":[{"k":"A","t":"the information the tests have revealed"},{"k":"B","t":"Wilkinson’s sense of achievement"},{"k":"C","t":"Wilkinson’s desire to build models"},{"k":"D","t":"the comparison between types of model"}]}]}],"answerKey":{"27":{"ans":["D"],"sents":["s6"],"note":"Pterosaurs là loài bò sát ('reptiles', D) tuyệt chủng biết bay."},"28":{"ans":["L"],"sents":["s7","s8"],"note":"Cơ thể chúng có phủ một phần lông ('hair', L), dấu hiệu của động vật máu nóng."},"29":{"ans":["F"],"sents":["s9"],"note":"Giả thuyết chúng đi bằng cả bốn chi hoặc chỉ bằng hai chân sau ('hind legs', F)."},"30":{"ans":["G"],"sents":["s11"],"note":"Bí ẩn về khả năng bay dù trọng lượng ('weight', G) cơ thể rất nặng."},"31":{"ans":["I"],"sents":["s12"],"note":"Xương cánh mảnh và rỗng tưởng chừng không có độ bền/sức mạnh ('strength', I) lớn."},"32":{"ans":["B"],"sents":["s15"],"note":"Phân loài anhanguera chủ yếu ăn cá ('fish', B)."},"33":{"ans":["YES"],"sents":["s19","s21"],"note":"Rất hiếm tìm thấy hóa thạch 3D của pterosaur vì xương thường bị nghiền thành bụi."},"34":{"ans":["NO"],"sents":["s25"],"note":"Mục đích dựng mô hình là tìm hiểu cách chúng cất cánh ('launch themselves'), không phải bay xa."},"35":{"ans":["YES"],"sents":["s40"],"note":"Xương pteroid tạo lực nâng cao có thể đóng vai trò quan trọng giúp loài tiến hóa kích thước lớn."},"36":{"ans":["NOT GIVEN"],"sents":["s44","s46"],"note":"Bài chỉ nói mô hình mất ổn định khi gắn đầu, không đề cập ông làm nhiều bản sao đầu thất bại."},"37":{"ans":["D"],"sents":["s30","s31"],"note":"Vấn đề hóc búa nhất là cách những con vật quá nặng này có thể cất cánh (D)."},"38":{"ans":["A"],"sents":["s34","s36"],"note":"Xương pteroid hóa ra hướng ngược lại so với suy đoán cũ — ở vị trí bất ngờ (A)."},"39":{"ans":["B"],"sents":["s44","s45","s46"],"note":"Mô hình bị quay vòng và không kiểm soát được khi gắn phần đầu (B)."},"40":{"ans":["C"],"sents":["s49","s51","s53"],"note":"'it' ám chỉ tham vọng/mong muốn chế tạo mô hình pterosaur cỡ lớn của Wilkinson (C)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":false,"timerSeconds":1200,"topPill":"File 08 · Practice 40 · Q27–40","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 40 · Questions 27–40","title":"How a prehistoric predator took to the skies","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Is that a bird in the sky?"},{"id":"s2","text":"A plane?"},{"id":"s3","text":"No, it’s a pterosaur."},{"id":"s4","text":"Kate Thomas meets Professor Matthew Wilkinson, who built a life-size model to find out how this prehistoric predator ever got off the ground."}]},{"label":"","sentences":[{"id":"s5","text":"Pterosaurs existed from the Triassic period, 220 million years ago, to the end of the Cretaceous period, 65 million years ago, when South America pulled away from Africa and the South Atlantic was formed."},{"id":"s6","text":"They are among the least understood of all the extinct reptiles that once spent their lives in the skies while the dinosaurs dominated the land."}]},{"label":"","sentences":[{"id":"s7","text":"Pterosaurs had no feathers, but at least part of their bodies was covered in hair, not unlike bats."},{"id":"s8","text":"Some believe this is an indication they were warm-blooded."},{"id":"s9","text":"Researchers also debate whether pterosaurs travelled on the ground by walking on their hind legs, like birds, or by using all fours, relying on their three-toed front feet as well as their four-toed rear feet."}]},{"label":"","sentences":[{"id":"s10","text":"Pterosaurs were vertebrates, meaning they were the first species possessing backbones to become airborne, but scientists have never quite understood their flight technique."},{"id":"s11","text":"How, they wondered, did such a heavy creature ever manage to take off?"},{"id":"s12","text":"How could a wing that appears to have been supported by fine, hollow bones have carried one into the sky?"},{"id":"s13","text":"Then came the discovery of a site in Brazil’s Araripe basin."},{"id":"s14","text":"Here, not only were hundreds of fossils of amphibians and other reptiles found, but archaeologists unearthed a number of very well-preserved pterosaurs."},{"id":"s15","text":"The anhanguera – a fish-eating sub-species of pterosaur that ruled the skies in the Cretaceous period – was among them."},{"id":"s16","text":"With a wingspan of up to 12 metres, they would have made an amazing sight in the sky – had any human been there to witness it."}]},{"label":"","sentences":[{"id":"s17","text":"“I’ve been studying pterosaurs for about eight years now,” says Dr Matthew Wilkinson, a professor of zoology at Cambridge University."},{"id":"s18","text":"With an anhanguera fossil as his model, Wilkinson began gradually reconstructing its skeletal structure in his Cambridge studio."},{"id":"s19","text":"The probability of finding three-dimensional pterosaur fossils anywhere is slim."},{"id":"s20","text":"“That was quite a find,” he says."},{"id":"s21","text":"“Their bones are usually crushed to dust.”"},{"id":"s22","text":"Once the structure was complete, it inspired him to make a robot version as a way to understand the animal’s locomotion."},{"id":"s23","text":"With a team of model-makers, he has built a remote-controlled pterosaur in his studio."},{"id":"s24","text":"“Fossils show just how large these creatures were."},{"id":"s25","text":"I’ve always been interested in how they managed to launch themselves, so I thought the real test would be to actually build one and fly it.”"}]},{"label":"","sentences":[{"id":"s26","text":"Wilkinson hasn’t been alone in his desire to recreate a prehistoric beast."},{"id":"s27","text":"Swiss scientists recently announced they had built an amphibious robot that could walk on land and swim in water using the sort of backbone movements that must have been employed by the first creatures to crawl from the sea."},{"id":"s28","text":"But Wilkinson had the added complication of working out his beast’s flight technique."},{"id":"s29","text":"Unlike those of bats or flying squirrels, pterosaur wings – soft, stretchy membranes of skin tissue – are thought to have reached from the chest right to the ankle, reinforced by fibres that stiffened the wing and prevented tearing."},{"id":"s30","text":"Smaller subspecies flapped their wings during takeoff."},{"id":"s31","text":"That may have explained the creatures’ flexibility, but it did not answer the most pressing question: how did such heavy animals manage to launch themselves into the sky?"},{"id":"s32","text":"Working with researchers in London and Berlin, Wilkinson began to piece together the puzzle."}]},{"label":"","sentences":[{"id":"s33","text":"It emerged that the anhanguera had an elongated limb called the pteroid."},{"id":"s34","text":"It had previously been thought the pteroid pointed towards the shoulder of the creature and supported a soft forewing in front of the arm."},{"id":"s35","text":"But if that were the case, the forewing would have been too small and ineffectual for flight."},{"id":"s36","text":"However, to the surprise of many scientists, fossils from the Araripe basin showed the pteroid possibly faced the opposite way, creating a much greater forewing that would have caught the air, working in the same way as the flaps on the wings of an aeroplane."},{"id":"s37","text":"So, with both feet on the ground, the anhanguera might have simply faced into the wind, spread its wings and risen up into the sky."},{"id":"s38","text":"Initial trials in wind tunnels proved the point – models of pterosaurs with forward-facing pteroids were not only adept at gliding, but were agile flyers in spite of their size."}]},{"label":"","sentences":[{"id":"s39","text":"“This high-lift capability would have significantly reduced the minimum flight speed, allowing even the largest forms to take off without difficulty,” Wilkinson says."},{"id":"s40","text":"“It would have enabled them to glide very slowly and may have been instrumental in the evolution of large size by the pterosaurs.”"}]},{"label":"","sentences":[{"id":"s41","text":"Resting in the grass at the test site near Cambridge, the robot-model’s wings ripple in the wind."},{"id":"s42","text":"In flight, the flexible membrane, while much stiffer than the real thing, allows for a smooth takeoff and landing."},{"id":"s43","text":"But the model has been troubled by other mechanical problems."},{"id":"s44","text":"“Unlike an aircraft, which is stabilised by the tail wing at the back, the model is stabilised by its head, which means it can start spinning around."},{"id":"s45","text":"That’s the most problematic bit as far as we’re concerned,” Wilkinson says."},{"id":"s46","text":"“We’ve had to take it flying without the head so far.”"},{"id":"s47","text":"When it flies with its head attached, Wilkinson will finally have proved his point."}]},{"label":"","sentences":[{"id":"s48","text":"So what’s next for the zoologist – perhaps a full-size Tyrannosaurus rex?"},{"id":"s49","text":"“No,” he tells me: “We’re desperate to build really big pterosaurs."},{"id":"s50","text":"I’m talking creatures with even greater wingspans, weighing a quarter of a ton."},{"id":"s51","text":"But,” he adds, just as one begins to fear for the safety and stress levels of pilots landing nearby at Cambridge City Airport, “it’s more likely we’ll start off with one of the smaller, flapping pterosaurs.”"},{"id":"s52","text":"This is certainly more reassuring."},{"id":"s53","text":"Let’s hope he is content to leave it at that."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–32","instructionsHtml":"Complete the summary using the list of words, A–L, below.<br/>Write the correct letter, A–L, in boxes 27–32 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Pterosaurs are believed to have existed until the end of the Cretaceous period. They are classed as {{Q27}} which were capable of flight, although, unlike modern species, they had some {{Q28}}, which is evidence of their having had warm blood. There are two theories as to how they moved on land: perhaps with all their feet or by using their {{Q29}} only.","isHeading":false},{"text":"Another mystery has concerned the ability of the pterosaur to fly despite its immense {{Q30}}, and the fact that the bones making up the wing did not have great {{Q31}} Thanks to reptile fossils found in Brazil, we now know that the subspecies known as anhanguera had wings that were 12 metres across and that it mainly survived on {{Q32}}","isHeading":false}]},{"type":"ynng","title":"Questions 33–36","instructionsHtml":"Do the following statements agree with the claims of the writer in Reading Passage 3?<br/>In boxes 33–36 on your answer sheet, write:","items":[{"q":33,"text":"It is rare to find a fossil of a pterosaur that clearly shows its skeleton."},{"q":34,"text":"The reason for building the model was to prove pterosaurs flew for long distances."},{"q":35,"text":"It is possible that pterosaur species achieved their wing size as a result of the pteroid."},{"q":36,"text":"Wilkinson has made several unsuccessful replicas of the pterosaur’s head."}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct letter, A, B, C or D.<br/>Write the correct letter in boxes 37–40 on your answer sheet.","items":[{"q":37,"text":"What was Professor Wilkinson’s main problem, according to the third paragraph?","opts":[{"k":"A","t":"Early amphibians had a more complex structure than pterosaurs."},{"k":"B","t":"Pterosaur wings could easily be damaged while on the ground."},{"k":"C","t":"Flying squirrels and bats were better adapted to flying than pterosaurs."},{"k":"D","t":"Large pterosaurs were not able to take off like other flying animals."}]},{"q":38,"text":"What did Professor Wilkinson discover about a bone in pterosaurs called a pteroid?","opts":[{"k":"A","t":"It was in an unexpected position."},{"k":"B","t":"It existed only in large species of pterosaurs."},{"k":"C","t":"It allowed pterosaurs to glide rather than fly."},{"k":"D","t":"It increased the speed pterosaurs could reach in the air."}]},{"q":39,"text":"According to the writer, the main problem with the remote-controlled pterosaur is that","opts":[{"k":"A","t":"it has been unable to leave the ground so far."},{"k":"B","t":"it cannot be controlled when its head is attached."},{"k":"C","t":"its wing material is not flexible enough."},{"k":"D","t":"the force of the wind may affect its test results."}]},{"q":40,"text":"What does ‘it’ in the last sentence refer to?","opts":[{"k":"A","t":"the information the tests have revealed"},{"k":"B","t":"Wilkinson’s sense of achievement"},{"k":"C","t":"Wilkinson’s desire to build models"},{"k":"D","t":"the comparison between types of model"}]}]}],"answerKey":{"27":{"ans":["D"],"sents":["s6"],"note":"Pterosaurs là loài bò sát ('reptiles', D) tuyệt chủng biết bay."},"28":{"ans":["L"],"sents":["s7","s8"],"note":"Cơ thể chúng có phủ một phần lông ('hair', L), dấu hiệu của động vật máu nóng."},"29":{"ans":["F"],"sents":["s9"],"note":"Giả thuyết chúng đi bằng cả bốn chi hoặc chỉ bằng hai chân sau ('hind legs', F)."},"30":{"ans":["G"],"sents":["s11"],"note":"Bí ẩn về khả năng bay dù trọng lượng ('weight', G) cơ thể rất nặng."},"31":{"ans":["I"],"sents":["s12"],"note":"Xương cánh mảnh và rỗng tưởng chừng không có độ bền/sức mạnh ('strength', I) lớn."},"32":{"ans":["B"],"sents":["s15"],"note":"Phân loài anhanguera chủ yếu ăn cá ('fish', B)."},"33":{"ans":["YES"],"sents":["s19","s21"],"note":"Rất hiếm tìm thấy hóa thạch 3D của pterosaur vì xương thường bị nghiền thành bụi."},"34":{"ans":["NO"],"sents":["s25"],"note":"Mục đích dựng mô hình là tìm hiểu cách chúng cất cánh ('launch themselves'), không phải bay xa."},"35":{"ans":["YES"],"sents":["s40"],"note":"Xương pteroid tạo lực nâng cao có thể đóng vai trò quan trọng giúp loài tiến hóa kích thước lớn."},"36":{"ans":["NOT GIVEN"],"sents":["s44","s46"],"note":"Bài chỉ nói mô hình mất ổn định khi gắn đầu, không đề cập ông làm nhiều bản sao đầu thất bại."},"37":{"ans":["D"],"sents":["s30","s31"],"note":"Vấn đề hóc búa nhất là cách những con vật quá nặng này có thể cất cánh (D)."},"38":{"ans":["A"],"sents":["s34","s36"],"note":"Xương pteroid hóa ra hướng ngược lại so với suy đoán cũ — ở vị trí bất ngờ (A)."},"39":{"ans":["B"],"sents":["s44","s45","s46"],"note":"Mô hình bị quay vòng và không kiểm soát được khi gắn phần đầu (B)."},"40":{"ans":["C"],"sents":["s49","s51","s53"],"note":"'it' ám chỉ tham vọng/mong muốn chế tạo mô hình pterosaur cỡ lớn của Wilkinson (C)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p40","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

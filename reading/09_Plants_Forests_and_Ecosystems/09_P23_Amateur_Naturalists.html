@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeconds":1200,"topPill":"File 09 · Practice 23 · Q27–40","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 23 · Questions 27–40 · Đáp án chờ cập nhật","title":"Amateur Naturalists","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"From the results of an annual Alaskan betting contest to sightings of migratory birds, ecologists are using a wealth of unusual data to predict the impact of climate change."}]},{"label":"A","sentences":[{"id":"s3","text":"Tim Sparks slides a small leather-bound notebook out of an envelope."},{"id":"s4","text":"The book's yellowing pages contain beekeeping notes made between 1941 and 1969 by the late Walter Coates of Kilworth, Leicestershire."},{"id":"s5","text":"He adds it to his growing pile of local journals, birdwatchers' lists and gardening diaries."},{"id":"s6","text":"\"We're uncovering about one major new record each month,\" he says, \"I still get surprised.\""},{"id":"s7","text":"Around two centuries before Coates, Robert Marsham, a landowner from Norfolk in the east of England, began recording the life cycles of plants and animals on his estate — when the first wood anemones flowered, the dates on which the oaks burst into leaf and the rooks began nesting."},{"id":"s8","text":"Successive Marshams continued compiling these notes for 211 years."}]},{"label":"B","sentences":[{"id":"s10","text":"Today, such records are being put to uses that their authors could not possibly have expected."},{"id":"s11","text":"These data sets, and others like them, are proving invaluable to ecologists interested in the timing of biological events, or phenology."},{"id":"s12","text":"By combining the records with climate data, researchers can reveal how, for example, changes in temperature affect the arrival of spring, allowing ecologists to make improved predictions about the impact of climate change."},{"id":"s13","text":"A small band of researchers is combing through hundreds of years of records taken by thousands of amateur naturalists."},{"id":"s14","text":"And more systematic projects have also started up, producing an overwhelming response."},{"id":"s15","text":"\"The amount of interest is almost frightening,\" says Sparks, a climate researcher at the Centre for Ecology and Hydrology in Monks Wood, Cambridgeshire."}]},{"label":"C","sentences":[{"id":"s17","text":"Sparks first became aware of the army of \"closet phenologists\", as he describes them, when a retiring colleague gave him the Marsham records."},{"id":"s18","text":"He now spends much of his time following leads from one historical data set to another."},{"id":"s19","text":"As news of his quest spreads, people tip him off to other historical records, and more amateur phenologists come out of their closets."},{"id":"s20","text":"The British devotion to recording and collecting makes his job easier — one man from Kent sent him 30 years' worth of kitchen calendars, on which he had noted the date that his neighbour's magnolia tree flowered."}]},{"label":"D","sentences":[{"id":"s22","text":"Other researchers have unearthed data from equally odd sources."},{"id":"s23","text":"Rafe Sagarin, an ecologist at Stanford University in California, recently studied records of a betting contest in which participants attempt to guess the exact time at which a specially erected wooden tripod will fall through the surface of a thawing river."},{"id":"s24","text":"The competition has taken place annually on the Tenana River in Alaska since 1917, and analysis of the results showed that the thaw now arrives five days earlier than it did when the contest began."}]},{"label":"E","sentences":[{"id":"s26","text":"Overall, such records have helped to show that, compared with 20 years ago, a raft of natural events now occur earlier across much of the northern hemisphere, from the opening of leaves to the return of birds from migration and the emergence of butterflies from hibernation."},{"id":"s27","text":"The data can also hint at how nature will change in the future."},{"id":"s28","text":"Together with models of climate change, amateurs' records could help guide conservation."},{"id":"s29","text":"Terry Root, an ecologist at the University of Michigan in Ann Arbor, has collected birdwatchers' counts of wildfowl taken between 1955 and 1996 on seasonal ponds in the American Midwest and combined them with climate data and models of future warming."},{"id":"s30","text":"Her analysis shows that the increased droughts that the models predict could halve the breeding populations at the ponds."},{"id":"s31","text":"\"The number of waterfowl in North America will most probably drop significantly with global warming,\" she says."}]},{"label":"F","sentences":[{"id":"s33","text":"But not all professionals are happy to use amateur data."},{"id":"s34","text":"\"A lot of scientists won't touch them, they say they're too full of problems,\" says Root."},{"id":"s35","text":"Because different observers can have different ideas of what constitutes, for example, an open snowdrop."},{"id":"s36","text":"\"The biggest concern with ad hoc observations is how carefully and systematically they were taken,\" says Mark Schwartz of the University of Wisconsin, Milwaukee, who studies the interactions between plants and climate."},{"id":"s37","text":"\"We need to know pretty precisely what a person's been observing — if they just say 'I noted when the leaves came out', it might not be that useful.\""},{"id":"s38","text":"Measuring the onset of autumn can be particularly problematic because deciding when leaves change colour is a more subjective process than noting when they appear."}]},{"label":"G","sentences":[{"id":"s40","text":"Overall, most phenologists are positive about the contribution that amateurs can make."},{"id":"s41","text":"\"They get at the raw power of science: careful observation of the natural world,\" says Sagarin."},{"id":"s42","text":"But the professionals also acknowledge the need for careful quality control."},{"id":"s43","text":"Root, for example, tries to gauge the quality of an amateur archive by interviewing its collector."},{"id":"s44","text":"\"You always have to worry — things as trivial as vacations can affect measurement."},{"id":"s45","text":"I disregard a lot of records because they’re not rigorous enough,\" she says."},{"id":"s46","text":"Others suggest that the right statistics can iron out some of the problems with amateur data."},{"id":"s47","text":"Together with colleagues at Wageningen University in the Netherlands, environmental scientist Arnold van Vliet is developing statistical techniques to account for the uncertainty in amateur phenological data."},{"id":"s48","text":"With the enthusiasm of amateur phenologists evident from past records, professional researchers are now trying to create standardized recording schemes for future efforts."},{"id":"s49","text":"They hope that well-designed studies will generate a volume of observations large enough to drown out the idiosyncrasies of individual recorders."},{"id":"s50","text":"The data are cheap to collect, and can provide breadth in space, time and range of species."},{"id":"s51","text":"\"It's very difficult to collect data on a large geographical scale without enlisting an army of observers,\" says Root."}]},{"label":"H","sentences":[{"id":"s53","text":"Phenology also helps to drive home messages about climate change."},{"id":"s54","text":"\"Because the public understand these records, they accept them,\" says Sparks."},{"id":"s55","text":"It can also illustrate potentially unpleasant consequences, he adds, such as the finding that more rat infestations are reported to local councils in warmer years."},{"id":"s56","text":"And getting people involved is great for public relations."},{"id":"s57","text":"\"People are thrilled to think that the data they've been collecting as a hobby can be used for something scientific — it empowers them,\" says Root."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–33","instructionsHtml":"Reading Passage 3 has eight paragraphs, A–H.<br/>Which paragraph contains the following information?<br/>Write the correct letter, A–H, in boxes 27–33 on your answer sheet.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H"],"items":[{"q":27,"text":"The definition of phenology"},{"q":28,"text":"How Sparks first became aware of amateur records"},{"q":29,"text":"How people reacted to their involvement in data collection"},{"q":30,"text":"The necessity to encourage amateur data collection"},{"q":31,"text":"A description of using amateur records to make predictions"},{"q":32,"text":"Records of a competition providing clues for climate change"},{"q":33,"text":"A description of a very old record compiled by generations of amateur naturalists"}]},{"type":"rich_completion","title":"Questions 34–36","instructionsHtml":"Complete the sentences below with <strong>NO MORE THAN TWO WORDS</strong> from the passage.","placeholder":"Type answer...","lines":[{"text":"Walter Coates’s records largely contain the information of {{Q34}}.","isHeading":false},{"text":"Robert Marsham is famous for recording the {{Q35}} of animals and plants on his land.","isHeading":false},{"text":"According to some phenologists, global warming may cause the number of waterfowl in North America to drop significantly due to increased {{Q36}}.","isHeading":false}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct letter, A, B, C or D.<br/>Write your answers in boxes 37–40 on your answer sheet.","items":[{"q":37,"text":"Why do a lot of scientists discredit the data collected by amateurs?","opts":[{"k":"A","t":"Scientific method was not used in data collection."},{"k":"B","t":"Amateur observers are not careful in recording their data."},{"k":"C","t":"Amateur data is not reliable."},{"k":"D","t":"Amateur data is produced by wrong candidates."}]},{"q":38,"text":"Mark Schwartz used the example of leaves to illustrate that","opts":[{"k":"A","t":"Amateur records can’t be used."},{"k":"B","t":"Amateur records are always unsystematic."},{"k":"C","t":"The colour change of leaves is hard to observe."},{"k":"D","t":"Valuable information is often precise."}]},{"q":39,"text":"How do the scientists suggest amateur data should be used?","opts":[{"k":"A","t":"Using improved methods."},{"k":"B","t":"Be more careful in observation."},{"k":"C","t":"Use raw materials."},{"k":"D","t":"Applying statistical techniques in data collection."}]},{"q":40,"text":"What’s the implication of phenology for ordinary people?","opts":[{"k":"A","t":"It empowers the public."},{"k":"B","t":"It promotes public relations."},{"k":"C","t":"It warns people of animal infestation."},{"k":"D","t":"It raises awareness about climate change in the public."}]}]}],"answerKey":{"27":{"ans":["B"],"sents":["s11"],"note":"Đoạn B định nghĩa phenology là thời điểm diễn ra các sự kiện sinh học."},"28":{"ans":["C"],"sents":["s17"],"note":"Đoạn C kể Sparks biết đến kho dữ liệu khi một đồng nghiệp về hưu giao lại hồ sơ Marsham."},"29":{"ans":["H"],"sents":["s57"],"note":"Đoạn H nêu người dân rất hào hứng khi sở thích ghi chép được dùng cho khoa học."},"30":{"ans":["G"],"sents":["s51"],"note":"Đoạn G nhấn mạnh khó thu thập dữ liệu quy mô địa lý lớn nếu không huy động đội ngũ quan sát viên."},"31":{"ans":["E"],"sents":["s29","s30"],"note":"Đoạn E kể Terry Root kết hợp số liệu chim hoang dã với mô hình khí hậu để dự báo tương lai."},"32":{"ans":["D"],"sents":["s23","s24"],"note":"Đoạn D dẫn chứng cuộc thi cá cược băng tan ở Alaska từ năm 1917."},"33":{"ans":["A"],"sents":["s7","s8"],"note":"Đoạn A nhắc bộ ghi chép kéo dài 211 năm qua nhiều thế hệ nhà Marsham."},"34":{"ans":["beekeeping"],"sents":["s4"],"note":"Sổ tay của Walter Coates chứa ghi chép về nghề nuôi ong (beekeeping)."},"35":{"ans":["life cycles"],"sents":["s7"],"note":"Robert Marsham ghi lại vòng đời (life cycles) của động thực vật trên điền trang."},"36":{"ans":["droughts"],"sents":["s30"],"note":"Hạn hán (droughts) gia tăng có thể làm giảm một nửa quần thể sinh sản của chim nước."},"37":{"ans":["C"],"sents":["s34","s35","s36"],"note":"Nhiều nhà khoa học không tin dùng dữ liệu nghiệp dư vì cho rằng chúng kém tin cậy/đầy vấn đề."},"38":{"ans":["D"],"sents":["s37"],"note":"Ví dụ về lá cây minh họa thông tin có giá trị cần phải được ghi nhận chính xác."},"39":{"ans":["D"],"sents":["s46","s47"],"note":"Các nhà khoa học đề xuất áp dụng kỹ thuật thống kê để xử lý sai số trong dữ liệu nghiệp dư."},"40":{"ans":["D"],"sents":["s53","s54"],"note":"Phenology giúp nâng cao nhận thức của công chúng về biến đổi khí hậu."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":false,"timerSeconds":1200,"topPill":"File 09 · Practice 23 · Q27–40","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 23 · Questions 27–40","title":"Amateur Naturalists","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"From the results of an annual Alaskan betting contest to sightings of migratory birds, ecologists are using a wealth of unusual data to predict the impact of climate change."}]},{"label":"A","sentences":[{"id":"s3","text":"Tim Sparks slides a small leather-bound notebook out of an envelope."},{"id":"s4","text":"The book's yellowing pages contain beekeeping notes made between 1941 and 1969 by the late Walter Coates of Kilworth, Leicestershire."},{"id":"s5","text":"He adds it to his growing pile of local journals, birdwatchers' lists and gardening diaries."},{"id":"s6","text":"\"We're uncovering about one major new record each month,\" he says, \"I still get surprised.\""},{"id":"s7","text":"Around two centuries before Coates, Robert Marsham, a landowner from Norfolk in the east of England, began recording the life cycles of plants and animals on his estate — when the first wood anemones flowered, the dates on which the oaks burst into leaf and the rooks began nesting."},{"id":"s8","text":"Successive Marshams continued compiling these notes for 211 years."}]},{"label":"B","sentences":[{"id":"s10","text":"Today, such records are being put to uses that their authors could not possibly have expected."},{"id":"s11","text":"These data sets, and others like them, are proving invaluable to ecologists interested in the timing of biological events, or phenology."},{"id":"s12","text":"By combining the records with climate data, researchers can reveal how, for example, changes in temperature affect the arrival of spring, allowing ecologists to make improved predictions about the impact of climate change."},{"id":"s13","text":"A small band of researchers is combing through hundreds of years of records taken by thousands of amateur naturalists."},{"id":"s14","text":"And more systematic projects have also started up, producing an overwhelming response."},{"id":"s15","text":"\"The amount of interest is almost frightening,\" says Sparks, a climate researcher at the Centre for Ecology and Hydrology in Monks Wood, Cambridgeshire."}]},{"label":"C","sentences":[{"id":"s17","text":"Sparks first became aware of the army of \"closet phenologists\", as he describes them, when a retiring colleague gave him the Marsham records."},{"id":"s18","text":"He now spends much of his time following leads from one historical data set to another."},{"id":"s19","text":"As news of his quest spreads, people tip him off to other historical records, and more amateur phenologists come out of their closets."},{"id":"s20","text":"The British devotion to recording and collecting makes his job easier — one man from Kent sent him 30 years' worth of kitchen calendars, on which he had noted the date that his neighbour's magnolia tree flowered."}]},{"label":"D","sentences":[{"id":"s22","text":"Other researchers have unearthed data from equally odd sources."},{"id":"s23","text":"Rafe Sagarin, an ecologist at Stanford University in California, recently studied records of a betting contest in which participants attempt to guess the exact time at which a specially erected wooden tripod will fall through the surface of a thawing river."},{"id":"s24","text":"The competition has taken place annually on the Tenana River in Alaska since 1917, and analysis of the results showed that the thaw now arrives five days earlier than it did when the contest began."}]},{"label":"E","sentences":[{"id":"s26","text":"Overall, such records have helped to show that, compared with 20 years ago, a raft of natural events now occur earlier across much of the northern hemisphere, from the opening of leaves to the return of birds from migration and the emergence of butterflies from hibernation."},{"id":"s27","text":"The data can also hint at how nature will change in the future."},{"id":"s28","text":"Together with models of climate change, amateurs' records could help guide conservation."},{"id":"s29","text":"Terry Root, an ecologist at the University of Michigan in Ann Arbor, has collected birdwatchers' counts of wildfowl taken between 1955 and 1996 on seasonal ponds in the American Midwest and combined them with climate data and models of future warming."},{"id":"s30","text":"Her analysis shows that the increased droughts that the models predict could halve the breeding populations at the ponds."},{"id":"s31","text":"\"The number of waterfowl in North America will most probably drop significantly with global warming,\" she says."}]},{"label":"F","sentences":[{"id":"s33","text":"But not all professionals are happy to use amateur data."},{"id":"s34","text":"\"A lot of scientists won't touch them, they say they're too full of problems,\" says Root."},{"id":"s35","text":"Because different observers can have different ideas of what constitutes, for example, an open snowdrop."},{"id":"s36","text":"\"The biggest concern with ad hoc observations is how carefully and systematically they were taken,\" says Mark Schwartz of the University of Wisconsin, Milwaukee, who studies the interactions between plants and climate."},{"id":"s37","text":"\"We need to know pretty precisely what a person's been observing — if they just say 'I noted when the leaves came out', it might not be that useful.\""},{"id":"s38","text":"Measuring the onset of autumn can be particularly problematic because deciding when leaves change colour is a more subjective process than noting when they appear."}]},{"label":"G","sentences":[{"id":"s40","text":"Overall, most phenologists are positive about the contribution that amateurs can make."},{"id":"s41","text":"\"They get at the raw power of science: careful observation of the natural world,\" says Sagarin."},{"id":"s42","text":"But the professionals also acknowledge the need for careful quality control."},{"id":"s43","text":"Root, for example, tries to gauge the quality of an amateur archive by interviewing its collector."},{"id":"s44","text":"\"You always have to worry — things as trivial as vacations can affect measurement."},{"id":"s45","text":"I disregard a lot of records because they’re not rigorous enough,\" she says."},{"id":"s46","text":"Others suggest that the right statistics can iron out some of the problems with amateur data."},{"id":"s47","text":"Together with colleagues at Wageningen University in the Netherlands, environmental scientist Arnold van Vliet is developing statistical techniques to account for the uncertainty in amateur phenological data."},{"id":"s48","text":"With the enthusiasm of amateur phenologists evident from past records, professional researchers are now trying to create standardized recording schemes for future efforts."},{"id":"s49","text":"They hope that well-designed studies will generate a volume of observations large enough to drown out the idiosyncrasies of individual recorders."},{"id":"s50","text":"The data are cheap to collect, and can provide breadth in space, time and range of species."},{"id":"s51","text":"\"It's very difficult to collect data on a large geographical scale without enlisting an army of observers,\" says Root."}]},{"label":"H","sentences":[{"id":"s53","text":"Phenology also helps to drive home messages about climate change."},{"id":"s54","text":"\"Because the public understand these records, they accept them,\" says Sparks."},{"id":"s55","text":"It can also illustrate potentially unpleasant consequences, he adds, such as the finding that more rat infestations are reported to local councils in warmer years."},{"id":"s56","text":"And getting people involved is great for public relations."},{"id":"s57","text":"\"People are thrilled to think that the data they've been collecting as a hobby can be used for something scientific — it empowers them,\" says Root."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–33","instructionsHtml":"Reading Passage 3 has eight paragraphs, A–H.<br/>Which paragraph contains the following information?<br/>Write the correct letter, A–H, in boxes 27–33 on your answer sheet.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H"],"items":[{"q":27,"text":"The definition of phenology"},{"q":28,"text":"How Sparks first became aware of amateur records"},{"q":29,"text":"How people reacted to their involvement in data collection"},{"q":30,"text":"The necessity to encourage amateur data collection"},{"q":31,"text":"A description of using amateur records to make predictions"},{"q":32,"text":"Records of a competition providing clues for climate change"},{"q":33,"text":"A description of a very old record compiled by generations of amateur naturalists"}]},{"type":"rich_completion","title":"Questions 34–36","instructionsHtml":"Complete the sentences below with <strong>NO MORE THAN TWO WORDS</strong> from the passage.","placeholder":"Type answer...","lines":[{"text":"Walter Coates’s records largely contain the information of {{Q34}}.","isHeading":false},{"text":"Robert Marsham is famous for recording the {{Q35}} of animals and plants on his land.","isHeading":false},{"text":"According to some phenologists, global warming may cause the number of waterfowl in North America to drop significantly due to increased {{Q36}}.","isHeading":false}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct letter, A, B, C or D.<br/>Write your answers in boxes 37–40 on your answer sheet.","items":[{"q":37,"text":"Why do a lot of scientists discredit the data collected by amateurs?","opts":[{"k":"A","t":"Scientific method was not used in data collection."},{"k":"B","t":"Amateur observers are not careful in recording their data."},{"k":"C","t":"Amateur data is not reliable."},{"k":"D","t":"Amateur data is produced by wrong candidates."}]},{"q":38,"text":"Mark Schwartz used the example of leaves to illustrate that","opts":[{"k":"A","t":"Amateur records can’t be used."},{"k":"B","t":"Amateur records are always unsystematic."},{"k":"C","t":"The colour change of leaves is hard to observe."},{"k":"D","t":"Valuable information is often precise."}]},{"q":39,"text":"How do the scientists suggest amateur data should be used?","opts":[{"k":"A","t":"Using improved methods."},{"k":"B","t":"Be more careful in observation."},{"k":"C","t":"Use raw materials."},{"k":"D","t":"Applying statistical techniques in data collection."}]},{"q":40,"text":"What’s the implication of phenology for ordinary people?","opts":[{"k":"A","t":"It empowers the public."},{"k":"B","t":"It promotes public relations."},{"k":"C","t":"It warns people of animal infestation."},{"k":"D","t":"It raises awareness about climate change in the public."}]}]}],"answerKey":{"27":{"ans":["B"],"sents":["s11"],"note":"Đoạn B định nghĩa phenology là thời điểm diễn ra các sự kiện sinh học."},"28":{"ans":["C"],"sents":["s17"],"note":"Đoạn C kể Sparks biết đến kho dữ liệu khi một đồng nghiệp về hưu giao lại hồ sơ Marsham."},"29":{"ans":["H"],"sents":["s57"],"note":"Đoạn H nêu người dân rất hào hứng khi sở thích ghi chép được dùng cho khoa học."},"30":{"ans":["G"],"sents":["s51"],"note":"Đoạn G nhấn mạnh khó thu thập dữ liệu quy mô địa lý lớn nếu không huy động đội ngũ quan sát viên."},"31":{"ans":["E"],"sents":["s29","s30"],"note":"Đoạn E kể Terry Root kết hợp số liệu chim hoang dã với mô hình khí hậu để dự báo tương lai."},"32":{"ans":["D"],"sents":["s23","s24"],"note":"Đoạn D dẫn chứng cuộc thi cá cược băng tan ở Alaska từ năm 1917."},"33":{"ans":["A"],"sents":["s7","s8"],"note":"Đoạn A nhắc bộ ghi chép kéo dài 211 năm qua nhiều thế hệ nhà Marsham."},"34":{"ans":["beekeeping"],"sents":["s4"],"note":"Sổ tay của Walter Coates chứa ghi chép về nghề nuôi ong (beekeeping)."},"35":{"ans":["life cycles"],"sents":["s7"],"note":"Robert Marsham ghi lại vòng đời (life cycles) của động thực vật trên điền trang."},"36":{"ans":["droughts"],"sents":["s30"],"note":"Hạn hán (droughts) gia tăng có thể làm giảm một nửa quần thể sinh sản của chim nước."},"37":{"ans":["C"],"sents":["s34","s35","s36"],"note":"Nhiều nhà khoa học không tin dùng dữ liệu nghiệp dư vì cho rằng chúng kém tin cậy/đầy vấn đề."},"38":{"ans":["D"],"sents":["s37"],"note":"Ví dụ về lá cây minh họa thông tin có giá trị cần phải được ghi nhận chính xác."},"39":{"ans":["D"],"sents":["s46","s47"],"note":"Các nhà khoa học đề xuất áp dụng kỹ thuật thống kê để xử lý sai số trong dữ liệu nghiệp dư."},"40":{"ans":["D"],"sents":["s53","s54"],"note":"Phenology giúp nâng cao nhận thức của công chúng về biến đổi khí hậu."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p23","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

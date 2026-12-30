@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeconds":1200,"topPill":"File 14 · Practice 3 · Q1–13","kicker":"14. Biographies & Historical Figures (Tiểu sử & Nhân vật lịch sử) · Practice 3 · Questions 1–13 · Đáp án chờ cập nhật","title":"Katsushika Hokusai","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Hokusai (born October 1760, Edo [now Tokyo], Japan-died May 10, 1849, Edo) was a"}]},{"label":"","sentences":[{"id":"s2","text":"Japanese master artist and printmaker of the Ukiyo-e (\"pictures of the floating world\") school."},{"id":"s3","text":"His early works represent the full spectrum of Ukiyo-e art, including single-sheet prints of landscapes and actors, hand paintings, and surimono (\"printed things\"), such as greetings and announcements."},{"id":"s4","text":"Later he concentrated on the classical themes of the samurai and Chinese subjects."},{"id":"s5","text":"His famous print series \"Thirty-six Views of Mount Fuji,\" published between 1826 and 1833, marked the summit in the history of the Japanese landscape print."},{"id":"s6","text":"Early years Hokusai was born in the Honjo quarter just east of Edo (Tokyo) and became interested in drawing at the age of five."},{"id":"s7","text":"He was adopted in childhood by a prestigious artisan family named Nakajima but was never accepted as an heir-possibly supporting the theory that, though the true son of Nakajima, he had been born of a concubine."},{"id":"s8","text":"Hokusai is said to have served in his youth as clerk in a lending bookshop, and from 15 to 18 years of age he was apprenticed to a wood-block engraver."},{"id":"s9","text":"This early training in the book and printing trades obviously contributed to Hokusai's artistic development as a printmaker."},{"id":"s10","text":"The earliest contemporary record of Hokusai dates from the year 1778, when, at the age of 18, he became a pupil of the leading Ukiyo-e master, Katsukawa Shunshō."},{"id":"s11","text":"The young Hokusai's first published works appeared the following year-actor prints of the Kabuki theatre, the genre that Shunshō and the Katsukawa school practically dominated."},{"id":"s12","text":"To judge from the ages of his several children, Hokusai must have married in his mid-20s."},{"id":"s13","text":"Possibly under the influence of family life, from this period his designs tended to turn from prints of actors and women to historical and landscape subjects, especially Uki-e (semihistorical landscapes using Western-influenced perspective techniques), as well as prints of children."},{"id":"s14","text":"The artist's book illustrations and texts turned as well from the earlier themes to historical and didactic subjects."},{"id":"s15","text":"At the same time, Hokusai's work in the surimono genre during the subsequent decade marks one of the early peaks in his career."},{"id":"s16","text":"Surimono were prints issued privately for special occasions-New Year's and other greetings, musical programs and announcements, private verse selections-in limited editions and featuring immaculate printing of the highest quality."},{"id":"s17","text":"Hokusai's early 30s were to prove years of personal change."},{"id":"s18","text":"His master Shunshō died early in 1793, and somewhat later Hokusai's young wife passed away, leaving a son and two daughters."},{"id":"s19","text":"In the year 1797 he remarried and adopted the name Hokusai."},{"id":"s20","text":"This change of name marks the beginning of the golden age of his work, which was to continue for a half century."},{"id":"s21","text":"Mature years In format, Hokusai's oeuvre from this period covers the gamut of Ukiyo-e art: single-sheet prints, surimono, picture books and picture novelettes, illustrations to verse anthologies and historical novels, erotic books and album prints, and hand paintings and sketches."},{"id":"s22","text":"In his subject matter, Hokusai only occasionally (in a few notable prints, in paintings, and erotica) chose to compete with Utamaro, the acknowledged master of voluptuous figure prints."},{"id":"s23","text":"Aside from this limitation, however, Hokusai's work encompassed a wide range, with particular emphasis on landscape views and historical scenes in which figures were often of secondary interest."},{"id":"s24","text":"Around the turn of the century he experimented for a time with Western-style perspective and colouring."},{"id":"s25","text":"From the early 19th century Hokusai commenced illustrating yomihon (the extended historical novels that were just coming into fashion)."},{"id":"s26","text":"Under their influence, his style began to suffer important and clearly visible changes between 1806 and 1807."},{"id":"s27","text":"His figure work becomes more powerful but increasingly less delicate; there is greater attention to classical or"},{"id":"s28","text":"traditional themes(especially of samurai, or warriors, and Chinese subjects) and a turning away from the contemporary Ukiyo-e world."},{"id":"s29","text":"In about the year 1812, Hokusai's eldest son died."},{"id":"s30","text":"This tragedy was not only an emotional but also an economic event, for, as adopted heir to the affluent Nakajima family, the son had been instrumental in obtaining a generous stipend for Hokusai, so that he did not need to worry about the uncertainties of income from his paintings, designs, and illustrations, which at this period were paid for more with \"gifts\" than with set fees."},{"id":"s31","text":"Whether for economic reasons or not, from this time on Hokusai's attention turned gradually from novel illustration to the picture book and, particularly, to the type of wood-block-printed copybook designed for amateur artists (including the famous Hokusai manga)."},{"id":"s32","text":"Very likely his intention was to find new pupils and hence new patronage, and in this he succeeded to some degree."},{"id":"s33","text":"Though famed for his detailed prints and illustrations, Hokusai was also fond of displaying his artistic prowess in public-making, for example, huge paintings (some fully 200 square metres [about 2,000 square feet] in area) of mythological figures before festival crowds, in both Edo and Nagoya."},{"id":"s34","text":"He was once even summoned to show his artistic skills before the shogun (the military leader who, although theoretically subordinate to the emperor, was in fact the ruler of Japan)."},{"id":"s35","text":"In the summer of 1828, Hokusai's second wife died."},{"id":"s36","text":"The master was then 68, afflicted intermittently with paralysis and left alone, evidently with only a profligate grandson, who had proved to be an incorrigible delinquent."},{"id":"s37","text":"It is probably no coincidence, therefore, that before long Hokusai's favourite daughter (and pupil), O-ei, broke her unhappy marriage with"},{"id":"s38","text":"a minor artist named Tõmei and returned to her father's side, where she was to stay for his remaining years."},{"id":"s39","text":"An energetic artist, Hokusai rose early and continued painting until well after dark."},{"id":"s40","text":"This was the customary regimen of his long, productive life."},{"id":"s41","text":"Of Hokusai's thousands of books and prints, his \"Thirty-six Views of Mt."},{"id":"s42","text":"Fuji\" is particularly notable (see photograph)."},{"id":"s43","text":"Published from about 1826 to 1833, this famous series (including supplements, a total of 46 colour prints) marked a summit in the history of the Japanese landscape print; in grandeur of concept and skill of execution there was little approaching it before and nothing to surpass it latereven in the work of Hokusai's famed late contemporary Hiroshige (q.v.)."},{"id":"s44","text":"Hokusai's frequent changes in domicile (more than 90 dwellings) and of his own name are indicative of the artist's restless nature."},{"id":"s45","text":"Besides his principal noms d'artiste (roughly one per decade), the artist had also some two dozen other occasional pseudonyms, though these were normally used as adjuncts to his principal name of a given period."},{"id":"s46","text":"Despite his appeals to heaven for \"yet another decade-nay, even another five years,\" on the 18th day of the fourth month of the Japanese calendar \"the old man mad with painting,\" as he called himself, breathed his last."},{"id":"s47","text":"He was 89 but still insatiably seeking for an ultimate truth in art-as he had written 15 years earlier: From the age of five I have had a mania for sketching the forms of things."},{"id":"s48","text":"From about the age of 50 I produced a number of designs, yet of all I drew prior to the age of 70 there is truly nothing of any great note."},{"id":"s49","text":"At the age of 73 I finally apprehended something of the true quality of birds, animals, insects, fishes, and of the vital nature of grasses and trees."},{"id":"s50","text":"Therefore, at 80 I shall have made some progress, at 90 I shall have penetrated even further the deeper meaning of things, at 100 I shall have become truly marvelous, and at 110, each dot, each line shall surely possess a life of its own."},{"id":"s51","text":"I only beg that gentlemen of sufficiently long life take care to note the truth of my words."},{"id":"s52","text":"Legacy Hokusai embodied in his long lifetime the essence of the Ukiyo-e school of art during its final century of development."},{"id":"s53","text":"His stubborn genius also represents, in its 70 years of continuous"},{"id":"s54","text":"artistic creation, the prototype of the single-minded artist, striving only to complete a given task."},{"id":"s55","text":"Moreover, Hokusai constitutes a figure who has, since the later 19th century, impressed Western artists, critics, and art lovers alike, more, possibly, than any other single Asian artist."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, <strong>FALSE</strong> if the statement contradicts the information, or <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Hokusai’s earliest artistic works mainly focused on landscapes and actors. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":2,"text":"He was officially recognized as the heir of the Nakajima family. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":3,"text":"Hokusai’s apprenticeship with a wood-block engraver contributed to his later success as a printmaker. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":4,"text":"The series Thirty-six Views of Mount Fuji was the first landscape work ever created in Japan. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":5,"text":"Hokusai often competed with Utamaro in producing prints of women. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":6,"text":"His eldest son helped secure financial stability for him through the Nakajima family connections. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":7,"text":"Hokusai changed his residence and artistic name multiple times throughout his life. A\tTRUE B\tFALSE C\tNOT GIVEN"}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write ONE WORD ONLY from the passage for each answer. Hokusai showed interest in drawing at the age of five and may have been the son of a {{Q8}} As a teenager, he was apprenticed to a wood-block engraver, and later studied under the Ukiyo-e master Shunshō, producing actor prints of the {{Q9}} During his career, Hokusai created a wide variety of works, including landscapes, actor prints, and {{Q10}} produced for special occasions. He also published sketchbooks for amateur artists known as Hokusai {{Q11}} In many of his landscape works, he experimented Western-style colouring and {{Q12}} for a time. Although he worked in different genres, Hokusai also competed with other masters such as {{Q13}}, who was famous for figure prints.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s11","s13"],"note":"Các tác phẩm đầu tiên được xuất bản là tranh diễn viên Kabuki; phong cảnh chỉ phát triển từ tuổi trung niên 20 trở đi."},"2":{"ans":["FALSE"],"sents":["s7"],"note":"Ông chưa bao giờ được chấp nhận làm người thừa kế chính thức của gia đình Nakajima."},"3":{"ans":["TRUE"],"sents":["s8","s9"],"note":"Thời gian học việc khắc gỗ in ấn đã góp phần rõ rệt vào sự phát triển nghệ thuật làm tranh in của ông."},"4":{"ans":["FALSE"],"sents":["s43"],"note":"Bộ tranh là đỉnh cao của tranh phong cảnh Nhật Bản nhưng trước đó đã có những tác phẩm khác dù kém tầm vóc."},"5":{"ans":["FALSE"],"sents":["s22"],"note":"Hokusai chỉ thỉnh thoảng cạnh tranh với Utamaro ở mảng tranh nhân vật."},"6":{"ans":["TRUE"],"sents":["s30"],"note":"Con trai cả là người thừa kế gia đình Nakajima đã giúp Hokusai nhận khoản trợ cấp hào phóng."},"7":{"ans":["TRUE"],"sents":["s44"],"note":"Hokusai chuyển chỗ ở hơn 90 lần và thường xuyên thay đổi nghệ danh."},"8":{"ans":["concubine"],"sents":["s7"],"note":"Có giả thuyết ông là con đẻ của Nakajima với một người thiếp (concubine)."},"9":{"ans":["Kabuki"],"sents":["s11"],"note":"Tác phẩm đầu tiên được xuất bản là tranh diễn viên của sân khấu Kabuki."},"10":{"ans":["surimono"],"sents":["s16"],"note":"Surimono là các bản in phát hành riêng cho những dịp đặc biệt."},"11":{"ans":["manga"],"sents":["s31"],"note":"Ông xuất bản sách mẫu vẽ cho người nghiệp dư, nổi tiếng nhất là Hokusai manga."},"12":{"ans":["perspective"],"sents":["s24"],"note":"Ông từng thử nghiệm phối cảnh (perspective) và màu sắc theo phong cách phương Tây."},"13":{"ans":["Utamaro"],"sents":["s22"],"note":"Utamaro là bậc thầy nổi tiếng về tranh khắc nhân vật nữ gợi cảm."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":false,"timerSeconds":1200,"topPill":"File 14 · Practice 3 · Q1–13","kicker":"14. Biographies & Historical Figures (Tiểu sử & Nhân vật lịch sử) · Practice 3 · Questions 1–13","title":"Katsushika Hokusai","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Hokusai (born October 1760, Edo [now Tokyo], Japan-died May 10, 1849, Edo) was a"}]},{"label":"","sentences":[{"id":"s2","text":"Japanese master artist and printmaker of the Ukiyo-e (\"pictures of the floating world\") school."},{"id":"s3","text":"His early works represent the full spectrum of Ukiyo-e art, including single-sheet prints of landscapes and actors, hand paintings, and surimono (\"printed things\"), such as greetings and announcements."},{"id":"s4","text":"Later he concentrated on the classical themes of the samurai and Chinese subjects."},{"id":"s5","text":"His famous print series \"Thirty-six Views of Mount Fuji,\" published between 1826 and 1833, marked the summit in the history of the Japanese landscape print."},{"id":"s6","text":"Early years Hokusai was born in the Honjo quarter just east of Edo (Tokyo) and became interested in drawing at the age of five."},{"id":"s7","text":"He was adopted in childhood by a prestigious artisan family named Nakajima but was never accepted as an heir-possibly supporting the theory that, though the true son of Nakajima, he had been born of a concubine."},{"id":"s8","text":"Hokusai is said to have served in his youth as clerk in a lending bookshop, and from 15 to 18 years of age he was apprenticed to a wood-block engraver."},{"id":"s9","text":"This early training in the book and printing trades obviously contributed to Hokusai's artistic development as a printmaker."},{"id":"s10","text":"The earliest contemporary record of Hokusai dates from the year 1778, when, at the age of 18, he became a pupil of the leading Ukiyo-e master, Katsukawa Shunshō."},{"id":"s11","text":"The young Hokusai's first published works appeared the following year-actor prints of the Kabuki theatre, the genre that Shunshō and the Katsukawa school practically dominated."},{"id":"s12","text":"To judge from the ages of his several children, Hokusai must have married in his mid-20s."},{"id":"s13","text":"Possibly under the influence of family life, from this period his designs tended to turn from prints of actors and women to historical and landscape subjects, especially Uki-e (semihistorical landscapes using Western-influenced perspective techniques), as well as prints of children."},{"id":"s14","text":"The artist's book illustrations and texts turned as well from the earlier themes to historical and didactic subjects."},{"id":"s15","text":"At the same time, Hokusai's work in the surimono genre during the subsequent decade marks one of the early peaks in his career."},{"id":"s16","text":"Surimono were prints issued privately for special occasions-New Year's and other greetings, musical programs and announcements, private verse selections-in limited editions and featuring immaculate printing of the highest quality."},{"id":"s17","text":"Hokusai's early 30s were to prove years of personal change."},{"id":"s18","text":"His master Shunshō died early in 1793, and somewhat later Hokusai's young wife passed away, leaving a son and two daughters."},{"id":"s19","text":"In the year 1797 he remarried and adopted the name Hokusai."},{"id":"s20","text":"This change of name marks the beginning of the golden age of his work, which was to continue for a half century."},{"id":"s21","text":"Mature years In format, Hokusai's oeuvre from this period covers the gamut of Ukiyo-e art: single-sheet prints, surimono, picture books and picture novelettes, illustrations to verse anthologies and historical novels, erotic books and album prints, and hand paintings and sketches."},{"id":"s22","text":"In his subject matter, Hokusai only occasionally (in a few notable prints, in paintings, and erotica) chose to compete with Utamaro, the acknowledged master of voluptuous figure prints."},{"id":"s23","text":"Aside from this limitation, however, Hokusai's work encompassed a wide range, with particular emphasis on landscape views and historical scenes in which figures were often of secondary interest."},{"id":"s24","text":"Around the turn of the century he experimented for a time with Western-style perspective and colouring."},{"id":"s25","text":"From the early 19th century Hokusai commenced illustrating yomihon (the extended historical novels that were just coming into fashion)."},{"id":"s26","text":"Under their influence, his style began to suffer important and clearly visible changes between 1806 and 1807."},{"id":"s27","text":"His figure work becomes more powerful but increasingly less delicate; there is greater attention to classical or"},{"id":"s28","text":"traditional themes(especially of samurai, or warriors, and Chinese subjects) and a turning away from the contemporary Ukiyo-e world."},{"id":"s29","text":"In about the year 1812, Hokusai's eldest son died."},{"id":"s30","text":"This tragedy was not only an emotional but also an economic event, for, as adopted heir to the affluent Nakajima family, the son had been instrumental in obtaining a generous stipend for Hokusai, so that he did not need to worry about the uncertainties of income from his paintings, designs, and illustrations, which at this period were paid for more with \"gifts\" than with set fees."},{"id":"s31","text":"Whether for economic reasons or not, from this time on Hokusai's attention turned gradually from novel illustration to the picture book and, particularly, to the type of wood-block-printed copybook designed for amateur artists (including the famous Hokusai manga)."},{"id":"s32","text":"Very likely his intention was to find new pupils and hence new patronage, and in this he succeeded to some degree."},{"id":"s33","text":"Though famed for his detailed prints and illustrations, Hokusai was also fond of displaying his artistic prowess in public-making, for example, huge paintings (some fully 200 square metres [about 2,000 square feet] in area) of mythological figures before festival crowds, in both Edo and Nagoya."},{"id":"s34","text":"He was once even summoned to show his artistic skills before the shogun (the military leader who, although theoretically subordinate to the emperor, was in fact the ruler of Japan)."},{"id":"s35","text":"In the summer of 1828, Hokusai's second wife died."},{"id":"s36","text":"The master was then 68, afflicted intermittently with paralysis and left alone, evidently with only a profligate grandson, who had proved to be an incorrigible delinquent."},{"id":"s37","text":"It is probably no coincidence, therefore, that before long Hokusai's favourite daughter (and pupil), O-ei, broke her unhappy marriage with"},{"id":"s38","text":"a minor artist named Tõmei and returned to her father's side, where she was to stay for his remaining years."},{"id":"s39","text":"An energetic artist, Hokusai rose early and continued painting until well after dark."},{"id":"s40","text":"This was the customary regimen of his long, productive life."},{"id":"s41","text":"Of Hokusai's thousands of books and prints, his \"Thirty-six Views of Mt."},{"id":"s42","text":"Fuji\" is particularly notable (see photograph)."},{"id":"s43","text":"Published from about 1826 to 1833, this famous series (including supplements, a total of 46 colour prints) marked a summit in the history of the Japanese landscape print; in grandeur of concept and skill of execution there was little approaching it before and nothing to surpass it latereven in the work of Hokusai's famed late contemporary Hiroshige (q.v.)."},{"id":"s44","text":"Hokusai's frequent changes in domicile (more than 90 dwellings) and of his own name are indicative of the artist's restless nature."},{"id":"s45","text":"Besides his principal noms d'artiste (roughly one per decade), the artist had also some two dozen other occasional pseudonyms, though these were normally used as adjuncts to his principal name of a given period."},{"id":"s46","text":"Despite his appeals to heaven for \"yet another decade-nay, even another five years,\" on the 18th day of the fourth month of the Japanese calendar \"the old man mad with painting,\" as he called himself, breathed his last."},{"id":"s47","text":"He was 89 but still insatiably seeking for an ultimate truth in art-as he had written 15 years earlier: From the age of five I have had a mania for sketching the forms of things."},{"id":"s48","text":"From about the age of 50 I produced a number of designs, yet of all I drew prior to the age of 70 there is truly nothing of any great note."},{"id":"s49","text":"At the age of 73 I finally apprehended something of the true quality of birds, animals, insects, fishes, and of the vital nature of grasses and trees."},{"id":"s50","text":"Therefore, at 80 I shall have made some progress, at 90 I shall have penetrated even further the deeper meaning of things, at 100 I shall have become truly marvelous, and at 110, each dot, each line shall surely possess a life of its own."},{"id":"s51","text":"I only beg that gentlemen of sufficiently long life take care to note the truth of my words."},{"id":"s52","text":"Legacy Hokusai embodied in his long lifetime the essence of the Ukiyo-e school of art during its final century of development."},{"id":"s53","text":"His stubborn genius also represents, in its 70 years of continuous"},{"id":"s54","text":"artistic creation, the prototype of the single-minded artist, striving only to complete a given task."},{"id":"s55","text":"Moreover, Hokusai constitutes a figure who has, since the later 19th century, impressed Western artists, critics, and art lovers alike, more, possibly, than any other single Asian artist."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, <strong>FALSE</strong> if the statement contradicts the information, or <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Hokusai’s earliest artistic works mainly focused on landscapes and actors. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":2,"text":"He was officially recognized as the heir of the Nakajima family. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":3,"text":"Hokusai’s apprenticeship with a wood-block engraver contributed to his later success as a printmaker. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":4,"text":"The series Thirty-six Views of Mount Fuji was the first landscape work ever created in Japan. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":5,"text":"Hokusai often competed with Utamaro in producing prints of women. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":6,"text":"His eldest son helped secure financial stability for him through the Nakajima family connections. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":7,"text":"Hokusai changed his residence and artistic name multiple times throughout his life. A\tTRUE B\tFALSE C\tNOT GIVEN"}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write ONE WORD ONLY from the passage for each answer. Hokusai showed interest in drawing at the age of five and may have been the son of a {{Q8}} As a teenager, he was apprenticed to a wood-block engraver, and later studied under the Ukiyo-e master Shunshō, producing actor prints of the {{Q9}} During his career, Hokusai created a wide variety of works, including landscapes, actor prints, and {{Q10}} produced for special occasions. He also published sketchbooks for amateur artists known as Hokusai {{Q11}} In many of his landscape works, he experimented Western-style colouring and {{Q12}} for a time. Although he worked in different genres, Hokusai also competed with other masters such as {{Q13}}, who was famous for figure prints.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s11","s13"],"note":"Các tác phẩm đầu tiên được xuất bản là tranh diễn viên Kabuki; phong cảnh chỉ phát triển từ tuổi trung niên 20 trở đi."},"2":{"ans":["FALSE"],"sents":["s7"],"note":"Ông chưa bao giờ được chấp nhận làm người thừa kế chính thức của gia đình Nakajima."},"3":{"ans":["TRUE"],"sents":["s8","s9"],"note":"Thời gian học việc khắc gỗ in ấn đã góp phần rõ rệt vào sự phát triển nghệ thuật làm tranh in của ông."},"4":{"ans":["FALSE"],"sents":["s43"],"note":"Bộ tranh là đỉnh cao của tranh phong cảnh Nhật Bản nhưng trước đó đã có những tác phẩm khác dù kém tầm vóc."},"5":{"ans":["FALSE"],"sents":["s22"],"note":"Hokusai chỉ thỉnh thoảng cạnh tranh với Utamaro ở mảng tranh nhân vật."},"6":{"ans":["TRUE"],"sents":["s30"],"note":"Con trai cả là người thừa kế gia đình Nakajima đã giúp Hokusai nhận khoản trợ cấp hào phóng."},"7":{"ans":["TRUE"],"sents":["s44"],"note":"Hokusai chuyển chỗ ở hơn 90 lần và thường xuyên thay đổi nghệ danh."},"8":{"ans":["concubine"],"sents":["s7"],"note":"Có giả thuyết ông là con đẻ của Nakajima với một người thiếp (concubine)."},"9":{"ans":["Kabuki"],"sents":["s11"],"note":"Tác phẩm đầu tiên được xuất bản là tranh diễn viên của sân khấu Kabuki."},"10":{"ans":["surimono"],"sents":["s16"],"note":"Surimono là các bản in phát hành riêng cho những dịp đặc biệt."},"11":{"ans":["manga"],"sents":["s31"],"note":"Ông xuất bản sách mẫu vẽ cho người nghiệp dư, nổi tiếng nhất là Hokusai manga."},"12":{"ans":["perspective"],"sents":["s24"],"note":"Ông từng thử nghiệm phối cảnh (perspective) và màu sắc theo phong cách phương Tây."},"13":{"ans":["Utamaro"],"sents":["s22"],"note":"Utamaro là bậc thầy nổi tiếng về tranh khắc nhân vật nữ gợi cảm."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p03","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeconds":1200,"topPill":"File 13 · Practice 7 · Q1–13","kicker":"13. Transport, Bridges & Infrastructure (Giao thông, Cầu đường & Hạ tầng) · Practice 7 · Questions 1–13 · Đáp án chờ cập nhật","title":"The development of the London underground railway","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"In the first half of the 1800s, London’s population grew at an astonishing rate, and the central area became increasingly congested."},{"id":"s2","text":"In addition, the expansion of the overground railway network resulted in more and more passengers arriving in the capital."},{"id":"s3","text":"However, in 1846, a Royal Commission decided that the railways should not be allowed to enter the City, the capital’s historic and business centre."},{"id":"s4","text":"The result was that the overground railway stations formed a ring around the City."},{"id":"s5","text":"The area within consisted of poorly built, overcrowded slums and the streets were full of horse-drawn traffic."},{"id":"s6","text":"Crossing the City became a nightmare."},{"id":"s7","text":"It could take an hour and a half to travel 8 km by horse-drawn carriage or bus."},{"id":"s8","text":"Numerous schemes were proposed to resolve these problems, but few succeeded."}]},{"label":"","sentences":[{"id":"s9","text":"Amongst the most vocal advocates for a solution to London’s traffic problems was Charles Pearson, who worked as a solicitor for the City of London."},{"id":"s10","text":"He saw both social and economic advantages in building an underground railway that would link the overground railway stations together and clear London slums at the same time."},{"id":"s11","text":"His idea was to relocate the poor workers who lived in the inner-city slums to newly constructed suburbs, and to provide cheap rail travel for them to get to work."},{"id":"s12","text":"Pearson’s ideas gained s upport amongst some businessmen and in 1851 he submitted a plan to Parliament."},{"id":"s13","text":"It was rejected, but coincided with a proposal from another group for an underground connecting line, which Parliament passed."}]},{"label":"","sentences":[{"id":"s14","text":"The two groups merged and established the Metropolitan Railway Company in August 1854."},{"id":"s15","text":"The company’s plan was to construct an underground railway line from the Great Western Railway’s (GWR) station at Paddington to the edge of the City at Farringdon Street – a distance of almost 5 km."},{"id":"s16","text":"The organisation had difficulty in raising the funding for such a radical and expensive scheme, not least because of the critical articles printed by the press."},{"id":"s17","text":"Objectors argued that the tunnels would collapse under the weight of traffic overhead, buildings would be shaken and passengers would be poisoned by the emissions from the train engines."},{"id":"s18","text":"However, Pearson and his partners persisted."}]},{"label":"","sentences":[{"id":"s19","text":"The GWR, aware that the new line would finally enable them to run trains into the heart of the City, invested almost £250,000 in the scheme."},{"id":"s20","text":"Eventually, over a five-year period, £1m was raised."},{"id":"s21","text":"The chosen route ran beneath existing main roads to minimise the expense of demolishing buildings."},{"id":"s22","text":"Originally scheduled to be completed in 21 months, the construction of the underground line took three years."},{"id":"s23","text":"It was built just below street level using a technique known as ‘cut and cover’."},{"id":"s24","text":"A trench"},{"id":"s25","text":"about ten metres wi de and six metres deep was dug, and the sides temporarily help up with timber beams."},{"id":"s26","text":"Brick walls were then constructed, and finally a brick arch was added to create a tunnel."},{"id":"s27","text":"A twometre-deep layer of soil was laid on top of the tunnel and the road above rebuilt."}]},{"label":"","sentences":[{"id":"s28","text":"The Metropolitan line, which opened on 10 January 1863, was the world’s first underground railway."},{"id":"s29","text":"On its first day, almost 40,000 passengers were carried between Paddington and Farringdon, the journey taking about 18 minutes."},{"id":"s30","text":"By the end of the Metropolita n’s first year of operation, 9.5 million journeys had been made."}]},{"label":"","sentences":[{"id":"s31","text":"Even as the Metropolitan began operation, the first extensions to the line were being authorised; these were built over the next five years, reaching Moorgate in the east to London and Hammersmith in the west."},{"id":"s32","text":"The original plan was to pull the trains with steam locomotives, using firebricks in the boilers to provide steam, but these engines were never introduced."},{"id":"s33","text":"Instead, the line used specially designed locomotives that were fitted with water tanks in which steam could be condensed."},{"id":"s34","text":"However, smoke and fumes remained a problem, even though ventilation shafts were added to the tunnels."}]},{"label":"","sentences":[{"id":"s35","text":"Despite the extension of the underground railway, by the 1880s, congestion on London’s streets had become worse."},{"id":"s36","text":"The problem was partly that the existing underground lines formed a circuit around the centre of London and extended to the suburbs, but did not cross the capital’s centre."},{"id":"s37","text":"The ‘cut and cover’ method of construction was not an option in this part of the capital."},{"id":"s38","text":"The only alternative was to tunnel deep underground."}]},{"label":"","sentences":[{"id":"s39","text":"Although the technology to create these tunnels existed, steam locomotives could not be used in such"},{"id":"s40","text":"a confined space."},{"id":"s41","text":"It wasn’t until the development of a reliable electric motor, and a means of transferring power from the generator to a moving train, tha t the world’s first deep - level electric railway, the City & South London, became possible."},{"id":"s42","text":"The line opened in 1890, and ran from the City to Stockwell, south of the River Thames."},{"id":"s43","text":"The trains were made up of three carriages and driven by electric engines."},{"id":"s44","text":"The carriages were narrow and had tiny windows just below the roof because it was thought that passengers would not want to look out at the tunnel walls."},{"id":"s45","text":"The line was not without its problems, mainly caused by an unreliable power supply, Although the City & South London Railway was a great technical achievement, it did not make a profit."},{"id":"s46","text":"Then, in 1900, the Central London Railway, known as the ‘Tuppenny Tube’, began operation using new electric locomotives."},{"id":"s47","text":"It was very popular"},{"id":"s48","text":"and soon afterwards new railways and extensions were added to the growing tube network."},{"id":"s49","text":"By 1907, the heart of today’s Underground system was in place."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–6","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1-6 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The London underground railway The problem ● The {{Q1}} of London increased rapidly between 1800 and 1850 ● The streets were full of horse-drawn vehicles The proposed solution ● Charles Pearson, a solicitor, suggested building an underground railway ● Building the railway would make it possible to move people to better housing in the {{Q2}} ● A number of {{Q3}} agreed with Pearson’s idea ● The company initially had problems getting the {{Q4}} needed for the project ● Negative articles about the project appeared in the {{Q5}} The construction ● The chosen route did not require many buildings to be pulled down ● The ‘cut and cover’ method was used to construct the tunnels ● With the completion of the brick arch, the tunnel was covered with {{Q6}}","isHeading":false}]},{"type":"tfng","title":"Questions 7–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 7-13 on your answer sheet, write","items":[{"q":7,"text":"Other countries had built underground railways before the Metropolitan line opened."},{"q":8,"text":"More people than predicted travelled on the Metropolitan line on the first day."},{"q":9,"text":"The use of ventilation shafts failed to prevent pollution in the tunnels."},{"q":10,"text":"A different approach from the ‘cut and cover’ technique was required in London’s central area."},{"q":11,"text":"The windows on City & South London trains were at eye level."},{"q":12,"text":"The City & South London Railway was a financial success."},{"q":13,"text":"Trains on the ‘Tuppenny Tube’ nearly always ran on time."}]}],"answerKey":{"1":{"ans":["population"],"sents":["s1"],"note":"Dân số (population) London tăng chóng mặt trong nửa đầu thế kỷ 19."},"2":{"ans":["suburbs"],"sents":["s11"],"note":"Pearson muốn chuyển công nhân nghèo ra sống ở các vùng ngoại ô (suburbs) mới xây."},"3":{"ans":["businessmen"],"sents":["s12"],"note":"Ý tưởng của Pearson nhận được sự ủng hộ của một số doanh nhân (businessmen)."},"4":{"ans":["funding"],"sents":["s16"],"note":"Công ty gặp khó khăn trong việc huy động nguồn vốn (funding) cho dự án."},"5":{"ans":["press"],"sents":["s16"],"note":"Các bài viết chỉ trích dự án xuất hiện trên báo chí (press)."},"6":{"ans":["soil"],"sents":["s27"],"note":"Sau khi hoàn tất vòm gạch, đường hầm được phủ một lớp đất (soil) dày hai mét."},"7":{"ans":["FALSE"],"sents":["s28"],"note":"Tuyến Metropolitan là hệ thống đường sắt ngầm đầu tiên trên thế giới."},"8":{"ans":["NOT GIVEN"],"sents":["s29"],"note":"Bài chỉ nêu con số gần 40.000 hành khách ngày đầu, không nhắc đến dự đoán trước đó."},"9":{"ans":["TRUE"],"sents":["s34"],"note":"Khói và khí thải vẫn là vấn đề dù đã lắp thêm giếng thông gió."},"10":{"ans":["TRUE"],"sents":["s37","s38"],"note":"Phương pháp đào hở không khả thi ở trung tâm nên buộc phải đào hầm sâu dưới lòng đất."},"11":{"ans":["FALSE"],"sents":["s44"],"note":"Cửa sổ tàu City & South London rất nhỏ và đặt sát trần toa, không phải ngang tầm mắt."},"12":{"ans":["FALSE"],"sents":["s45"],"note":"Tuyến City & South London là thành tựu kỹ thuật nhưng không mang lại lợi nhuận."},"13":{"ans":["NOT GIVEN"],"sents":["s46","s47"],"note":"Bài chỉ nói tuyến Tuppenny Tube rất được ưa chuộng, không đề cập độ đúng giờ."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":false,"timerSeconds":1200,"topPill":"File 13 · Practice 7 · Q1–13","kicker":"13. Transport, Bridges & Infrastructure (Giao thông, Cầu đường & Hạ tầng) · Practice 7 · Questions 1–13","title":"The development of the London underground railway","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"In the first half of the 1800s, London’s population grew at an astonishing rate, and the central area became increasingly congested."},{"id":"s2","text":"In addition, the expansion of the overground railway network resulted in more and more passengers arriving in the capital."},{"id":"s3","text":"However, in 1846, a Royal Commission decided that the railways should not be allowed to enter the City, the capital’s historic and business centre."},{"id":"s4","text":"The result was that the overground railway stations formed a ring around the City."},{"id":"s5","text":"The area within consisted of poorly built, overcrowded slums and the streets were full of horse-drawn traffic."},{"id":"s6","text":"Crossing the City became a nightmare."},{"id":"s7","text":"It could take an hour and a half to travel 8 km by horse-drawn carriage or bus."},{"id":"s8","text":"Numerous schemes were proposed to resolve these problems, but few succeeded."}]},{"label":"","sentences":[{"id":"s9","text":"Amongst the most vocal advocates for a solution to London’s traffic problems was Charles Pearson, who worked as a solicitor for the City of London."},{"id":"s10","text":"He saw both social and economic advantages in building an underground railway that would link the overground railway stations together and clear London slums at the same time."},{"id":"s11","text":"His idea was to relocate the poor workers who lived in the inner-city slums to newly constructed suburbs, and to provide cheap rail travel for them to get to work."},{"id":"s12","text":"Pearson’s ideas gained s upport amongst some businessmen and in 1851 he submitted a plan to Parliament."},{"id":"s13","text":"It was rejected, but coincided with a proposal from another group for an underground connecting line, which Parliament passed."}]},{"label":"","sentences":[{"id":"s14","text":"The two groups merged and established the Metropolitan Railway Company in August 1854."},{"id":"s15","text":"The company’s plan was to construct an underground railway line from the Great Western Railway’s (GWR) station at Paddington to the edge of the City at Farringdon Street – a distance of almost 5 km."},{"id":"s16","text":"The organisation had difficulty in raising the funding for such a radical and expensive scheme, not least because of the critical articles printed by the press."},{"id":"s17","text":"Objectors argued that the tunnels would collapse under the weight of traffic overhead, buildings would be shaken and passengers would be poisoned by the emissions from the train engines."},{"id":"s18","text":"However, Pearson and his partners persisted."}]},{"label":"","sentences":[{"id":"s19","text":"The GWR, aware that the new line would finally enable them to run trains into the heart of the City, invested almost £250,000 in the scheme."},{"id":"s20","text":"Eventually, over a five-year period, £1m was raised."},{"id":"s21","text":"The chosen route ran beneath existing main roads to minimise the expense of demolishing buildings."},{"id":"s22","text":"Originally scheduled to be completed in 21 months, the construction of the underground line took three years."},{"id":"s23","text":"It was built just below street level using a technique known as ‘cut and cover’."},{"id":"s24","text":"A trench"},{"id":"s25","text":"about ten metres wi de and six metres deep was dug, and the sides temporarily help up with timber beams."},{"id":"s26","text":"Brick walls were then constructed, and finally a brick arch was added to create a tunnel."},{"id":"s27","text":"A twometre-deep layer of soil was laid on top of the tunnel and the road above rebuilt."}]},{"label":"","sentences":[{"id":"s28","text":"The Metropolitan line, which opened on 10 January 1863, was the world’s first underground railway."},{"id":"s29","text":"On its first day, almost 40,000 passengers were carried between Paddington and Farringdon, the journey taking about 18 minutes."},{"id":"s30","text":"By the end of the Metropolita n’s first year of operation, 9.5 million journeys had been made."}]},{"label":"","sentences":[{"id":"s31","text":"Even as the Metropolitan began operation, the first extensions to the line were being authorised; these were built over the next five years, reaching Moorgate in the east to London and Hammersmith in the west."},{"id":"s32","text":"The original plan was to pull the trains with steam locomotives, using firebricks in the boilers to provide steam, but these engines were never introduced."},{"id":"s33","text":"Instead, the line used specially designed locomotives that were fitted with water tanks in which steam could be condensed."},{"id":"s34","text":"However, smoke and fumes remained a problem, even though ventilation shafts were added to the tunnels."}]},{"label":"","sentences":[{"id":"s35","text":"Despite the extension of the underground railway, by the 1880s, congestion on London’s streets had become worse."},{"id":"s36","text":"The problem was partly that the existing underground lines formed a circuit around the centre of London and extended to the suburbs, but did not cross the capital’s centre."},{"id":"s37","text":"The ‘cut and cover’ method of construction was not an option in this part of the capital."},{"id":"s38","text":"The only alternative was to tunnel deep underground."}]},{"label":"","sentences":[{"id":"s39","text":"Although the technology to create these tunnels existed, steam locomotives could not be used in such"},{"id":"s40","text":"a confined space."},{"id":"s41","text":"It wasn’t until the development of a reliable electric motor, and a means of transferring power from the generator to a moving train, tha t the world’s first deep - level electric railway, the City & South London, became possible."},{"id":"s42","text":"The line opened in 1890, and ran from the City to Stockwell, south of the River Thames."},{"id":"s43","text":"The trains were made up of three carriages and driven by electric engines."},{"id":"s44","text":"The carriages were narrow and had tiny windows just below the roof because it was thought that passengers would not want to look out at the tunnel walls."},{"id":"s45","text":"The line was not without its problems, mainly caused by an unreliable power supply, Although the City & South London Railway was a great technical achievement, it did not make a profit."},{"id":"s46","text":"Then, in 1900, the Central London Railway, known as the ‘Tuppenny Tube’, began operation using new electric locomotives."},{"id":"s47","text":"It was very popular"},{"id":"s48","text":"and soon afterwards new railways and extensions were added to the growing tube network."},{"id":"s49","text":"By 1907, the heart of today’s Underground system was in place."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–6","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1-6 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The London underground railway The problem","isHeading":true},{"text":"• The {{Q1}} of London increased rapidly between 1800 and 1850","isHeading":false},{"text":"• The streets were full of horse-drawn vehicles The proposed solution","isHeading":false},{"text":"• Charles Pearson, a solicitor, suggested building an underground railway","isHeading":false},{"text":"• Building the railway would make it possible to move people to better housing in the {{Q2}}","isHeading":false},{"text":"• A number of {{Q3}} agreed with Pearson’s idea","isHeading":false},{"text":"• The company initially had problems getting the {{Q4}} needed for the project","isHeading":false},{"text":"• Negative articles about the project appeared in the {{Q5}} The construction","isHeading":false},{"text":"• The chosen route did not require many buildings to be pulled down","isHeading":false},{"text":"• The ‘cut and cover’ method was used to construct the tunnels","isHeading":false},{"text":"• With the completion of the brick arch, the tunnel was covered with {{Q6}}","isHeading":false}]},{"type":"tfng","title":"Questions 7–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 7-13 on your answer sheet, write","items":[{"q":7,"text":"Other countries had built underground railways before the Metropolitan line opened."},{"q":8,"text":"More people than predicted travelled on the Metropolitan line on the first day."},{"q":9,"text":"The use of ventilation shafts failed to prevent pollution in the tunnels."},{"q":10,"text":"A different approach from the ‘cut and cover’ technique was required in London’s central area."},{"q":11,"text":"The windows on City & South London trains were at eye level."},{"q":12,"text":"The City & South London Railway was a financial success."},{"q":13,"text":"Trains on the ‘Tuppenny Tube’ nearly always ran on time."}]}],"answerKey":{"1":{"ans":["population"],"sents":["s1"],"note":"Dân số (population) London tăng chóng mặt trong nửa đầu thế kỷ 19."},"2":{"ans":["suburbs"],"sents":["s11"],"note":"Pearson muốn chuyển công nhân nghèo ra sống ở các vùng ngoại ô (suburbs) mới xây."},"3":{"ans":["businessmen"],"sents":["s12"],"note":"Ý tưởng của Pearson nhận được sự ủng hộ của một số doanh nhân (businessmen)."},"4":{"ans":["funding"],"sents":["s16"],"note":"Công ty gặp khó khăn trong việc huy động nguồn vốn (funding) cho dự án."},"5":{"ans":["press"],"sents":["s16"],"note":"Các bài viết chỉ trích dự án xuất hiện trên báo chí (press)."},"6":{"ans":["soil"],"sents":["s27"],"note":"Sau khi hoàn tất vòm gạch, đường hầm được phủ một lớp đất (soil) dày hai mét."},"7":{"ans":["FALSE"],"sents":["s28"],"note":"Tuyến Metropolitan là hệ thống đường sắt ngầm đầu tiên trên thế giới."},"8":{"ans":["NOT GIVEN"],"sents":["s29"],"note":"Bài chỉ nêu con số gần 40.000 hành khách ngày đầu, không nhắc đến dự đoán trước đó."},"9":{"ans":["TRUE"],"sents":["s34"],"note":"Khói và khí thải vẫn là vấn đề dù đã lắp thêm giếng thông gió."},"10":{"ans":["TRUE"],"sents":["s37","s38"],"note":"Phương pháp đào hở không khả thi ở trung tâm nên buộc phải đào hầm sâu dưới lòng đất."},"11":{"ans":["FALSE"],"sents":["s44"],"note":"Cửa sổ tàu City & South London rất nhỏ và đặt sát trần toa, không phải ngang tầm mắt."},"12":{"ans":["FALSE"],"sents":["s45"],"note":"Tuyến City & South London là thành tựu kỹ thuật nhưng không mang lại lợi nhuận."},"13":{"ans":["NOT GIVEN"],"sents":["s46","s47"],"note":"Bài chỉ nói tuyến Tuppenny Tube rất được ưa chuộng, không đề cập độ đúng giờ."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p07","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

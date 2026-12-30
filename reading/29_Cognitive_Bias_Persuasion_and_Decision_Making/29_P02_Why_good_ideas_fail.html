@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeconds":1200,"topPill":"File 29 · Practice 2 · Q1–13","kicker":"29. Cognitive Bias, Persuasion & Decision-Making (Nhận thức, Thuyết phục & Ra quyết định) · Practice 2 · Questions 1–13 · Đáp án chờ cập nhật","title":"Why good ideas fail","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"As part of a marketing course, two marketing experts comment on a hypothetical case study involving TF, a fictional retail giant specializing in home furnishing."},{"id":"s2","text":"The experts give concrete solutions and advice to assist students."}]},{"label":"","sentences":[{"id":"s3","text":"Hypothetical case study"}]},{"label":"","sentences":[{"id":"s4","text":"TF became a retail success in the 1970s when it succeeded in spotting homeware trends and meeting the needs of its then trendy young customers."},{"id":"s5","text":"However, by 2004, the TF stores were failing and a rethink was clearly necessary."},{"id":"s6","text":"Tibal Fisher, TF's founder and CEO, decided to change its focus under the new brand name of TF’s NextStage."},{"id":"s7","text":"His aim was to recapture the now ageing customers that had given him his early success and target consumers aged 60+ with devices and gadgets specifically designed to assist them with the problems associated with ageing: mobile phones with screens that were easy to read; kitchen gadgets with comfortable grips; electronic devices that were easy to set and adjust."},{"id":"s8","text":"TF’s market research proved to be very positive, showing strong consumer support for the products."}]},{"label":"","sentences":[{"id":"s9","text":"In 2007, the stores were remodelled at a cost of US $40 million and the new brand was launched."},{"id":"s10","text":"Each store was made more comfortable and featured a coffee shop to help increase traffic – Tibal had predicted that if they could get customers into the stores then the products would sell themselves."},{"id":"s11","text":"However, by 2009 it was clear that the idea was a failure and the stores consistently remained empty."},{"id":"s12","text":"Customers complained that the new stores felt like a senior center and reminded them that they were growing old."}]},{"label":"","sentences":[{"id":"s13","text":"Feedback from experts"}]},{"label":"","sentences":[{"id":"s14","text":"Expert 1: Donna Sturgess, global head of innovation, GlaxoSmithKline"}]},{"label":"","sentences":[{"id":"s15","text":"The TF team’s customer research efforts are a classic case of missing the subconscious associations at work in consumers’ minds."},{"id":"s16","text":"Tibal and his executives looked only at surface attitudes."},{"id":"s17","text":"Since those attitudes make up a relatively small part of the total consumer response, the executives are clueless about the reason for the poor sales."},{"id":"s18","text":"It’s critical for companies to understand that every customer relates to a brand emotionally, and it’s those emotions that trigger – or block – purchases."}]},{"label":"","sentences":[{"id":"s19","text":"That’s why we’ve focused on using emotional strategies behind branding for a number of years now."},{"id":"s20","text":"A great example is Alli (pronounced “ally”), a drug to aid weight loss."},{"id":"s21","text":"The product deals with a highly emotional issue, so in marketing it, we faced the same challenge that the new TF stores are facing: the very thought of buying the product reminds customers that they have problems they feel negatively about."},{"id":"s22","text":"In the case of TF’s NextStage, the problems are age and infirmity."},{"id":"s23","text":"In the case of Alli, the problems are excessive weight and all its consequences."}]},{"label":"","sentences":[{"id":"s24","text":"Expert 2: Alex Lee, president of OXO International, maker of OXO Good Grips household products"}]},{"label":"","sentences":[{"id":"s25","text":"This retailer can get back on track by remembering a principle that applies to consumers in general, and those aged 60+ in particular: they are attracted by brands they associate with the type of people they would like to be – not the type they really are."},{"id":"s26","text":"That’s why marketing campaigns for surf gear feature surfers, not the city dwellers who will wear the products while doing their shopping."}]},{"label":"","sentences":[{"id":"s27","text":"I was reminded of this principle a few years ago when we wanted to find out how far we could apply our design philosophy of making things easier to use in order to move from our core business, kitchen tools, into other products."},{"id":"s28","text":"We conducted what are known as focus groups, where participants were asked to look at photos of people and pick those they perceived to be users and non-users of our products."},{"id":"s29","text":"Consistently, they picked people who looked fit as the sort who would use our products, and people who looked old and boring as the sort who wouldn’t."},{"id":"s30","text":"Yet the participants, all owners of our products, looked a lot more like the latter than the former."}]},{"label":"","sentences":[{"id":"s31","text":"Although the needs of elderly users and those with deteriorating vision or dexterity are very much taken into consideration when we develop new designs, we try to offer products that appeal to 20- and 30-year-olds."},{"id":"s32","text":"We believe that referring to these products as “helping tools” would only harm the brand in our customers’ eyes."},{"id":"s33","text":"That’s why our philosophy of universal design – which involves creating products that are comfortably usable by the largest possible range of people – is never explicitly stated as part of our marketing position."}]},{"label":"","sentences":[{"id":"s34","text":"We’ve found that market research does not need to be very sophisticated."},{"id":"s35","text":"For instance, we have conducted simple surveys in the lobby of our building, offering free products in exchange for people’s opinions."},{"id":"s36","text":"Some may call this unscientific, but we have uncovered great insights this way."},{"id":"s37","text":"Sometimes the most important signals come from an executive’s own instincts."},{"id":"s38","text":"In Tibal Fisher’s case, this could have told him what his surveys and focus groups didn’t: people aged 60+ will not support a business that expects them to act their age."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–5 on your answer sheet, write:","items":[{"q":1,"text":"The TF NextStage stores planned to sell products to make life easier for older people."},{"q":2,"text":"TF’s market research indicated that people liked the products."},{"q":3,"text":"It cost more than expected to remodel the TF stores."},{"q":4,"text":"The TF NextStage coffee shops sold their own brand of food and drink."},{"q":5,"text":"TF NextStage customers liked the atmosphere in the new stores."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 6–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Feedback from experts","isHeading":true},{"text":"Donna Sturgess","isHeading":true},{"text":"Problems with customer research:","isHeading":true},{"text":"TF team limited their research to attitudes that occur at a {{Q6}} level in customers’ minds","isHeading":false},{"text":"TF didn’t consider customers’ emotions","isHeading":true},{"text":"How my company dealt with a similar problem:","isHeading":true},{"text":"Product: Alli","isHeading":true},{"text":"Use: help people achieve {{Q7}}","isHeading":false},{"text":"Marketing aim: help customers see the product positively by:","isHeading":true},{"text":"Giving the product a {{Q8}} that seems helpful and supportive","isHeading":false},{"text":"Giving the product a reusable {{Q9}}","isHeading":false},{"text":"Market research:","isHeading":true},{"text":"Does not need to be complex","isHeading":true},{"text":"Good information can come from interviews or studying the {{Q10}} of consumers in the home","isHeading":false},{"text":"Alex Lee","isHeading":true},{"text":"Problem: customers are attracted to the ideal, not the reality (e.g. ads for surf gear)","isHeading":false},{"text":"How my company dealt with it:","isHeading":true},{"text":"We organised {{Q11}} to find out what images customers associate with our products","isHeading":false},{"text":"We do not call our products “helping tools” in our marketing campaigns","isHeading":false},{"text":"Market research:","isHeading":true},{"text":"Can be basic, e.g. by doing {{Q12}}","isHeading":false},{"text":"Company executives should follow their {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s7"],"note":"TF NextStage nhắm tới khách hàng 60+ với các thiết bị hỗ trợ vấn đề tuổi tác."},"2":{"ans":["TRUE"],"sents":["s8"],"note":"Nghiên cứu thị trường của TF cho thấy sự ủng hộ mạnh mẽ đối với sản phẩm."},"3":{"ans":["NOT GIVEN"],"sents":["s9"],"note":"Bài đọc nêu chi phí 40 triệu USD nhưng không nói cao hơn dự kiến."},"4":{"ans":["NOT GIVEN"],"sents":["s10"],"note":"Bài đọc không đề cập quán cà phê bán đồ ăn thức uống thương hiệu riêng."},"5":{"ans":["FALSE"],"sents":["s12"],"note":"Khách hàng phàn nàn cửa hàng mới giống trung tâm người cao tuổi, nhắc họ về tuổi già."},"6":{"ans":["surface"],"sents":["s16"],"note":"Nhóm TF chỉ tập trung vào thái độ bề mặt ('surface') trong tâm trí khách hàng."},"7":{"ans":["weight loss"],"sents":["s20"],"note":"Alli là thuốc hỗ trợ giảm cân ('weight loss')."},"8":{"ans":["name"],"sents":["s20"],"note":"Đoạn mô tả chi tiết chiến lược của Alli bị thiếu trong HTML gốc; đáp án chuẩn là 'name' (Alli = đồng minh)."},"9":{"ans":["container"],"sents":["s20"],"note":"Đoạn mô tả bao bì Alli bị thiếu trong HTML gốc; đáp án chuẩn là 'container' (hộp đựng tái sử dụng)."},"10":{"ans":["behavior","behaviour"],"sents":["s20"],"note":"Đoạn nghiên cứu tại nhà bị thiếu trong HTML gốc; đáp án chuẩn là 'behavior'/'behaviour'."},"11":{"ans":["focus groups"],"sents":["s28"],"note":"Công ty của Alex Lee tổ chức các nhóm tập trung ('focus groups') để tìm hiểu hình ảnh gắn với sản phẩm."},"12":{"ans":["simple surveys"],"sents":["s35"],"note":"Nghiên cứu có thể đơn giản bằng cách thực hiện các khảo sát ngắn ('simple surveys')."},"13":{"ans":["instincts"],"sents":["s37"],"note":"Lãnh đạo công ty đôi khi nên nghe theo trực giác ('instincts') của chính mình."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":false,"timerSeconds":1200,"topPill":"File 29 · Practice 2 · Q1–13","kicker":"29. Cognitive Bias, Persuasion & Decision-Making (Nhận thức, Thuyết phục & Ra quyết định) · Practice 2 · Questions 1–13","title":"Why good ideas fail","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"As part of a marketing course, two marketing experts comment on a hypothetical case study involving TF, a fictional retail giant specializing in home furnishing."},{"id":"s2","text":"The experts give concrete solutions and advice to assist students."}]},{"label":"","sentences":[{"id":"s3","text":"Hypothetical case study"}]},{"label":"","sentences":[{"id":"s4","text":"TF became a retail success in the 1970s when it succeeded in spotting homeware trends and meeting the needs of its then trendy young customers."},{"id":"s5","text":"However, by 2004, the TF stores were failing and a rethink was clearly necessary."},{"id":"s6","text":"Tibal Fisher, TF's founder and CEO, decided to change its focus under the new brand name of TF’s NextStage."},{"id":"s7","text":"His aim was to recapture the now ageing customers that had given him his early success and target consumers aged 60+ with devices and gadgets specifically designed to assist them with the problems associated with ageing: mobile phones with screens that were easy to read; kitchen gadgets with comfortable grips; electronic devices that were easy to set and adjust."},{"id":"s8","text":"TF’s market research proved to be very positive, showing strong consumer support for the products."}]},{"label":"","sentences":[{"id":"s9","text":"In 2007, the stores were remodelled at a cost of US $40 million and the new brand was launched."},{"id":"s10","text":"Each store was made more comfortable and featured a coffee shop to help increase traffic – Tibal had predicted that if they could get customers into the stores then the products would sell themselves."},{"id":"s11","text":"However, by 2009 it was clear that the idea was a failure and the stores consistently remained empty."},{"id":"s12","text":"Customers complained that the new stores felt like a senior center and reminded them that they were growing old."}]},{"label":"","sentences":[{"id":"s13","text":"Feedback from experts"}]},{"label":"","sentences":[{"id":"s14","text":"Expert 1: Donna Sturgess, global head of innovation, GlaxoSmithKline"}]},{"label":"","sentences":[{"id":"s15","text":"The TF team’s customer research efforts are a classic case of missing the subconscious associations at work in consumers’ minds."},{"id":"s16","text":"Tibal and his executives looked only at surface attitudes."},{"id":"s17","text":"Since those attitudes make up a relatively small part of the total consumer response, the executives are clueless about the reason for the poor sales."},{"id":"s18","text":"It’s critical for companies to understand that every customer relates to a brand emotionally, and it’s those emotions that trigger – or block – purchases."}]},{"label":"","sentences":[{"id":"s19","text":"That’s why we’ve focused on using emotional strategies behind branding for a number of years now."},{"id":"s20","text":"A great example is Alli (pronounced “ally”), a drug to aid weight loss."},{"id":"s21","text":"The product deals with a highly emotional issue, so in marketing it, we faced the same challenge that the new TF stores are facing: the very thought of buying the product reminds customers that they have problems they feel negatively about."},{"id":"s22","text":"In the case of TF’s NextStage, the problems are age and infirmity."},{"id":"s23","text":"In the case of Alli, the problems are excessive weight and all its consequences."}]},{"label":"","sentences":[{"id":"s24","text":"Expert 2: Alex Lee, president of OXO International, maker of OXO Good Grips household products"}]},{"label":"","sentences":[{"id":"s25","text":"This retailer can get back on track by remembering a principle that applies to consumers in general, and those aged 60+ in particular: they are attracted by brands they associate with the type of people they would like to be – not the type they really are."},{"id":"s26","text":"That’s why marketing campaigns for surf gear feature surfers, not the city dwellers who will wear the products while doing their shopping."}]},{"label":"","sentences":[{"id":"s27","text":"I was reminded of this principle a few years ago when we wanted to find out how far we could apply our design philosophy of making things easier to use in order to move from our core business, kitchen tools, into other products."},{"id":"s28","text":"We conducted what are known as focus groups, where participants were asked to look at photos of people and pick those they perceived to be users and non-users of our products."},{"id":"s29","text":"Consistently, they picked people who looked fit as the sort who would use our products, and people who looked old and boring as the sort who wouldn’t."},{"id":"s30","text":"Yet the participants, all owners of our products, looked a lot more like the latter than the former."}]},{"label":"","sentences":[{"id":"s31","text":"Although the needs of elderly users and those with deteriorating vision or dexterity are very much taken into consideration when we develop new designs, we try to offer products that appeal to 20- and 30-year-olds."},{"id":"s32","text":"We believe that referring to these products as “helping tools” would only harm the brand in our customers’ eyes."},{"id":"s33","text":"That’s why our philosophy of universal design – which involves creating products that are comfortably usable by the largest possible range of people – is never explicitly stated as part of our marketing position."}]},{"label":"","sentences":[{"id":"s34","text":"We’ve found that market research does not need to be very sophisticated."},{"id":"s35","text":"For instance, we have conducted simple surveys in the lobby of our building, offering free products in exchange for people’s opinions."},{"id":"s36","text":"Some may call this unscientific, but we have uncovered great insights this way."},{"id":"s37","text":"Sometimes the most important signals come from an executive’s own instincts."},{"id":"s38","text":"In Tibal Fisher’s case, this could have told him what his surveys and focus groups didn’t: people aged 60+ will not support a business that expects them to act their age."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–5 on your answer sheet, write:","items":[{"q":1,"text":"The TF NextStage stores planned to sell products to make life easier for older people."},{"q":2,"text":"TF’s market research indicated that people liked the products."},{"q":3,"text":"It cost more than expected to remodel the TF stores."},{"q":4,"text":"The TF NextStage coffee shops sold their own brand of food and drink."},{"q":5,"text":"TF NextStage customers liked the atmosphere in the new stores."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 6–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Feedback from experts","isHeading":true},{"text":"Donna Sturgess","isHeading":true},{"text":"Problems with customer research:","isHeading":true},{"text":"TF team limited their research to attitudes that occur at a {{Q6}} level in customers’ minds","isHeading":false},{"text":"TF didn’t consider customers’ emotions","isHeading":true},{"text":"How my company dealt with a similar problem:","isHeading":true},{"text":"Product: Alli","isHeading":true},{"text":"Use: help people achieve {{Q7}}","isHeading":false},{"text":"Marketing aim: help customers see the product positively by:","isHeading":true},{"text":"Giving the product a {{Q8}} that seems helpful and supportive","isHeading":false},{"text":"Giving the product a reusable {{Q9}}","isHeading":false},{"text":"Market research:","isHeading":true},{"text":"Does not need to be complex","isHeading":true},{"text":"Good information can come from interviews or studying the {{Q10}} of consumers in the home","isHeading":false},{"text":"Alex Lee","isHeading":true},{"text":"Problem: customers are attracted to the ideal, not the reality (e.g. ads for surf gear)","isHeading":false},{"text":"How my company dealt with it:","isHeading":true},{"text":"We organised {{Q11}} to find out what images customers associate with our products","isHeading":false},{"text":"We do not call our products “helping tools” in our marketing campaigns","isHeading":false},{"text":"Market research:","isHeading":true},{"text":"Can be basic, e.g. by doing {{Q12}}","isHeading":false},{"text":"Company executives should follow their {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s7"],"note":"TF NextStage nhắm tới khách hàng 60+ với các thiết bị hỗ trợ vấn đề tuổi tác."},"2":{"ans":["TRUE"],"sents":["s8"],"note":"Nghiên cứu thị trường của TF cho thấy sự ủng hộ mạnh mẽ đối với sản phẩm."},"3":{"ans":["NOT GIVEN"],"sents":["s9"],"note":"Bài đọc nêu chi phí 40 triệu USD nhưng không nói cao hơn dự kiến."},"4":{"ans":["NOT GIVEN"],"sents":["s10"],"note":"Bài đọc không đề cập quán cà phê bán đồ ăn thức uống thương hiệu riêng."},"5":{"ans":["FALSE"],"sents":["s12"],"note":"Khách hàng phàn nàn cửa hàng mới giống trung tâm người cao tuổi, nhắc họ về tuổi già."},"6":{"ans":["surface"],"sents":["s16"],"note":"Nhóm TF chỉ tập trung vào thái độ bề mặt ('surface') trong tâm trí khách hàng."},"7":{"ans":["weight loss"],"sents":["s20"],"note":"Alli là thuốc hỗ trợ giảm cân ('weight loss')."},"8":{"ans":["name"],"sents":["s20"],"note":"Đoạn mô tả chi tiết chiến lược của Alli bị thiếu trong HTML gốc; đáp án chuẩn là 'name' (Alli = đồng minh)."},"9":{"ans":["container"],"sents":["s20"],"note":"Đoạn mô tả bao bì Alli bị thiếu trong HTML gốc; đáp án chuẩn là 'container' (hộp đựng tái sử dụng)."},"10":{"ans":["behavior","behaviour"],"sents":["s20"],"note":"Đoạn nghiên cứu tại nhà bị thiếu trong HTML gốc; đáp án chuẩn là 'behavior'/'behaviour'."},"11":{"ans":["focus groups"],"sents":["s28"],"note":"Công ty của Alex Lee tổ chức các nhóm tập trung ('focus groups') để tìm hiểu hình ảnh gắn với sản phẩm."},"12":{"ans":["simple surveys"],"sents":["s35"],"note":"Nghiên cứu có thể đơn giản bằng cách thực hiện các khảo sát ngắn ('simple surveys')."},"13":{"ans":["instincts"],"sents":["s37"],"note":"Lãnh đạo công ty đôi khi nên nghe theo trực giác ('instincts') của chính mình."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p02","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

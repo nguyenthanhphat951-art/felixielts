@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeconds":1200,"topPill":"File 02 · Practice 4 · Q1–13","kicker":"02. Travel, Tourism & Exploration (Du lịch & Thám hiểm) · Practice 4 · Questions 1–13 · Đáp án chờ cập nhật","title":"Roman shipbuilding and navigation","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Shipbuilding today is based on science and ships are built using computers and sophisticated tools."},{"id":"s2","text":"Shipbuilding in ancient Rome, however, was more of an art relying on estimation, inherited techniques and personal experience."},{"id":"s3","text":"The Romans were not traditionally sailors but mostly land-based people, who learned to build ships from the people that they conquered, namely the Greeks and the Egyptians."}]},{"label":"","sentences":[{"id":"s4","text":"There are a few surviving written documents that give descriptions and representations of ancient Roman ships, including the sails and rigging."},{"id":"s5","text":"Excavated vessels also provide some clues about ancient shipbuilding techniques."},{"id":"s6","text":"Studies of these have taught us that ancient Roman shipbuilders built the outer hull first, then proceeded with the frame and the rest of the ship."},{"id":"s7","text":"Planks used to build the outer hull were initially sewn together."},{"id":"s8","text":"Starting from the 6th century BCE, they were fixed using a method called mortise and tenon, whereby one plank locked into another without the need for stitching."},{"id":"s9","text":"Then in the first centuries of the current era, Mediterranean shipbuilders shifted to another shipbuilding method, still in use today, which consisted of building the frame first and then proceeding with the hull and the other components of the ship."},{"id":"s10","text":"This method was more systematic and dramatically shortened ship construction times."},{"id":"s11","text":"The ancient Romans built large merchant ships and warships whose size and technology were unequalled until the 16th century CE."}]},{"label":"","sentences":[{"id":"s12","text":"Warships were built to be lightweight and very speedy."},{"id":"s13","text":"They had to be able to sail near the coast which is why they had no ballast or excess load and were built with a long, narrow hull."},{"id":"s14","text":"They did not sink when damaged and often would lie crippled on the se a’s surface following naval battles."},{"id":"s15","text":"They had a bronze battering ram, which was used to pierce the timber hulls or break the oars of enemy vessels."},{"id":"s16","text":"Warships used both wind (sails) and human power (oarsmen) and were therefore very fast."},{"id":"s17","text":"Eventually, Rome’s n avy became the largest and most powerful in the Mediterranean, and the Romans had control over what they therefore called Mare Nostrum meaning ‘our sea’."}]},{"label":"","sentences":[{"id":"s18","text":"There were many kinds of warship."},{"id":"s19","text":"The ‘trireme’ was the dominant warship from the 7th to 4th century BCE."},{"id":"s20","text":"It had rowers in the top, middle and lower levels, and approximately 50 rowers in each bank."},{"id":"s21","text":"The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were exposed to the water entering through the oar-holes."},{"id":"s22","text":"It is worth noting that contrary to popular perception, rowers were not slaves but mostly Roman citizens enrolled in the military."},{"id":"s23","text":"The"},{"id":"s24","text":"trireme was superseded by larger ships with even more rowers."},{"id":"s25","text":"Merchant ships were built to transport lots of cargo over long distances and at a reasonable cost."},{"id":"s26","text":"They had a wider hull, double planking and a solid interior for added stability."},{"id":"s27","text":"Unlike warships, their V-shaped hull was deep underwater, meaning that they could not sail too close to the coast."},{"id":"s28","text":"They usually had two huge side rudders located off the stern and controlled by a small tiller bar connected to a system of cables."},{"id":"s29","text":"They had from one to three masts with large square sails and a small triangular sail at the bow."},{"id":"s30","text":"Just like warships, merchant ships used oarsmen, but coordinating the hundreds of rowers in both types of ship was not an easy task."},{"id":"s31","text":"In order to assist them, music would be played on an instrument, and oars would then keep time with this."}]},{"label":"","sentences":[{"id":"s32","text":"The cargo on merchant ships included raw materials (e.g. iron bars, copper, marble and granite), and agricultural products (e.g. grain from Egypt’s Nile valley)."},{"id":"s33","text":"During the Empire, Rome was a huge city by ancient standards of about one million inhabitants."},{"id":"s34","text":"Goods from all over the world would come to the city through the port of Pozzuoli situated west of the bay of Naples in Italy and through the gigantic port of Ostia situated at the mouth of the Tiber River."},{"id":"s35","text":"Large merchant ships would approach the destination port and, just like today, be intercepted by a number of towboats that would drag them to the quay."}]},{"label":"","sentences":[{"id":"s36","text":"The time of travel along the many sailing routes could vary widely."},{"id":"s37","text":"Navigation in ancient Rome did not rely on sophisticated instruments such as compasses but on experience, local knowledge and observation of natural phenomena."},{"id":"s38","text":"In conditions of good visibility, seamen in the Mediterranean often had the mainland or islands in sight, which greatly facilitated navigation."},{"id":"s39","text":"They sailed by noting their position relative to a succession of recognisable landmarks."},{"id":"s40","text":"When weather conditions were not good or where land was no longer visible, Roman mariners estimated directions from the pole star or, with less accuracy, from the Sun at noon."},{"id":"s41","text":"They also estimated directions relative to the wind and swell."},{"id":"s42","text":"Overall, shipping in ancient Roman times resembled shipping today with large vessels regularly crossing the seas and bringing supplies from their Empire."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1-5 on your answer sheet, write","items":[{"q":1,"text":"The Romans’ shipbuilding skills were passed on to the Greeks and the Egyptians."},{"q":2,"text":"Skilled craftsmen were needed for the mortise and tenon method of fixing planks."},{"q":3,"text":"The later practice used by Mediterranean shipbuilders involved building the hull before the frame."},{"q":4,"text":"The Romans called the Mediterranean Sea Mare Nostrum because they dominated its use."},{"q":5,"text":"Most rowers on ships were people from the Roman army."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the summary below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 6-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Warships and merchant ships","isHeading":true},{"text":"Warships were designed so that they were {{Q6}} and moved quickly. They often remained afloat after battles and were able to sail close to land as they lacked any additional weight. A battering ram made of {{Q7}} was included in the design for attacking and damaging the timber and oars of enemy ships. Warships, such as the ‘trireme’, had rowers on three different {{Q8}} . Unlike warships, merchant ships had a broad {{Q9}} that lay far below the surface of the sea. Merchant ships were steered through the water with the help of large rudders and a tiller bar. They had both square and {{Q10}} sails. On merchant ships and warships, {{Q11}} was used to ensure rowers moved their oars in and out of the water at the same time. Quantities of agricultural goods such as {{Q12}} were transported by merchant ships to two main ports in Italy. The ships were pulled to the shore by {{Q13}} . When the weather was clear and they could see islands or land, sailors used landmarks that they knew to help them navigate their route.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s3"],"note":"Người La Mã học cách đóng tàu từ người Hy Lạp và Ai Cập chứ không phải ngược lại."},"2":{"ans":["NOT GIVEN"],"sents":["s8"],"note":"Bài mô tả kỹ thuật mộng và chốt nhưng không nhắc đến việc cần thợ thủ công lành nghề."},"3":{"ans":["FALSE"],"sents":["s9"],"note":"Phương pháp sau này là dựng khung trước rồi mới đóng vỏ tàu sau."},"4":{"ans":["TRUE"],"sents":["s17"],"note":"Vì nắm quyền kiểm soát Địa Trung Hải, người La Mã gọi đó là Mare Nostrum ('biển của chúng ta')."},"5":{"ans":["TRUE"],"sents":["s22"],"note":"Phần lớn người chèo thuyền là công dân La Mã nhập ngũ trong quân đội."},"6":{"ans":["lightweight"],"sents":["s12"],"note":"Tàu chiến được đóng nhẹ (lightweight) và rất nhanh."},"7":{"ans":["bronze"],"sents":["s15"],"note":"Mũi đâm va của tàu chiến được làm bằng đồng (bronze)."},"8":{"ans":["levels"],"sents":["s20"],"note":"Tàu trireme có người chèo bố trí ở ba tầng (levels) khác nhau."},"9":{"ans":["hull"],"sents":["s26","s27"],"note":"Tàu buôn có thân tàu (hull) rộng và nằm sâu dưới mặt nước."},"10":{"ans":["triangular"],"sents":["s29"],"note":"Tàu buôn trang bị cả buồm vuông lớn và buồm tam giác (triangular) nhỏ."},"11":{"ans":["music"],"sents":["s31"],"note":"Âm nhạc (music) được chơi để giữ nhịp chèo đồng đều cho hàng trăm tay chèo."},"12":{"ans":["grain"],"sents":["s32"],"note":"Hàng nông sản gồm ngũ cốc (grain) từ thung lũng sông Nile ở Ai Cập."},"13":{"ans":["towboats"],"sents":["s35"],"note":"Các tàu kéo (towboats) đón và kéo tàu buôn lớn vào bến."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":false,"timerSeconds":1200,"topPill":"File 02 · Practice 4 · Q1–13","kicker":"02. Travel, Tourism & Exploration (Du lịch & Thám hiểm) · Practice 4 · Questions 1–13","title":"Roman shipbuilding and navigation","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Shipbuilding today is based on science and ships are built using computers and sophisticated tools."},{"id":"s2","text":"Shipbuilding in ancient Rome, however, was more of an art relying on estimation, inherited techniques and personal experience."},{"id":"s3","text":"The Romans were not traditionally sailors but mostly land-based people, who learned to build ships from the people that they conquered, namely the Greeks and the Egyptians."}]},{"label":"","sentences":[{"id":"s4","text":"There are a few surviving written documents that give descriptions and representations of ancient Roman ships, including the sails and rigging."},{"id":"s5","text":"Excavated vessels also provide some clues about ancient shipbuilding techniques."},{"id":"s6","text":"Studies of these have taught us that ancient Roman shipbuilders built the outer hull first, then proceeded with the frame and the rest of the ship."},{"id":"s7","text":"Planks used to build the outer hull were initially sewn together."},{"id":"s8","text":"Starting from the 6th century BCE, they were fixed using a method called mortise and tenon, whereby one plank locked into another without the need for stitching."},{"id":"s9","text":"Then in the first centuries of the current era, Mediterranean shipbuilders shifted to another shipbuilding method, still in use today, which consisted of building the frame first and then proceeding with the hull and the other components of the ship."},{"id":"s10","text":"This method was more systematic and dramatically shortened ship construction times."},{"id":"s11","text":"The ancient Romans built large merchant ships and warships whose size and technology were unequalled until the 16th century CE."}]},{"label":"","sentences":[{"id":"s12","text":"Warships were built to be lightweight and very speedy."},{"id":"s13","text":"They had to be able to sail near the coast which is why they had no ballast or excess load and were built with a long, narrow hull."},{"id":"s14","text":"They did not sink when damaged and often would lie crippled on the se a’s surface following naval battles."},{"id":"s15","text":"They had a bronze battering ram, which was used to pierce the timber hulls or break the oars of enemy vessels."},{"id":"s16","text":"Warships used both wind (sails) and human power (oarsmen) and were therefore very fast."},{"id":"s17","text":"Eventually, Rome’s n avy became the largest and most powerful in the Mediterranean, and the Romans had control over what they therefore called Mare Nostrum meaning ‘our sea’."}]},{"label":"","sentences":[{"id":"s18","text":"There were many kinds of warship."},{"id":"s19","text":"The ‘trireme’ was the dominant warship from the 7th to 4th century BCE."},{"id":"s20","text":"It had rowers in the top, middle and lower levels, and approximately 50 rowers in each bank."},{"id":"s21","text":"The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were exposed to the water entering through the oar-holes."},{"id":"s22","text":"It is worth noting that contrary to popular perception, rowers were not slaves but mostly Roman citizens enrolled in the military."},{"id":"s23","text":"The"},{"id":"s24","text":"trireme was superseded by larger ships with even more rowers."},{"id":"s25","text":"Merchant ships were built to transport lots of cargo over long distances and at a reasonable cost."},{"id":"s26","text":"They had a wider hull, double planking and a solid interior for added stability."},{"id":"s27","text":"Unlike warships, their V-shaped hull was deep underwater, meaning that they could not sail too close to the coast."},{"id":"s28","text":"They usually had two huge side rudders located off the stern and controlled by a small tiller bar connected to a system of cables."},{"id":"s29","text":"They had from one to three masts with large square sails and a small triangular sail at the bow."},{"id":"s30","text":"Just like warships, merchant ships used oarsmen, but coordinating the hundreds of rowers in both types of ship was not an easy task."},{"id":"s31","text":"In order to assist them, music would be played on an instrument, and oars would then keep time with this."}]},{"label":"","sentences":[{"id":"s32","text":"The cargo on merchant ships included raw materials (e.g. iron bars, copper, marble and granite), and agricultural products (e.g. grain from Egypt’s Nile valley)."},{"id":"s33","text":"During the Empire, Rome was a huge city by ancient standards of about one million inhabitants."},{"id":"s34","text":"Goods from all over the world would come to the city through the port of Pozzuoli situated west of the bay of Naples in Italy and through the gigantic port of Ostia situated at the mouth of the Tiber River."},{"id":"s35","text":"Large merchant ships would approach the destination port and, just like today, be intercepted by a number of towboats that would drag them to the quay."}]},{"label":"","sentences":[{"id":"s36","text":"The time of travel along the many sailing routes could vary widely."},{"id":"s37","text":"Navigation in ancient Rome did not rely on sophisticated instruments such as compasses but on experience, local knowledge and observation of natural phenomena."},{"id":"s38","text":"In conditions of good visibility, seamen in the Mediterranean often had the mainland or islands in sight, which greatly facilitated navigation."},{"id":"s39","text":"They sailed by noting their position relative to a succession of recognisable landmarks."},{"id":"s40","text":"When weather conditions were not good or where land was no longer visible, Roman mariners estimated directions from the pole star or, with less accuracy, from the Sun at noon."},{"id":"s41","text":"They also estimated directions relative to the wind and swell."},{"id":"s42","text":"Overall, shipping in ancient Roman times resembled shipping today with large vessels regularly crossing the seas and bringing supplies from their Empire."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1-5 on your answer sheet, write","items":[{"q":1,"text":"The Romans’ shipbuilding skills were passed on to the Greeks and the Egyptians."},{"q":2,"text":"Skilled craftsmen were needed for the mortise and tenon method of fixing planks."},{"q":3,"text":"The later practice used by Mediterranean shipbuilders involved building the hull before the frame."},{"q":4,"text":"The Romans called the Mediterranean Sea Mare Nostrum because they dominated its use."},{"q":5,"text":"Most rowers on ships were people from the Roman army."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the summary below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 6-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Warships and merchant ships","isHeading":true},{"text":"Warships were designed so that they were {{Q6}} and moved quickly. They often remained afloat after battles and were able to sail close to land as they lacked any additional weight. A battering ram made of {{Q7}} was included in the design for attacking and damaging the timber and oars of enemy ships. Warships, such as the ‘trireme’, had rowers on three different {{Q8}} . Unlike warships, merchant ships had a broad {{Q9}} that lay far below the surface of the sea. Merchant ships were steered through the water with the help of large rudders and a tiller bar. They had both square and {{Q10}} sails. On merchant ships and warships, {{Q11}} was used to ensure rowers moved their oars in and out of the water at the same time. Quantities of agricultural goods such as {{Q12}} were transported by merchant ships to two main ports in Italy. The ships were pulled to the shore by {{Q13}} . When the weather was clear and they could see islands or land, sailors used landmarks that they knew to help them navigate their route.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s3"],"note":"Người La Mã học cách đóng tàu từ người Hy Lạp và Ai Cập chứ không phải ngược lại."},"2":{"ans":["NOT GIVEN"],"sents":["s8"],"note":"Bài mô tả kỹ thuật mộng và chốt nhưng không nhắc đến việc cần thợ thủ công lành nghề."},"3":{"ans":["FALSE"],"sents":["s9"],"note":"Phương pháp sau này là dựng khung trước rồi mới đóng vỏ tàu sau."},"4":{"ans":["TRUE"],"sents":["s17"],"note":"Vì nắm quyền kiểm soát Địa Trung Hải, người La Mã gọi đó là Mare Nostrum ('biển của chúng ta')."},"5":{"ans":["TRUE"],"sents":["s22"],"note":"Phần lớn người chèo thuyền là công dân La Mã nhập ngũ trong quân đội."},"6":{"ans":["lightweight"],"sents":["s12"],"note":"Tàu chiến được đóng nhẹ (lightweight) và rất nhanh."},"7":{"ans":["bronze"],"sents":["s15"],"note":"Mũi đâm va của tàu chiến được làm bằng đồng (bronze)."},"8":{"ans":["levels"],"sents":["s20"],"note":"Tàu trireme có người chèo bố trí ở ba tầng (levels) khác nhau."},"9":{"ans":["hull"],"sents":["s26","s27"],"note":"Tàu buôn có thân tàu (hull) rộng và nằm sâu dưới mặt nước."},"10":{"ans":["triangular"],"sents":["s29"],"note":"Tàu buôn trang bị cả buồm vuông lớn và buồm tam giác (triangular) nhỏ."},"11":{"ans":["music"],"sents":["s31"],"note":"Âm nhạc (music) được chơi để giữ nhịp chèo đồng đều cho hàng trăm tay chèo."},"12":{"ans":["grain"],"sents":["s32"],"note":"Hàng nông sản gồm ngũ cốc (grain) từ thung lũng sông Nile ở Ai Cập."},"13":{"ans":["towboats"],"sents":["s35"],"note":"Các tàu kéo (towboats) đón và kéo tàu buôn lớn vào bến."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p04","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

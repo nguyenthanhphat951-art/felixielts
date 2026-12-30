@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeconds":1200,"topPill":"File 09 · Practice 15 · Q14–26","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 15 · Questions 14–26 · Đáp án chờ cập nhật","title":"Return of the Elm to Britain","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"To Britain"}]},{"label":"","sentences":[{"id":"s2","text":"Mark Rowe investigates attempts to reintroduce elms to Britain"}]},{"label":"A","sentences":[{"id":"s3","text":"Around 25 million elms, accounting for 90% of all elm trees in the UK, died during the 1960s and ’70s of Dutch elm disease."},{"id":"s4","text":"In the aftermath, the elm, once so dominant in the British landscape, was largely forgotten."},{"id":"s5","text":"However, there’s now hope the elm may b e reintroduced to the countryside of central and southern England."},{"id":"s6","text":"Any reintroduction will start from a very low base."},{"id":"s7","text":"‘The impact of the disease is difficult to picture if you hadn’t seen what was there before,’ says Matt Elliot of the Woodland Trust."},{"id":"s8","text":"‘You look at old photographs from the 1960s and it’s only then that you realise the impact [elms had] … They were significant, large trees… then they were gone.’"}]},{"label":"B","sentences":[{"id":"s9","text":"The disease is caused by a fungus that blocks the elms’ vascular (water, nutrient and food transport) system, causing branches to wilt and die."},{"id":"s10","text":"A first epidemic, which occurred in the 1920s, gradually died down, but in the ’70s a second epidemic was trigge red by shipments of elm from Canada."},{"id":"s11","text":"The wood came in the form of logs destined for boat building and its intact bark was perfect for the elm bark beetles that spread the deadly fungus."},{"id":"s12","text":"This time, the beetles carried a much more virulent strain that destroyed the vast majority of British elms."}]},{"label":"C","sentences":[{"id":"s13","text":"Today, elms still exist in the southern English countryside but mostly only in low hedgerows between fields."},{"id":"s14","text":"‘We have millions of small elms in hedgerows but they get targeted by the beetle as soon as they reach a certain size,’ says Karen Russell, co-auth or of the report ‘Where we are with elm’."},{"id":"s15","text":"Once the trunk of the elm reaches 10-15 centimetres or so in diameter, it becomes a perfect size for beetles to lay eggs and for the fungus to take hold."},{"id":"s16","text":"Yet mature specimens have been identified, in counties such as Cambridgeshire, that are hundreds of years old, and have mysteriously escaped the epidemic."}]},{"label":"","sentences":[{"id":"s17","text":"The key, Russell says, is to identify and study those trees that have survived and work out why they stood tall when millions of others succumbed."},{"id":"s18","text":"Nevertheless, opportunities are limited as the number of these mature survivors is relatively small."},{"id":"s19","text":"‘What ar e the reasons for their survival?’ asks Russell."},{"id":"s20","text":"‘Avoidance, tolerance, resistance?"},{"id":"s21","text":"We don’t know where the balance lies between the three."},{"id":"s22","text":"I don’t see how it can be entirely down to luck.’"}]},{"label":"D","sentences":[{"id":"s23","text":"For centuries, elm ran a close second to oak as the hardwood tree of choice in Britain and was in many instances the most prominent tree in the landscape."},{"id":"s24","text":"Not only was elm common in European forests, it became a key component of birch, ash and hazel woodlands."},{"id":"s25","text":"The use of elm is thought to go back to the Bronze Age, when it was widely used for tools."},{"id":"s26","text":"Elm was also the preferred material for shields and early swords."},{"id":"s27","text":"In the 18th century, it was planted more widely and its wood was used for items such as storage crates and flooring."},{"id":"s28","text":"It was also suitable for items that experienced high levels of impact and was used to build the keel of the 19th- century sailing ship Cutty Sark as well as mining equipment."}]},{"label":"E","sentences":[{"id":"s29","text":"Given how ingrained elm is in British culture, it’s unsurprising the tree has many advocates."},{"id":"s30","text":"Amongst them is Peter Bourne of the National Elm Collection in Brighton."},{"id":"s31","text":"‘I saw Dutch elm disease unfold as a small boy,’ he says."},{"id":"s32","text":"‘The elm seemed to be part of r ural England, but I remember watching trees just lose their leaves and that really stayed with me.’"},{"id":"s33","text":"Today, the city of Brighton’s elms total about 17,000."},{"id":"s34","text":"Local factors appear to have contributed to their survival."},{"id":"s35","text":"Strong winds from the sea make it difficult for the determined elm bark beetle to attack this coastal city’s elm population."},{"id":"s36","text":"However, the situation is precarious."},{"id":"s37","text":"‘The beetles can just march in if we’re not careful, as the threat is right on our doorstep,’ says Bourne."}]},{"label":"F","sentences":[{"id":"s38","text":"Any prospect of the elm returning relies heavily on trees being either resistant to, or tolerant of, the disease."},{"id":"s39","text":"This means a widespread reintroduction would involve existing or new hybrid strains derived from resistant, generally non-native elm species."},{"id":"s40","text":"A new generation of seedlings have been bred and tested to see if they can withstand the fungus by cutting a small slit on the bark and injecting a tiny amount of the pathogen."},{"id":"s41","text":"‘The effects are very quick,’ says Russell."},{"id":"s42","text":"‘You return in four to six weeks and trees that are resistant show no symptoms, whereas those that are susceptible show leaf loss and may even have died completely.’"}]},{"label":"G","sentences":[{"id":"s43","text":"All of this raises questions of social acceptance, acknowledges Russell."},{"id":"s44","text":"‘If we’re putting elm back into the landscape, a small element of it is not native – are we bothered about that?’"},{"id":"s45","text":"For her, the environmental case for reintroducing elm is strong."},{"id":"s46","text":"‘The y will host wildlife, which is a good thing."},{"id":"s47","text":"Others are more wary."},{"id":"s48","text":"‘On the face of it, it seems like a good idea,’ says Elliot."},{"id":"s49","text":"The problem, he suggests, is that, ‘You’re replacing a native species with a horticultural analogue*."},{"id":"s50","text":"You’re effectively cloning.’"},{"id":"s51","text":"There’s also the risk of introducing new diseases."},{"id":"s52","text":"Rather than plant new elms, the Woodland Trust emphasises providing space to those elms that have survived independently."},{"id":"s53","text":"‘Sometimes the"},{"id":"s54","text":"best thing you can do is just give nature time to recover over ti me, you might get resistance,’ says Elliot."}]},{"label":"","sentences":[{"id":"s55","text":"* horticultural analogue: a cultivated plant species that is genetically similar to an existing species"}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–18","instructionsHtml":"Reading Passage 2 has seven sections, A – G .<br/>Which section contains the following information?<br/>Write the correct letter, A – G , in boxes 14 – 18 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Information","letters":["A","B","C","D","E","F","G"],"items":[{"q":14,"text":"reference to the research problems that arise from there being only a few surviving large elms"},{"q":15,"text":"details of a difference of opinion about the value of reintroducing elms to Britain"},{"q":16,"text":"reference to how Dutch elm disease was brought into Britain"},{"q":17,"text":"a description of the conditions that have enabled a location in Britain to escape Dutch elm disease"},{"q":18,"text":"reference to the stage at which young elms become vulnerable to Dutch elm disease"}]},{"type":"matching_matrix","title":"Questions 19–23","instructionsHtml":"Look at the following statements (19-23) and the list of people below.<br/>Match each statement with the correct person, A, B, or C.<br/>Write your answers in boxes 19 – 23 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C"],"items":[{"q":19,"text":"If a tree gets infected with Dutch elm disease, the damage rapidly becomes visible."},{"q":20,"text":"It may be better to wait and see if the mature elms that have survived continue to flourish."},{"q":21,"text":"There must be an explanation for the survival of some mature elms."},{"q":22,"text":"We need to be aware that insects carrying Dutch elm disease are not very far away."},{"q":23,"text":"You understand the effect Dutch elm disease has had when you see evidence of how prominent the tree once was."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"Matt Elliot"},{"k":"B","t":"Karen Russell"},{"k":"C","t":"Peter Bourne"}]},{"type":"rich_completion","title":"Questions 24–26","instructionsHtml":"Complete the summary below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 24 – 26 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Uses of a popular tree","isHeading":true},{"text":"For hundreds of years, the only tree that was more popular in Britain than elm was {{Q24}} Starting in the Bronze Age, many tools were made from elm and people also used it to make weapons. In the 18th century, it was grown to provide wood for boxes and {{Q25}} Due to its strength, elm was often used for mining equipment and the Cutty Sark’s {{Q26}} was also constructed from elm.","isHeading":false}]}],"answerKey":{"14":{"ans":["C"],"sents":["s18"],"note":"Mục C nói cơ hội nghiên cứu bị hạn chế vì số cây trưởng thành sống sót quá ít."},"15":{"ans":["G"],"sents":["s45","s47","s49"],"note":"Mục G trình bày bất đồng quan điểm giữa Russell (ủng hộ) và Elliot (thận trọng) về tái du nhập cây du."},"16":{"ans":["B"],"sents":["s10","s11"],"note":"Mục B giải thích dịch bệnh thứ hai bùng phát do gỗ du nhập khẩu từ Canada."},"17":{"ans":["E"],"sents":["s34","s35"],"note":"Mục E mô tả gió biển mạnh ở Brighton giúp cản bọ cánh cứng tấn công cây du."},"18":{"ans":["C"],"sents":["s15"],"note":"Mục C nêu khi thân cây đạt đường kính 10–15 cm, bọ cánh cứng sẽ tấn công."},"19":{"ans":["B"],"sents":["s41","s42"],"note":"Karen Russell (B) nói sau 4–6 tuần tiêm nấm đã thấy rõ cây nào kháng bệnh hay rụng lá/chết."},"20":{"ans":["A"],"sents":["s52","s53","s54"],"note":"Matt Elliot (A) khuyên nên tạo không gian và chờ thiên nhiên tự phục hồi từ các cây sống sót."},"21":{"ans":["B"],"sents":["s19","s22"],"note":"Karen Russell (B) cho rằng sự sống sót của cây cổ thụ không thể chỉ do may mắn."},"22":{"ans":["C"],"sents":["s37"],"note":"Peter Bourne (C) cảnh báo mối đe dọa từ bọ cánh cứng đang ngay trước cửa."},"23":{"ans":["A"],"sents":["s7","s8"],"note":"Matt Elliot (A) nói xem ảnh cũ thập niên 1960 mới thấy rõ tác động của dịch bệnh."},"24":{"ans":["oak"],"sents":["s23"],"note":"Suốt nhiều thế kỷ, cây du chỉ đứng sau cây sồi (oak) về mức độ ưa chuộng."},"25":{"ans":["flooring"],"sents":["s27"],"note":"Thế kỷ 18, gỗ du dùng làm thùng chứa và ván lát sàn (flooring)."},"26":{"ans":["keel"],"sents":["s28"],"note":"Sống tàu (keel) của chiến hạm buồm Cutty Sark được đóng từ gỗ du."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":false,"timerSeconds":1200,"topPill":"File 09 · Practice 15 · Q14–26","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 15 · Questions 14–26","title":"Return of the Elm to Britain","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"To Britain"}]},{"label":"","sentences":[{"id":"s2","text":"Mark Rowe investigates attempts to reintroduce elms to Britain"}]},{"label":"A","sentences":[{"id":"s3","text":"Around 25 million elms, accounting for 90% of all elm trees in the UK, died during the 1960s and ’70s of Dutch elm disease."},{"id":"s4","text":"In the aftermath, the elm, once so dominant in the British landscape, was largely forgotten."},{"id":"s5","text":"However, there’s now hope the elm may b e reintroduced to the countryside of central and southern England."},{"id":"s6","text":"Any reintroduction will start from a very low base."},{"id":"s7","text":"‘The impact of the disease is difficult to picture if you hadn’t seen what was there before,’ says Matt Elliot of the Woodland Trust."},{"id":"s8","text":"‘You look at old photographs from the 1960s and it’s only then that you realise the impact [elms had] … They were significant, large trees… then they were gone.’"}]},{"label":"B","sentences":[{"id":"s9","text":"The disease is caused by a fungus that blocks the elms’ vascular (water, nutrient and food transport) system, causing branches to wilt and die."},{"id":"s10","text":"A first epidemic, which occurred in the 1920s, gradually died down, but in the ’70s a second epidemic was trigge red by shipments of elm from Canada."},{"id":"s11","text":"The wood came in the form of logs destined for boat building and its intact bark was perfect for the elm bark beetles that spread the deadly fungus."},{"id":"s12","text":"This time, the beetles carried a much more virulent strain that destroyed the vast majority of British elms."}]},{"label":"C","sentences":[{"id":"s13","text":"Today, elms still exist in the southern English countryside but mostly only in low hedgerows between fields."},{"id":"s14","text":"‘We have millions of small elms in hedgerows but they get targeted by the beetle as soon as they reach a certain size,’ says Karen Russell, co-auth or of the report ‘Where we are with elm’."},{"id":"s15","text":"Once the trunk of the elm reaches 10-15 centimetres or so in diameter, it becomes a perfect size for beetles to lay eggs and for the fungus to take hold."},{"id":"s16","text":"Yet mature specimens have been identified, in counties such as Cambridgeshire, that are hundreds of years old, and have mysteriously escaped the epidemic."}]},{"label":"","sentences":[{"id":"s17","text":"The key, Russell says, is to identify and study those trees that have survived and work out why they stood tall when millions of others succumbed."},{"id":"s18","text":"Nevertheless, opportunities are limited as the number of these mature survivors is relatively small."},{"id":"s19","text":"‘What ar e the reasons for their survival?’ asks Russell."},{"id":"s20","text":"‘Avoidance, tolerance, resistance?"},{"id":"s21","text":"We don’t know where the balance lies between the three."},{"id":"s22","text":"I don’t see how it can be entirely down to luck.’"}]},{"label":"D","sentences":[{"id":"s23","text":"For centuries, elm ran a close second to oak as the hardwood tree of choice in Britain and was in many instances the most prominent tree in the landscape."},{"id":"s24","text":"Not only was elm common in European forests, it became a key component of birch, ash and hazel woodlands."},{"id":"s25","text":"The use of elm is thought to go back to the Bronze Age, when it was widely used for tools."},{"id":"s26","text":"Elm was also the preferred material for shields and early swords."},{"id":"s27","text":"In the 18th century, it was planted more widely and its wood was used for items such as storage crates and flooring."},{"id":"s28","text":"It was also suitable for items that experienced high levels of impact and was used to build the keel of the 19th- century sailing ship Cutty Sark as well as mining equipment."}]},{"label":"E","sentences":[{"id":"s29","text":"Given how ingrained elm is in British culture, it’s unsurprising the tree has many advocates."},{"id":"s30","text":"Amongst them is Peter Bourne of the National Elm Collection in Brighton."},{"id":"s31","text":"‘I saw Dutch elm disease unfold as a small boy,’ he says."},{"id":"s32","text":"‘The elm seemed to be part of r ural England, but I remember watching trees just lose their leaves and that really stayed with me.’"},{"id":"s33","text":"Today, the city of Brighton’s elms total about 17,000."},{"id":"s34","text":"Local factors appear to have contributed to their survival."},{"id":"s35","text":"Strong winds from the sea make it difficult for the determined elm bark beetle to attack this coastal city’s elm population."},{"id":"s36","text":"However, the situation is precarious."},{"id":"s37","text":"‘The beetles can just march in if we’re not careful, as the threat is right on our doorstep,’ says Bourne."}]},{"label":"F","sentences":[{"id":"s38","text":"Any prospect of the elm returning relies heavily on trees being either resistant to, or tolerant of, the disease."},{"id":"s39","text":"This means a widespread reintroduction would involve existing or new hybrid strains derived from resistant, generally non-native elm species."},{"id":"s40","text":"A new generation of seedlings have been bred and tested to see if they can withstand the fungus by cutting a small slit on the bark and injecting a tiny amount of the pathogen."},{"id":"s41","text":"‘The effects are very quick,’ says Russell."},{"id":"s42","text":"‘You return in four to six weeks and trees that are resistant show no symptoms, whereas those that are susceptible show leaf loss and may even have died completely.’"}]},{"label":"G","sentences":[{"id":"s43","text":"All of this raises questions of social acceptance, acknowledges Russell."},{"id":"s44","text":"‘If we’re putting elm back into the landscape, a small element of it is not native – are we bothered about that?’"},{"id":"s45","text":"For her, the environmental case for reintroducing elm is strong."},{"id":"s46","text":"‘The y will host wildlife, which is a good thing."},{"id":"s47","text":"Others are more wary."},{"id":"s48","text":"‘On the face of it, it seems like a good idea,’ says Elliot."},{"id":"s49","text":"The problem, he suggests, is that, ‘You’re replacing a native species with a horticultural analogue*."},{"id":"s50","text":"You’re effectively cloning.’"},{"id":"s51","text":"There’s also the risk of introducing new diseases."},{"id":"s52","text":"Rather than plant new elms, the Woodland Trust emphasises providing space to those elms that have survived independently."},{"id":"s53","text":"‘Sometimes the"},{"id":"s54","text":"best thing you can do is just give nature time to recover over ti me, you might get resistance,’ says Elliot."}]},{"label":"","sentences":[{"id":"s55","text":"* horticultural analogue: a cultivated plant species that is genetically similar to an existing species"}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–18","instructionsHtml":"Reading Passage 2 has seven sections, A – G .<br/>Which section contains the following information?<br/>Write the correct letter, A – G , in boxes 14 – 18 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Information","letters":["A","B","C","D","E","F","G"],"items":[{"q":14,"text":"reference to the research problems that arise from there being only a few surviving large elms"},{"q":15,"text":"details of a difference of opinion about the value of reintroducing elms to Britain"},{"q":16,"text":"reference to how Dutch elm disease was brought into Britain"},{"q":17,"text":"a description of the conditions that have enabled a location in Britain to escape Dutch elm disease"},{"q":18,"text":"reference to the stage at which young elms become vulnerable to Dutch elm disease"}]},{"type":"matching_matrix","title":"Questions 19–23","instructionsHtml":"Look at the following statements (19-23) and the list of people below.<br/>Match each statement with the correct person, A, B, or C.<br/>Write your answers in boxes 19 – 23 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C"],"items":[{"q":19,"text":"If a tree gets infected with Dutch elm disease, the damage rapidly becomes visible."},{"q":20,"text":"It may be better to wait and see if the mature elms that have survived continue to flourish."},{"q":21,"text":"There must be an explanation for the survival of some mature elms."},{"q":22,"text":"We need to be aware that insects carrying Dutch elm disease are not very far away."},{"q":23,"text":"You understand the effect Dutch elm disease has had when you see evidence of how prominent the tree once was."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"Matt Elliot"},{"k":"B","t":"Karen Russell"},{"k":"C","t":"Peter Bourne"}]},{"type":"rich_completion","title":"Questions 24–26","instructionsHtml":"Complete the summary below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 24 – 26 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Uses of a popular tree","isHeading":true},{"text":"For hundreds of years, the only tree that was more popular in Britain than elm was {{Q24}} Starting in the Bronze Age, many tools were made from elm and people also used it to make weapons. In the 18th century, it was grown to provide wood for boxes and {{Q25}} Due to its strength, elm was often used for mining equipment and the Cutty Sark’s {{Q26}} was also constructed from elm.","isHeading":false}]}],"answerKey":{"14":{"ans":["C"],"sents":["s18"],"note":"Mục C nói cơ hội nghiên cứu bị hạn chế vì số cây trưởng thành sống sót quá ít."},"15":{"ans":["G"],"sents":["s45","s47","s49"],"note":"Mục G trình bày bất đồng quan điểm giữa Russell (ủng hộ) và Elliot (thận trọng) về tái du nhập cây du."},"16":{"ans":["B"],"sents":["s10","s11"],"note":"Mục B giải thích dịch bệnh thứ hai bùng phát do gỗ du nhập khẩu từ Canada."},"17":{"ans":["E"],"sents":["s34","s35"],"note":"Mục E mô tả gió biển mạnh ở Brighton giúp cản bọ cánh cứng tấn công cây du."},"18":{"ans":["C"],"sents":["s15"],"note":"Mục C nêu khi thân cây đạt đường kính 10–15 cm, bọ cánh cứng sẽ tấn công."},"19":{"ans":["B"],"sents":["s41","s42"],"note":"Karen Russell (B) nói sau 4–6 tuần tiêm nấm đã thấy rõ cây nào kháng bệnh hay rụng lá/chết."},"20":{"ans":["A"],"sents":["s52","s53","s54"],"note":"Matt Elliot (A) khuyên nên tạo không gian và chờ thiên nhiên tự phục hồi từ các cây sống sót."},"21":{"ans":["B"],"sents":["s19","s22"],"note":"Karen Russell (B) cho rằng sự sống sót của cây cổ thụ không thể chỉ do may mắn."},"22":{"ans":["C"],"sents":["s37"],"note":"Peter Bourne (C) cảnh báo mối đe dọa từ bọ cánh cứng đang ngay trước cửa."},"23":{"ans":["A"],"sents":["s7","s8"],"note":"Matt Elliot (A) nói xem ảnh cũ thập niên 1960 mới thấy rõ tác động của dịch bệnh."},"24":{"ans":["oak"],"sents":["s23"],"note":"Suốt nhiều thế kỷ, cây du chỉ đứng sau cây sồi (oak) về mức độ ưa chuộng."},"25":{"ans":["flooring"],"sents":["s27"],"note":"Thế kỷ 18, gỗ du dùng làm thùng chứa và ván lát sàn (flooring)."},"26":{"ans":["keel"],"sents":["s28"],"note":"Sống tàu (keel) của chiến hạm buồm Cutty Sark được đóng từ gỗ du."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p15","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeconds":1200,"topPill":"File 09 · Practice 2 · Q1–13","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 2 · Questions 1–13 · Đáp án chờ cập nhật","title":"Living walls - a successful environmental project","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Gardens planted on vertical walls are useful as well as decorative"}]},{"label":"","sentences":[{"id":"s2","text":"Canadian entrepreneur Alan Darlington, president of Nedlaw Living Walls and holder of"},{"id":"s3","text":"a PhD in plant sciences, admits that people may have a point when they say that academics don’t necessarily make good businessmen."},{"id":"s4","text":"While good ideas come up in university labs and classrooms all the time, he acknowledges that bringing them to the marketplace requires a different skill set."},{"id":"s5","text":"Yet Dr Darlington’s combination of two existing green technologies into a single breakthrough innovation is not only a laboratory success story, but the heart of what is today a multi-million-dollar business."},{"id":"s6","text":"And, he says, ‘I've been a part of the whole sequence, from working in the lab to making it work as a business.’"},{"id":"s7","text":"In fact, Dr Darlington’s invention was originally designed with space exploration projects in mind."},{"id":"s8","text":"His work at the University of Guelph’s Controlled Environments Systems research facility in Ontario, Canada, involved finding methods to recycle the air which astronauts breathe inside a lunar module or space station."},{"id":"s9","text":"He and his team hit upon the idea of integrating two ideas: the use of natural microbes to deal with polluted air, and the use of plants to restore a contaminated environment."},{"id":"s10","text":"‘I guess the big moment was when we saw how we could take those two general ideas … and just tweak them slightly, so the system would work indoors,’ Dr Darlington explains."},{"id":"s11","text":"‘There were all kinds of mathematics and engineering, but it was really just “If we did this and this – wow”."},{"id":"s12","text":"At the same time, once we started working on the system, we said, “Well, they're not really making many lunar bases”.’"},{"id":"s13","text":"So for his idea to work in business terms, he needed to find a better market for it than space was likely to offer."},{"id":"s14","text":"He therefore began to think about using the same technology to remove harmful substances from the air people breathe inside buildings right here on Earth."},{"id":"s15","text":"‘Developing the project required another three years,’ says Dr Darlington."},{"id":"s16","text":"‘It took that long to take an idea that was working really well in a laboratory, and translate it into something that would be effective on an industrial scale,’ he recalls."},{"id":"s17","text":"For this phase, the funding he obtained from the Ontario Centres of Excellence (OCE) was key."},{"id":"s18","text":"This organisation provides support to help industries get research done at"},{"id":"s19","text":"academic institutions in Ontario."},{"id":"s20","text":"But it may also help recent graduates who have a business idea that originated with the university, by supporting them for up to two years while they get it off the ground."},{"id":"s21","text":"As a result of this support, Dr Darlington was able to set up a company, Nedlaw Living Walls, in 2001."},{"id":"s22","text":"The first living wall, set up in the University of Guelph’s new Humber campus facility in 2004, was followed by another in Toronto the same year."},{"id":"s23","text":"Currently, some 150 living walls are flourishing inside buildings across North America, and they have led to Nedlaw receiving a number of prestigious awards."},{"id":"s24","text":"The projects advertise themselves better than anything else could, according to Dr Darlington."},{"id":"s25","text":"For example, since they installed their largest-ever living wall at Drexel University’s Papadakis Integrated Sciences Building in Philadelphia, the company has been contacted by many local people impressed by what they have seen."},{"id":"s26","text":"Soaring as high as five storeys in some cases, brilliant with the cascading greenery of foliage, ferns and flowering plants, the living walls provide an environment which can make being indoors seem like a walk through the rainforest – and they also save companies a lot of expense."},{"id":"s27","text":"The walls include a system which actively moves air over the plants’ leaves, roots and growth medium, eliminating at least 90 per cent of the dust present in the air."},{"id":"s28","text":"So business owners don’t have to worry about using ventilation systems to bring in fresh air from outside – they can simply let the living wall clean the air for them."},{"id":"s29","text":"There is some evidence that they may cut down sickness among staff who work in the environment, and businesses which have installed them have also found that they improve productivity by making employees feel more cheerful and motivated."},{"id":"s30","text":"As well as ten employees based in their Ontario headquarters, Nedlaw employs teams of subcontractors to look after the walls in distant cities."},{"id":"s31","text":"The plants get monthly maintenance visit as part of the package."},{"id":"s32","text":"‘There is a potential for reduced capital and operating expenses,’ says Dr Darlington."},{"id":"s33","text":"‘We have the numbers to support what we’re doing, so we can actually substantiate our claims about the improvement in air quality and productivity in a building."},{"id":"s34","text":"In fact, as building firms look for new and better ways to construct the spaces where people work and live, a living wall may well be the most obvious sign of such progressive thinking, acting as a marker of dedication to the green movement and green design."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–4","instructionsHtml":"Complete the flow-chart below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer. Write your answers in boxes 1-4 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Stages in the commercial development of Living Walls","isHeading":true},{"text":"Darlington’s initial research focused on how the air in the environment which {{Q1}} live in could be used again.","isHeading":false},{"text":"Darlington’s team discovered a method which involved using {{Q2}} and plants.","isHeading":false},{"text":"Darlington received {{Q3}} to support the project from Ontario Centres of Excellence.","isHeading":false},{"text":"Darlington founded a company and installed the first living wall.","isHeading":false},{"text":"The installation of more living walls resulted in several {{Q4}} for Nedlaw.","isHeading":false}]},{"type":"rich_completion","title":"Questions 5–9","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer. Write your answers<br/>in boxes 5-9 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The advantages of living walls Living walls: ● create a pleasant environment similar to a {{Q5}} ● remove almost all the {{Q6}} from the air ● make it unnecessary to install {{Q7}} equipment ● reduce employee {{Q8}} ● encourage positive feelings and so increase {{Q9}}","isHeading":false}]},{"type":"tfng","title":"Questions 10–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 10-13 on your answer sheet, write","items":[{"q":10,"text":"Dr Darlington believes that some academics may lack the ability to turn their ideas into commercially successful ventures."},{"q":11,"text":"Dr Darlington switched the focus of his project from space to Earth because of technical problems."},{"q":12,"text":"It was difficult for Dr Darlington to persuade his team to spend another three years developing the project."},{"q":13,"text":"Once a living wall has been established, it survives without any further care."}]}],"answerKey":{"1":{"ans":["astronauts"],"sents":["s8"],"note":"Nghiên cứu ban đầu nhằm tái chế không khí mà phi hành gia (astronauts) hít thở."},"2":{"ans":["microbes"],"sents":["s9"],"note":"Hệ thống kết hợp vi sinh vật tự nhiên (microbes) và thực vật."},"3":{"ans":["funding"],"sents":["s17"],"note":"Ông nhận được nguồn tài trợ (funding) từ Ontario Centres of Excellence."},"4":{"ans":["awards"],"sents":["s23"],"note":"Việc lắp đặt các bức tường cây giúp Nedlaw giành nhiều giải thưởng (awards) danh giá."},"5":{"ans":["rainforest"],"sents":["s26"],"note":"Không gian bên trong tạo cảm giác như đi dạo qua rừng nhiệt đới (rainforest)."},"6":{"ans":["dust"],"sents":["s27"],"note":"Hệ thống loại bỏ ít nhất 90% bụi (dust) có trong không khí."},"7":{"ans":["ventilation"],"sents":["s28"],"note":"Không cần lo dùng hệ thống thông gió (ventilation) lấy không khí từ bên ngoài."},"8":{"ans":["sickness"],"sents":["s29"],"note":"Có bằng chứng cho thấy chúng giúp giảm bệnh tật (sickness) ở nhân viên."},"9":{"ans":["productivity"],"sents":["s29"],"note":"Nhân viên vui vẻ, có động lực hơn nên năng suất (productivity) tăng."},"10":{"ans":["TRUE"],"sents":["s3","s4"],"note":"Darlington thừa nhận giới học thuật không nhất thiết là doanh nhân giỏi vì cần bộ kỹ năng khác."},"11":{"ans":["FALSE"],"sents":["s12","s13"],"note":"Ông chuyển hướng sang Trái Đất vì lý do thị trường/kinh doanh (ít căn cứ mặt trăng), không phải trục trặc kỹ thuật."},"12":{"ans":["NOT GIVEN"],"sents":["s15","s16"],"note":"Bài chỉ nói dự án cần thêm ba năm phát triển, không nói khó thuyết phục nhóm nghiên cứu."},"13":{"ans":["FALSE"],"sents":["s30","s31"],"note":"Bức tường cây vẫn cần nhà thầu phụ chăm sóc và bảo dưỡng định kỳ hàng tháng."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":false,"timerSeconds":1200,"topPill":"File 09 · Practice 2 · Q1–13","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 2 · Questions 1–13","title":"Living walls - a successful environmental project","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Gardens planted on vertical walls are useful as well as decorative"}]},{"label":"","sentences":[{"id":"s2","text":"Canadian entrepreneur Alan Darlington, president of Nedlaw Living Walls and holder of"},{"id":"s3","text":"a PhD in plant sciences, admits that people may have a point when they say that academics don’t necessarily make good businessmen."},{"id":"s4","text":"While good ideas come up in university labs and classrooms all the time, he acknowledges that bringing them to the marketplace requires a different skill set."},{"id":"s5","text":"Yet Dr Darlington’s combination of two existing green technologies into a single breakthrough innovation is not only a laboratory success story, but the heart of what is today a multi-million-dollar business."},{"id":"s6","text":"And, he says, ‘I've been a part of the whole sequence, from working in the lab to making it work as a business.’"},{"id":"s7","text":"In fact, Dr Darlington’s invention was originally designed with space exploration projects in mind."},{"id":"s8","text":"His work at the University of Guelph’s Controlled Environments Systems research facility in Ontario, Canada, involved finding methods to recycle the air which astronauts breathe inside a lunar module or space station."},{"id":"s9","text":"He and his team hit upon the idea of integrating two ideas: the use of natural microbes to deal with polluted air, and the use of plants to restore a contaminated environment."},{"id":"s10","text":"‘I guess the big moment was when we saw how we could take those two general ideas … and just tweak them slightly, so the system would work indoors,’ Dr Darlington explains."},{"id":"s11","text":"‘There were all kinds of mathematics and engineering, but it was really just “If we did this and this – wow”."},{"id":"s12","text":"At the same time, once we started working on the system, we said, “Well, they're not really making many lunar bases”.’"},{"id":"s13","text":"So for his idea to work in business terms, he needed to find a better market for it than space was likely to offer."},{"id":"s14","text":"He therefore began to think about using the same technology to remove harmful substances from the air people breathe inside buildings right here on Earth."},{"id":"s15","text":"‘Developing the project required another three years,’ says Dr Darlington."},{"id":"s16","text":"‘It took that long to take an idea that was working really well in a laboratory, and translate it into something that would be effective on an industrial scale,’ he recalls."},{"id":"s17","text":"For this phase, the funding he obtained from the Ontario Centres of Excellence (OCE) was key."},{"id":"s18","text":"This organisation provides support to help industries get research done at"},{"id":"s19","text":"academic institutions in Ontario."},{"id":"s20","text":"But it may also help recent graduates who have a business idea that originated with the university, by supporting them for up to two years while they get it off the ground."},{"id":"s21","text":"As a result of this support, Dr Darlington was able to set up a company, Nedlaw Living Walls, in 2001."},{"id":"s22","text":"The first living wall, set up in the University of Guelph’s new Humber campus facility in 2004, was followed by another in Toronto the same year."},{"id":"s23","text":"Currently, some 150 living walls are flourishing inside buildings across North America, and they have led to Nedlaw receiving a number of prestigious awards."},{"id":"s24","text":"The projects advertise themselves better than anything else could, according to Dr Darlington."},{"id":"s25","text":"For example, since they installed their largest-ever living wall at Drexel University’s Papadakis Integrated Sciences Building in Philadelphia, the company has been contacted by many local people impressed by what they have seen."},{"id":"s26","text":"Soaring as high as five storeys in some cases, brilliant with the cascading greenery of foliage, ferns and flowering plants, the living walls provide an environment which can make being indoors seem like a walk through the rainforest – and they also save companies a lot of expense."},{"id":"s27","text":"The walls include a system which actively moves air over the plants’ leaves, roots and growth medium, eliminating at least 90 per cent of the dust present in the air."},{"id":"s28","text":"So business owners don’t have to worry about using ventilation systems to bring in fresh air from outside – they can simply let the living wall clean the air for them."},{"id":"s29","text":"There is some evidence that they may cut down sickness among staff who work in the environment, and businesses which have installed them have also found that they improve productivity by making employees feel more cheerful and motivated."},{"id":"s30","text":"As well as ten employees based in their Ontario headquarters, Nedlaw employs teams of subcontractors to look after the walls in distant cities."},{"id":"s31","text":"The plants get monthly maintenance visit as part of the package."},{"id":"s32","text":"‘There is a potential for reduced capital and operating expenses,’ says Dr Darlington."},{"id":"s33","text":"‘We have the numbers to support what we’re doing, so we can actually substantiate our claims about the improvement in air quality and productivity in a building."},{"id":"s34","text":"In fact, as building firms look for new and better ways to construct the spaces where people work and live, a living wall may well be the most obvious sign of such progressive thinking, acting as a marker of dedication to the green movement and green design."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–4","instructionsHtml":"Complete the flow-chart below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer. Write your answers in boxes 1-4 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Stages in the commercial development of Living Walls","isHeading":true},{"text":"Darlington’s initial research focused on how the air in the environment which {{Q1}} live in could be used again.","isHeading":false},{"text":"Darlington’s team discovered a method which involved using {{Q2}} and plants.","isHeading":false},{"text":"Darlington received {{Q3}} to support the project from Ontario Centres of Excellence.","isHeading":false},{"text":"Darlington founded a company and installed the first living wall.","isHeading":false},{"text":"The installation of more living walls resulted in several {{Q4}} for Nedlaw.","isHeading":false}]},{"type":"rich_completion","title":"Questions 5–9","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer. Write your answers<br/>in boxes 5-9 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The advantages of living walls Living walls:","isHeading":true},{"text":"• create a pleasant environment similar to a {{Q5}}","isHeading":false},{"text":"• remove almost all the {{Q6}} from the air","isHeading":false},{"text":"• make it unnecessary to install {{Q7}} equipment","isHeading":false},{"text":"• reduce employee {{Q8}}","isHeading":false},{"text":"• encourage positive feelings and so increase {{Q9}}","isHeading":false}]},{"type":"tfng","title":"Questions 10–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 10-13 on your answer sheet, write","items":[{"q":10,"text":"Dr Darlington believes that some academics may lack the ability to turn their ideas into commercially successful ventures."},{"q":11,"text":"Dr Darlington switched the focus of his project from space to Earth because of technical problems."},{"q":12,"text":"It was difficult for Dr Darlington to persuade his team to spend another three years developing the project."},{"q":13,"text":"Once a living wall has been established, it survives without any further care."}]}],"answerKey":{"1":{"ans":["astronauts"],"sents":["s8"],"note":"Nghiên cứu ban đầu nhằm tái chế không khí mà phi hành gia (astronauts) hít thở."},"2":{"ans":["microbes"],"sents":["s9"],"note":"Hệ thống kết hợp vi sinh vật tự nhiên (microbes) và thực vật."},"3":{"ans":["funding"],"sents":["s17"],"note":"Ông nhận được nguồn tài trợ (funding) từ Ontario Centres of Excellence."},"4":{"ans":["awards"],"sents":["s23"],"note":"Việc lắp đặt các bức tường cây giúp Nedlaw giành nhiều giải thưởng (awards) danh giá."},"5":{"ans":["rainforest"],"sents":["s26"],"note":"Không gian bên trong tạo cảm giác như đi dạo qua rừng nhiệt đới (rainforest)."},"6":{"ans":["dust"],"sents":["s27"],"note":"Hệ thống loại bỏ ít nhất 90% bụi (dust) có trong không khí."},"7":{"ans":["ventilation"],"sents":["s28"],"note":"Không cần lo dùng hệ thống thông gió (ventilation) lấy không khí từ bên ngoài."},"8":{"ans":["sickness"],"sents":["s29"],"note":"Có bằng chứng cho thấy chúng giúp giảm bệnh tật (sickness) ở nhân viên."},"9":{"ans":["productivity"],"sents":["s29"],"note":"Nhân viên vui vẻ, có động lực hơn nên năng suất (productivity) tăng."},"10":{"ans":["TRUE"],"sents":["s3","s4"],"note":"Darlington thừa nhận giới học thuật không nhất thiết là doanh nhân giỏi vì cần bộ kỹ năng khác."},"11":{"ans":["FALSE"],"sents":["s12","s13"],"note":"Ông chuyển hướng sang Trái Đất vì lý do thị trường/kinh doanh (ít căn cứ mặt trăng), không phải trục trặc kỹ thuật."},"12":{"ans":["NOT GIVEN"],"sents":["s15","s16"],"note":"Bài chỉ nói dự án cần thêm ba năm phát triển, không nói khó thuyết phục nhóm nghiên cứu."},"13":{"ans":["FALSE"],"sents":["s30","s31"],"note":"Bức tường cây vẫn cần nhà thầu phụ chăm sóc và bảo dưỡng định kỳ hàng tháng."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p02","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

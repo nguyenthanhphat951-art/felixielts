@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeconds":1200,"topPill":"File 20 · Practice 16 · Q14–26","kicker":"20. Visual Arts, Literature & Design (Mỹ thuật, Văn học & Thiết kế) · Practice 16 · Questions 14–26 · Đáp án chờ cập nhật","title":"The fashion industry","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The fashion industry is a multibillion-dollar global enterprise devoted to the business of making and selling clothes."},{"id":"s2","text":"It encompasses all types of garments, from designer fashions to ordinary everyday clothing."},{"id":"s3","text":"Because data on the industry are typically reported for national economies, and expressed in terms of its many separate sectors, total figures for world production of textiles and clothing are difficult to obtain."},{"id":"s4","text":"However, by any measure, the industry accounts for a significant share of world economic output."}]},{"label":"B","sentences":[{"id":"s5","text":"The fashion industry is a product of the modern age."},{"id":"s6","text":"Prior to the mid-19th century, virtually all clothing was handmade or individual."},{"id":"s7","text":"By the 20th century, with the development of new technologies such as the sewing machine, the development of the factory system of production, and the growth of department stores and other retail outlets, clothing had increasingly come to be mass-produced in standard sizes, and sold at fixed prices."},{"id":"s8","text":"Although the fashion industry developed first in Europe, today it is highly globalised, with garments often designed in one country, manufactured in another, and sold in a third."},{"id":"s9","text":"For example, an American fashion company might source fabric in China and have the clothes manufactured in Vietnam, finished in Italy, and shipped to a warehouse in the United States for distribution to retail outlets internationally."}]},{"label":"C","sentences":[{"id":"s10","text":"One of the first accomplishments of the Industrial Revolution in the 18th century was the partial automation of the spinning and weaving of wool, cotton, silk and other natural fibres."},{"id":"s11","text":"Today, these processes are highly automated and carried out by computer-controlled, high-speed machinery, and fabrics made from both natural fibres and synthetic fibres (such as nylon, acrylic, and polyester) are produced."},{"id":"s12","text":"A growing interest in sustainable fashion (or “eco-fashion”) has led to greater use of environmentally friendly fibres, such as hemp."},{"id":"s13","text":"In addition, high-tech synthetic fabrics confer such properties as moisture absorption, stain resistance, retention or dissipation of body heat, and protection against fire, weapons, cold, ultraviolet radiation, and other hazards."},{"id":"s14","text":"Fabrics are also produced with a wide range of visual effects through dyeing, weaving, printing, and other processes."},{"id":"s15","text":"Together with fashion forecasters, fabric manufacturers work well in advance of the clothing production cycle, to create fabrics with colours, textures, and other qualities that anticipate consumer demand."}]},{"label":"D","sentences":[{"id":"s16","text":"Historically, very few fashion designers have become famous brands such as Coco Chanel or Calvin Klein, who have been responsible for prestigious high-fashion collections."},{"id":"s17","text":"These designers are influential in the fashion world, but, contrary to popular belief, they do not dictate new fashions; rather, they endeavour to design clothes that will meet consumer demand."},{"id":"s18","text":"The vast majority of designers work in anonymity for manufacturers, as part of design teams, adapting designs into marketable garments for average consumers."},{"id":"s19","text":"They draw inspiration from a wide range of sources, including film and television costumes, street clothing, and active sportswear."}]},{"label":"","sentences":[{"id":"s20","text":"The fashion industry’s traditional design methods, such as paper sketches and the draping of fabric on mannequins, have been supplemented or replaced by computer-assisted design techniques."},{"id":"s21","text":"These allow designers to rapidly make changes to a proposed design, and instantaneously share the proposed changes with colleagues – whether they are in the next room or on another continent."}]},{"label":"E","sentences":[{"id":"s22","text":"An important stage in garment production is the translation of the clothing design into templates, in a range of sizes, for cutting the cloth."},{"id":"s23","text":"Because the proportions of the human body change with increases or decreases in weight, templates cannot simply be scaled up or down."},{"id":"s24","text":"Template making was traditionally a highly skilled profession."},{"id":"s25","text":"Today, despite innovations in computer programming, designs in larger sizes are difficult to adjust for every body shape."},{"id":"s26","text":"Whatever the size, the template – whether drawn on paper or programmed as a set of computer instructions – determines how fabric is cut into the pieces that will be joined to make a garment."},{"id":"s27","text":"For all but the most expensive clothing, fabric cutting is accomplished by computer-guided knives or high-intensity lasers that can cut many layers of fabric at once."}]},{"label":"F","sentences":[{"id":"s28","text":"The next stage of production is the assembly process."},{"id":"s29","text":"Some companies use their own production facilities for some or all of the manufacturing process, but the majority rely on separately owned manufacturing firms or contractors to produce garments to their specifications."},{"id":"s30","text":"In the field of women’s clothing, manufacturers typically produce several product lines a year, which they deliver to retailers on predetermined dates."},{"id":"s31","text":"Technological innovation, including the development of computer-guided machinery, has resulted in the automation of some stages of assembly."},{"id":"s32","text":"Nevertheless, the fundamental process of sewing remains labour-intensive."},{"id":"s33","text":"In the late 20th century, China emerged as the world’s largest producer of clothing because of its low labour costs and highly disciplined workforce."}]},{"label":"","sentences":[{"id":"s34","text":"Assembled items then go through various processes collectively known as “finishing”."},{"id":"s35","text":"These include the addition of decorative elements, fasteners, brand-name labels, and other labels (often legally required) specifying fibre content, laundry instructions, and country of manufacture."},{"id":"s36","text":"Finished items are then pressed and packed for shipment."}]},{"label":"G","sentences":[{"id":"s37","text":"For much of the period following World War II, trade in textiles and garments was strictly regulated by purchasing countries, which imposed quotas and tariffs."},{"id":"s38","text":"Since the 1980s, these protectionist measures, which were intended (ultimately without success) to prevent textile and clothing production from moving from high-wage to low-wage countries, have gradually been abandoned."},{"id":"s39","text":"They have been replaced by a free-trade approach, under the regulatory control of global organisations."},{"id":"s40","text":"The advent of metal shipping containers and relatively inexpensive air freight have also made it possible for production to be closely tied to market conditions, even across globe-spanning distances."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"headings","title":"Questions 14–20","instructionsHtml":"Reading Passage 2 has seven sections, A–G.<br/>Choose the correct heading for each section from the list of headings below.<br/>Write the correct number, i–viii, in boxes 14–20 on your answer sheet.","headings":[{"k":"i","t":"How new clothing styles are created"},{"k":"ii","t":"The rise of the fashion industry"},{"k":"iii","t":"Joining the garment pieces together"},{"k":"iv","t":"Producing materials with a range of features"},{"k":"v","t":"The importance of the fashion industry"},{"k":"vi","t":"Factors affecting international commerce"},{"k":"vii","t":"The attractions of becoming a fashion model"},{"k":"viii","t":"Making patterns for people with different figures"}],"example":"","items":[{"q":14,"label":"Section A"},{"q":15,"label":"Section B"},{"q":16,"label":"Section C"},{"q":17,"label":"Section D"},{"q":18,"label":"Section E"},{"q":19,"label":"Section F"},{"q":20,"label":"Section G"}]},{"type":"rich_completion","title":"Questions 21–24","instructionsHtml":"Complete the summary below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 21–24 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The development of a modern fashion industry","isHeading":true},{"text":"Up until the middle of the 19th century, people generally wore handmade clothes. After that the situation changed, and by the 20th century many clothes were mass produced. This development was partly due to inventions like the {{Q21}} It was also the result of general changes in manufacturing systems, as well as the spread of shops like {{Q22}}","isHeading":false},{"text":"The changes also led to the standardisation of sizes and {{Q23}} Today, despite the fact that the fashion industry originated in {{Q24}}, it has become a truly international enterprise.","isHeading":false}]},{"type":"mcq_multi","title":"Questions 25–26","instructionsHtml":"Choose <strong>TWO letters</strong>, A–E.<br/>Write the correct letters in boxes 25 and 26 on your answer sheet.","qNums":[25,26],"selectCount":2,"stem":"Which TWO of the following statements does the writer make about garment assembly?","opts":[{"k":"A","t":"The majority of sewing is done by computer-operated machines."},{"k":"B","t":"Highly skilled workers are the most important requirement."},{"k":"C","t":"Most businesses use other companies to manufacture their products."},{"k":"D","t":"Fasteners and labels are attached after the clothes have been made up."},{"k":"E","t":"Manufacturers usually produce one range of women’s clothing annually."}]}],"answerKey":{"14":{"ans":["v"],"sents":["s1","s4"],"note":"Đoạn A khẳng định quy mô tỷ đô và tầm quan trọng của ngành thời trang trong kinh tế thế giới."},"15":{"ans":["ii"],"sents":["s5","s7","s8"],"note":"Đoạn B mô tả sự hình thành và phát triển của ngành công nghiệp thời trang hiện đại."},"16":{"ans":["iv"],"sents":["s11","s13","s14"],"note":"Đoạn C nói về việc sản xuất các loại vải với nhiều tính năng và hiệu ứng đa dạng."},"17":{"ans":["i"],"sents":["s17","s19","s20"],"note":"Đoạn D giải thích cách các nhà thiết kế lấy cảm hứng và tạo ra mẫu trang phục mới."},"18":{"ans":["viii"],"sents":["s22","s23","s25"],"note":"Đoạn E đề cập việc tạo rập/mẫu cắt cho nhiều kích cỡ và dáng người khác nhau."},"19":{"ans":["iii"],"sents":["s28","s32"],"note":"Đoạn F mô tả công đoạn lắp ráp, may nối các mảnh vải và hoàn thiện trang phục."},"20":{"ans":["vi"],"sents":["s37","s39","s40"],"note":"Đoạn G nêu các yếu tố như thuế quan, thương mại tự do và vận chuyển ảnh hưởng đến giao thương quốc tế."},"21":{"ans":["sewing machine"],"sents":["s7"],"note":"Sự phát triển nhờ các phát minh mới như máy may (sewing machine)."},"22":{"ans":["department stores"],"sents":["s7"],"note":"Cùng với sự mở rộng của các cửa hàng bách hóa (department stores)."},"23":{"ans":["fixed prices"],"sents":["s7"],"note":"Quần áo được sản xuất hàng loạt theo cỡ chuẩn và bán với giá cố định (fixed prices)."},"24":{"ans":["Europe"],"sents":["s8"],"note":"Ngành công nghiệp thời trang khởi nguồn đầu tiên ở châu Âu (Europe)."},"25":{"ans":["C"],"sents":["s29"],"note":"Đa số công ty thuê các cơ sở sản xuất hoặc nhà thầu độc lập may theo yêu cầu."},"26":{"ans":["D"],"sents":["s34","s35"],"note":"Khuy/chốt cài và nhãn mác được gắn trong khâu hoàn thiện sau khi đã may xong."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":false,"timerSeconds":1200,"topPill":"File 20 · Practice 16 · Q14–26","kicker":"20. Visual Arts, Literature & Design (Mỹ thuật, Văn học & Thiết kế) · Practice 16 · Questions 14–26","title":"The fashion industry","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The fashion industry is a multibillion-dollar global enterprise devoted to the business of making and selling clothes."},{"id":"s2","text":"It encompasses all types of garments, from designer fashions to ordinary everyday clothing."},{"id":"s3","text":"Because data on the industry are typically reported for national economies, and expressed in terms of its many separate sectors, total figures for world production of textiles and clothing are difficult to obtain."},{"id":"s4","text":"However, by any measure, the industry accounts for a significant share of world economic output."}]},{"label":"B","sentences":[{"id":"s5","text":"The fashion industry is a product of the modern age."},{"id":"s6","text":"Prior to the mid-19th century, virtually all clothing was handmade or individual."},{"id":"s7","text":"By the 20th century, with the development of new technologies such as the sewing machine, the development of the factory system of production, and the growth of department stores and other retail outlets, clothing had increasingly come to be mass-produced in standard sizes, and sold at fixed prices."},{"id":"s8","text":"Although the fashion industry developed first in Europe, today it is highly globalised, with garments often designed in one country, manufactured in another, and sold in a third."},{"id":"s9","text":"For example, an American fashion company might source fabric in China and have the clothes manufactured in Vietnam, finished in Italy, and shipped to a warehouse in the United States for distribution to retail outlets internationally."}]},{"label":"C","sentences":[{"id":"s10","text":"One of the first accomplishments of the Industrial Revolution in the 18th century was the partial automation of the spinning and weaving of wool, cotton, silk and other natural fibres."},{"id":"s11","text":"Today, these processes are highly automated and carried out by computer-controlled, high-speed machinery, and fabrics made from both natural fibres and synthetic fibres (such as nylon, acrylic, and polyester) are produced."},{"id":"s12","text":"A growing interest in sustainable fashion (or “eco-fashion”) has led to greater use of environmentally friendly fibres, such as hemp."},{"id":"s13","text":"In addition, high-tech synthetic fabrics confer such properties as moisture absorption, stain resistance, retention or dissipation of body heat, and protection against fire, weapons, cold, ultraviolet radiation, and other hazards."},{"id":"s14","text":"Fabrics are also produced with a wide range of visual effects through dyeing, weaving, printing, and other processes."},{"id":"s15","text":"Together with fashion forecasters, fabric manufacturers work well in advance of the clothing production cycle, to create fabrics with colours, textures, and other qualities that anticipate consumer demand."}]},{"label":"D","sentences":[{"id":"s16","text":"Historically, very few fashion designers have become famous brands such as Coco Chanel or Calvin Klein, who have been responsible for prestigious high-fashion collections."},{"id":"s17","text":"These designers are influential in the fashion world, but, contrary to popular belief, they do not dictate new fashions; rather, they endeavour to design clothes that will meet consumer demand."},{"id":"s18","text":"The vast majority of designers work in anonymity for manufacturers, as part of design teams, adapting designs into marketable garments for average consumers."},{"id":"s19","text":"They draw inspiration from a wide range of sources, including film and television costumes, street clothing, and active sportswear."}]},{"label":"","sentences":[{"id":"s20","text":"The fashion industry’s traditional design methods, such as paper sketches and the draping of fabric on mannequins, have been supplemented or replaced by computer-assisted design techniques."},{"id":"s21","text":"These allow designers to rapidly make changes to a proposed design, and instantaneously share the proposed changes with colleagues – whether they are in the next room or on another continent."}]},{"label":"E","sentences":[{"id":"s22","text":"An important stage in garment production is the translation of the clothing design into templates, in a range of sizes, for cutting the cloth."},{"id":"s23","text":"Because the proportions of the human body change with increases or decreases in weight, templates cannot simply be scaled up or down."},{"id":"s24","text":"Template making was traditionally a highly skilled profession."},{"id":"s25","text":"Today, despite innovations in computer programming, designs in larger sizes are difficult to adjust for every body shape."},{"id":"s26","text":"Whatever the size, the template – whether drawn on paper or programmed as a set of computer instructions – determines how fabric is cut into the pieces that will be joined to make a garment."},{"id":"s27","text":"For all but the most expensive clothing, fabric cutting is accomplished by computer-guided knives or high-intensity lasers that can cut many layers of fabric at once."}]},{"label":"F","sentences":[{"id":"s28","text":"The next stage of production is the assembly process."},{"id":"s29","text":"Some companies use their own production facilities for some or all of the manufacturing process, but the majority rely on separately owned manufacturing firms or contractors to produce garments to their specifications."},{"id":"s30","text":"In the field of women’s clothing, manufacturers typically produce several product lines a year, which they deliver to retailers on predetermined dates."},{"id":"s31","text":"Technological innovation, including the development of computer-guided machinery, has resulted in the automation of some stages of assembly."},{"id":"s32","text":"Nevertheless, the fundamental process of sewing remains labour-intensive."},{"id":"s33","text":"In the late 20th century, China emerged as the world’s largest producer of clothing because of its low labour costs and highly disciplined workforce."}]},{"label":"","sentences":[{"id":"s34","text":"Assembled items then go through various processes collectively known as “finishing”."},{"id":"s35","text":"These include the addition of decorative elements, fasteners, brand-name labels, and other labels (often legally required) specifying fibre content, laundry instructions, and country of manufacture."},{"id":"s36","text":"Finished items are then pressed and packed for shipment."}]},{"label":"G","sentences":[{"id":"s37","text":"For much of the period following World War II, trade in textiles and garments was strictly regulated by purchasing countries, which imposed quotas and tariffs."},{"id":"s38","text":"Since the 1980s, these protectionist measures, which were intended (ultimately without success) to prevent textile and clothing production from moving from high-wage to low-wage countries, have gradually been abandoned."},{"id":"s39","text":"They have been replaced by a free-trade approach, under the regulatory control of global organisations."},{"id":"s40","text":"The advent of metal shipping containers and relatively inexpensive air freight have also made it possible for production to be closely tied to market conditions, even across globe-spanning distances."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"headings","title":"Questions 14–20","instructionsHtml":"Reading Passage 2 has seven sections, A–G.<br/>Choose the correct heading for each section from the list of headings below.<br/>Write the correct number, i–viii, in boxes 14–20 on your answer sheet.","headings":[{"k":"i","t":"How new clothing styles are created"},{"k":"ii","t":"The rise of the fashion industry"},{"k":"iii","t":"Joining the garment pieces together"},{"k":"iv","t":"Producing materials with a range of features"},{"k":"v","t":"The importance of the fashion industry"},{"k":"vi","t":"Factors affecting international commerce"},{"k":"vii","t":"The attractions of becoming a fashion model"},{"k":"viii","t":"Making patterns for people with different figures"}],"example":"","items":[{"q":14,"label":"Section A"},{"q":15,"label":"Section B"},{"q":16,"label":"Section C"},{"q":17,"label":"Section D"},{"q":18,"label":"Section E"},{"q":19,"label":"Section F"},{"q":20,"label":"Section G"}]},{"type":"rich_completion","title":"Questions 21–24","instructionsHtml":"Complete the summary below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 21–24 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The development of a modern fashion industry","isHeading":true},{"text":"Up until the middle of the 19th century, people generally wore handmade clothes. After that the situation changed, and by the 20th century many clothes were mass produced. This development was partly due to inventions like the {{Q21}} It was also the result of general changes in manufacturing systems, as well as the spread of shops like {{Q22}}","isHeading":false},{"text":"The changes also led to the standardisation of sizes and {{Q23}} Today, despite the fact that the fashion industry originated in {{Q24}}, it has become a truly international enterprise.","isHeading":false}]},{"type":"mcq_multi","title":"Questions 25–26","instructionsHtml":"Choose <strong>TWO letters</strong>, A–E.<br/>Write the correct letters in boxes 25 and 26 on your answer sheet.","qNums":[25,26],"selectCount":2,"stem":"Which TWO of the following statements does the writer make about garment assembly?","opts":[{"k":"A","t":"The majority of sewing is done by computer-operated machines."},{"k":"B","t":"Highly skilled workers are the most important requirement."},{"k":"C","t":"Most businesses use other companies to manufacture their products."},{"k":"D","t":"Fasteners and labels are attached after the clothes have been made up."},{"k":"E","t":"Manufacturers usually produce one range of women’s clothing annually."}]}],"answerKey":{"14":{"ans":["v"],"sents":["s1","s4"],"note":"Đoạn A khẳng định quy mô tỷ đô và tầm quan trọng của ngành thời trang trong kinh tế thế giới."},"15":{"ans":["ii"],"sents":["s5","s7","s8"],"note":"Đoạn B mô tả sự hình thành và phát triển của ngành công nghiệp thời trang hiện đại."},"16":{"ans":["iv"],"sents":["s11","s13","s14"],"note":"Đoạn C nói về việc sản xuất các loại vải với nhiều tính năng và hiệu ứng đa dạng."},"17":{"ans":["i"],"sents":["s17","s19","s20"],"note":"Đoạn D giải thích cách các nhà thiết kế lấy cảm hứng và tạo ra mẫu trang phục mới."},"18":{"ans":["viii"],"sents":["s22","s23","s25"],"note":"Đoạn E đề cập việc tạo rập/mẫu cắt cho nhiều kích cỡ và dáng người khác nhau."},"19":{"ans":["iii"],"sents":["s28","s32"],"note":"Đoạn F mô tả công đoạn lắp ráp, may nối các mảnh vải và hoàn thiện trang phục."},"20":{"ans":["vi"],"sents":["s37","s39","s40"],"note":"Đoạn G nêu các yếu tố như thuế quan, thương mại tự do và vận chuyển ảnh hưởng đến giao thương quốc tế."},"21":{"ans":["sewing machine"],"sents":["s7"],"note":"Sự phát triển nhờ các phát minh mới như máy may (sewing machine)."},"22":{"ans":["department stores"],"sents":["s7"],"note":"Cùng với sự mở rộng của các cửa hàng bách hóa (department stores)."},"23":{"ans":["fixed prices"],"sents":["s7"],"note":"Quần áo được sản xuất hàng loạt theo cỡ chuẩn và bán với giá cố định (fixed prices)."},"24":{"ans":["Europe"],"sents":["s8"],"note":"Ngành công nghiệp thời trang khởi nguồn đầu tiên ở châu Âu (Europe)."},"25":{"ans":["C"],"sents":["s29"],"note":"Đa số công ty thuê các cơ sở sản xuất hoặc nhà thầu độc lập may theo yêu cầu."},"26":{"ans":["D"],"sents":["s34","s35"],"note":"Khuy/chốt cài và nhãn mác được gắn trong khâu hoàn thiện sau khi đã may xong."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p16","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

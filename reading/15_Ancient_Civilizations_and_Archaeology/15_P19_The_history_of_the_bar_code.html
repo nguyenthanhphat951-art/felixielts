@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeconds":1200,"topPill":"File 15 · Practice 19 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 19 · Questions 1–13 · Đáp án chờ cập nhật","title":"The history of the bar code","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The first step toward today's bar codes came in 1948, when Bernard Silver, a graduate student in the USA, overheard a conversation in the halls of Philadelphia's Drexel Institute of Technology."},{"id":"s2","text":"The president of a food chain was pleading with a professor to undertake research on a method of capturing product information automatically at store checkouts."},{"id":"s3","text":"The professor turned down the request, but Bernard Silver mentioned the conversation to his friend Norman Woodland, a twentyseven-year-old teacher at Drexel."}]},{"label":"B","sentences":[{"id":"s4","text":"The problem fascinated the two friends, and they set about thinking of a solution."},{"id":"s5","text":"Their first idea was to use patterns printed with an ink that would glow under ultraviolet light, and they built a device to test the concept."},{"id":"s6","text":"It worked, but the printing costs were high and the patterns faded over time."},{"id":"s7","text":"Nonetheless, they were convinced they had a workable idea."},{"id":"s8","text":"After several months of work they came up with the linear bar code, using elements from two established technologies: Morse code, in which letters and numbers are coded into a system of dots and dashes, and the method used to record soundtracks in movies."},{"id":"s9","text":"Silver and Woodland patented the idea in 1952, describing their invention as 'article classification... through the medium of identifying patterns'."},{"id":"s10","text":"But the cost, together with the fact that their scanning equipment was rather unreliable, made the idea a nonstarter at that time."}]},{"label":"C","sentences":[{"id":"s11","text":"Scanning systems made little progress until the 1970s, when lasers became affordable."},{"id":"s12","text":"Following this, various systems came into use around the world in stores, libraries, factories, and the like, each with its own proprietary code, but there was no standardization."},{"id":"s13","text":"A consortium of grocery manufacturers and retailers therefore set up a committee to look into bar codes, and to standardize what became known formally as the Universal Product Code (UPC)."},{"id":"s14","text":"At the heart of the committee's guidelines were a few basic principles."},{"id":"s15","text":"To make life easier for the cashier, bar codes would have to be readable from almost any angle and at a range of distances."},{"id":"s16","text":"Because they would be reproduced by the million, the labels would have to be cheap and easy to print."},{"id":"s17","text":"And to be affordable, automated checkout systems would have to pay for themselves in two and a half years."}]},{"label":"D","sentences":[{"id":"s18","text":"The committee considered more than a dozen versions of bar codes, including one based on multi-colored dots and another using a circular bull's eye design with lines radiating from a central point."},{"id":"s19","text":"On April 1, 1973, they unanimously agreed on a standardized UPC, a combination of black and white lines and numbers, based on Woodland and Silver's idea but developed by George Laurer at IBM."},{"id":"s20","text":"Alan Haberman, who headed the subcommittee as president of First National Stores, described the bar code as a kind of world language that worked for everyone."},{"id":"s21","text":"He recalls proudly. 'We showed that it could be done on a massive scale, that cooperation… was possible for the common good, and that business didn't need the government to shove them in the right direction.'"}]},{"label":"E","sentences":[{"id":"s22","text":"The investment involved in the bar-code revolution was huge."},{"id":"s23","text":"Each of the tens of thousands of grocery outlets in the US had to spend at least $200,000 on new scanning equipment."},{"id":"s24","text":"Chains had to install new data processing centers and retrain their employees."},{"id":"s25","text":"Printers had to develop the new"},{"id":"s26","text":"types of ink, plates, and other technology to reproduce the code with the exact tolerances it requires, and manufacturers had to spend millions of dollars a year on the labels."}]},{"label":"F","sentences":[{"id":"s27","text":"On June 26,1974, all the tests were done, all the proposals were complete, all the standards were set, and at a supermarket in Ohio, a single pack of Juicy Fruit chewing gum became the first retail product sold with the help of a bar-code scanner."},{"id":"s28","text":"Decades of schemes and billions of dollars in investment now became a practical reality."},{"id":"s29","text":"The bar code on any product could be read and understood in every suitably equipped store."}]},{"label":"G","sentences":[{"id":"s30","text":"The advantages of the system were not clear immediately, as wholesalers, retailers and customers remained suspicious."},{"id":"s31","text":"Some customers believed bar codes were a form of surveillance."},{"id":"s32","text":"During the early weeks Business Week magazine ran the headline 'The Supermarket Scanner That Failed'."},{"id":"s33","text":"However, the benefits eventually became apparent. 'It turns out there were massive savings in labor and other areas,' Haberman says."},{"id":"s34","text":"These included checking out items at twice the speed compared to using traditional equipment, which meant shorter lines."},{"id":"s35","text":"And it did not take supermarkets too long to see that, as well as vastly improving customer service, the bar code could hugely reduce the amount of time spent checking inventory."}]},{"label":"H","sentences":[{"id":"s36","text":"Now, every day more than 5 billion bar codes are scanned in retail outlets throughout the world."},{"id":"s37","text":"Passengers' luggage is tagged with bar codes by airlines."},{"id":"s38","text":"Staff attach them to babies to ensure the right babies go home from hospitals with the right mothers."},{"id":"s39","text":"Runners in major marathons set off with bar codes on their vests, and librarians rely on them."},{"id":"s40","text":"Tiny bar codes have even been mounted on bees by researchers to track their movements."}]},{"label":"I","sentences":[{"id":"s41","text":"As for that original pack of Juicy Fruit, it is now, unchewed and unopened, in the Smithsonian Institution National Museum of American History in Washington."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–8","instructionsHtml":"Complete the notes below.","placeholder":"Type answer...","lines":[{"text":"Write ONE WORD ONLY from the passage for each answer. History of the bar code 1948 – 1952: Methods of recording information automatically were developed by Silver and Woodland. 1st system: o used ultraviolet light and a special type of {{Q1}} o problems: expensive and not permanent 2nd system: o based on technology used in Morse Code and also for the {{Q2}} of films o problems: {{Q3}} and expensive","isHeading":false},{"text":"1970s","isHeading":true},{"text":"Availability of cheaper {{Q4}}meant scanning technology spread more widely Problem: lack of {{Q5}} in code systems April 1973: committee agreed on one universal product code (UPC) June 1974: pack of Juicy Fruit chewing gum sold with bar-code scanner Advantages of bar-code system: o supermarkets needed to spend less on labour o the {{Q6}} of checkouts increased o doing inventories was much cheaper Present day Users of bar codes include: o retail companies o airlines o staff in hospitals o participants in {{Q7}} o scientists studying {{Q8}}","isHeading":false}]},{"type":"tfng","title":"Questions 9–13","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":9,"text":"Bernard Silver was invited to develop a system for capturing product information by the president of a food chain."},{"q":10,"text":"A committee set up in the 1970s said bar codes should be easy to use and not too expensive."},{"q":11,"text":"Alan Haberman disagreed with government policies on business matters."},{"q":12,"text":"Many grocery outlets were unable to afford the necessary scanning equipment."},{"q":13,"text":"The advantages of the new bar-code scanner took some time to be accepted by users."}]}],"answerKey":{"1":{"ans":["ink"],"sents":["s5"],"note":"Dùng loại mực (ink) đặc biệt phát sáng dưới tia cực tím."},"2":{"ans":["soundtracks"],"sents":["s8"],"note":"Dựa trên mã Morse và phương pháp ghi dải âm thanh (soundtracks) trong phim."},"3":{"ans":["unreliable"],"sents":["s10"],"note":"Thiết bị quét khá thiếu tin cậy (unreliable) và đắt đỏ."},"4":{"ans":["lasers"],"sents":["s11"],"note":"Tia laser (lasers) trở nên phải chăng vào thập niên 1970."},"5":{"ans":["standardization"],"sents":["s12"],"note":"Thiếu sự tiêu chuẩn hóa (standardization) giữa các hệ thống mã."},"6":{"ans":["speed"],"sents":["s34"],"note":"Tốc độ (speed) thanh toán tăng gấp đôi."},"7":{"ans":["marathons"],"sents":["s39"],"note":"Vận động viên tham gia các cuộc chạy marathon (marathons)."},"8":{"ans":["bees"],"sents":["s40"],"note":"Các nhà nghiên cứu gắn mã vạch siêu nhỏ lên ong (bees)."},"9":{"ans":["FALSE"],"sents":["s1","s2","s3"],"note":"Bernard Silver chỉ tình cờ nghe lén cuộc nói chuyện giữa chủ chuỗi thực phẩm và một giáo sư."},"10":{"ans":["TRUE"],"sents":["s15","s16","s17"],"note":"Ủy ban đề ra tiêu chí dễ quét, rẻ, dễ in và hoàn vốn nhanh."},"11":{"ans":["NOT GIVEN"],"sents":["s21"],"note":"Ông chỉ nói doanh nghiệp không cần chính phủ thúc ép, không nói ông phản đối chính sách chính phủ."},"12":{"ans":["NOT GIVEN"],"sents":["s23"],"note":"Bài nêu chi phí ít nhất 200.000 USD mỗi cửa hàng, không nói nhiều nơi không đủ khả năng chi trả."},"13":{"ans":["TRUE"],"sents":["s30","s33"],"note":"Ban đầu các bên còn nghi ngại, sau đó lợi ích mới dần trở nên rõ ràng."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":false,"timerSeconds":1200,"topPill":"File 15 · Practice 19 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 19 · Questions 1–13","title":"The history of the bar code","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The first step toward today's bar codes came in 1948, when Bernard Silver, a graduate student in the USA, overheard a conversation in the halls of Philadelphia's Drexel Institute of Technology."},{"id":"s2","text":"The president of a food chain was pleading with a professor to undertake research on a method of capturing product information automatically at store checkouts."},{"id":"s3","text":"The professor turned down the request, but Bernard Silver mentioned the conversation to his friend Norman Woodland, a twentyseven-year-old teacher at Drexel."}]},{"label":"B","sentences":[{"id":"s4","text":"The problem fascinated the two friends, and they set about thinking of a solution."},{"id":"s5","text":"Their first idea was to use patterns printed with an ink that would glow under ultraviolet light, and they built a device to test the concept."},{"id":"s6","text":"It worked, but the printing costs were high and the patterns faded over time."},{"id":"s7","text":"Nonetheless, they were convinced they had a workable idea."},{"id":"s8","text":"After several months of work they came up with the linear bar code, using elements from two established technologies: Morse code, in which letters and numbers are coded into a system of dots and dashes, and the method used to record soundtracks in movies."},{"id":"s9","text":"Silver and Woodland patented the idea in 1952, describing their invention as 'article classification... through the medium of identifying patterns'."},{"id":"s10","text":"But the cost, together with the fact that their scanning equipment was rather unreliable, made the idea a nonstarter at that time."}]},{"label":"C","sentences":[{"id":"s11","text":"Scanning systems made little progress until the 1970s, when lasers became affordable."},{"id":"s12","text":"Following this, various systems came into use around the world in stores, libraries, factories, and the like, each with its own proprietary code, but there was no standardization."},{"id":"s13","text":"A consortium of grocery manufacturers and retailers therefore set up a committee to look into bar codes, and to standardize what became known formally as the Universal Product Code (UPC)."},{"id":"s14","text":"At the heart of the committee's guidelines were a few basic principles."},{"id":"s15","text":"To make life easier for the cashier, bar codes would have to be readable from almost any angle and at a range of distances."},{"id":"s16","text":"Because they would be reproduced by the million, the labels would have to be cheap and easy to print."},{"id":"s17","text":"And to be affordable, automated checkout systems would have to pay for themselves in two and a half years."}]},{"label":"D","sentences":[{"id":"s18","text":"The committee considered more than a dozen versions of bar codes, including one based on multi-colored dots and another using a circular bull's eye design with lines radiating from a central point."},{"id":"s19","text":"On April 1, 1973, they unanimously agreed on a standardized UPC, a combination of black and white lines and numbers, based on Woodland and Silver's idea but developed by George Laurer at IBM."},{"id":"s20","text":"Alan Haberman, who headed the subcommittee as president of First National Stores, described the bar code as a kind of world language that worked for everyone."},{"id":"s21","text":"He recalls proudly. 'We showed that it could be done on a massive scale, that cooperation… was possible for the common good, and that business didn't need the government to shove them in the right direction.'"}]},{"label":"E","sentences":[{"id":"s22","text":"The investment involved in the bar-code revolution was huge."},{"id":"s23","text":"Each of the tens of thousands of grocery outlets in the US had to spend at least $200,000 on new scanning equipment."},{"id":"s24","text":"Chains had to install new data processing centers and retrain their employees."},{"id":"s25","text":"Printers had to develop the new"},{"id":"s26","text":"types of ink, plates, and other technology to reproduce the code with the exact tolerances it requires, and manufacturers had to spend millions of dollars a year on the labels."}]},{"label":"F","sentences":[{"id":"s27","text":"On June 26,1974, all the tests were done, all the proposals were complete, all the standards were set, and at a supermarket in Ohio, a single pack of Juicy Fruit chewing gum became the first retail product sold with the help of a bar-code scanner."},{"id":"s28","text":"Decades of schemes and billions of dollars in investment now became a practical reality."},{"id":"s29","text":"The bar code on any product could be read and understood in every suitably equipped store."}]},{"label":"G","sentences":[{"id":"s30","text":"The advantages of the system were not clear immediately, as wholesalers, retailers and customers remained suspicious."},{"id":"s31","text":"Some customers believed bar codes were a form of surveillance."},{"id":"s32","text":"During the early weeks Business Week magazine ran the headline 'The Supermarket Scanner That Failed'."},{"id":"s33","text":"However, the benefits eventually became apparent. 'It turns out there were massive savings in labor and other areas,' Haberman says."},{"id":"s34","text":"These included checking out items at twice the speed compared to using traditional equipment, which meant shorter lines."},{"id":"s35","text":"And it did not take supermarkets too long to see that, as well as vastly improving customer service, the bar code could hugely reduce the amount of time spent checking inventory."}]},{"label":"H","sentences":[{"id":"s36","text":"Now, every day more than 5 billion bar codes are scanned in retail outlets throughout the world."},{"id":"s37","text":"Passengers' luggage is tagged with bar codes by airlines."},{"id":"s38","text":"Staff attach them to babies to ensure the right babies go home from hospitals with the right mothers."},{"id":"s39","text":"Runners in major marathons set off with bar codes on their vests, and librarians rely on them."},{"id":"s40","text":"Tiny bar codes have even been mounted on bees by researchers to track their movements."}]},{"label":"I","sentences":[{"id":"s41","text":"As for that original pack of Juicy Fruit, it is now, unchewed and unopened, in the Smithsonian Institution National Museum of American History in Washington."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–8","instructionsHtml":"Complete the notes below.","placeholder":"Type answer...","lines":[{"text":"Write ONE WORD ONLY from the passage for each answer. History of the bar code 1948 – 1952: Methods of recording information automatically were developed by Silver and Woodland. 1st system: o used ultraviolet light and a special type of {{Q1}} o problems: expensive and not permanent 2nd system: o based on technology used in Morse Code and also for the {{Q2}} of films o problems: {{Q3}} and expensive","isHeading":false},{"text":"1970s","isHeading":true},{"text":"Availability of cheaper {{Q4}}meant scanning technology spread more widely Problem: lack of {{Q5}} in code systems April 1973: committee agreed on one universal product code (UPC) June 1974: pack of Juicy Fruit chewing gum sold with bar-code scanner Advantages of bar-code system: o supermarkets needed to spend less on labour o the {{Q6}} of checkouts increased o doing inventories was much cheaper Present day Users of bar codes include: o retail companies o airlines o staff in hospitals o participants in {{Q7}} o scientists studying {{Q8}}","isHeading":false}]},{"type":"tfng","title":"Questions 9–13","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":9,"text":"Bernard Silver was invited to develop a system for capturing product information by the president of a food chain."},{"q":10,"text":"A committee set up in the 1970s said bar codes should be easy to use and not too expensive."},{"q":11,"text":"Alan Haberman disagreed with government policies on business matters."},{"q":12,"text":"Many grocery outlets were unable to afford the necessary scanning equipment."},{"q":13,"text":"The advantages of the new bar-code scanner took some time to be accepted by users."}]}],"answerKey":{"1":{"ans":["ink"],"sents":["s5"],"note":"Dùng loại mực (ink) đặc biệt phát sáng dưới tia cực tím."},"2":{"ans":["soundtracks"],"sents":["s8"],"note":"Dựa trên mã Morse và phương pháp ghi dải âm thanh (soundtracks) trong phim."},"3":{"ans":["unreliable"],"sents":["s10"],"note":"Thiết bị quét khá thiếu tin cậy (unreliable) và đắt đỏ."},"4":{"ans":["lasers"],"sents":["s11"],"note":"Tia laser (lasers) trở nên phải chăng vào thập niên 1970."},"5":{"ans":["standardization"],"sents":["s12"],"note":"Thiếu sự tiêu chuẩn hóa (standardization) giữa các hệ thống mã."},"6":{"ans":["speed"],"sents":["s34"],"note":"Tốc độ (speed) thanh toán tăng gấp đôi."},"7":{"ans":["marathons"],"sents":["s39"],"note":"Vận động viên tham gia các cuộc chạy marathon (marathons)."},"8":{"ans":["bees"],"sents":["s40"],"note":"Các nhà nghiên cứu gắn mã vạch siêu nhỏ lên ong (bees)."},"9":{"ans":["FALSE"],"sents":["s1","s2","s3"],"note":"Bernard Silver chỉ tình cờ nghe lén cuộc nói chuyện giữa chủ chuỗi thực phẩm và một giáo sư."},"10":{"ans":["TRUE"],"sents":["s15","s16","s17"],"note":"Ủy ban đề ra tiêu chí dễ quét, rẻ, dễ in và hoàn vốn nhanh."},"11":{"ans":["NOT GIVEN"],"sents":["s21"],"note":"Ông chỉ nói doanh nghiệp không cần chính phủ thúc ép, không nói ông phản đối chính sách chính phủ."},"12":{"ans":["NOT GIVEN"],"sents":["s23"],"note":"Bài nêu chi phí ít nhất 200.000 USD mỗi cửa hàng, không nói nhiều nơi không đủ khả năng chi trả."},"13":{"ans":["TRUE"],"sents":["s30","s33"],"note":"Ban đầu các bên còn nghi ngại, sau đó lợi ích mới dần trở nên rõ ràng."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p19","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

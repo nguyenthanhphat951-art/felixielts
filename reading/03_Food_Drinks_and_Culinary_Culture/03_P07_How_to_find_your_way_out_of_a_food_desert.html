@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeconds":1200,"topPill":"File 03 · Practice 7 · Q1–13","kicker":"03. Food, Drinks & Culinary Culture (Ẩm thực & Đồ uống) · Practice 7 · Questions 1–13 · Đáp án chờ cập nhật","title":"How to find your way out of a food desert","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Ordinary citizens have been using the internet to draw attention to the lack of healthy eating options in inner cities."}]},{"label":"","sentences":[{"id":"s2","text":"Over the last few months, a survey has been carried out of over 200 greengrocers and convenience stores in Crown Heights, a neighborhood in Brooklyn, New York."},{"id":"s3","text":"As researchers from the Brooklyn Food Association enter the details, colorful dots appear on their online map, which display the specific location of each of the food stores in a handful of central Brooklyn neighborhoods."},{"id":"s4","text":"Clicking on a dot will show you the store’s name and whether it carries fresh fruit and vegetables, wholegrain bread, low-fat dairy and other healthy options."}]},{"label":"","sentences":[{"id":"s5","text":"The researchers plan eventually to survey the entire borough of Brooklyn."},{"id":"s6","text":"“We want to get to a more specific and detailed description of what that looks like,” says Jeffrey Heehs, who leads the project."},{"id":"s7","text":"He hopes it will help residents find fresh food in urban areas where the stores sell mostly packaged snacks or fast food, areas otherwise known as food deserts."},{"id":"s8","text":"The aim of the project is also to assist government officials in assessing food availability, and in forming future policies about what kind of food should be sold and where."}]},{"label":"","sentences":[{"id":"s9","text":"In fact, the Brooklyn project represents the intersection of two growing trends: mapping fresh food markets in US cities, and private citizens creating online maps of local neighborhood features."},{"id":"s10","text":"According to Michael Goodchild, a geographer at the University of California at Santa Barbara, citizen map makers may make maps because there is no good government map, or to record problems such as burned-out traffic lights."}]},{"label":"","sentences":[{"id":"s11","text":"According to recent studies, people at higher risk of chronic disease and who receive minimal incomes for the work they do frequently live in neighborhoods located in food deserts."},{"id":"s12","text":"But how did these food deserts arise?"},{"id":"s13","text":"Linda Alwitt and Thomas Donley, marketing researchers at DePaul University in Chicago, found that supermarkets often can’t afford the amount of land required for their stores in cities."},{"id":"s14","text":"City planning researcher Cliff Guy and colleagues at the University of Leeds in the UK found in 2004 that smaller urban groceries tend to close due to competition from suburban supermarkets."}]},{"label":"","sentences":[{"id":"s15","text":"As fresh food stores leave a neighborhood, residents find it harder to eat well and stay healthy."},{"id":"s16","text":"Food deserts are linked with lower local health outcomes, and they may be a driving force in the health disparities between lower-income and affluent people in the US."},{"id":"s17","text":"Until recently, the issue attracted little national attention, and received no ongoing funding for research."}]},{"label":"","sentences":[{"id":"s18","text":"Now, more US cities are becoming aware of their food landscapes."},{"id":"s19","text":"Last year, the United States Department of Agriculture launched a map of where food stores are located in all the US counties."},{"id":"s20","text":"Mari Gallagher, who runs a private consulting firm, says her researchers have mapped food stores and related them to health statistics for the cities of Detroit, Chicago, Cincinnati and Washington, D.C."},{"id":"s21","text":"These maps help cities identify where food deserts are and, occasionally, have documented that people living in food deserts have higher rates of diet-related diseases."}]},{"label":"","sentences":[{"id":"s22","text":"The Brooklyn project differs in that it’s run by a local core of five volunteers who have worked on the project for the past year, rather than trained, academic researchers."},{"id":"s23","text":"To gather data, they simply go to individual stores with pre-printed surveys in hand, and once the storekeeper’s permission has been obtained, check off boxes on their list against the products for sale in the store."},{"id":"s24","text":"Their approach has been made possible by technologies such as mapping software, GPS-related smart phones, Google Maps and OpenStreetMap, an open-source online map with a history of involvement in social issues."},{"id":"s25","text":"Like Brooklyn Food Association volunteers, many citizen online map makers use maps to bring local problems to official attention, Goodchild says."},{"id":"s26","text":"Heehs, the mapping project leader, says that after his group gathers more data, it will compare neighborhoods, come up with solutions to address local needs, and then present them to New York City officials."},{"id":"s27","text":"Their website hasn’t caught them much local or official attention yet, however."}]},{"label":"","sentences":[{"id":"s28","text":"Experts who visited the Brooklyn group’s site were optimistic but cautious."},{"id":"s29","text":"“This kind of detailed information could be very useful,” says Michele Ver Ploeg, an economist for the Department of Agriculture."},{"id":"s30","text":"To make the map more helpful to both residents and policy makers, she would like to see price data for healthy products, too."},{"id":"s31","text":"Karen Ansel, a registered dietician and spokesperson for the American Dietetic Association, found the site confusing to navigate."},{"id":"s32","text":"“That said, with this information in place the group has the tools to build a more user-friendly site that could be very helpful to consumers,” she says."},{"id":"s33","text":"“The group also should ensure their map is available to those who don’t have internet access at home,” she adds."},{"id":"s34","text":"In fact, a significant proportion of Brooklyn residents don’t have internet access at home and 8 percent rely on dial-up service, according to Gretchen Maneval, director of Brooklyn College’s Center for the Study of Brooklyn."},{"id":"s35","text":"“It’s still very much a work in progress,” Heehs says of the online map."},{"id":"s36","text":"They’ll start advertising it online and by email to other community groups, such as urban food garden associations, next month."},{"id":"s37","text":"He also hopes warmer days in the spring will draw out fresh volunteers to spread awareness and to finish surveying, as they have about two-thirds of Brooklyn left to cover."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–6","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1–6 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Data on food deserts and their effects on health","isHeading":true},{"text":"The Brooklyn Food Association","isHeading":true},{"text":"The online map provides users with a store’s name, {{Q1}} and details on food.","isHeading":false},{"text":"One goal of the mapping project is to help develop new {{Q2}}.","isHeading":false},{"text":"Citizen maps are sometimes made when {{Q3}} maps are unsatisfactory.","isHeading":false},{"text":"Reasons for the development of food deserts","isHeading":true},{"text":"New research suggests that people living in food deserts often have low {{Q4}}.","isHeading":false},{"text":"Some supermarkets are unable to buy enough {{Q5}} inside cities for their stores.","isHeading":false},{"text":"Small grocery stores in cities often cannot cope with supermarket {{Q6}}.","isHeading":false}]},{"type":"tfng","title":"Questions 7–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 7–13 on your answer sheet, write:","items":[{"q":7,"text":"A group of professional researchers are in charge of the Brooklyn project."},{"q":8,"text":"The Brooklyn project team carries out their assessment of stores without the owner’s knowledge."},{"q":9,"text":"The Brooklyn project has experienced technical difficulties setting up the website."},{"q":10,"text":"The city government has taken a considerable interest in the Brooklyn project website."},{"q":11,"text":"Michele Ver Ploeg believes the Brooklyn project website should contain additional information."},{"q":12,"text":"The rate of internet use in Brooklyn is unlikely to increase in the near future."},{"q":13,"text":"Jeffrey Heehs would like more people to assist with the Brooklyn project research."}]}],"answerKey":{"1":{"ans":["location"],"sents":["s3","s4"],"note":"Bản đồ hiển thị vị trí (location), tên cửa hàng và thông tin thực phẩm."},"2":{"ans":["policies"],"sents":["s8"],"note":"Hỗ trợ chính quyền xây dựng các chính sách (policies) trong tương lai."},"3":{"ans":["government"],"sents":["s10"],"note":"Người dân tự tạo bản đồ khi không có bản đồ chính phủ (government) tốt."},"4":{"ans":["incomes"],"sents":["s11"],"note":"Cư dân vùng thiếu thực phẩm tươi thường có thu nhập thấp (minimal incomes)."},"5":{"ans":["land"],"sents":["s13"],"note":"Siêu thị không đủ khả năng mua đủ đất (land) trong nội đô."},"6":{"ans":["competition"],"sents":["s14"],"note":"Cửa hàng nhỏ đóng cửa do sự cạnh tranh (competition) từ siêu thị ngoại ô."},"7":{"ans":["FALSE"],"sents":["s22"],"note":"Dự án do 5 tình nguyện viên địa phương điều hành, không phải nhà nghiên cứu chuyên nghiệp."},"8":{"ans":["FALSE"],"sents":["s23"],"note":"Họ khảo sát sau khi đã xin phép chủ cửa hàng (storekeeper's permission)."},"9":{"ans":["NOT GIVEN"],"sents":["s24","s31"],"note":"Trang web bị nhận xét khó điều hướng, không đề cập khó khăn kỹ thuật khi lập."},"10":{"ans":["FALSE"],"sents":["s27"],"note":"Trang web chưa thu hút được nhiều sự chú ý từ chính quyền địa phương."},"11":{"ans":["TRUE"],"sents":["s30"],"note":"Michele Ver Ploeg muốn bổ sung dữ liệu về giá cả (price data)."},"12":{"ans":["NOT GIVEN"],"sents":["s34"],"note":"Bài không dự đoán tỷ lệ dùng internet ở Brooklyn có tăng trong tương lai gần không."},"13":{"ans":["TRUE"],"sents":["s37"],"note":"Heehs hy vọng mùa xuân sẽ thu hút thêm tình nguyện viên mới."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":false,"timerSeconds":1200,"topPill":"File 03 · Practice 7 · Q1–13","kicker":"03. Food, Drinks & Culinary Culture (Ẩm thực & Đồ uống) · Practice 7 · Questions 1–13","title":"How to find your way out of a food desert","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Ordinary citizens have been using the internet to draw attention to the lack of healthy eating options in inner cities."}]},{"label":"","sentences":[{"id":"s2","text":"Over the last few months, a survey has been carried out of over 200 greengrocers and convenience stores in Crown Heights, a neighborhood in Brooklyn, New York."},{"id":"s3","text":"As researchers from the Brooklyn Food Association enter the details, colorful dots appear on their online map, which display the specific location of each of the food stores in a handful of central Brooklyn neighborhoods."},{"id":"s4","text":"Clicking on a dot will show you the store’s name and whether it carries fresh fruit and vegetables, wholegrain bread, low-fat dairy and other healthy options."}]},{"label":"","sentences":[{"id":"s5","text":"The researchers plan eventually to survey the entire borough of Brooklyn."},{"id":"s6","text":"“We want to get to a more specific and detailed description of what that looks like,” says Jeffrey Heehs, who leads the project."},{"id":"s7","text":"He hopes it will help residents find fresh food in urban areas where the stores sell mostly packaged snacks or fast food, areas otherwise known as food deserts."},{"id":"s8","text":"The aim of the project is also to assist government officials in assessing food availability, and in forming future policies about what kind of food should be sold and where."}]},{"label":"","sentences":[{"id":"s9","text":"In fact, the Brooklyn project represents the intersection of two growing trends: mapping fresh food markets in US cities, and private citizens creating online maps of local neighborhood features."},{"id":"s10","text":"According to Michael Goodchild, a geographer at the University of California at Santa Barbara, citizen map makers may make maps because there is no good government map, or to record problems such as burned-out traffic lights."}]},{"label":"","sentences":[{"id":"s11","text":"According to recent studies, people at higher risk of chronic disease and who receive minimal incomes for the work they do frequently live in neighborhoods located in food deserts."},{"id":"s12","text":"But how did these food deserts arise?"},{"id":"s13","text":"Linda Alwitt and Thomas Donley, marketing researchers at DePaul University in Chicago, found that supermarkets often can’t afford the amount of land required for their stores in cities."},{"id":"s14","text":"City planning researcher Cliff Guy and colleagues at the University of Leeds in the UK found in 2004 that smaller urban groceries tend to close due to competition from suburban supermarkets."}]},{"label":"","sentences":[{"id":"s15","text":"As fresh food stores leave a neighborhood, residents find it harder to eat well and stay healthy."},{"id":"s16","text":"Food deserts are linked with lower local health outcomes, and they may be a driving force in the health disparities between lower-income and affluent people in the US."},{"id":"s17","text":"Until recently, the issue attracted little national attention, and received no ongoing funding for research."}]},{"label":"","sentences":[{"id":"s18","text":"Now, more US cities are becoming aware of their food landscapes."},{"id":"s19","text":"Last year, the United States Department of Agriculture launched a map of where food stores are located in all the US counties."},{"id":"s20","text":"Mari Gallagher, who runs a private consulting firm, says her researchers have mapped food stores and related them to health statistics for the cities of Detroit, Chicago, Cincinnati and Washington, D.C."},{"id":"s21","text":"These maps help cities identify where food deserts are and, occasionally, have documented that people living in food deserts have higher rates of diet-related diseases."}]},{"label":"","sentences":[{"id":"s22","text":"The Brooklyn project differs in that it’s run by a local core of five volunteers who have worked on the project for the past year, rather than trained, academic researchers."},{"id":"s23","text":"To gather data, they simply go to individual stores with pre-printed surveys in hand, and once the storekeeper’s permission has been obtained, check off boxes on their list against the products for sale in the store."},{"id":"s24","text":"Their approach has been made possible by technologies such as mapping software, GPS-related smart phones, Google Maps and OpenStreetMap, an open-source online map with a history of involvement in social issues."},{"id":"s25","text":"Like Brooklyn Food Association volunteers, many citizen online map makers use maps to bring local problems to official attention, Goodchild says."},{"id":"s26","text":"Heehs, the mapping project leader, says that after his group gathers more data, it will compare neighborhoods, come up with solutions to address local needs, and then present them to New York City officials."},{"id":"s27","text":"Their website hasn’t caught them much local or official attention yet, however."}]},{"label":"","sentences":[{"id":"s28","text":"Experts who visited the Brooklyn group’s site were optimistic but cautious."},{"id":"s29","text":"“This kind of detailed information could be very useful,” says Michele Ver Ploeg, an economist for the Department of Agriculture."},{"id":"s30","text":"To make the map more helpful to both residents and policy makers, she would like to see price data for healthy products, too."},{"id":"s31","text":"Karen Ansel, a registered dietician and spokesperson for the American Dietetic Association, found the site confusing to navigate."},{"id":"s32","text":"“That said, with this information in place the group has the tools to build a more user-friendly site that could be very helpful to consumers,” she says."},{"id":"s33","text":"“The group also should ensure their map is available to those who don’t have internet access at home,” she adds."},{"id":"s34","text":"In fact, a significant proportion of Brooklyn residents don’t have internet access at home and 8 percent rely on dial-up service, according to Gretchen Maneval, director of Brooklyn College’s Center for the Study of Brooklyn."},{"id":"s35","text":"“It’s still very much a work in progress,” Heehs says of the online map."},{"id":"s36","text":"They’ll start advertising it online and by email to other community groups, such as urban food garden associations, next month."},{"id":"s37","text":"He also hopes warmer days in the spring will draw out fresh volunteers to spread awareness and to finish surveying, as they have about two-thirds of Brooklyn left to cover."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–6","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1–6 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Data on food deserts and their effects on health","isHeading":true},{"text":"The Brooklyn Food Association","isHeading":true},{"text":"The online map provides users with a store’s name, {{Q1}} and details on food.","isHeading":false},{"text":"One goal of the mapping project is to help develop new {{Q2}}.","isHeading":false},{"text":"Citizen maps are sometimes made when {{Q3}} maps are unsatisfactory.","isHeading":false},{"text":"Reasons for the development of food deserts","isHeading":true},{"text":"New research suggests that people living in food deserts often have low {{Q4}}.","isHeading":false},{"text":"Some supermarkets are unable to buy enough {{Q5}} inside cities for their stores.","isHeading":false},{"text":"Small grocery stores in cities often cannot cope with supermarket {{Q6}}.","isHeading":false}]},{"type":"tfng","title":"Questions 7–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 7–13 on your answer sheet, write:","items":[{"q":7,"text":"A group of professional researchers are in charge of the Brooklyn project."},{"q":8,"text":"The Brooklyn project team carries out their assessment of stores without the owner’s knowledge."},{"q":9,"text":"The Brooklyn project has experienced technical difficulties setting up the website."},{"q":10,"text":"The city government has taken a considerable interest in the Brooklyn project website."},{"q":11,"text":"Michele Ver Ploeg believes the Brooklyn project website should contain additional information."},{"q":12,"text":"The rate of internet use in Brooklyn is unlikely to increase in the near future."},{"q":13,"text":"Jeffrey Heehs would like more people to assist with the Brooklyn project research."}]}],"answerKey":{"1":{"ans":["location"],"sents":["s3","s4"],"note":"Bản đồ hiển thị vị trí (location), tên cửa hàng và thông tin thực phẩm."},"2":{"ans":["policies"],"sents":["s8"],"note":"Hỗ trợ chính quyền xây dựng các chính sách (policies) trong tương lai."},"3":{"ans":["government"],"sents":["s10"],"note":"Người dân tự tạo bản đồ khi không có bản đồ chính phủ (government) tốt."},"4":{"ans":["incomes"],"sents":["s11"],"note":"Cư dân vùng thiếu thực phẩm tươi thường có thu nhập thấp (minimal incomes)."},"5":{"ans":["land"],"sents":["s13"],"note":"Siêu thị không đủ khả năng mua đủ đất (land) trong nội đô."},"6":{"ans":["competition"],"sents":["s14"],"note":"Cửa hàng nhỏ đóng cửa do sự cạnh tranh (competition) từ siêu thị ngoại ô."},"7":{"ans":["FALSE"],"sents":["s22"],"note":"Dự án do 5 tình nguyện viên địa phương điều hành, không phải nhà nghiên cứu chuyên nghiệp."},"8":{"ans":["FALSE"],"sents":["s23"],"note":"Họ khảo sát sau khi đã xin phép chủ cửa hàng (storekeeper's permission)."},"9":{"ans":["NOT GIVEN"],"sents":["s24","s31"],"note":"Trang web bị nhận xét khó điều hướng, không đề cập khó khăn kỹ thuật khi lập."},"10":{"ans":["FALSE"],"sents":["s27"],"note":"Trang web chưa thu hút được nhiều sự chú ý từ chính quyền địa phương."},"11":{"ans":["TRUE"],"sents":["s30"],"note":"Michele Ver Ploeg muốn bổ sung dữ liệu về giá cả (price data)."},"12":{"ans":["NOT GIVEN"],"sents":["s34"],"note":"Bài không dự đoán tỷ lệ dùng internet ở Brooklyn có tăng trong tương lai gần không."},"13":{"ans":["TRUE"],"sents":["s37"],"note":"Heehs hy vọng mùa xuân sẽ thu hút thêm tình nguyện viên mới."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p07","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

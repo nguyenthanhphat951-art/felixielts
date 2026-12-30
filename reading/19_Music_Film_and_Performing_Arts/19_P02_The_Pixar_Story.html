@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeconds":1200,"topPill":"File 19 · Practice 2 · Q1–13","kicker":"19. Music, Film & Performing Arts (Âm nhạc, Điện ảnh & Biểu diễn) · Practice 2 · Questions 1–13 · Đáp án chờ cập nhật","title":"The Pixar Story","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The animation studio Pixar has experienced a number of challenges in its short history"}]},{"label":"A","sentences":[{"id":"s2","text":"Between 2000 and 2005. under former Chief Executive Officer (CEO) Michael D."},{"id":"s3","text":"Eisner, Walt Disney Company set its shareholder meetings in a series of cold-weather cities during cold-weather months."},{"id":"s4","text":"Many suspected that this had been to discourage attendance by the company's increasingly restless shareholders."},{"id":"s5","text":"In 2006, however, there was no need for such measures."},{"id":"s6","text":"In October 2005, Chief Operating Officer Robert Iger had replaced Eisner as CEO."},{"id":"s7","text":"On taking charge."},{"id":"s8","text":"Iger had quickly carried out a bold stroke, negotiating a buyout of Pixar Animation Studios."},{"id":"s9","text":"Although the price was high, the acquisition proved to be overwhelmingly popular."}]},{"label":"B","sentences":[{"id":"s10","text":"Pixar had started life twenty years earlier as Pixar Inc., a computer hardware company, one of hundreds dotting the landscape of the San Francisco Bay Area in California."},{"id":"s11","text":"Within the company, a tiny animation group made short promotional films that brought in practically zero revenue; the group came close more than once to being shut down."},{"id":"s12","text":"When the Pixar Image Computer proved unprofitable. the company turned to selling animation software and making animated commercials, but it kept losing money year after year."}]},{"label":"C","sentences":[{"id":"s13","text":"In 1991. when Disney agreed to finance the production of Pixar's first feature film for cinema release."},{"id":"s14","text":"Disney had virtually dictated the terms of the contract."},{"id":"s15","text":"In late 1993."},{"id":"s16","text":"Disney considered ordering Pixar to shut down production of the John Lasseter directed film."},{"id":"s17","text":"Toy Story. on account of issues with the script."},{"id":"s18","text":"At the time, Hollywood commentators doubted whether audiences would even sit through a full-length film in the new medium of computer animation."},{"id":"s19","text":"It was unclear whether computer animation would prove to be a novelty that would quickly wear thin."}]},{"label":"D","sentences":[{"id":"s20","text":"Before long. however, things had changed dramatically."},{"id":"s21","text":"A succession of beloved and commercially successful animated feature films, starting with the 1995 release of Toy Story and including A Bug's Life and Finding Nemo, made Pixar the world's dominant animation studio."},{"id":"s22","text":"Disney made a fortune distributing the films."},{"id":"s23","text":"When Pixar's majority owner and CEO."},{"id":"s24","text":"Steve Jobs, cut off contract talks with Disney in early 2004, as the end of their distribution contract was in sight, the business press focused on the question of how Disney would cope."},{"id":"s25","text":"By then, it was Disney that seemed to need Pixar-the distribution of Pixar's films made up around 45% of the operating income from Disney's film operations."},{"id":"s26","text":"Disney's internal market research showed that mothers of young children trusted the Pixar brand more than Disney's."}]},{"label":"E","sentences":[{"id":"s27","text":"With the 2005 acquisition, John Lasseter was soon to hold the titles of Chief Creative Officer for Disney and Pixar animation and Principal Creative Advisor for Disney's worldwide theme parks and resorts."},{"id":"s28","text":"Having created a new genre of film with his colleagues at Pixar, Lasseter had been able to make the films he wanted to make, and he was coming back to Disney on his own terms, having briefly been an employee there when he was young."}]},{"label":"F","sentences":[{"id":"s29","text":"When lger brought Lasseter on to speak at the 2006 shareholders' meeting."},{"id":"s30","text":"Lasseter was met with energetic applause as the sound system played a few bars of the signature song of Toy Story."},{"id":"s31","text":"In his speech, Lasseter recalled afternoons as a schoolboy running home to catch Bugs Bunny cartoons on TV."},{"id":"s32","text":"It wasn't long. he told the audience, before he realized he wanted to earn a living from making cartoons."},{"id":"s33","text":"He went on to talk about working on the Jungle Cruise ride in Disneyland, and the terrible jokes that he and his fellow operator told to enliven the show."},{"id":"s34","text":"He said the experience had brought him out of his shell and given him confidence in front of people."},{"id":"s35","text":"He also explained how he joined Disney's animation division fresh out of the California Institute of the Arts, and saw one of the early trials of 3-D computer animation."},{"id":"s36","text":"He mentioned the disappointment he had felt as a young man in trying. and failing. to get the Disney studio to embrace the new technology."},{"id":"s37","text":"Keeping his presentation upbeat, he said simply. 'So I followed my dream to work with one of the most amazing people I've ever known in my life-Ed Catmull.'"}]},{"label":"G","sentences":[{"id":"s38","text":"The sixty-one-year-old president of Pixar, Dr. Edwin Catmull, was seated amongst the shareholders."},{"id":"s39","text":"Catmull has been a computer graphics researcher who had fallen accidentally into the role of business leader."},{"id":"s40","text":"Those who knew him well invariably described him as brilliant, but his intelligence was not the kind that advertised itself by dominating conversations; by and large, he was keener on listening than talking."},{"id":"s41","text":"When he did speak, his words were friendly and polite."}]},{"label":"H","sentences":[{"id":"s42","text":"While Catmull had built upon the work of others, the revolution in 3-D animation was in many respects his revolution."},{"id":"s43","text":"It was Catmull who had held to his vision of fully computer-animated movies."},{"id":"s44","text":"And it was Catmull, while running computer graphics labs at the New York Institute of Technology and George Lucas's Lucasfilm, who had assembled the technical and creative staff that would go on to become the heart of Pixar Animation Studios."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Robert Iger had a low opinion of Michael D. Eisner."},{"q":2,"text":"Pixar Inc. had extremely limited financial success in its early years."},{"q":3,"text":"There were difficulties during the production of the film Toy Story."},{"q":4,"text":"In the early 1990s, Hollywood commentators were convinced animated films had a promising future."},{"q":5,"text":"Finding Nemo was more popular than Toy Story."},{"q":6,"text":"In 2004, Pixar contributed little to Disney's income from its film operations."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Write <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Lasseter and Catmull – a professional success story","isHeading":true},{"text":"John Lasseter","isHeading":true},{"text":"• was keen on watching Bugs Bunny cartoons when he was a schoolboy","isHeading":true},{"text":"• worked as a ride {{Q7}} at Disneyland which increased his {{Q8}}","isHeading":false},{"text":"• attended California Institute of the Arts","isHeading":true},{"text":"• suffered {{Q9}} over rejection of new technology by Disney studio","isHeading":false},{"text":"Ed Catmull","isHeading":true},{"text":"• was Pixar's {{Q10}} at time of shareholder meeting in 2006","isHeading":false},{"text":"• preferred {{Q11}} to taking control of conversations","isHeading":false},{"text":"• did not let go of his {{Q12}} for computer animated films","isHeading":false},{"text":"• ran various computer graphics laboratories","isHeading":true},{"text":"• brought together the various teams on which the {{Q13}} of Pixar would be founded","isHeading":false}]}],"answerKey":{"1":{"ans":["NOT GIVEN"],"sents":["s6","s7","s8"],"note":"Bài không nói về đánh giá cá nhân của Robert Iger đối với Eisner."},"2":{"ans":["TRUE"],"sents":["s11","s12"],"note":"Những năm đầu, Pixar gần như không có doanh thu và liên tục thua lỗ."},"3":{"ans":["TRUE"],"sents":["s16","s17"],"note":"Disney từng định ngừng sản xuất Toy Story vì trục trặc kịch bản."},"4":{"ans":["FALSE"],"sents":["s18","s19"],"note":"Giới bình luận Hollywood khi đó nghi ngờ khán giả có chịu xem phim hoạt hình máy tính hay không."},"5":{"ans":["NOT GIVEN"],"sents":["s21"],"note":"Bài không so sánh độ nổi tiếng giữa Finding Nemo và Toy Story."},"6":{"ans":["FALSE"],"sents":["s25"],"note":"Phim Pixar chiếm tới khoảng 45% lợi nhuận hoạt động mảng phim của Disney."},"7":{"ans":["operator"],"sents":["s33"],"note":"Lasseter từng làm nhân viên vận hành (operator) trò chơi Jungle Cruise ở Disneyland."},"8":{"ans":["confidence"],"sents":["s34"],"note":"Trải nghiệm đó giúp ông tự tin hơn trước đám đông."},"9":{"ans":["disappointment"],"sents":["s36"],"note":"Ông từng thất vọng khi không thuyết phục được Disney đón nhận công nghệ mới."},"10":{"ans":["president"],"sents":["s38"],"note":"Năm 2006, Ed Catmull là chủ tịch của Pixar."},"11":{"ans":["listening"],"sents":["s40"],"note":"Ông thích lắng nghe hơn là nói chuyện và áp đảo hội thoại."},"12":{"ans":["vision"],"sents":["s43"],"note":"Catmull kiên định với tầm nhìn về phim hoạt hình máy tính hoàn toàn."},"13":{"ans":["heart"],"sents":["s44"],"note":"Ông tập hợp đội ngũ kỹ thuật và sáng tạo trở thành hạt nhân (heart) của Pixar."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":false,"timerSeconds":1200,"topPill":"File 19 · Practice 2 · Q1–13","kicker":"19. Music, Film & Performing Arts (Âm nhạc, Điện ảnh & Biểu diễn) · Practice 2 · Questions 1–13","title":"The Pixar Story","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The animation studio Pixar has experienced a number of challenges in its short history"}]},{"label":"A","sentences":[{"id":"s2","text":"Between 2000 and 2005. under former Chief Executive Officer (CEO) Michael D."},{"id":"s3","text":"Eisner, Walt Disney Company set its shareholder meetings in a series of cold-weather cities during cold-weather months."},{"id":"s4","text":"Many suspected that this had been to discourage attendance by the company's increasingly restless shareholders."},{"id":"s5","text":"In 2006, however, there was no need for such measures."},{"id":"s6","text":"In October 2005, Chief Operating Officer Robert Iger had replaced Eisner as CEO."},{"id":"s7","text":"On taking charge."},{"id":"s8","text":"Iger had quickly carried out a bold stroke, negotiating a buyout of Pixar Animation Studios."},{"id":"s9","text":"Although the price was high, the acquisition proved to be overwhelmingly popular."}]},{"label":"B","sentences":[{"id":"s10","text":"Pixar had started life twenty years earlier as Pixar Inc., a computer hardware company, one of hundreds dotting the landscape of the San Francisco Bay Area in California."},{"id":"s11","text":"Within the company, a tiny animation group made short promotional films that brought in practically zero revenue; the group came close more than once to being shut down."},{"id":"s12","text":"When the Pixar Image Computer proved unprofitable. the company turned to selling animation software and making animated commercials, but it kept losing money year after year."}]},{"label":"C","sentences":[{"id":"s13","text":"In 1991. when Disney agreed to finance the production of Pixar's first feature film for cinema release."},{"id":"s14","text":"Disney had virtually dictated the terms of the contract."},{"id":"s15","text":"In late 1993."},{"id":"s16","text":"Disney considered ordering Pixar to shut down production of the John Lasseter directed film."},{"id":"s17","text":"Toy Story. on account of issues with the script."},{"id":"s18","text":"At the time, Hollywood commentators doubted whether audiences would even sit through a full-length film in the new medium of computer animation."},{"id":"s19","text":"It was unclear whether computer animation would prove to be a novelty that would quickly wear thin."}]},{"label":"D","sentences":[{"id":"s20","text":"Before long. however, things had changed dramatically."},{"id":"s21","text":"A succession of beloved and commercially successful animated feature films, starting with the 1995 release of Toy Story and including A Bug's Life and Finding Nemo, made Pixar the world's dominant animation studio."},{"id":"s22","text":"Disney made a fortune distributing the films."},{"id":"s23","text":"When Pixar's majority owner and CEO."},{"id":"s24","text":"Steve Jobs, cut off contract talks with Disney in early 2004, as the end of their distribution contract was in sight, the business press focused on the question of how Disney would cope."},{"id":"s25","text":"By then, it was Disney that seemed to need Pixar-the distribution of Pixar's films made up around 45% of the operating income from Disney's film operations."},{"id":"s26","text":"Disney's internal market research showed that mothers of young children trusted the Pixar brand more than Disney's."}]},{"label":"E","sentences":[{"id":"s27","text":"With the 2005 acquisition, John Lasseter was soon to hold the titles of Chief Creative Officer for Disney and Pixar animation and Principal Creative Advisor for Disney's worldwide theme parks and resorts."},{"id":"s28","text":"Having created a new genre of film with his colleagues at Pixar, Lasseter had been able to make the films he wanted to make, and he was coming back to Disney on his own terms, having briefly been an employee there when he was young."}]},{"label":"F","sentences":[{"id":"s29","text":"When lger brought Lasseter on to speak at the 2006 shareholders' meeting."},{"id":"s30","text":"Lasseter was met with energetic applause as the sound system played a few bars of the signature song of Toy Story."},{"id":"s31","text":"In his speech, Lasseter recalled afternoons as a schoolboy running home to catch Bugs Bunny cartoons on TV."},{"id":"s32","text":"It wasn't long. he told the audience, before he realized he wanted to earn a living from making cartoons."},{"id":"s33","text":"He went on to talk about working on the Jungle Cruise ride in Disneyland, and the terrible jokes that he and his fellow operator told to enliven the show."},{"id":"s34","text":"He said the experience had brought him out of his shell and given him confidence in front of people."},{"id":"s35","text":"He also explained how he joined Disney's animation division fresh out of the California Institute of the Arts, and saw one of the early trials of 3-D computer animation."},{"id":"s36","text":"He mentioned the disappointment he had felt as a young man in trying. and failing. to get the Disney studio to embrace the new technology."},{"id":"s37","text":"Keeping his presentation upbeat, he said simply. 'So I followed my dream to work with one of the most amazing people I've ever known in my life-Ed Catmull.'"}]},{"label":"G","sentences":[{"id":"s38","text":"The sixty-one-year-old president of Pixar, Dr. Edwin Catmull, was seated amongst the shareholders."},{"id":"s39","text":"Catmull has been a computer graphics researcher who had fallen accidentally into the role of business leader."},{"id":"s40","text":"Those who knew him well invariably described him as brilliant, but his intelligence was not the kind that advertised itself by dominating conversations; by and large, he was keener on listening than talking."},{"id":"s41","text":"When he did speak, his words were friendly and polite."}]},{"label":"H","sentences":[{"id":"s42","text":"While Catmull had built upon the work of others, the revolution in 3-D animation was in many respects his revolution."},{"id":"s43","text":"It was Catmull who had held to his vision of fully computer-animated movies."},{"id":"s44","text":"And it was Catmull, while running computer graphics labs at the New York Institute of Technology and George Lucas's Lucasfilm, who had assembled the technical and creative staff that would go on to become the heart of Pixar Animation Studios."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Robert Iger had a low opinion of Michael D. Eisner."},{"q":2,"text":"Pixar Inc. had extremely limited financial success in its early years."},{"q":3,"text":"There were difficulties during the production of the film Toy Story."},{"q":4,"text":"In the early 1990s, Hollywood commentators were convinced animated films had a promising future."},{"q":5,"text":"Finding Nemo was more popular than Toy Story."},{"q":6,"text":"In 2004, Pixar contributed little to Disney's income from its film operations."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Write <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Lasseter and Catmull – a professional success story","isHeading":true},{"text":"John Lasseter","isHeading":true},{"text":"• was keen on watching Bugs Bunny cartoons when he was a schoolboy","isHeading":true},{"text":"• worked as a ride {{Q7}} at Disneyland which increased his {{Q8}}","isHeading":false},{"text":"• attended California Institute of the Arts","isHeading":true},{"text":"• suffered {{Q9}} over rejection of new technology by Disney studio","isHeading":false},{"text":"Ed Catmull","isHeading":true},{"text":"• was Pixar's {{Q10}} at time of shareholder meeting in 2006","isHeading":false},{"text":"• preferred {{Q11}} to taking control of conversations","isHeading":false},{"text":"• did not let go of his {{Q12}} for computer animated films","isHeading":false},{"text":"• ran various computer graphics laboratories","isHeading":true},{"text":"• brought together the various teams on which the {{Q13}} of Pixar would be founded","isHeading":false}]}],"answerKey":{"1":{"ans":["NOT GIVEN"],"sents":["s6","s7","s8"],"note":"Bài không nói về đánh giá cá nhân của Robert Iger đối với Eisner."},"2":{"ans":["TRUE"],"sents":["s11","s12"],"note":"Những năm đầu, Pixar gần như không có doanh thu và liên tục thua lỗ."},"3":{"ans":["TRUE"],"sents":["s16","s17"],"note":"Disney từng định ngừng sản xuất Toy Story vì trục trặc kịch bản."},"4":{"ans":["FALSE"],"sents":["s18","s19"],"note":"Giới bình luận Hollywood khi đó nghi ngờ khán giả có chịu xem phim hoạt hình máy tính hay không."},"5":{"ans":["NOT GIVEN"],"sents":["s21"],"note":"Bài không so sánh độ nổi tiếng giữa Finding Nemo và Toy Story."},"6":{"ans":["FALSE"],"sents":["s25"],"note":"Phim Pixar chiếm tới khoảng 45% lợi nhuận hoạt động mảng phim của Disney."},"7":{"ans":["operator"],"sents":["s33"],"note":"Lasseter từng làm nhân viên vận hành (operator) trò chơi Jungle Cruise ở Disneyland."},"8":{"ans":["confidence"],"sents":["s34"],"note":"Trải nghiệm đó giúp ông tự tin hơn trước đám đông."},"9":{"ans":["disappointment"],"sents":["s36"],"note":"Ông từng thất vọng khi không thuyết phục được Disney đón nhận công nghệ mới."},"10":{"ans":["president"],"sents":["s38"],"note":"Năm 2006, Ed Catmull là chủ tịch của Pixar."},"11":{"ans":["listening"],"sents":["s40"],"note":"Ông thích lắng nghe hơn là nói chuyện và áp đảo hội thoại."},"12":{"ans":["vision"],"sents":["s43"],"note":"Catmull kiên định với tầm nhìn về phim hoạt hình máy tính hoàn toàn."},"13":{"ans":["heart"],"sents":["s44"],"note":"Ông tập hợp đội ngũ kỹ thuật và sáng tạo trở thành hạt nhân (heart) của Pixar."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p02","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeconds":1200,"topPill":"File 16 · Practice 15 · Q14–26","kicker":"16. Health, Diseases & Medical Treatments (Sức khỏe, Bệnh lý & Điều trị y tế) · Practice 15 · Questions 14–26 · Đáp án chờ cập nhật","title":"The conquest of malaria in Italy","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"A review of Frank M Snowden’s masterly history of a country’s fight to eradicate a deadly disease"}]},{"label":"A","sentences":[{"id":"s2","text":"The word ‘malaria’ means ‘bad air’ in Italian, and this terrible disease marked the life of the people of that country for thousands of years."},{"id":"s3","text":"Yet by 1962, Italy was officially declared malariafree, and it has remained so ever since."},{"id":"s4","text":"Frank Snowden’s study of this successful endeavour is a remarkable piece of historical work."},{"id":"s5","text":"Original, crystal clear, analytical and passionate, Snowden takes us to areas historians have rarely visited before."}]},{"label":"B","sentences":[{"id":"s6","text":"Everybody now knows that malaria is carried by mosquitoes."},{"id":"s7","text":"But in the 19th century most experts subscribed to the theory of ‘miasma’ or ‘poisoning of the air’."},{"id":"s8","text":"Others made a link between swamps, water and malaria, but did not make the further leap towards insects."},{"id":"s9","text":"The consequence of these theories was that little was done to combat the disease before the end of that century."},{"id":"s10","text":"The situation was so serious that from a total population of 25m Italians, 11m were ‘permanently at risk’."},{"id":"s11","text":"In warm, damp, malarial zones, the life expectancy of land workers was a terrifying 22.5 years."},{"id":"s12","text":"The economic impact of the disease was immense."},{"id":"s13","text":"Epidemics were blamed on people who originated from the hotter parts of Italy, given the widespread belief that malaria was hereditary."}]},{"label":"C","sentences":[{"id":"s14","text":"One of the first breakthroughs in the war against malaria came in 1898 when the zoologist Giovanni Battista Grassi demonstrated that the micro-organisms causing the disease were carried in the digestive tract of the mosquito."},{"id":"s15","text":"By releasing mosquitoes into rooms to drink the blood of healthy human volunteers, Grassi was able to make the direct link between the insects and the disease."},{"id":"s16","text":"Definitive proof of this theory was obtained after an extraordinary series of experiments in Italy, where healthy people were introduced into malarial zones but kept free of mosquito bites – and remained well."},{"id":"s17","text":"The recently formed Italian state at last had the necessary information to begin tackling the disease."}]},{"label":"D","sentences":[{"id":"s18","text":"A complicated approach was adopted, which made use of quinine – a drug obtained from tree bark which had long been used to combat fever, but was now seen as a crucial part of the war on malaria."},{"id":"s19","text":"Italy introduced a quinine law and a quinine tax in 1904, and the drug was administered to large numbers of rural workers."},{"id":"s20","text":"Despite its often terrible side effects, the drug was successful in limiting the spread of the disease, and in breaking cycles of infection."},{"id":"s21","text":"In addition, Italy setup rural health centres and invested heavily in education programmes."},{"id":"s22","text":"Malaria, as Snowden shows, was not just a medical problem, but a social and regional issue, and could only be defeated through multi-layered strategies."}]},{"label":"E","sentences":[{"id":"s23","text":"It was originally decided to give quinine to all those in vulnerable regions – even healthy people."},{"id":"s24","text":"However, peasants were often suspicious of medicine being forced upon them, and doctors were frequently met with hostility and stubborn refusal to accept the treatment offered."},{"id":"s25","text":"But despite the refusals, the strategy as a whole was hugely successful."},{"id":"s26","text":"Deaths from malaria fell by some 80% in the first decade of the 20th century and some areas escaped altogether from the scourge of the disease."}]},{"label":"F","sentences":[{"id":"s27","text":"The 1915–18 war delayed the campaign, as funds were diverted to the battlefields."},{"id":"s28","text":"In the 1920s and 1930s the draining of the damp, unhealthy marshlands around Rome had a certain impact on the spread of malaria."},{"id":"s29","text":"However, as war swept through the drained lands in the 1940s, the disease returned with a vengeance."},{"id":"s30","text":"Yet the country’s leading malariologist Alberto Missiroli refused to order the distribution of quinine, so allowing the epidemic to spread unchecked."},{"id":"s31","text":"According to Snowden, he did this in order to create the ideal conditions for a new strategy, supported by the US Rockefeller Foundation – a massive experiment involving the extermination of mosquitoes with the chemical DDT."},{"id":"s32","text":"It is estimated that more than a third of the inhabitants in the affected area contracted malaria and countless thousands died."}]},{"label":"G","sentences":[{"id":"s33","text":"With the end of the war in 1945, the US government and the Rockefeller Foundation were free to experiment."},{"id":"s34","text":"DDT was sprayed from the air, and 3m Italians had their bodies covered with the chemical."},{"id":"s35","text":"The effects were immense, and by 1962 malaria was more or less gone from the whole country."},{"id":"s36","text":"One of the final victims to die of the disease in Italy was the popular cyclist, Fausto Coppi."},{"id":"s37","text":"He had contracted malaria in Africa in 1960, and the failure of doctors in Italy to spot the disease was a sign of the times."},{"id":"s38","text":"A few decades earlier, they would have immediately noticed the telltale signs; it was later claimed that a small dose of quinine would have saved his life."}]},{"label":"H","sentences":[{"id":"s39","text":"As there are still more than 1m deaths every year from malaria worldwide, Snowden's book also has contemporary relevance."},{"id":"s40","text":"This is a disease that affects every level of the societies where it is rampant."},{"id":"s41","text":"The economic miracle of the 1950s and 1960s which made Italy into a modern industrial nation would not have been possible without the eradication of malaria."},{"id":"s42","text":"Moreover, this book convincingly argues that the disease was 'an integral part of the big picture of modern Italian history'."},{"id":"s43","text":"This magnificent study, beautifully written and impeccably documented, deserves an audience beyond specialists in history, or in Italy."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"rich_completion","title":"Questions 14–17","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN TWO WORDS from the passage for each answer. Malaria in 19th-century Italy Up until the late nineteenth century, experts failed to make the connection between malaria and {{Q14}} The most popular belief at the time was the {{Q15}} theory, which upheld the idea that diseases were carried by unclean air. Another common idea was that malaria was a {{Q16}} disease, and as a result people from certain parts of the country were often held responsible for the spread of epidemics. Malaria was particularly widespread in rural regions, where {{Q17}} could be extremely short.","isHeading":false}]},{"type":"tfng","title":"Questions 18–20","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":18,"text":"The volunteers in Giovanni Battista Grassi’s research came from all parts of Italy. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":19,"text":"Experiments in Italy proved that it was possible to remain healthy despite being in malarial zones. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":20,"text":"In the early twentieth century, quinine was successfully administered to all inhabitants of vulnerable regions. A\tTRUE B\tFALSE C\tNOT GIVEN"}]},{"type":"matching_matrix","title":"Questions 21–26","instructionsHtml":"Reading Passage 2 has eight paragraphs, A–H.<br/>Which paragraph contains the following information?<br/>Choose the correct letter, A–H, in boxes 21–26.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H"],"items":[{"q":21,"text":"a figure showing the dramatic results of an anti-malarial drug programme"},{"q":22,"text":"an important discovery about how malaria is spread"},{"q":23,"text":"mention of an expert’s decision not to halt the spread of the disease"},{"q":24,"text":"the significance of the malaria story for today’s readers"},{"q":25,"text":"examples of false assumptions which held back scientific understanding of malaria"},{"q":26,"text":"reference to legislation to support the fight against malaria"}]}],"answerKey":{"14":{"ans":["insects"],"sents":["s8"],"note":"Đến cuối thế kỷ 19, giới chuyên môn vẫn chưa liên kết sốt rét với côn trùng."},"15":{"ans":["miasma"],"sents":["s7"],"note":"Học thuyết phổ biến nhất lúc đó là thuyết chướng khí (miasma)."},"16":{"ans":["hereditary"],"sents":["s13"],"note":"Nhiều người tin rằng bệnh sốt rét có tính di truyền."},"17":{"ans":["life expectancy"],"sents":["s11"],"note":"Ở vùng có sốt rét, tuổi thọ trung bình của nông dân chỉ là 22,5 năm."},"18":{"ans":["NOT GIVEN"],"sents":["s15"],"note":"Bài không nêu các tình nguyện viên đến từ khắp nước Ý."},"19":{"ans":["TRUE"],"sents":["s16"],"note":"Người khỏe mạnh sống trong vùng sốt rét nhưng tránh bị muỗi đốt vẫn khỏe mạnh."},"20":{"ans":["FALSE"],"sents":["s23","s24"],"note":"Nông dân nghi ngờ và kiên quyết từ chối uống thuốc quinine nên không thể cấp cho tất cả."},"21":{"ans":["E"],"sents":["s26"],"note":"Đoạn E nêu con số tử vong giảm khoảng 80% trong thập kỷ đầu thế kỷ 20."},"22":{"ans":["C"],"sents":["s14","s15"],"note":"Đoạn C kể phát hiện của Grassi rằng ký sinh trùng sốt rét nằm trong ống tiêu hóa muỗi."},"23":{"ans":["F"],"sents":["s30"],"note":"Đoạn F nói Alberto Missiroli từ chối phân phát quinine, để dịch lan rộng."},"24":{"ans":["H"],"sents":["s39"],"note":"Đoạn H nêu tính thời sự của cuốn sách khi vẫn còn hơn 1 triệu ca tử vong mỗi năm."},"25":{"ans":["B"],"sents":["s7","s8","s9","s13"],"note":"Đoạn B đưa ra các giả thuyết sai lầm như miasma và tính di truyền."},"26":{"ans":["D"],"sents":["s19"],"note":"Đoạn D đề cập đạo luật và thuế quinine năm 1904."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":false,"timerSeconds":1200,"topPill":"File 16 · Practice 15 · Q14–26","kicker":"16. Health, Diseases & Medical Treatments (Sức khỏe, Bệnh lý & Điều trị y tế) · Practice 15 · Questions 14–26","title":"The conquest of malaria in Italy","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"A review of Frank M Snowden’s masterly history of a country’s fight to eradicate a deadly disease"}]},{"label":"A","sentences":[{"id":"s2","text":"The word ‘malaria’ means ‘bad air’ in Italian, and this terrible disease marked the life of the people of that country for thousands of years."},{"id":"s3","text":"Yet by 1962, Italy was officially declared malariafree, and it has remained so ever since."},{"id":"s4","text":"Frank Snowden’s study of this successful endeavour is a remarkable piece of historical work."},{"id":"s5","text":"Original, crystal clear, analytical and passionate, Snowden takes us to areas historians have rarely visited before."}]},{"label":"B","sentences":[{"id":"s6","text":"Everybody now knows that malaria is carried by mosquitoes."},{"id":"s7","text":"But in the 19th century most experts subscribed to the theory of ‘miasma’ or ‘poisoning of the air’."},{"id":"s8","text":"Others made a link between swamps, water and malaria, but did not make the further leap towards insects."},{"id":"s9","text":"The consequence of these theories was that little was done to combat the disease before the end of that century."},{"id":"s10","text":"The situation was so serious that from a total population of 25m Italians, 11m were ‘permanently at risk’."},{"id":"s11","text":"In warm, damp, malarial zones, the life expectancy of land workers was a terrifying 22.5 years."},{"id":"s12","text":"The economic impact of the disease was immense."},{"id":"s13","text":"Epidemics were blamed on people who originated from the hotter parts of Italy, given the widespread belief that malaria was hereditary."}]},{"label":"C","sentences":[{"id":"s14","text":"One of the first breakthroughs in the war against malaria came in 1898 when the zoologist Giovanni Battista Grassi demonstrated that the micro-organisms causing the disease were carried in the digestive tract of the mosquito."},{"id":"s15","text":"By releasing mosquitoes into rooms to drink the blood of healthy human volunteers, Grassi was able to make the direct link between the insects and the disease."},{"id":"s16","text":"Definitive proof of this theory was obtained after an extraordinary series of experiments in Italy, where healthy people were introduced into malarial zones but kept free of mosquito bites – and remained well."},{"id":"s17","text":"The recently formed Italian state at last had the necessary information to begin tackling the disease."}]},{"label":"D","sentences":[{"id":"s18","text":"A complicated approach was adopted, which made use of quinine – a drug obtained from tree bark which had long been used to combat fever, but was now seen as a crucial part of the war on malaria."},{"id":"s19","text":"Italy introduced a quinine law and a quinine tax in 1904, and the drug was administered to large numbers of rural workers."},{"id":"s20","text":"Despite its often terrible side effects, the drug was successful in limiting the spread of the disease, and in breaking cycles of infection."},{"id":"s21","text":"In addition, Italy setup rural health centres and invested heavily in education programmes."},{"id":"s22","text":"Malaria, as Snowden shows, was not just a medical problem, but a social and regional issue, and could only be defeated through multi-layered strategies."}]},{"label":"E","sentences":[{"id":"s23","text":"It was originally decided to give quinine to all those in vulnerable regions – even healthy people."},{"id":"s24","text":"However, peasants were often suspicious of medicine being forced upon them, and doctors were frequently met with hostility and stubborn refusal to accept the treatment offered."},{"id":"s25","text":"But despite the refusals, the strategy as a whole was hugely successful."},{"id":"s26","text":"Deaths from malaria fell by some 80% in the first decade of the 20th century and some areas escaped altogether from the scourge of the disease."}]},{"label":"F","sentences":[{"id":"s27","text":"The 1915–18 war delayed the campaign, as funds were diverted to the battlefields."},{"id":"s28","text":"In the 1920s and 1930s the draining of the damp, unhealthy marshlands around Rome had a certain impact on the spread of malaria."},{"id":"s29","text":"However, as war swept through the drained lands in the 1940s, the disease returned with a vengeance."},{"id":"s30","text":"Yet the country’s leading malariologist Alberto Missiroli refused to order the distribution of quinine, so allowing the epidemic to spread unchecked."},{"id":"s31","text":"According to Snowden, he did this in order to create the ideal conditions for a new strategy, supported by the US Rockefeller Foundation – a massive experiment involving the extermination of mosquitoes with the chemical DDT."},{"id":"s32","text":"It is estimated that more than a third of the inhabitants in the affected area contracted malaria and countless thousands died."}]},{"label":"G","sentences":[{"id":"s33","text":"With the end of the war in 1945, the US government and the Rockefeller Foundation were free to experiment."},{"id":"s34","text":"DDT was sprayed from the air, and 3m Italians had their bodies covered with the chemical."},{"id":"s35","text":"The effects were immense, and by 1962 malaria was more or less gone from the whole country."},{"id":"s36","text":"One of the final victims to die of the disease in Italy was the popular cyclist, Fausto Coppi."},{"id":"s37","text":"He had contracted malaria in Africa in 1960, and the failure of doctors in Italy to spot the disease was a sign of the times."},{"id":"s38","text":"A few decades earlier, they would have immediately noticed the telltale signs; it was later claimed that a small dose of quinine would have saved his life."}]},{"label":"H","sentences":[{"id":"s39","text":"As there are still more than 1m deaths every year from malaria worldwide, Snowden's book also has contemporary relevance."},{"id":"s40","text":"This is a disease that affects every level of the societies where it is rampant."},{"id":"s41","text":"The economic miracle of the 1950s and 1960s which made Italy into a modern industrial nation would not have been possible without the eradication of malaria."},{"id":"s42","text":"Moreover, this book convincingly argues that the disease was 'an integral part of the big picture of modern Italian history'."},{"id":"s43","text":"This magnificent study, beautifully written and impeccably documented, deserves an audience beyond specialists in history, or in Italy."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"rich_completion","title":"Questions 14–17","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN TWO WORDS from the passage for each answer. Malaria in 19th-century Italy Up until the late nineteenth century, experts failed to make the connection between malaria and {{Q14}} The most popular belief at the time was the {{Q15}} theory, which upheld the idea that diseases were carried by unclean air. Another common idea was that malaria was a {{Q16}} disease, and as a result people from certain parts of the country were often held responsible for the spread of epidemics. Malaria was particularly widespread in rural regions, where {{Q17}} could be extremely short.","isHeading":false}]},{"type":"tfng","title":"Questions 18–20","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":18,"text":"The volunteers in Giovanni Battista Grassi’s research came from all parts of Italy. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":19,"text":"Experiments in Italy proved that it was possible to remain healthy despite being in malarial zones. A\tTRUE B\tFALSE C\tNOT GIVEN"},{"q":20,"text":"In the early twentieth century, quinine was successfully administered to all inhabitants of vulnerable regions. A\tTRUE B\tFALSE C\tNOT GIVEN"}]},{"type":"matching_matrix","title":"Questions 21–26","instructionsHtml":"Reading Passage 2 has eight paragraphs, A–H.<br/>Which paragraph contains the following information?<br/>Choose the correct letter, A–H, in boxes 21–26.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H"],"items":[{"q":21,"text":"a figure showing the dramatic results of an anti-malarial drug programme"},{"q":22,"text":"an important discovery about how malaria is spread"},{"q":23,"text":"mention of an expert’s decision not to halt the spread of the disease"},{"q":24,"text":"the significance of the malaria story for today’s readers"},{"q":25,"text":"examples of false assumptions which held back scientific understanding of malaria"},{"q":26,"text":"reference to legislation to support the fight against malaria"}]}],"answerKey":{"14":{"ans":["insects"],"sents":["s8"],"note":"Đến cuối thế kỷ 19, giới chuyên môn vẫn chưa liên kết sốt rét với côn trùng."},"15":{"ans":["miasma"],"sents":["s7"],"note":"Học thuyết phổ biến nhất lúc đó là thuyết chướng khí (miasma)."},"16":{"ans":["hereditary"],"sents":["s13"],"note":"Nhiều người tin rằng bệnh sốt rét có tính di truyền."},"17":{"ans":["life expectancy"],"sents":["s11"],"note":"Ở vùng có sốt rét, tuổi thọ trung bình của nông dân chỉ là 22,5 năm."},"18":{"ans":["NOT GIVEN"],"sents":["s15"],"note":"Bài không nêu các tình nguyện viên đến từ khắp nước Ý."},"19":{"ans":["TRUE"],"sents":["s16"],"note":"Người khỏe mạnh sống trong vùng sốt rét nhưng tránh bị muỗi đốt vẫn khỏe mạnh."},"20":{"ans":["FALSE"],"sents":["s23","s24"],"note":"Nông dân nghi ngờ và kiên quyết từ chối uống thuốc quinine nên không thể cấp cho tất cả."},"21":{"ans":["E"],"sents":["s26"],"note":"Đoạn E nêu con số tử vong giảm khoảng 80% trong thập kỷ đầu thế kỷ 20."},"22":{"ans":["C"],"sents":["s14","s15"],"note":"Đoạn C kể phát hiện của Grassi rằng ký sinh trùng sốt rét nằm trong ống tiêu hóa muỗi."},"23":{"ans":["F"],"sents":["s30"],"note":"Đoạn F nói Alberto Missiroli từ chối phân phát quinine, để dịch lan rộng."},"24":{"ans":["H"],"sents":["s39"],"note":"Đoạn H nêu tính thời sự của cuốn sách khi vẫn còn hơn 1 triệu ca tử vong mỗi năm."},"25":{"ans":["B"],"sents":["s7","s8","s9","s13"],"note":"Đoạn B đưa ra các giả thuyết sai lầm như miasma và tính di truyền."},"26":{"ans":["D"],"sents":["s19"],"note":"Đoạn D đề cập đạo luật và thuế quinine năm 1904."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p15","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

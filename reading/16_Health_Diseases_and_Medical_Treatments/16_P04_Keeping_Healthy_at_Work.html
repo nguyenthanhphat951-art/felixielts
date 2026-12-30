@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeconds":1200,"topPill":"File 16 · Practice 4 · Q1–13","kicker":"16. Health, Diseases & Medical Treatments (Sức khỏe, Bệnh lý & Điều trị y tế) · Practice 4 · Questions 1–13 · Đáp án chờ cập nhật","title":"Keeping Healthy at Work","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"below."},{"id":"s2","text":"Keeping Healthy at Work Programmes to improve how well employees feel Being a responsible employer in New Zealand used to require a fairly short checklist: a regular salary or wages, a safe working environment, and that was about it."},{"id":"s3","text":"But these days, the checklist is growing, and companies are increasingly expected to play a much greater role in the health and wellbeing of their employees."},{"id":"s4","text":"Definitions of workplace wellness or wellbeing vary, but the World Health Organisation's definition extends the employer's responsibilities beyond safety concerns and into the wider workplace environment."},{"id":"s5","text":"Today, this means things like the boss making sure their staff aren't bored or feeling undervalued, and company trying to minimise the pressure and tensions that are experienced in the workplace."},{"id":"s6","text":"It could also involve providing 'wellness programmes' that consider all these factors and help staff to lead healthier lifestyles."},{"id":"s7","text":"This approach has found some support among employers in New Zealand."},{"id":"s8","text":"The organisation Business NZ conducted research in 2013 that found that 9 out of 10 businesses believed employee wellbeing and contentment was either desirable or a priority."},{"id":"s9","text":"It was also found that 61% of New Zealand companies with more than 100 employees now have a wellness programme."},{"id":"s10","text":"Others may join in since the Health and Safety at Work Act came into being."},{"id":"s11","text":"The emphasis of the law is still on preventing physical injury at work, but a spokesperson says that a significant focus is now also the need for employers to take an active role in the wider health and wellbeing of staff."},{"id":"s12","text":"Kelly Davis Martin is the director of Achieve Wellness, which helps companies set up wellness programmes."},{"id":"s13","text":"She says the increase in companies looking to set up programmes is positive, but she would like to see a lot more being done."},{"id":"s14","text":"‘We need to make sure these programmes are worthwhile and contribute to real change,’ she says."},{"id":"s15","text":"This is supported by data from the Productivity Commission, which shows that New Zealanders work as hard as employees in other western countries, but produce less."},{"id":"s16","text":"This means that they need to work smarter, not harder, and wellness programmes might help with that."},{"id":"s17","text":"Insurance provider Accident Compensation Corporation is one New Zealand organisation that has recently set up a wellness programme."},{"id":"s18","text":"The first initiative involves the 2,000 staff taking part in a special challenge, where teams compete with each other to see who can walk the furthest in"},{"id":"s19","text":"a week."},{"id":"s20","text":"A spokesperson says there is no single reason behind the programme, except that it is an essential part of keeping staff healthy."},{"id":"s21","text":"Phone company 2degrees Mobile also began its first wellness programme recently."},{"id":"s22","text":"Manager Sarah Friis says the company was looking to increase staff engagement and show employees they were of value."},{"id":"s23","text":"The company has close to 800"},{"id":"s24","text":"employees, and its programme was established by eight volunteers from around the business."},{"id":"s25","text":"A range of initiatives were included in the programme, such as sports events and team challenges, and vaccinations were offered against things like influenza for which there was no charge."},{"id":"s26","text":"This year 2degrees has taken professional advice, but Friis says their programme is still internally run because this is vital to keeping the energy going and getting feedback on what is working and what needs to changed."},{"id":"s27","text":"It now has an online facility which allows employees to keep up to date with all the latest advice on health and wellness."},{"id":"s28","text":"Two years in, Friis says one of the obvious benefits is a sense of greater unity, which she believes has been achieved by all staff eating a healthy lunch as a group every now and again."},{"id":"s29","text":"A more measurable benefit was shown in the 2degrees staff survey, which the company conducts every year, showing that more staff now recognise that 2degrees cares about the wellness of its employees."},{"id":"s30","text":"One further New Zealand company that is developing its wellness programme is Sovereign Insurance."},{"id":"s31","text":"CEO Symon Brewis-Weston says that when he started at the company, the existing programme was satisfactory, with a number of employees using the opportunity to receive counselling."},{"id":"s32","text":"But he wanted more people to become involved and decided to include activities that created more staff interest."},{"id":"s33","text":"So the new scheme offers financial contributions for employee sports' teams and discounts on the likes of dental treatment."},{"id":"s34","text":"The company also has quarterly wellbeing challenges, including one where staff cut down on sugar and got tips on ways to reduce their daily intake."},{"id":"s35","text":"About 50% of staff took part, says Brewis-Weston."},{"id":"s36","text":"Interestingly, however, some research from the USA, where wellness programmes have been in place much longer, suggests that the initiatives are not always as impressive as you might think."},{"id":"s37","text":"One study suggests that participants lost an average of less than half a kilogram a year, and that there were no significant reductions in the costs involved when it is necessary for employees to go to hospital for care."},{"id":"s38","text":"Meanwhile, the US book Surviving Workplace Wellness suggests that done badly, the programmes waste money and upset staff who feel they are made to take too many unnecessary tests."},{"id":"s39","text":"Given these findings, New Zealand companies will have to work hard to make sure their own wellness programmes achieve more success."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading","items":[{"q":1,"text":"New Zealand has a better workplace safety record than many other countries."},{"q":2,"text":"According to the World Health Organisation, companies today should be responsible for reducing workers’ stress."},{"q":3,"text":"Business NZ research showed that most companies want their employees to feel positive about their work."},{"q":4,"text":"Kelly Davis Martin thinks companies today are doing enough to promote workers’ wellness."},{"q":5,"text":"Productivity Commission data shows New Zealanders should be working more hours."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 6–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Wellness programmes in companies Accident Compensation Corporation • a weekly competition to compare the distances that staff {{Q6}} 2degrees Mobile • set up a programme using staff members who were volunteers • staff take part in sports events and are given free {{Q7}} • employees get advice online and sometimes have {{Q8}} together • an annual {{Q9}} suggests employees support the programme Sovereign Insurance • in the old programme, some staff had {{Q10}} • the new programme offers fitness opportunities and {{Q11}} care at reduced cost • staff have received advice on how to consume less {{Q12}} Programmes in the USA • spending on hospital treatment has not fallen by much • some staff do not like the number of {{Q13}} involved in programmes","isHeading":false}]}],"answerKey":{"1":{"ans":["NOT GIVEN"],"sents":["s2","s15"],"note":"Bài không so sánh thành tích an toàn lao động của New Zealand với nước khác."},"2":{"ans":["TRUE"],"sents":["s4","s5"],"note":"Theo WHO, doanh nghiệp ngày nay cần giảm áp lực và căng thẳng tại nơi làm việc."},"3":{"ans":["TRUE"],"sents":["s8"],"note":"9/10 doanh nghiệp coi sự hài lòng và phúc lợi của nhân viên là điều mong muốn hoặc ưu tiên."},"4":{"ans":["FALSE"],"sents":["s13"],"note":"Kelly Davis Martin muốn thấy các công ty làm nhiều hơn nữa."},"5":{"ans":["FALSE"],"sents":["s15","s16"],"note":"Dữ liệu cho thấy người New Zealand cần làm việc thông minh hơn chứ không phải vất vả hơn."},"6":{"ans":["walk"],"sents":["s18"],"note":"Các đội thi đua xem ai đi bộ xa nhất trong một tuần."},"7":{"ans":["vaccinations"],"sents":["s25"],"note":"Nhân viên được tiêm phòng cúm miễn phí."},"8":{"ans":["lunch"],"sents":["s28"],"note":"Nhân viên thi thoảng cùng nhau ăn bữa trưa lành mạnh."},"9":{"ans":["survey"],"sents":["s29"],"note":"Khảo sát nhân viên hằng năm cho thấy họ nhận ra công ty quan tâm đến phúc lợi."},"10":{"ans":["counselling"],"sents":["s31"],"note":"Trong chương trình cũ, một số nhân viên sử dụng dịch vụ tư vấn tâm lý."},"11":{"ans":["dental"],"sents":["s33"],"note":"Chương trình mới giảm giá cho các dịch vụ như nha khoa."},"12":{"ans":["sugar"],"sents":["s34"],"note":"Nhân viên được hướng dẫn cách cắt giảm lượng đường tiêu thụ."},"13":{"ans":["tests"],"sents":["s38"],"note":"Một số nhân viên khó chịu vì bị bắt làm quá nhiều xét nghiệm không cần thiết."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":false,"timerSeconds":1200,"topPill":"File 16 · Practice 4 · Q1–13","kicker":"16. Health, Diseases & Medical Treatments (Sức khỏe, Bệnh lý & Điều trị y tế) · Practice 4 · Questions 1–13","title":"Keeping Healthy at Work","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"below."},{"id":"s2","text":"Keeping Healthy at Work Programmes to improve how well employees feel Being a responsible employer in New Zealand used to require a fairly short checklist: a regular salary or wages, a safe working environment, and that was about it."},{"id":"s3","text":"But these days, the checklist is growing, and companies are increasingly expected to play a much greater role in the health and wellbeing of their employees."},{"id":"s4","text":"Definitions of workplace wellness or wellbeing vary, but the World Health Organisation's definition extends the employer's responsibilities beyond safety concerns and into the wider workplace environment."},{"id":"s5","text":"Today, this means things like the boss making sure their staff aren't bored or feeling undervalued, and company trying to minimise the pressure and tensions that are experienced in the workplace."},{"id":"s6","text":"It could also involve providing 'wellness programmes' that consider all these factors and help staff to lead healthier lifestyles."},{"id":"s7","text":"This approach has found some support among employers in New Zealand."},{"id":"s8","text":"The organisation Business NZ conducted research in 2013 that found that 9 out of 10 businesses believed employee wellbeing and contentment was either desirable or a priority."},{"id":"s9","text":"It was also found that 61% of New Zealand companies with more than 100 employees now have a wellness programme."},{"id":"s10","text":"Others may join in since the Health and Safety at Work Act came into being."},{"id":"s11","text":"The emphasis of the law is still on preventing physical injury at work, but a spokesperson says that a significant focus is now also the need for employers to take an active role in the wider health and wellbeing of staff."},{"id":"s12","text":"Kelly Davis Martin is the director of Achieve Wellness, which helps companies set up wellness programmes."},{"id":"s13","text":"She says the increase in companies looking to set up programmes is positive, but she would like to see a lot more being done."},{"id":"s14","text":"‘We need to make sure these programmes are worthwhile and contribute to real change,’ she says."},{"id":"s15","text":"This is supported by data from the Productivity Commission, which shows that New Zealanders work as hard as employees in other western countries, but produce less."},{"id":"s16","text":"This means that they need to work smarter, not harder, and wellness programmes might help with that."},{"id":"s17","text":"Insurance provider Accident Compensation Corporation is one New Zealand organisation that has recently set up a wellness programme."},{"id":"s18","text":"The first initiative involves the 2,000 staff taking part in a special challenge, where teams compete with each other to see who can walk the furthest in"},{"id":"s19","text":"a week."},{"id":"s20","text":"A spokesperson says there is no single reason behind the programme, except that it is an essential part of keeping staff healthy."},{"id":"s21","text":"Phone company 2degrees Mobile also began its first wellness programme recently."},{"id":"s22","text":"Manager Sarah Friis says the company was looking to increase staff engagement and show employees they were of value."},{"id":"s23","text":"The company has close to 800"},{"id":"s24","text":"employees, and its programme was established by eight volunteers from around the business."},{"id":"s25","text":"A range of initiatives were included in the programme, such as sports events and team challenges, and vaccinations were offered against things like influenza for which there was no charge."},{"id":"s26","text":"This year 2degrees has taken professional advice, but Friis says their programme is still internally run because this is vital to keeping the energy going and getting feedback on what is working and what needs to changed."},{"id":"s27","text":"It now has an online facility which allows employees to keep up to date with all the latest advice on health and wellness."},{"id":"s28","text":"Two years in, Friis says one of the obvious benefits is a sense of greater unity, which she believes has been achieved by all staff eating a healthy lunch as a group every now and again."},{"id":"s29","text":"A more measurable benefit was shown in the 2degrees staff survey, which the company conducts every year, showing that more staff now recognise that 2degrees cares about the wellness of its employees."},{"id":"s30","text":"One further New Zealand company that is developing its wellness programme is Sovereign Insurance."},{"id":"s31","text":"CEO Symon Brewis-Weston says that when he started at the company, the existing programme was satisfactory, with a number of employees using the opportunity to receive counselling."},{"id":"s32","text":"But he wanted more people to become involved and decided to include activities that created more staff interest."},{"id":"s33","text":"So the new scheme offers financial contributions for employee sports' teams and discounts on the likes of dental treatment."},{"id":"s34","text":"The company also has quarterly wellbeing challenges, including one where staff cut down on sugar and got tips on ways to reduce their daily intake."},{"id":"s35","text":"About 50% of staff took part, says Brewis-Weston."},{"id":"s36","text":"Interestingly, however, some research from the USA, where wellness programmes have been in place much longer, suggests that the initiatives are not always as impressive as you might think."},{"id":"s37","text":"One study suggests that participants lost an average of less than half a kilogram a year, and that there were no significant reductions in the costs involved when it is necessary for employees to go to hospital for care."},{"id":"s38","text":"Meanwhile, the US book Surviving Workplace Wellness suggests that done badly, the programmes waste money and upset staff who feel they are made to take too many unnecessary tests."},{"id":"s39","text":"Given these findings, New Zealand companies will have to work hard to make sure their own wellness programmes achieve more success."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading","items":[{"q":1,"text":"New Zealand has a better workplace safety record than many other countries."},{"q":2,"text":"According to the World Health Organisation, companies today should be responsible for reducing workers’ stress."},{"q":3,"text":"Business NZ research showed that most companies want their employees to feel positive about their work."},{"q":4,"text":"Kelly Davis Martin thinks companies today are doing enough to promote workers’ wellness."},{"q":5,"text":"Productivity Commission data shows New Zealanders should be working more hours."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 6–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Wellness programmes in companies Accident Compensation Corporation","isHeading":true},{"text":"• a weekly competition to compare the distances that staff {{Q6}} 2degrees Mobile","isHeading":false},{"text":"• set up a programme using staff members who were volunteers","isHeading":false},{"text":"• staff take part in sports events and are given free {{Q7}}","isHeading":false},{"text":"• employees get advice online and sometimes have {{Q8}} together","isHeading":false},{"text":"• an annual {{Q9}} suggests employees support the programme Sovereign Insurance","isHeading":false},{"text":"• in the old programme, some staff had {{Q10}}","isHeading":false},{"text":"• the new programme offers fitness opportunities and {{Q11}} care at reduced cost","isHeading":false},{"text":"• staff have received advice on how to consume less {{Q12}} Programmes in the USA","isHeading":false},{"text":"• spending on hospital treatment has not fallen by much","isHeading":false},{"text":"• some staff do not like the number of {{Q13}} involved in programmes","isHeading":false}]}],"answerKey":{"1":{"ans":["NOT GIVEN"],"sents":["s2","s15"],"note":"Bài không so sánh thành tích an toàn lao động của New Zealand với nước khác."},"2":{"ans":["TRUE"],"sents":["s4","s5"],"note":"Theo WHO, doanh nghiệp ngày nay cần giảm áp lực và căng thẳng tại nơi làm việc."},"3":{"ans":["TRUE"],"sents":["s8"],"note":"9/10 doanh nghiệp coi sự hài lòng và phúc lợi của nhân viên là điều mong muốn hoặc ưu tiên."},"4":{"ans":["FALSE"],"sents":["s13"],"note":"Kelly Davis Martin muốn thấy các công ty làm nhiều hơn nữa."},"5":{"ans":["FALSE"],"sents":["s15","s16"],"note":"Dữ liệu cho thấy người New Zealand cần làm việc thông minh hơn chứ không phải vất vả hơn."},"6":{"ans":["walk"],"sents":["s18"],"note":"Các đội thi đua xem ai đi bộ xa nhất trong một tuần."},"7":{"ans":["vaccinations"],"sents":["s25"],"note":"Nhân viên được tiêm phòng cúm miễn phí."},"8":{"ans":["lunch"],"sents":["s28"],"note":"Nhân viên thi thoảng cùng nhau ăn bữa trưa lành mạnh."},"9":{"ans":["survey"],"sents":["s29"],"note":"Khảo sát nhân viên hằng năm cho thấy họ nhận ra công ty quan tâm đến phúc lợi."},"10":{"ans":["counselling"],"sents":["s31"],"note":"Trong chương trình cũ, một số nhân viên sử dụng dịch vụ tư vấn tâm lý."},"11":{"ans":["dental"],"sents":["s33"],"note":"Chương trình mới giảm giá cho các dịch vụ như nha khoa."},"12":{"ans":["sugar"],"sents":["s34"],"note":"Nhân viên được hướng dẫn cách cắt giảm lượng đường tiêu thụ."},"13":{"ans":["tests"],"sents":["s38"],"note":"Một số nhân viên khó chịu vì bị bắt làm quá nhiều xét nghiệm không cần thiết."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_16_p04","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

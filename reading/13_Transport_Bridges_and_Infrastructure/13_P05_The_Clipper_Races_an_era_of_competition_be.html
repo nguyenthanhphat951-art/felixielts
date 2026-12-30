@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeconds":1200,"topPill":"File 13 · Practice 5 · Q1–13","kicker":"13. Transport, Bridges & Infrastructure (Giao thông, Cầu đường & Hạ tầng) · Practice 5 · Questions 1–13 · Đáp án chờ cập nhật","title":"The Clipper Races: an era of competition between cargo ships","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"During the seventeenth and eighteenth centuries, the British East India Company had"},{"id":"s2","text":"the monopoly on trade with China and India."},{"id":"s3","text":"This meant that because no rival could"},{"id":"s4","text":"legally import tea or other goods from these countries at this time, the company was"},{"id":"s5","text":"rarely in a hurry to transport its merchandise."},{"id":"s6","text":"Instead, its priority was to minimise costs by carrying as much a s possible on each ship."},{"id":"s7","text":"This meant that its ships - known as East Indiamen - were enormous, strong and very slow."}]},{"label":"","sentences":[{"id":"s8","text":"By 1800, the average East Indiaman could carry 1,200 tons of merchandise."},{"id":"s9","text":"The"},{"id":"s10","text":"trading pattern for China tea usually meant the East Indiamen set sail from Britain in"}]},{"label":"","sentences":[{"id":"s11","text":"January, sailed round the Cape of Good Hope at the southernmost tip of Africa, and arrived in China in September."},{"id":"s12","text":"There they would load up that year's tea harvest, set"},{"id":"s13","text":"off again and, depending on the wind and weather, aim to arrive back by the following"}]},{"label":"","sentences":[{"id":"s14","text":"September."},{"id":"s15","text":"So even with favourable sailing conditions, the round trip lasted almost"},{"id":"s16","text":"two years, and if anything went wrong it could take a lot longer."}]},{"label":"","sentences":[{"id":"s17","text":"However, by 1834 the company had lost its trading monopolies, and tea had become"},{"id":"s18","text":"a freely traded item."},{"id":"s19","text":"Having no more use for its great ships, the company sold them"},{"id":"s20","text":"off, and many were bought by merchants or their captains, who continued to plough"},{"id":"s21","text":"the seas between Britain and China."},{"id":"s22","text":"But now that tea could be traded freely, a few"},{"id":"s23","text":"smart sailors began to realise that whoever brought each new harvest of tea to Britain first, stood to make the most money."}]},{"label":"","sentences":[{"id":"s24","text":"This was partly because if you were home first, you could sell your shipment of tea"},{"id":"s25","text":"before your competitors even arrived, and partly because consumers in Britain in the"},{"id":"s26","text":"nineteenth century believed that the fresher and earlier-picked the tea, the better the"},{"id":"s27","text":"resulting drink."},{"id":"s28","text":"Tea traders now needed faster, sleeker ships to bring their precious"},{"id":"s29","text":"cargo back."},{"id":"s30","text":"Nevertheless, in Britain this idea only caught on slowly, and white the"}]},{"label":"","sentences":[{"id":"s31","text":"1840s saw a few faster ships launched, for the time being many merchants remained"},{"id":"s32","text":"satisfied with the slow but reliable East Indiamen."}]},{"label":"","sentences":[{"id":"s33","text":"In fact it was the Americans who pioneered the first clipper ships."},{"id":"s34","text":"These vessels were fast and slender, with a narrow hull that was deeper at the back than at the front and masses of sails on tall masts."},{"id":"s35","text":"They earned their name from the way that they clipped off journey times British merchants resolved to build their own clippers to rival the Americans and the first British tea clipper, Stornoway, was built in Aberdeen in 1850.More tea clippers were designed and built in Britain throughout the 1850s and 1860s, they had a narrower beam than their American equivalents, making them less powerful during storms, but faster in calmer weather."}]},{"label":"","sentences":[{"id":"s36","text":"There was a great spirit of competition between the British and American ships plying"},{"id":"s37","text":"the tea trade, but to begin with the Americans had the edge."},{"id":"s38","text":"Then in 1851 a British"},{"id":"s39","text":"ship owner, Richard Green, built the aptly named clipper Challenger, with the stated"},{"id":"s40","text":"intention of beating the American ships."},{"id":"s41","text":"Loaded with tea, Challenger left China for"}]},{"label":"","sentences":[{"id":"s42","text":"London in 1852 at the same time as the American Clipper Challenge, a much larger,"},{"id":"s43","text":"older ship, already greatly admired for its speed."},{"id":"s44","text":"Large sums were bet on which would complete the journey first."},{"id":"s45","text":"In the event, the British ship beat its rival to London by two days, amid much jubilation."},{"id":"s46","text":"From then on, such international races grew in popularity."}]},{"label":"","sentences":[{"id":"s47","text":"After 1855, American participation in the British tea trade gradually stopped."},{"id":"s48","text":"But even"},{"id":"s49","text":"without the Anglo-American rivalry, the competitive spirit continued."},{"id":"s50","text":"It was really ignited"},{"id":"s51","text":"when new ports were opened up for trade in China."},{"id":"s52","text":"These included Fouchow, which"},{"id":"s53","text":"was much closer to the tea-producing areas than Canton, the port used previously."},{"id":"s54","text":"As a result, tea could be loaded onboard earlier and fresher, and the clippers could set off in late May or early June - sometimes not even taking time to fill out the official"},{"id":"s55","text":"paperwork - racing back to Britain whatever the difficulties."}]},{"label":"","sentences":[{"id":"s56","text":"They sped down through the South China Sea and into the Indian Ocean, then raced"},{"id":"s57","text":"to get round the southernmost tip of Africa at the Cape of Good Hope."},{"id":"s58","text":"Then it was"},{"id":"s59","text":"north across the vast Atlantic, past the Azores, through the English Channel and into"},{"id":"s60","text":"the estuary of the River Thames."},{"id":"s61","text":"Once there, they would be towed by tugs, up the river and into the docks."}]},{"label":"","sentences":[{"id":"s62","text":"The cargo of the winning ship could earn a premium of up to sixpence per pound-and"},{"id":"s63","text":"so the captain a n d crew were rewarded by the owners of the cargo."},{"id":"s64","text":"But the r a c e s were about more than just money the crews, about 40 men on each clipper, were expert sailors, proud of their ships, and they delighted in competing against each other."},{"id":"s65","text":"Without their enthusiasm, the races would never have happened, since getting the ship home as fast as possible required the crew to be totally dedicated and to sacrifice much of their rest for the duration of the race."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1-6 on your answer sheet, write","items":[{"q":1,"text":"In the seventeenth and eighteenth centuries, the British East India Company faced a lot of competition."},{"q":2,"text":"Before 1800, cargo size was the most important consideration for the East India"},{"q":3,"text":"At best, voyages of the East Indiamen to China and back took nearly two years to complete."},{"q":4,"text":"Before 1834, voyages to and from China were considered to be highly dangerous."},{"q":5,"text":"After 1834, the ships which had served the East India Company stopped being used for commercial purposes."},{"q":6,"text":"In the nineteenth century, British drinkers preferred tea made from mature leaves to that made from younger leaves."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Clipper races","isHeading":true},{"text":"The ships","isHeading":true},{"text":"Clipper ships were first used for trading by American merchants.","isHeading":false},{"text":"The ships were remarkable for the number of {{Q7}} they had.","isHeading":false},{"text":"The performance of British tea clippers was particularly affected when there were{{Q8}}at sea.","isHeading":false},{"text":"The races","isHeading":true},{"text":"It was in a ship called 9 that the British first competed successfully","isHeading":false},{"text":"against the Americans.","isHeading":false},{"text":"Richard Green's ship arrived two days ahead of its competitor.","isHeading":false},{"text":"Competition increased when additional Chinese trading {{Q10}}were","isHeading":false},{"text":"established.","isHeading":false},{"text":"Merchants were occasionally in such a hurry that they failed to complete the {{Q11}} before leaving China.","isHeading":false},{"text":"At the end of their journey, the ships needed the help of 12.","isHeading":false},{"text":"The rewards","isHeading":true},{"text":"The crews were motivated by both {{Q13}}and their enthusiasm for the competition","isHeading":false},{"text":"Question 9: {{Q9}}","isHeading":false},{"text":"Question 12: {{Q12}}","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s1","s2","s3","s4"],"note":"Công ty Đông Ấn Anh giữ độc quyền thương mại nên không có đối thủ cạnh tranh hợp pháp."},"2":{"ans":["TRUE"],"sents":["s6","s8"],"note":"Ưu tiên của công ty là giảm chi phí bằng cách chở càng nhiều hàng càng tốt trên mỗi tàu."},"3":{"ans":["TRUE"],"sents":["s15","s16"],"note":"Ngay cả khi thời tiết thuận lợi, chuyến đi khứ hồi cũng kéo dài gần hai năm."},"4":{"ans":["NOT GIVEN"],"sents":["s16"],"note":"Bài chỉ nói nếu có trục trặc thì chuyến đi kéo dài hơn, không nói hành trình được coi là rất nguy hiểm."},"5":{"ans":["FALSE"],"sents":["s19","s20","s21"],"note":"Sau năm 1834, các con tàu được bán cho thương nhân và thuyền trưởng để tiếp tục buôn bán trên biển."},"6":{"ans":["FALSE"],"sents":["s25","s26","s27"],"note":"Người tiêu dùng Anh thế kỷ 19 tin rằng trà càng tươi và hái sớm thì càng ngon."},"7":{"ans":["sails"],"sents":["s34"],"note":"Tàu clipper nổi bật với rất nhiều cánh buồm (sails) trên các cột buồm cao."},"8":{"ans":["storms"],"sents":["s35"],"note":"Thân tàu Anh hẹp hơn nên kém mạnh hơn trong các cơn bão (storms)."},"9":{"ans":["Challenger"],"sents":["s39","s45"],"note":"Tàu Challenger của Richard Green đã đánh bại đối thủ Mỹ về đến London sớm hai ngày."},"10":{"ans":["ports"],"sents":["s51"],"note":"Cuộc cạnh tranh bùng nổ khi các cảng (ports) giao thương mới được mở tại Trung Quốc."},"11":{"ans":["paperwork"],"sents":["s54"],"note":"Các tàu vội vã rời bến đến mức đôi khi không hoàn tất giấy tờ (paperwork) chính thức."},"12":{"ans":["tugs"],"sents":["s61"],"note":"Khi đến cửa sông Thames, tàu cần tàu kéo (tugs) lai dắt vào bến cảng."},"13":{"ans":["money"],"sents":["s63","s64"],"note":"Thủy thủ đoàn được thúc đẩy bởi tiền thưởng (money) và niềm đam mê cạnh tranh."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":false,"timerSeconds":1200,"topPill":"File 13 · Practice 5 · Q1–13","kicker":"13. Transport, Bridges & Infrastructure (Giao thông, Cầu đường & Hạ tầng) · Practice 5 · Questions 1–13","title":"The Clipper Races: an era of competition between cargo ships","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"During the seventeenth and eighteenth centuries, the British East India Company had"},{"id":"s2","text":"the monopoly on trade with China and India."},{"id":"s3","text":"This meant that because no rival could"},{"id":"s4","text":"legally import tea or other goods from these countries at this time, the company was"},{"id":"s5","text":"rarely in a hurry to transport its merchandise."},{"id":"s6","text":"Instead, its priority was to minimise costs by carrying as much a s possible on each ship."},{"id":"s7","text":"This meant that its ships - known as East Indiamen - were enormous, strong and very slow."}]},{"label":"","sentences":[{"id":"s8","text":"By 1800, the average East Indiaman could carry 1,200 tons of merchandise."},{"id":"s9","text":"The"},{"id":"s10","text":"trading pattern for China tea usually meant the East Indiamen set sail from Britain in"}]},{"label":"","sentences":[{"id":"s11","text":"January, sailed round the Cape of Good Hope at the southernmost tip of Africa, and arrived in China in September."},{"id":"s12","text":"There they would load up that year's tea harvest, set"},{"id":"s13","text":"off again and, depending on the wind and weather, aim to arrive back by the following"}]},{"label":"","sentences":[{"id":"s14","text":"September."},{"id":"s15","text":"So even with favourable sailing conditions, the round trip lasted almost"},{"id":"s16","text":"two years, and if anything went wrong it could take a lot longer."}]},{"label":"","sentences":[{"id":"s17","text":"However, by 1834 the company had lost its trading monopolies, and tea had become"},{"id":"s18","text":"a freely traded item."},{"id":"s19","text":"Having no more use for its great ships, the company sold them"},{"id":"s20","text":"off, and many were bought by merchants or their captains, who continued to plough"},{"id":"s21","text":"the seas between Britain and China."},{"id":"s22","text":"But now that tea could be traded freely, a few"},{"id":"s23","text":"smart sailors began to realise that whoever brought each new harvest of tea to Britain first, stood to make the most money."}]},{"label":"","sentences":[{"id":"s24","text":"This was partly because if you were home first, you could sell your shipment of tea"},{"id":"s25","text":"before your competitors even arrived, and partly because consumers in Britain in the"},{"id":"s26","text":"nineteenth century believed that the fresher and earlier-picked the tea, the better the"},{"id":"s27","text":"resulting drink."},{"id":"s28","text":"Tea traders now needed faster, sleeker ships to bring their precious"},{"id":"s29","text":"cargo back."},{"id":"s30","text":"Nevertheless, in Britain this idea only caught on slowly, and white the"}]},{"label":"","sentences":[{"id":"s31","text":"1840s saw a few faster ships launched, for the time being many merchants remained"},{"id":"s32","text":"satisfied with the slow but reliable East Indiamen."}]},{"label":"","sentences":[{"id":"s33","text":"In fact it was the Americans who pioneered the first clipper ships."},{"id":"s34","text":"These vessels were fast and slender, with a narrow hull that was deeper at the back than at the front and masses of sails on tall masts."},{"id":"s35","text":"They earned their name from the way that they clipped off journey times British merchants resolved to build their own clippers to rival the Americans and the first British tea clipper, Stornoway, was built in Aberdeen in 1850.More tea clippers were designed and built in Britain throughout the 1850s and 1860s, they had a narrower beam than their American equivalents, making them less powerful during storms, but faster in calmer weather."}]},{"label":"","sentences":[{"id":"s36","text":"There was a great spirit of competition between the British and American ships plying"},{"id":"s37","text":"the tea trade, but to begin with the Americans had the edge."},{"id":"s38","text":"Then in 1851 a British"},{"id":"s39","text":"ship owner, Richard Green, built the aptly named clipper Challenger, with the stated"},{"id":"s40","text":"intention of beating the American ships."},{"id":"s41","text":"Loaded with tea, Challenger left China for"}]},{"label":"","sentences":[{"id":"s42","text":"London in 1852 at the same time as the American Clipper Challenge, a much larger,"},{"id":"s43","text":"older ship, already greatly admired for its speed."},{"id":"s44","text":"Large sums were bet on which would complete the journey first."},{"id":"s45","text":"In the event, the British ship beat its rival to London by two days, amid much jubilation."},{"id":"s46","text":"From then on, such international races grew in popularity."}]},{"label":"","sentences":[{"id":"s47","text":"After 1855, American participation in the British tea trade gradually stopped."},{"id":"s48","text":"But even"},{"id":"s49","text":"without the Anglo-American rivalry, the competitive spirit continued."},{"id":"s50","text":"It was really ignited"},{"id":"s51","text":"when new ports were opened up for trade in China."},{"id":"s52","text":"These included Fouchow, which"},{"id":"s53","text":"was much closer to the tea-producing areas than Canton, the port used previously."},{"id":"s54","text":"As a result, tea could be loaded onboard earlier and fresher, and the clippers could set off in late May or early June - sometimes not even taking time to fill out the official"},{"id":"s55","text":"paperwork - racing back to Britain whatever the difficulties."}]},{"label":"","sentences":[{"id":"s56","text":"They sped down through the South China Sea and into the Indian Ocean, then raced"},{"id":"s57","text":"to get round the southernmost tip of Africa at the Cape of Good Hope."},{"id":"s58","text":"Then it was"},{"id":"s59","text":"north across the vast Atlantic, past the Azores, through the English Channel and into"},{"id":"s60","text":"the estuary of the River Thames."},{"id":"s61","text":"Once there, they would be towed by tugs, up the river and into the docks."}]},{"label":"","sentences":[{"id":"s62","text":"The cargo of the winning ship could earn a premium of up to sixpence per pound-and"},{"id":"s63","text":"so the captain a n d crew were rewarded by the owners of the cargo."},{"id":"s64","text":"But the r a c e s were about more than just money the crews, about 40 men on each clipper, were expert sailors, proud of their ships, and they delighted in competing against each other."},{"id":"s65","text":"Without their enthusiasm, the races would never have happened, since getting the ship home as fast as possible required the crew to be totally dedicated and to sacrifice much of their rest for the duration of the race."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1-6 on your answer sheet, write","items":[{"q":1,"text":"In the seventeenth and eighteenth centuries, the British East India Company faced a lot of competition."},{"q":2,"text":"Before 1800, cargo size was the most important consideration for the East India"},{"q":3,"text":"At best, voyages of the East Indiamen to China and back took nearly two years to complete."},{"q":4,"text":"Before 1834, voyages to and from China were considered to be highly dangerous."},{"q":5,"text":"After 1834, the ships which had served the East India Company stopped being used for commercial purposes."},{"q":6,"text":"In the nineteenth century, British drinkers preferred tea made from mature leaves to that made from younger leaves."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Clipper races","isHeading":true},{"text":"The ships","isHeading":true},{"text":"Clipper ships were first used for trading by American merchants.","isHeading":false},{"text":"The ships were remarkable for the number of {{Q7}} they had.","isHeading":false},{"text":"The performance of British tea clippers was particularly affected when there were{{Q8}}at sea.","isHeading":false},{"text":"The races","isHeading":true},{"text":"It was in a ship called 9 that the British first competed successfully","isHeading":false},{"text":"against the Americans.","isHeading":false},{"text":"Richard Green's ship arrived two days ahead of its competitor.","isHeading":false},{"text":"Competition increased when additional Chinese trading {{Q10}}were","isHeading":false},{"text":"established.","isHeading":false},{"text":"Merchants were occasionally in such a hurry that they failed to complete the {{Q11}} before leaving China.","isHeading":false},{"text":"At the end of their journey, the ships needed the help of 12.","isHeading":false},{"text":"The rewards","isHeading":true},{"text":"The crews were motivated by both {{Q13}}and their enthusiasm for the competition","isHeading":false},{"text":"Question 9: {{Q9}}","isHeading":false},{"text":"Question 12: {{Q12}}","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s1","s2","s3","s4"],"note":"Công ty Đông Ấn Anh giữ độc quyền thương mại nên không có đối thủ cạnh tranh hợp pháp."},"2":{"ans":["TRUE"],"sents":["s6","s8"],"note":"Ưu tiên của công ty là giảm chi phí bằng cách chở càng nhiều hàng càng tốt trên mỗi tàu."},"3":{"ans":["TRUE"],"sents":["s15","s16"],"note":"Ngay cả khi thời tiết thuận lợi, chuyến đi khứ hồi cũng kéo dài gần hai năm."},"4":{"ans":["NOT GIVEN"],"sents":["s16"],"note":"Bài chỉ nói nếu có trục trặc thì chuyến đi kéo dài hơn, không nói hành trình được coi là rất nguy hiểm."},"5":{"ans":["FALSE"],"sents":["s19","s20","s21"],"note":"Sau năm 1834, các con tàu được bán cho thương nhân và thuyền trưởng để tiếp tục buôn bán trên biển."},"6":{"ans":["FALSE"],"sents":["s25","s26","s27"],"note":"Người tiêu dùng Anh thế kỷ 19 tin rằng trà càng tươi và hái sớm thì càng ngon."},"7":{"ans":["sails"],"sents":["s34"],"note":"Tàu clipper nổi bật với rất nhiều cánh buồm (sails) trên các cột buồm cao."},"8":{"ans":["storms"],"sents":["s35"],"note":"Thân tàu Anh hẹp hơn nên kém mạnh hơn trong các cơn bão (storms)."},"9":{"ans":["Challenger"],"sents":["s39","s45"],"note":"Tàu Challenger của Richard Green đã đánh bại đối thủ Mỹ về đến London sớm hai ngày."},"10":{"ans":["ports"],"sents":["s51"],"note":"Cuộc cạnh tranh bùng nổ khi các cảng (ports) giao thương mới được mở tại Trung Quốc."},"11":{"ans":["paperwork"],"sents":["s54"],"note":"Các tàu vội vã rời bến đến mức đôi khi không hoàn tất giấy tờ (paperwork) chính thức."},"12":{"ans":["tugs"],"sents":["s61"],"note":"Khi đến cửa sông Thames, tàu cần tàu kéo (tugs) lai dắt vào bến cảng."},"13":{"ans":["money"],"sents":["s63","s64"],"note":"Thủy thủ đoàn được thúc đẩy bởi tiền thưởng (money) và niềm đam mê cạnh tranh."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p05","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

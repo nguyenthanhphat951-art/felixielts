@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeconds":1200,"topPill":"File 01 · Practice 18 · Q27–40","kicker":"01. Sports, Games & Leisure (Thể thao, Trò chơi & Giải trí) · Practice 18 · Questions 27–40 · Đáp án chờ cập nhật","title":"Keeping the fun in funfairs","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"Fun is becoming a tricky issue for ride designers."},{"id":"s2","text":"In order to increase excitement, they have been ramping up the accelerations to create the most dizzying forces possible."},{"id":"s3","text":"But getting it right is far from easy."},{"id":"s4","text":"Err on the side of caution and people won’t bother with a second ride."},{"id":"s5","text":"Go too far, however, and they may not be able to."},{"id":"s6","text":"Experts realize we are now at the limit of how much acceleration a human body can take, and designers are finding it hard to think up ways of keeping the public coming back for more."},{"id":"s7","text":"The problem is that true innovation has been lacking for a while, and fairground rides have become more about survival than actual enjoyment."},{"id":"s8","text":"So if our thrill-seeking bodies can really take no more, what’s going to keep dragging us back to amusement parks?"},{"id":"s9","text":"Creating something new and exciting, yet safe, is going to take some careful thought."}]},{"label":"B","sentences":[{"id":"s10","text":"When the Disney Corporation asked German designer Walter Stengel to design a giant loop ride for them in the 1970s, he went to NASA to discover the effects of sustained acceleration on pilots."},{"id":"s11","text":"NASA’s research suggests that the maximum level we can endure is 9 g."},{"id":"s12","text":"Go much beyond that and pilots pass out."},{"id":"s13","text":"Go further still and they suffer serious internal damage."},{"id":"s14","text":"So Stengel decided that the maximum vertical acceleration for the public should be 6 g, and then only for a second or so."},{"id":"s15","text":"What’s more, he put firm restrictions on the rate at which acceleration can increase—you’ll never go down a 45-degree ramp into a tight circular loop, for instance."}]},{"label":"C","sentences":[{"id":"s16","text":"But stricter safety limits only intensify the need to search for novel ways to thrill customers."},{"id":"s17","text":"Part of the problem is that no matter how exciting an attraction is, after a few goes the passengers will have some idea of what to expect."},{"id":"s18","text":"The next stage in designing rides, however, could throw predictability out of the window."},{"id":"s19","text":"This step has already been taken in the most recent waltzers, or tea-cup rides."},{"id":"s20","text":"Ride a waltzer and you sit in a car that spins on its own axis."},{"id":"s21","text":"The car is on a huge platform that also rotates."},{"id":"s22","text":"In the past, the spin was tightly controlled by gears."},{"id":"s23","text":"But the latest generation of waltzer cars spin freely, at a rate determined by the weight and position of the people in them."},{"id":"s24","text":"So you never have the same experience twice."},{"id":"s25","text":"“People seem to like these chaotic rides,” says Stengel."}]},{"label":"D","sentences":[{"id":"s26","text":"Although seemingly a passport to endless thrills, chaos does have one drawback: it’s unpredictable."},{"id":"s27","text":"Designers can never be completely sure that something odd won’t happen, especially since freely turning systems occasionally hit a resonance frequency."},{"id":"s28","text":"For example, if pushed at a particular frequency, a child on a swing would go over the top of the swing’s frame."},{"id":"s29","text":"Similarly, if you drive a revolving waltzer car at its resonance frequency it could speed up uncontrollably."},{"id":"s30","text":"This could be very hazardous, according to Stengel."},{"id":"s31","text":"If a ride is subjected to unforeseen stresses, no one can guarantee that it will be able to cope."}]},{"label":"E","sentences":[{"id":"s32","text":"No one even knows what the safe limits of rotational force are, let alone its effect on the human body."},{"id":"s33","text":"Stengel has worked with the German Air Force, rotating volunteers head over heels while also making them cartwheel or pirouette like a ballet dancer."},{"id":"s34","text":"It emerged that if the pilots were turned on all three axes simultaneously, they became so nauseous they almost blacked out, and when they got off they couldn’t walk."},{"id":"s35","text":"But what Stengel found particularly puzzling was that they also developed headaches and other problems about two days later."},{"id":"s36","text":"Since these effects aren’t understood, he tries to limit how people on his rides are rotated."},{"id":"s37","text":"“We want to provide fun, not pain,” he says."}]},{"label":"F","sentences":[{"id":"s38","text":"With that goal in mind, Stengel feels that flinging people around in ever more chaotic machines is no longer the way forward."},{"id":"s39","text":"He believes that the sequence of accelerations, not their size, is what counts and that the way to make rides more fun is to put people through a carefully designed succession of relatively small accelerations."},{"id":"s40","text":"Other experts in this field agree, and it seems likely that designers could formulate profiles even for existing attractions that would lead to higher amusement value."},{"id":"s41","text":"Recent experiments testing the tolerances of Dutch military pilots have shown that tumbling around in machines doesn’t have to be unpleasant."},{"id":"s42","text":"When the force is kept low, the subjects actually enjoy the experience."}]},{"label":"G","sentences":[{"id":"s43","text":"The fun seems to come from the unforeseen, particularly when an effect called the Coriolis Illusion comes into play."},{"id":"s44","text":"This is an agreeable tumbling feeling which occurs, for example, when the head is suddenly tilted while the subject is spinning with eyes closed."},{"id":"s45","text":"It appears that a roll which includes an unexpected change of acceleration—from a small negative g (a feeling of weightlessness) to a small positive g (a slight crushing sensation)—has an extraordinary effect on people."},{"id":"s46","text":"If the theories of Stengel and other experts really do work, fairground fun might one day be measured in smiles, not screams."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"headings","title":"Questions 27–32","instructionsHtml":"Reading Passage 3 has seven paragraphs, A–G.<br/>Choose the correct heading for paragraphs B–G from the list of headings below.<br/>Write the correct number, i–viii, in boxes 27–32 on your answer sheet.","headings":[{"k":"i","t":"Less is more"},{"k":"ii","t":"Research can’t guarantee safety"},{"k":"iii","t":"Unexplained symptoms"},{"k":"iv","t":"Setting the limits of acceleration"},{"k":"v","t":"The irresistible appeal of speed"},{"k":"vi","t":"Gentle surprises"},{"k":"vii","t":"A difficult task"},{"k":"viii","t":"Chaotic but fun"}],"example":"Example","items":[{"q":27,"label":"Paragraph B"},{"q":28,"label":"Paragraph C"},{"q":29,"label":"Paragraph D"},{"q":30,"label":"Paragraph E"},{"q":31,"label":"Paragraph F"},{"q":32,"label":"Paragraph G"}]},{"type":"rich_completion","title":"Questions 33–37","instructionsHtml":"Complete the sentences below.<br/>Choose <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Some attractions such as the new type of waltzers depend on both the {{Q33}} and {{Q34}} of their passengers in order to create a variety of ride experiences.","isHeading":false},{"text":"Designers need to be aware that a “chaotic” ride could accelerate at a violent rate if it reaches its {{Q35}}.","isHeading":false},{"text":"Research has shown that people will begin to feel ill if they are subjected to movement on all {{Q36}} at the same time.","isHeading":false},{"text":"Volunteers in Stengel’s rotation tests suffered delayed reactions such as {{Q37}}.","isHeading":false},{"text":"A phenomenon known as the ……… produced a pleasurable sensation in test subjects.","isHeading":false}]},{"type":"ynng","title":"Questions 38–40","instructionsHtml":"Do the following statements agree with the claims of the writer of Reading Passage 3?<br/>In boxes 38–40 on your answer sheet, write","items":[{"q":38,"text":"There is still a lot to be learnt about the rates of acceleration which people can withstand."},{"q":39,"text":"It is easier to design safe rides now than in the past."},{"q":40,"text":"Current rides could probably be adapted to become more enjoyable."}]}],"answerKey":{"27":{"ans":["iv"],"sents":["s11","s14"],"note":"Đoạn B nói về việc đặt ra giới hạn gia tốc tối đa (6g) cho công chúng."},"28":{"ans":["viii"],"sents":["s23","s25"],"note":"Đoạn C giới thiệu các trò chơi xoay tự do hỗn loạn nhưng mang lại sự thích thú."},"29":{"ans":["ii"],"sents":["s26","s31"],"note":"Đoạn D cảnh báo hệ thống khó lường khi gặp tần số cộng hưởng nên không ai đảm bảo an toàn."},"30":{"ans":["iii"],"sents":["s35","s36"],"note":"Đoạn E đề cập các triệu chứng đau đầu khó hiểu xảy ra sau hai ngày."},"31":{"ans":["i"],"sents":["s39","s42"],"note":"Đoạn F đề xuất chuỗi gia tốc nhỏ thay vì lực lớn vẫn mang lại cảm giác thích thú."},"32":{"ans":["vi"],"sents":["s43","s44","s45"],"note":"Đoạn G nhấn mạnh niềm vui đến từ những bất ngờ nhẹ nhàng như hiệu ứng Coriolis."},"33":{"ans":["weight"],"sents":["s23"],"note":"Tốc độ xoay tùy thuộc vào trọng lượng (weight) của hành khách trên xe."},"34":{"ans":["position"],"sents":["s23"],"note":"Tốc độ xoay cũng tùy thuộc vào vị trí (position) của hành khách."},"35":{"ans":["resonance frequency"],"sents":["s29"],"note":"Trò chơi có thể tăng tốc mất kiểm soát nếu chạm tần số cộng hưởng (resonance frequency)."},"36":{"ans":["three axes"],"sents":["s34"],"note":"Tình nguyện viên bị buồn nôn khi xoay đồng thời trên cả ba trục (three axes)."},"37":{"ans":["headaches"],"sents":["s35"],"note":"Các phản ứng đến muộn gồm đau đầu (headaches) và những vấn đề khác."},"38":{"ans":["NOT GIVEN"],"sents":["s11","s15","s32"],"note":"Đoạn E chỉ nói chưa rõ giới hạn lực xoay, không nói còn nhiều điều cần học về tốc độ gia tốc."},"39":{"ans":["NO"],"sents":["s3","s16","s31"],"note":"Tác giả nhấn mạnh giới hạn an toàn ngày càng khắt khe và khó đảm bảo tuyệt đối."},"40":{"ans":["YES"],"sents":["s40"],"note":"Các chuyên gia cho rằng có thể điều chỉnh cấu hình cho cả những trò chơi hiện có để vui hơn."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":false,"timerSeconds":1200,"topPill":"File 01 · Practice 18 · Q27–40","kicker":"01. Sports, Games & Leisure (Thể thao, Trò chơi & Giải trí) · Practice 18 · Questions 27–40","title":"Keeping the fun in funfairs","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"Fun is becoming a tricky issue for ride designers."},{"id":"s2","text":"In order to increase excitement, they have been ramping up the accelerations to create the most dizzying forces possible."},{"id":"s3","text":"But getting it right is far from easy."},{"id":"s4","text":"Err on the side of caution and people won’t bother with a second ride."},{"id":"s5","text":"Go too far, however, and they may not be able to."},{"id":"s6","text":"Experts realize we are now at the limit of how much acceleration a human body can take, and designers are finding it hard to think up ways of keeping the public coming back for more."},{"id":"s7","text":"The problem is that true innovation has been lacking for a while, and fairground rides have become more about survival than actual enjoyment."},{"id":"s8","text":"So if our thrill-seeking bodies can really take no more, what’s going to keep dragging us back to amusement parks?"},{"id":"s9","text":"Creating something new and exciting, yet safe, is going to take some careful thought."}]},{"label":"B","sentences":[{"id":"s10","text":"When the Disney Corporation asked German designer Walter Stengel to design a giant loop ride for them in the 1970s, he went to NASA to discover the effects of sustained acceleration on pilots."},{"id":"s11","text":"NASA’s research suggests that the maximum level we can endure is 9 g."},{"id":"s12","text":"Go much beyond that and pilots pass out."},{"id":"s13","text":"Go further still and they suffer serious internal damage."},{"id":"s14","text":"So Stengel decided that the maximum vertical acceleration for the public should be 6 g, and then only for a second or so."},{"id":"s15","text":"What’s more, he put firm restrictions on the rate at which acceleration can increase—you’ll never go down a 45-degree ramp into a tight circular loop, for instance."}]},{"label":"C","sentences":[{"id":"s16","text":"But stricter safety limits only intensify the need to search for novel ways to thrill customers."},{"id":"s17","text":"Part of the problem is that no matter how exciting an attraction is, after a few goes the passengers will have some idea of what to expect."},{"id":"s18","text":"The next stage in designing rides, however, could throw predictability out of the window."},{"id":"s19","text":"This step has already been taken in the most recent waltzers, or tea-cup rides."},{"id":"s20","text":"Ride a waltzer and you sit in a car that spins on its own axis."},{"id":"s21","text":"The car is on a huge platform that also rotates."},{"id":"s22","text":"In the past, the spin was tightly controlled by gears."},{"id":"s23","text":"But the latest generation of waltzer cars spin freely, at a rate determined by the weight and position of the people in them."},{"id":"s24","text":"So you never have the same experience twice."},{"id":"s25","text":"“People seem to like these chaotic rides,” says Stengel."}]},{"label":"D","sentences":[{"id":"s26","text":"Although seemingly a passport to endless thrills, chaos does have one drawback: it’s unpredictable."},{"id":"s27","text":"Designers can never be completely sure that something odd won’t happen, especially since freely turning systems occasionally hit a resonance frequency."},{"id":"s28","text":"For example, if pushed at a particular frequency, a child on a swing would go over the top of the swing’s frame."},{"id":"s29","text":"Similarly, if you drive a revolving waltzer car at its resonance frequency it could speed up uncontrollably."},{"id":"s30","text":"This could be very hazardous, according to Stengel."},{"id":"s31","text":"If a ride is subjected to unforeseen stresses, no one can guarantee that it will be able to cope."}]},{"label":"E","sentences":[{"id":"s32","text":"No one even knows what the safe limits of rotational force are, let alone its effect on the human body."},{"id":"s33","text":"Stengel has worked with the German Air Force, rotating volunteers head over heels while also making them cartwheel or pirouette like a ballet dancer."},{"id":"s34","text":"It emerged that if the pilots were turned on all three axes simultaneously, they became so nauseous they almost blacked out, and when they got off they couldn’t walk."},{"id":"s35","text":"But what Stengel found particularly puzzling was that they also developed headaches and other problems about two days later."},{"id":"s36","text":"Since these effects aren’t understood, he tries to limit how people on his rides are rotated."},{"id":"s37","text":"“We want to provide fun, not pain,” he says."}]},{"label":"F","sentences":[{"id":"s38","text":"With that goal in mind, Stengel feels that flinging people around in ever more chaotic machines is no longer the way forward."},{"id":"s39","text":"He believes that the sequence of accelerations, not their size, is what counts and that the way to make rides more fun is to put people through a carefully designed succession of relatively small accelerations."},{"id":"s40","text":"Other experts in this field agree, and it seems likely that designers could formulate profiles even for existing attractions that would lead to higher amusement value."},{"id":"s41","text":"Recent experiments testing the tolerances of Dutch military pilots have shown that tumbling around in machines doesn’t have to be unpleasant."},{"id":"s42","text":"When the force is kept low, the subjects actually enjoy the experience."}]},{"label":"G","sentences":[{"id":"s43","text":"The fun seems to come from the unforeseen, particularly when an effect called the Coriolis Illusion comes into play."},{"id":"s44","text":"This is an agreeable tumbling feeling which occurs, for example, when the head is suddenly tilted while the subject is spinning with eyes closed."},{"id":"s45","text":"It appears that a roll which includes an unexpected change of acceleration—from a small negative g (a feeling of weightlessness) to a small positive g (a slight crushing sensation)—has an extraordinary effect on people."},{"id":"s46","text":"If the theories of Stengel and other experts really do work, fairground fun might one day be measured in smiles, not screams."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"headings","title":"Questions 27–32","instructionsHtml":"Reading Passage 3 has seven paragraphs, A–G.<br/>Choose the correct heading for paragraphs B–G from the list of headings below.<br/>Write the correct number, i–viii, in boxes 27–32 on your answer sheet.","headings":[{"k":"i","t":"Less is more"},{"k":"ii","t":"Research can’t guarantee safety"},{"k":"iii","t":"Unexplained symptoms"},{"k":"iv","t":"Setting the limits of acceleration"},{"k":"v","t":"The irresistible appeal of speed"},{"k":"vi","t":"Gentle surprises"},{"k":"vii","t":"A difficult task"},{"k":"viii","t":"Chaotic but fun"}],"example":"Example","items":[{"q":27,"label":"Paragraph B"},{"q":28,"label":"Paragraph C"},{"q":29,"label":"Paragraph D"},{"q":30,"label":"Paragraph E"},{"q":31,"label":"Paragraph F"},{"q":32,"label":"Paragraph G"}]},{"type":"rich_completion","title":"Questions 33–37","instructionsHtml":"Complete the sentences below.<br/>Choose <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Some attractions such as the new type of waltzers depend on both the {{Q33}} and {{Q34}} of their passengers in order to create a variety of ride experiences.","isHeading":false},{"text":"Designers need to be aware that a “chaotic” ride could accelerate at a violent rate if it reaches its {{Q35}}.","isHeading":false},{"text":"Research has shown that people will begin to feel ill if they are subjected to movement on all {{Q36}} at the same time.","isHeading":false},{"text":"Volunteers in Stengel’s rotation tests suffered delayed reactions such as {{Q37}}.","isHeading":false},{"text":"A phenomenon known as the ……… produced a pleasurable sensation in test subjects.","isHeading":false}]},{"type":"ynng","title":"Questions 38–40","instructionsHtml":"Do the following statements agree with the claims of the writer of Reading Passage 3?<br/>In boxes 38–40 on your answer sheet, write","items":[{"q":38,"text":"There is still a lot to be learnt about the rates of acceleration which people can withstand."},{"q":39,"text":"It is easier to design safe rides now than in the past."},{"q":40,"text":"Current rides could probably be adapted to become more enjoyable."}]}],"answerKey":{"27":{"ans":["iv"],"sents":["s11","s14"],"note":"Đoạn B nói về việc đặt ra giới hạn gia tốc tối đa (6g) cho công chúng."},"28":{"ans":["viii"],"sents":["s23","s25"],"note":"Đoạn C giới thiệu các trò chơi xoay tự do hỗn loạn nhưng mang lại sự thích thú."},"29":{"ans":["ii"],"sents":["s26","s31"],"note":"Đoạn D cảnh báo hệ thống khó lường khi gặp tần số cộng hưởng nên không ai đảm bảo an toàn."},"30":{"ans":["iii"],"sents":["s35","s36"],"note":"Đoạn E đề cập các triệu chứng đau đầu khó hiểu xảy ra sau hai ngày."},"31":{"ans":["i"],"sents":["s39","s42"],"note":"Đoạn F đề xuất chuỗi gia tốc nhỏ thay vì lực lớn vẫn mang lại cảm giác thích thú."},"32":{"ans":["vi"],"sents":["s43","s44","s45"],"note":"Đoạn G nhấn mạnh niềm vui đến từ những bất ngờ nhẹ nhàng như hiệu ứng Coriolis."},"33":{"ans":["weight"],"sents":["s23"],"note":"Tốc độ xoay tùy thuộc vào trọng lượng (weight) của hành khách trên xe."},"34":{"ans":["position"],"sents":["s23"],"note":"Tốc độ xoay cũng tùy thuộc vào vị trí (position) của hành khách."},"35":{"ans":["resonance frequency"],"sents":["s29"],"note":"Trò chơi có thể tăng tốc mất kiểm soát nếu chạm tần số cộng hưởng (resonance frequency)."},"36":{"ans":["three axes"],"sents":["s34"],"note":"Tình nguyện viên bị buồn nôn khi xoay đồng thời trên cả ba trục (three axes)."},"37":{"ans":["headaches"],"sents":["s35"],"note":"Các phản ứng đến muộn gồm đau đầu (headaches) và những vấn đề khác."},"38":{"ans":["NOT GIVEN"],"sents":["s11","s15","s32"],"note":"Đoạn E chỉ nói chưa rõ giới hạn lực xoay, không nói còn nhiều điều cần học về tốc độ gia tốc."},"39":{"ans":["NO"],"sents":["s3","s16","s31"],"note":"Tác giả nhấn mạnh giới hạn an toàn ngày càng khắt khe và khó đảm bảo tuyệt đối."},"40":{"ans":["YES"],"sents":["s40"],"note":"Các chuyên gia cho rằng có thể điều chỉnh cấu hình cho cả những trò chơi hiện có để vui hơn."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p18","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

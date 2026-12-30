@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeconds":1200,"topPill":"File 28 · Practice 20 · Q27–40","kicker":"28. Emotions, Stress, Happiness & Child Development (Cảm xúc, Căng thẳng & Trẻ em) · Practice 20 · Questions 27–40 · Đáp án chờ cập nhật","title":"Looking for inspiration","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Helen Phillips asks what makes one person more creative than another"}]},{"label":"","sentences":[{"id":"s2","text":"People have speculated about their own creativity for centuries-perhaps ever since we became able to think about thinking. whatever creativity, it is thinking at that result in new ideas and new ways of doing things."},{"id":"s3","text":"The only bit of the creative process we actually know about s the moment of insight, yet creative ideas and projects may incubate beyond our awareness for months."},{"id":"s4","text":"Not surprising, then, that creativity has long eluded scientific study."}]},{"label":"","sentences":[{"id":"s5","text":"In the early 1970, it was still seen as a type of intelligence."},{"id":"s6","text":"But when more subtle tests of IQ and creative skills were developed in the 1970, particular by the father of creativity testing, Paul Torrance, it became dear that the link was not so simple."},{"id":"s7","text":"Creative people are intelligent, in terms of IQ tests at least, but only averagely or just above."},{"id":"s8","text":"While it depends on the discipline, in general, having beyond a certain level IQ does not help boost creativity."}]},{"label":"","sentences":[{"id":"s9","text":"Because of the difficulty of studying the actual process, most early attempts to study creativity concentrated on personality."},{"id":"s10","text":"According to creativity specialist Mark Runco of California State University, the creative personality tends to place a high value on aesthetic qualities and have broad interests, providing lots of resources to draw on and knowledge to recombine into novel solutions."},{"id":"s11","text":"‘Creatives’ have an attraction to complexity and an ability to handle conflict."},{"id":"s12","text":"They are also highly self-motivated, perhaps even a little obsessive, when it comes to realising their ambitions."}]},{"label":"","sentences":[{"id":"s13","text":"But there may be a price to pay for having a creative personality."},{"id":"s14","text":"For centuries, a link has been made between creativity and mental illness."},{"id":"s15","text":"Psychiatrist and author Kay Redfield Jamison of Johns Hopkins University, who herself has bipolar disorder, found that established artists are significantly more likely to have mood disorders."},{"id":"s16","text":"But she also suggests that a switch of mood state might be the key to triggering a creative event, rather than the negative mood itself."}]},{"label":"","sentences":[{"id":"s17","text":"Jordan Peterson, a psychologist at the University of Toronto, has carried out work that’ suggest that the brains of creative people are more open to incoming stimuli than less creative types."},{"id":"s18","text":"Our senses are continuously feeding a mass of data into our brains, which have to block most of it to save us from being snowed under."},{"id":"s19","text":"Peterson calls this process latent inhibition and argues that people who have less of it, and who have a reasonably high IQ, can juggle more of the date, and so may be open to more ideas."}]},{"label":"","sentences":[{"id":"s20","text":"But what of the creative act itself?"},{"id":"s21","text":"One of the first studies of the creative brain at work was by Colin Martindale a psychologist from the University of Maine."},{"id":"s22","text":"Back in 1978, he used a network of scalp electrodes to record the pattern of brain waves as people made up stories."},{"id":"s23","text":"Creativity, he showed, has two stages: inspiration and elaboration, each characterized at very different states of mind."},{"id":"s24","text":"While People were dreaming up their stories, he found their brains were surprisingly quiet."},{"id":"s26","text":"The dominant activity was alpha waves, which is the same sort of brain activity as in some stages of dreaming or rest."},{"id":"s27","text":"This could explain why sleep and relaxation can help people be creative."}]},{"label":"","sentences":[{"id":"s28","text":"However, when these quiet-minded people were asked to work on their stories, the alpha wave activity dropped off and the brain became busier, revealing increased cortical arousal, and more organised thinking. strikingly, it was the people who showed the biggest difference in brain activity between the two stages who produced the most creative storylines."},{"id":"s29","text":"Nothing in their background brain activity marked them as creative or uncreative."},{"id":"s30","text":"‘it’s as if the less creative person can't move up a gear, says Guy Claxton, a psychologist at the University of Bristol, ‘Creativity requires different kinds of thinking."},{"id":"s32","text":"Very creative people move between these states intuitively.’"}]},{"label":"","sentences":[{"id":"s33","text":"Researchers are now trying to identify some of the specific anatomy of creativity."},{"id":"s34","text":"Brain studies of people with particular types of creativity show, perhaps not surprisingly, that active areas are determined by the specialist knowledge being used."},{"id":"s35","text":"Imagery, spatial awareness, language and so on-whatever the skill, it is localised to some extent to a particular brain part or parts."},{"id":"s36","text":"But it's not just these speciality areas that are active."},{"id":"s37","text":"Using information creatively needs coordination."},{"id":"s38","text":"‘Creative synthesis requires a new pattern, to put the brain in a state where many areas are simultaneously active,’ says Claxton."},{"id":"s39","text":"When we concentrate in a less creative way, such as when reading the gas bill, there are fewer active centres and less synthesis."}]},{"label":"","sentences":[{"id":"s40","text":"But to be truly creative needs more than just the right personality and the right brain areas and networks."},{"id":"s41","text":"It's about using them effectively."},{"id":"s42","text":"Skills, situations and our social setting can shape our creativity just as dramatically as the brain resources we are born with."},{"id":"s43","text":"The most creative people also use the different rhythms of the das the weekends and the holidays to help alter focus and brain state."},{"id":"s44","text":"They may spend two hours at their desk, then go for a walk, because they know that pattern works for them."}]},{"label":"","sentences":[{"id":"s45","text":"Another often forgotten aspect of creativity is social."},{"id":"s46","text":"Vera John-Steiner of the University of New Mexico says that to be really creative you need strong social networks and trusting relationships, not just active neural networks."},{"id":"s47","text":"One vital characteristic or a ‘creative’, she says, is that they have at least one other person in their life who doesn't think they are completely mad!"}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–32","instructionsHtml":"Look at the following statements (Questions 27-32) and the list of people below.<br/>Match each statement with the correct person, A-G<br/>Write the correct letter, A-G, in boxes 27-32 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F","G"],"items":[{"q":27,"text":"Creative people are receptive to the immense amounts of information that the brain has to deal with."},{"q":28,"text":"Creativity requires numerous parts of the brain to be active at the same time."},{"q":29,"text":"Creative people engage in, and are well informed about, a wide range of subjects."},{"q":30,"text":"Creative people may have unstable personalities."},{"q":31,"text":"Creative people are driven to achieve the goals they set themselves."},{"q":32,"text":"Creative people need support from others."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"Paul Torrance"},{"k":"B","t":"Mark Runco"},{"k":"C","t":"Kay Redfield Jamison"},{"k":"D","t":"Jordan Peterson"},{"k":"E","t":"Colin Martindale"},{"k":"F","t":"Guy Claxton"},{"k":"G","t":"Vera John-Steiner"}]},{"type":"rich_completion","title":"Questions 33–36","instructionsHtml":"Complete the summary below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 33-36 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Colin Martindale carried out research into the creative brain at work. For his study, volunteers had a series of {{Q33}} placed on their heads which were used to monitor brain activity while they made up stories. Martindale demonstrated that creativity consisted of {{Q34}} and ………. phases. In the first of these, the brain was mostly inactive except for {{Q35}} and this corresponds to what takes place during dreaming or relaxation. In the second phase, when the volunteers worked on their stories, however, their brains became a lot busier. Interestingly, the most creative stories were produced by those volunteers with the greatest {{Q36}} in brain activity between the two phases.","isHeading":false}]},{"type":"tfng","title":"Questions 37–40","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 3<br/>In boxes 37-40 on your answer sheet, write","items":[{"q":37,"text":"People with very high IQS are more likely to be creative than those with average IQs."},{"q":38,"text":"Society tends to value aesthetic skills highly."},{"q":39,"text":"There can be disadvantages to having a creative personality."},{"q":40,"text":"language skills are more important than spatial awareness in any form of creativity."}]}],"answerKey":{"27":{"ans":["D"],"sents":["s17","s19"],"note":"Jordan Peterson cho rằng não người sáng tạo cởi mở hơn với lượng lớn thông tin đầu vào."},"28":{"ans":["F"],"sents":["s38"],"note":"Guy Claxton nói tổng hợp sáng tạo cần nhiều vùng não hoạt động đồng thời."},"29":{"ans":["B"],"sents":["s10"],"note":"Mark Runco nêu người sáng tạo có sở thích rộng và nhiều nguồn kiến thức."},"30":{"ans":["C"],"sents":["s15"],"note":"Kay Redfield Jamison phát hiện nghệ sĩ nổi tiếng có nguy cơ cao mắc rối loạn khí sắc."},"31":{"ans":["B"],"sents":["s12"],"note":"Mark Runco mô tả người sáng tạo rất tự chủ động và quyết tâm hiện thực hóa tham vọng."},"32":{"ans":["G"],"sents":["s46","s47"],"note":"Vera John-Steiner cho rằng người sáng tạo cần mạng lưới xã hội vững mạnh và sự tin tưởng từ người khác."},"33":{"ans":["scalp electrodes"],"sents":["s22"],"note":"Tình nguyện viên được gắn mạng điện cực da đầu ('scalp electrodes') để ghi sóng não."},"34":{"ans":["inspiration"],"sents":["s23"],"note":"Martindale chia sáng tạo thành hai giai đoạn: truyền cảm hứng ('inspiration') và phát triển chi tiết."},"35":{"ans":["alpha waves"],"sents":["s26"],"note":"Trong giai đoạn đầu, hoạt động chủ đạo là sóng alpha ('alpha waves')."},"36":{"ans":["difference"],"sents":["s28"],"note":"Những người có sự khác biệt ('difference') hoạt động não lớn nhất giữa hai giai đoạn viết truyện sáng tạo nhất."},"37":{"ans":["FALSE"],"sents":["s7","s8"],"note":"Người sáng tạo thường chỉ có IQ trung bình hoặc khá; vượt qua mức nhất định không giúp sáng tạo hơn."},"38":{"ans":["NOT GIVEN"],"sents":["s10"],"note":"Bài đọc chỉ nói cá nhân sáng tạo coi trọng thẩm mỹ, không đề cập đến xã hội."},"39":{"ans":["TRUE"],"sents":["s13"],"note":"Tác giả khẳng định có thể phải trả giá khi sở hữu tính cách sáng tạo."},"40":{"ans":["NOT GIVEN"],"sents":["s34","s35"],"note":"Bài đọc không so sánh tầm quan trọng giữa kỹ năng ngôn ngữ và nhận thức không gian."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":false,"timerSeconds":1200,"topPill":"File 28 · Practice 20 · Q27–40","kicker":"28. Emotions, Stress, Happiness & Child Development (Cảm xúc, Căng thẳng & Trẻ em) · Practice 20 · Questions 27–40","title":"Looking for inspiration","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Helen Phillips asks what makes one person more creative than another"}]},{"label":"","sentences":[{"id":"s2","text":"People have speculated about their own creativity for centuries-perhaps ever since we became able to think about thinking. whatever creativity, it is thinking at that result in new ideas and new ways of doing things."},{"id":"s3","text":"The only bit of the creative process we actually know about s the moment of insight, yet creative ideas and projects may incubate beyond our awareness for months."},{"id":"s4","text":"Not surprising, then, that creativity has long eluded scientific study."}]},{"label":"","sentences":[{"id":"s5","text":"In the early 1970, it was still seen as a type of intelligence."},{"id":"s6","text":"But when more subtle tests of IQ and creative skills were developed in the 1970, particular by the father of creativity testing, Paul Torrance, it became dear that the link was not so simple."},{"id":"s7","text":"Creative people are intelligent, in terms of IQ tests at least, but only averagely or just above."},{"id":"s8","text":"While it depends on the discipline, in general, having beyond a certain level IQ does not help boost creativity."}]},{"label":"","sentences":[{"id":"s9","text":"Because of the difficulty of studying the actual process, most early attempts to study creativity concentrated on personality."},{"id":"s10","text":"According to creativity specialist Mark Runco of California State University, the creative personality tends to place a high value on aesthetic qualities and have broad interests, providing lots of resources to draw on and knowledge to recombine into novel solutions."},{"id":"s11","text":"‘Creatives’ have an attraction to complexity and an ability to handle conflict."},{"id":"s12","text":"They are also highly self-motivated, perhaps even a little obsessive, when it comes to realising their ambitions."}]},{"label":"","sentences":[{"id":"s13","text":"But there may be a price to pay for having a creative personality."},{"id":"s14","text":"For centuries, a link has been made between creativity and mental illness."},{"id":"s15","text":"Psychiatrist and author Kay Redfield Jamison of Johns Hopkins University, who herself has bipolar disorder, found that established artists are significantly more likely to have mood disorders."},{"id":"s16","text":"But she also suggests that a switch of mood state might be the key to triggering a creative event, rather than the negative mood itself."}]},{"label":"","sentences":[{"id":"s17","text":"Jordan Peterson, a psychologist at the University of Toronto, has carried out work that’ suggest that the brains of creative people are more open to incoming stimuli than less creative types."},{"id":"s18","text":"Our senses are continuously feeding a mass of data into our brains, which have to block most of it to save us from being snowed under."},{"id":"s19","text":"Peterson calls this process latent inhibition and argues that people who have less of it, and who have a reasonably high IQ, can juggle more of the date, and so may be open to more ideas."}]},{"label":"","sentences":[{"id":"s20","text":"But what of the creative act itself?"},{"id":"s21","text":"One of the first studies of the creative brain at work was by Colin Martindale a psychologist from the University of Maine."},{"id":"s22","text":"Back in 1978, he used a network of scalp electrodes to record the pattern of brain waves as people made up stories."},{"id":"s23","text":"Creativity, he showed, has two stages: inspiration and elaboration, each characterized at very different states of mind."},{"id":"s24","text":"While People were dreaming up their stories, he found their brains were surprisingly quiet."},{"id":"s26","text":"The dominant activity was alpha waves, which is the same sort of brain activity as in some stages of dreaming or rest."},{"id":"s27","text":"This could explain why sleep and relaxation can help people be creative."}]},{"label":"","sentences":[{"id":"s28","text":"However, when these quiet-minded people were asked to work on their stories, the alpha wave activity dropped off and the brain became busier, revealing increased cortical arousal, and more organised thinking. strikingly, it was the people who showed the biggest difference in brain activity between the two stages who produced the most creative storylines."},{"id":"s29","text":"Nothing in their background brain activity marked them as creative or uncreative."},{"id":"s30","text":"‘it’s as if the less creative person can't move up a gear, says Guy Claxton, a psychologist at the University of Bristol, ‘Creativity requires different kinds of thinking."},{"id":"s32","text":"Very creative people move between these states intuitively.’"}]},{"label":"","sentences":[{"id":"s33","text":"Researchers are now trying to identify some of the specific anatomy of creativity."},{"id":"s34","text":"Brain studies of people with particular types of creativity show, perhaps not surprisingly, that active areas are determined by the specialist knowledge being used."},{"id":"s35","text":"Imagery, spatial awareness, language and so on-whatever the skill, it is localised to some extent to a particular brain part or parts."},{"id":"s36","text":"But it's not just these speciality areas that are active."},{"id":"s37","text":"Using information creatively needs coordination."},{"id":"s38","text":"‘Creative synthesis requires a new pattern, to put the brain in a state where many areas are simultaneously active,’ says Claxton."},{"id":"s39","text":"When we concentrate in a less creative way, such as when reading the gas bill, there are fewer active centres and less synthesis."}]},{"label":"","sentences":[{"id":"s40","text":"But to be truly creative needs more than just the right personality and the right brain areas and networks."},{"id":"s41","text":"It's about using them effectively."},{"id":"s42","text":"Skills, situations and our social setting can shape our creativity just as dramatically as the brain resources we are born with."},{"id":"s43","text":"The most creative people also use the different rhythms of the das the weekends and the holidays to help alter focus and brain state."},{"id":"s44","text":"They may spend two hours at their desk, then go for a walk, because they know that pattern works for them."}]},{"label":"","sentences":[{"id":"s45","text":"Another often forgotten aspect of creativity is social."},{"id":"s46","text":"Vera John-Steiner of the University of New Mexico says that to be really creative you need strong social networks and trusting relationships, not just active neural networks."},{"id":"s47","text":"One vital characteristic or a ‘creative’, she says, is that they have at least one other person in their life who doesn't think they are completely mad!"}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–32","instructionsHtml":"Look at the following statements (Questions 27-32) and the list of people below.<br/>Match each statement with the correct person, A-G<br/>Write the correct letter, A-G, in boxes 27-32 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F","G"],"items":[{"q":27,"text":"Creative people are receptive to the immense amounts of information that the brain has to deal with."},{"q":28,"text":"Creativity requires numerous parts of the brain to be active at the same time."},{"q":29,"text":"Creative people engage in, and are well informed about, a wide range of subjects."},{"q":30,"text":"Creative people may have unstable personalities."},{"q":31,"text":"Creative people are driven to achieve the goals they set themselves."},{"q":32,"text":"Creative people need support from others."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"Paul Torrance"},{"k":"B","t":"Mark Runco"},{"k":"C","t":"Kay Redfield Jamison"},{"k":"D","t":"Jordan Peterson"},{"k":"E","t":"Colin Martindale"},{"k":"F","t":"Guy Claxton"},{"k":"G","t":"Vera John-Steiner"}]},{"type":"rich_completion","title":"Questions 33–36","instructionsHtml":"Complete the summary below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 33-36 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Colin Martindale carried out research into the creative brain at work. For his study, volunteers had a series of {{Q33}} placed on their heads which were used to monitor brain activity while they made up stories. Martindale demonstrated that creativity consisted of {{Q34}} phases. In the first of these, the brain was mostly inactive except for {{Q35}} and this corresponds to what takes place during dreaming or relaxation. In the second phase, when the volunteers worked on their stories, however, their brains became a lot busier. Interestingly, the most creative stories were produced by those volunteers with the greatest {{Q36}} in brain activity between the two phases.","isHeading":false}]},{"type":"tfng","title":"Questions 37–40","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 3<br/>In boxes 37-40 on your answer sheet, write","items":[{"q":37,"text":"People with very high IQS are more likely to be creative than those with average IQs."},{"q":38,"text":"Society tends to value aesthetic skills highly."},{"q":39,"text":"There can be disadvantages to having a creative personality."},{"q":40,"text":"language skills are more important than spatial awareness in any form of creativity."}]}],"answerKey":{"27":{"ans":["D"],"sents":["s17","s19"],"note":"Jordan Peterson cho rằng não người sáng tạo cởi mở hơn với lượng lớn thông tin đầu vào."},"28":{"ans":["F"],"sents":["s38"],"note":"Guy Claxton nói tổng hợp sáng tạo cần nhiều vùng não hoạt động đồng thời."},"29":{"ans":["B"],"sents":["s10"],"note":"Mark Runco nêu người sáng tạo có sở thích rộng và nhiều nguồn kiến thức."},"30":{"ans":["C"],"sents":["s15"],"note":"Kay Redfield Jamison phát hiện nghệ sĩ nổi tiếng có nguy cơ cao mắc rối loạn khí sắc."},"31":{"ans":["B"],"sents":["s12"],"note":"Mark Runco mô tả người sáng tạo rất tự chủ động và quyết tâm hiện thực hóa tham vọng."},"32":{"ans":["G"],"sents":["s46","s47"],"note":"Vera John-Steiner cho rằng người sáng tạo cần mạng lưới xã hội vững mạnh và sự tin tưởng từ người khác."},"33":{"ans":["scalp electrodes"],"sents":["s22"],"note":"Tình nguyện viên được gắn mạng điện cực da đầu ('scalp electrodes') để ghi sóng não."},"34":{"ans":["inspiration"],"sents":["s23"],"note":"Martindale chia sáng tạo thành hai giai đoạn: truyền cảm hứng ('inspiration') và phát triển chi tiết."},"35":{"ans":["alpha waves"],"sents":["s26"],"note":"Trong giai đoạn đầu, hoạt động chủ đạo là sóng alpha ('alpha waves')."},"36":{"ans":["difference"],"sents":["s28"],"note":"Những người có sự khác biệt ('difference') hoạt động não lớn nhất giữa hai giai đoạn viết truyện sáng tạo nhất."},"37":{"ans":["FALSE"],"sents":["s7","s8"],"note":"Người sáng tạo thường chỉ có IQ trung bình hoặc khá; vượt qua mức nhất định không giúp sáng tạo hơn."},"38":{"ans":["NOT GIVEN"],"sents":["s10"],"note":"Bài đọc chỉ nói cá nhân sáng tạo coi trọng thẩm mỹ, không đề cập đến xã hội."},"39":{"ans":["TRUE"],"sents":["s13"],"note":"Tác giả khẳng định có thể phải trả giá khi sở hữu tính cách sáng tạo."},"40":{"ans":["NOT GIVEN"],"sents":["s34","s35"],"note":"Bài đọc không so sánh tầm quan trọng giữa kỹ năng ngôn ngữ và nhận thức không gian."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p20","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeconds":1200,"topPill":"File 28 · Practice 27 · Q27–40","kicker":"28. Emotions, Stress, Happiness & Child Development (Cảm xúc, Căng thẳng & Trẻ em) · Practice 27 · Questions 27–40 · Đáp án chờ cập nhật","title":"The psychology of new product adoption","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"John Gourville explores the reasons why consumers don't always buy new products."}]},{"label":"","sentences":[{"id":"s2","text":"An American philosopher once said, \"If a man can ... make a better mousetrap than his neighbor ... the world will make a beaten path to his door.\""},{"id":"s3","text":"If only marketing innovation was that simple."},{"id":"s4","text":"In today's marketplace, companies that successfully introduce new products are more likely to flourish than those that don’t."},{"id":"s5","text":"However, businesses spend billions of dollars making better \"mousetraps\" only to find consumers rejecting them."},{"id":"s6","text":"Studies show that new products fail at the staggering rate of between 40% and 90%."},{"id":"s7","text":"In the US packaged goods industry, for example, companies introduce 30,000 new products every year, but 70% to 90% of them stay on store shelves for less than 12 months."},{"id":"s8","text":"According to one study, 47% of the start-up companies that pioneered new products later went out of business altogether."}]},{"label":"","sentences":[{"id":"s9","text":"Experts and novices alike tend to dismiss unsuccessful innovations as bad ideas that were destined to fail."},{"id":"s10","text":"But surely that's too simple an explanation."},{"id":"s11","text":"If these innovations were so misguided, why wasn't it obvious from the outset?"},{"id":"s12","text":"Why don't consumers buy. innovative products with distinct advantages over existing ones?"},{"id":"s13","text":"To understand why new products fail we must delve into the psychology of behavior change."}]},{"label":"","sentences":[{"id":"s14","text":"Companies have long assumed that they have only to develop innovations that are objectively superior to existing products, and consumers will have sufficient incentive to purchase them."},{"id":"s15","text":"In the 1960s, communications scholar Everett Rogers called the concept \"relative advantage\" and identified it as the most critical driver of new-product adoption."},{"id":"s16","text":"Although compelling, the theory has one major flaw: it fails to capture the psychological biases that affect decision-making."},{"id":"s17","text":"In 2002, psychologist Daniel Kahneman won the Nobel Prize in economics for his research into the reasons why individuals deviate from rational economic behavior."},{"id":"s18","text":"One of the cornerstones of that research, developed with psychologist Amos Tversky, is how individuals value choices in the marketplace."},{"id":"s19","text":"Kahneman and Tversky showed that our responses to the alternatives before us have four distinct characteristics."}]},{"label":"","sentences":[{"id":"s20","text":"First, people evaluate the attractiveness of an alternative based not on its objective or actual value, but on its subjective or perceived value."},{"id":"s21","text":"Second, consumers evaluate new products relative to the products they already own."},{"id":"s22","text":"Third, people view any improvements relative to this reference point and treat all shortcomings as losses."},{"id":"s23","text":"Fourth, and most important, losses have a far greater impact on people than similarly sized gains, a phenomenon that Kahneman and Tversky called \"loss aversion\"."},{"id":"s24","text":"Loss aversion leads people to value products they already possess more than those that they don't."},{"id":"s25","text":"In other words, our desire to keep what we have is far greater than our desire to gain something new."}]},{"label":"","sentences":[{"id":"s26","text":"In a 1990 paper, behavioral economist Richard Thaler and his colleagues described a series of experiments they conducted to quantify this phenomenon."},{"id":"s27","text":"In one experiment, they gave coffee mugs to a group of people, the \"Sellers\", and asked at what price point, from 250 to $9.25, they would be willing to part with those mugs."},{"id":"s28","text":"The researchers then asked another group, the \"Choosers\", to whom they didn't give coffee mugs, to indicate whether they would choose the money or the mug at each price point."},{"id":"s29","text":"In objective terms, all the Sellers and the Choosers were in the same situation: they were choosing between a mug and a sum of money."},{"id":"s30","text":"In one trial the Sellers priced the mug at $7.12, on average, but the Choosers were willing to pay only $3.12."},{"id":"s31","text":"In another trial, the Sellers and the Choosers valued the mug at $7 and $3.50, respectively."},{"id":"s32","text":"Overall, the Sellers always demanded at least twice as much to give up the mugs as the Choosers would pay to obtain them."}]},{"label":"","sentences":[{"id":"s33","text":"In a 1989 paper, economist Jack Knetsch helped to explain why people tend to stick with what they have even if a better alternative exists, by providing a compelling demonstration of what is known as the \"status quo bias\"."},{"id":"s34","text":"Knetsch asked one group of students to choose between an attractive coffee mug and a bar of Swiss chocolate."},{"id":"s35","text":"He gave a second group the coffee mugs but later allowed each student to exchange their mugs for a chocolate bar."},{"id":"s36","text":"Finally, Knetsch gave chocolate bars to a third group then later allowed them to exchange their bars for a mug."},{"id":"s37","text":"Of the students initially given a choice, 56% chose the mug and 44% chose the chocolate bar, indicating a near even split in preferences between the two products."},{"id":"s38","text":"Logically, therefore, about half of the students to whom Knetsch gave the coffee mug should have traded for the chocolate bar and vice versa."},{"id":"s39","text":"However, in reality, only 11% of the students with mugs and 10% of those with chocolate bars wanted to exchange their products."},{"id":"s40","text":"To approximately 90% of the students, giving up what they already had seemed like a painful loss and reduced their desire to trade."}]},{"label":"","sentences":[{"id":"s41","text":"Interestingly, most people seem oblivious to the existence of the behaviors implicit in these biases."},{"id":"s42","text":"In study after study, when researchers presented people with evidence that they had irrationally overvalued what they had, they were shocked, skeptical and more than a little defensive."},{"id":"s43","text":"These behavioral tendencies are universal, but awareness of them is not."}]},{"label":"","sentences":[{"id":"s44","text":"In a perfect world, companies would know that consumers irrationally overvalue incumbent products and would take that bias into account when launching innovations."},{"id":"s45","text":"But developers are also biased - in favor of new products."},{"id":"s46","text":"Having worked on a new product for years, developers operate in a world where their innovation is the reference point."},{"id":"s47","text":"They're convinced that the product works and they are keenly aware of the shortcomings of existing alternatives."},{"id":"s48","text":"Companies call those developers \"product champions\" or \"believers\", suggesting that they have embraced a world the rest of us haven't yet."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–32","instructionsHtml":"Choose the correct answer.","items":[{"q":27,"text":"In the first paragraph, what are we told about the current US marketplace?","opts":[{"k":"A","t":"Almost half of all businesses that added new products collapse."},{"k":"B","t":"Innovations in packaged goods have the greatest chance of success."},{"k":"C","t":"It is a waste of money to invent new versions of products that already work well."},{"k":"D","t":"The least successful companies are those that concentrate on existing products."}]},{"q":28,"text":"In the second paragraph, what does the writer say about unsuccessful innovations?","opts":[{"k":"A","t":"Companies should take advice from the experts."},{"k":"B","t":"Innovations fail if companies lack business experience."},{"k":"C","t":"The failure of many innovations can be predicted from the beginning."},{"k":"D","t":"The reasons for product failure are more complex than is commonly thought."}]},{"q":29,"text":"According to the characteristics described by Kahneman and Tversky, consumers","opts":[{"k":"A","t":"compare new products with things they have bought previously."},{"k":"B","t":"value new products more than ones they currently own."},{"k":"C","t":"give up what they already have quite willingly."},{"k":"D","t":"consider price more than any other factor."}]},{"q":30,"text":"What are we told about the experiment conducted by Richard Thaler and his colleagues?","opts":[{"k":"A","t":"The Choosers had to guess the correct price of the coffee mug."},{"k":"B","t":"The Sellers valued their coffee mugs more than the Choosers did."},{"k":"C","t":"The Sellers had to persuade the Choosers to buy their coffee mugs."},{"k":"D","t":"The Choosers paid less money for their coffee mugs than the Sellers."}]},{"q":31,"text":"In Jack Knetsch's demonstration, the second group of students were:","opts":[{"k":"A","t":"given a choice of several different products at the beginning."},{"k":"B","t":"asked to choose between what they had and a new product."},{"k":"C","t":"allowed to keep both of the products they were shown."},{"k":"D","t":"forced to give back the first product they had been given."}]},{"q":32,"text":"What was the end result of Knetsch's demonstration?","opts":[{"k":"A","t":"The majority of students reacted in a logical way."},{"k":"B","t":"Most of the students preferred chocolate bars to coffee mugs."},{"k":"C","t":"Almost all of the students were unwilling to swap their products."},{"k":"D","t":"Half of the students with coffee mugs swapped them for chocolate bars."}]}]},{"type":"matching_matrix","title":"Questions 33–35","instructionsHtml":"Complete each sentence with the correct ending, A-F, below.","colHeader":"Statement / Item","letters":["B","C","D","E","F"],"items":[{"q":33,"text":"Item 33"},{"q":34,"text":". According to the first characteristic described by Kahneman and Tversky,"},{"q":35,"text":"."}],"boxTitle":"List of Options","boxItems":[{"k":"B","t":"people will always buy products that are better than those they already own."},{"k":"C","t":"the \"status quo bias\" is purely theoretical."},{"k":"D","t":"consumers have their own idea of the value of a product."},{"k":"E","t":"innovations require expensive marketing campaigns."},{"k":"F","t":"\"loss aversion\" can be measured."}]},{"type":"ynng","title":"Questions 36–40","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":36,"text":"Everett Rogers' theory explains the psychology behind the choices consumers make."},{"q":37,"text":"\"Loss aversion\" helps to explain why people fail to buy new products."},{"q":38,"text":"Developers always believe their latest product will be a success."},{"q":39,"text":"Developers waste too much time perfecting new products."},{"q":40,"text":"A product champion is a person who develops a best-selling new product."}]}],"answerKey":{"27":{"ans":["A"],"sents":["s8"],"note":"47% công ty khởi nghiệp tiên phong tung sản phẩm mới sau đó phải đóng cửa."},"28":{"ans":["D"],"sents":["s9","s10"],"note":"Đổ lỗi cho ý tưởng tồi là quá đơn giản; nguyên nhân sâu xa nằm ở tâm lý thay đổi hành vi."},"29":{"ans":["A"],"sents":["s21"],"note":"Người tiêu dùng đánh giá sản phẩm mới dựa trên sự so sánh với sản phẩm họ đã sở hữu."},"30":{"ans":["B"],"sents":["s32"],"note":"Người bán (Sellers) định giá chiếc cốc cao gấp ít nhất hai lần so với người chọn (Choosers)."},"31":{"ans":["B"],"sents":["s35"],"note":"Nhóm thứ hai được tặng cốc và sau đó có quyền đổi sang thanh sô-cô-la."},"32":{"ans":["C"],"sents":["s39","s40"],"note":"Khoảng 90% sinh viên không muốn đổi món đồ mình đang có."},"33":{"ans":["B"],"sents":["s14","s15"],"note":"Nội dung câu 33 bị khuyết trong HTML gốc (bản đề gốc nói về thuyết 'relative advantage' cho rằng người tiêu dùng sẽ luôn mua sản phẩm tốt hơn)."},"34":{"ans":["D"],"sents":["s20"],"note":"Đặc điểm đầu tiên: người tiêu dùng đánh giá sản phẩm theo giá trị chủ quan/cảm nhận riêng."},"35":{"ans":["A"],"sents":["s17"],"note":"Nội dung câu 35 và lựa chọn A bị khuyết trong HTML gốc (liên quan giải Nobel Kinh tế 2002 về hành vi mua sắm lệch khỏi dự đoán)."},"36":{"ans":["NO"],"sents":["s16"],"note":"Lý thuyết của Everett Rogers thất bại trong việc phản ánh các thiên kiến tâm lý."},"37":{"ans":["YES"],"sents":["s24","s25"],"note":"Ác cảm mất mát khiến người dùng coi trọng thứ đang có hơn thứ mới."},"38":{"ans":["YES"],"sents":["s47"],"note":"Các nhà phát triển luôn tin chắc rằng sản phẩm mới của họ hoạt động hiệu quả."},"39":{"ans":["NOT GIVEN"],"sents":["s46"],"note":"Bài đọc chỉ nói họ làm việc nhiều năm, không nói họ lãng phí thời gian để hoàn thiện."},"40":{"ans":["NO"],"sents":["s48"],"note":"'Product champion' chỉ nhà phát triển tin tưởng vào sáng tạo của mình chứ không phải người làm ra sản phẩm bán chạy nhất."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":false,"timerSeconds":1200,"topPill":"File 28 · Practice 27 · Q27–40","kicker":"28. Emotions, Stress, Happiness & Child Development (Cảm xúc, Căng thẳng & Trẻ em) · Practice 27 · Questions 27–40","title":"The psychology of new product adoption","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"John Gourville explores the reasons why consumers don't always buy new products."}]},{"label":"","sentences":[{"id":"s2","text":"An American philosopher once said, \"If a man can ... make a better mousetrap than his neighbor ... the world will make a beaten path to his door.\""},{"id":"s3","text":"If only marketing innovation was that simple."},{"id":"s4","text":"In today's marketplace, companies that successfully introduce new products are more likely to flourish than those that don’t."},{"id":"s5","text":"However, businesses spend billions of dollars making better \"mousetraps\" only to find consumers rejecting them."},{"id":"s6","text":"Studies show that new products fail at the staggering rate of between 40% and 90%."},{"id":"s7","text":"In the US packaged goods industry, for example, companies introduce 30,000 new products every year, but 70% to 90% of them stay on store shelves for less than 12 months."},{"id":"s8","text":"According to one study, 47% of the start-up companies that pioneered new products later went out of business altogether."}]},{"label":"","sentences":[{"id":"s9","text":"Experts and novices alike tend to dismiss unsuccessful innovations as bad ideas that were destined to fail."},{"id":"s10","text":"But surely that's too simple an explanation."},{"id":"s11","text":"If these innovations were so misguided, why wasn't it obvious from the outset?"},{"id":"s12","text":"Why don't consumers buy. innovative products with distinct advantages over existing ones?"},{"id":"s13","text":"To understand why new products fail we must delve into the psychology of behavior change."}]},{"label":"","sentences":[{"id":"s14","text":"Companies have long assumed that they have only to develop innovations that are objectively superior to existing products, and consumers will have sufficient incentive to purchase them."},{"id":"s15","text":"In the 1960s, communications scholar Everett Rogers called the concept \"relative advantage\" and identified it as the most critical driver of new-product adoption."},{"id":"s16","text":"Although compelling, the theory has one major flaw: it fails to capture the psychological biases that affect decision-making."},{"id":"s17","text":"In 2002, psychologist Daniel Kahneman won the Nobel Prize in economics for his research into the reasons why individuals deviate from rational economic behavior."},{"id":"s18","text":"One of the cornerstones of that research, developed with psychologist Amos Tversky, is how individuals value choices in the marketplace."},{"id":"s19","text":"Kahneman and Tversky showed that our responses to the alternatives before us have four distinct characteristics."}]},{"label":"","sentences":[{"id":"s20","text":"First, people evaluate the attractiveness of an alternative based not on its objective or actual value, but on its subjective or perceived value."},{"id":"s21","text":"Second, consumers evaluate new products relative to the products they already own."},{"id":"s22","text":"Third, people view any improvements relative to this reference point and treat all shortcomings as losses."},{"id":"s23","text":"Fourth, and most important, losses have a far greater impact on people than similarly sized gains, a phenomenon that Kahneman and Tversky called \"loss aversion\"."},{"id":"s24","text":"Loss aversion leads people to value products they already possess more than those that they don't."},{"id":"s25","text":"In other words, our desire to keep what we have is far greater than our desire to gain something new."}]},{"label":"","sentences":[{"id":"s26","text":"In a 1990 paper, behavioral economist Richard Thaler and his colleagues described a series of experiments they conducted to quantify this phenomenon."},{"id":"s27","text":"In one experiment, they gave coffee mugs to a group of people, the \"Sellers\", and asked at what price point, from 250 to $9.25, they would be willing to part with those mugs."},{"id":"s28","text":"The researchers then asked another group, the \"Choosers\", to whom they didn't give coffee mugs, to indicate whether they would choose the money or the mug at each price point."},{"id":"s29","text":"In objective terms, all the Sellers and the Choosers were in the same situation: they were choosing between a mug and a sum of money."},{"id":"s30","text":"In one trial the Sellers priced the mug at $7.12, on average, but the Choosers were willing to pay only $3.12."},{"id":"s31","text":"In another trial, the Sellers and the Choosers valued the mug at $7 and $3.50, respectively."},{"id":"s32","text":"Overall, the Sellers always demanded at least twice as much to give up the mugs as the Choosers would pay to obtain them."}]},{"label":"","sentences":[{"id":"s33","text":"In a 1989 paper, economist Jack Knetsch helped to explain why people tend to stick with what they have even if a better alternative exists, by providing a compelling demonstration of what is known as the \"status quo bias\"."},{"id":"s34","text":"Knetsch asked one group of students to choose between an attractive coffee mug and a bar of Swiss chocolate."},{"id":"s35","text":"He gave a second group the coffee mugs but later allowed each student to exchange their mugs for a chocolate bar."},{"id":"s36","text":"Finally, Knetsch gave chocolate bars to a third group then later allowed them to exchange their bars for a mug."},{"id":"s37","text":"Of the students initially given a choice, 56% chose the mug and 44% chose the chocolate bar, indicating a near even split in preferences between the two products."},{"id":"s38","text":"Logically, therefore, about half of the students to whom Knetsch gave the coffee mug should have traded for the chocolate bar and vice versa."},{"id":"s39","text":"However, in reality, only 11% of the students with mugs and 10% of those with chocolate bars wanted to exchange their products."},{"id":"s40","text":"To approximately 90% of the students, giving up what they already had seemed like a painful loss and reduced their desire to trade."}]},{"label":"","sentences":[{"id":"s41","text":"Interestingly, most people seem oblivious to the existence of the behaviors implicit in these biases."},{"id":"s42","text":"In study after study, when researchers presented people with evidence that they had irrationally overvalued what they had, they were shocked, skeptical and more than a little defensive."},{"id":"s43","text":"These behavioral tendencies are universal, but awareness of them is not."}]},{"label":"","sentences":[{"id":"s44","text":"In a perfect world, companies would know that consumers irrationally overvalue incumbent products and would take that bias into account when launching innovations."},{"id":"s45","text":"But developers are also biased - in favor of new products."},{"id":"s46","text":"Having worked on a new product for years, developers operate in a world where their innovation is the reference point."},{"id":"s47","text":"They're convinced that the product works and they are keenly aware of the shortcomings of existing alternatives."},{"id":"s48","text":"Companies call those developers \"product champions\" or \"believers\", suggesting that they have embraced a world the rest of us haven't yet."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–32","instructionsHtml":"Choose the correct answer.","items":[{"q":27,"text":"In the first paragraph, what are we told about the current US marketplace?","opts":[{"k":"A","t":"Almost half of all businesses that added new products collapse."},{"k":"B","t":"Innovations in packaged goods have the greatest chance of success."},{"k":"C","t":"It is a waste of money to invent new versions of products that already work well."},{"k":"D","t":"The least successful companies are those that concentrate on existing products."}]},{"q":28,"text":"In the second paragraph, what does the writer say about unsuccessful innovations?","opts":[{"k":"A","t":"Companies should take advice from the experts."},{"k":"B","t":"Innovations fail if companies lack business experience."},{"k":"C","t":"The failure of many innovations can be predicted from the beginning."},{"k":"D","t":"The reasons for product failure are more complex than is commonly thought."}]},{"q":29,"text":"According to the characteristics described by Kahneman and Tversky, consumers","opts":[{"k":"A","t":"compare new products with things they have bought previously."},{"k":"B","t":"value new products more than ones they currently own."},{"k":"C","t":"give up what they already have quite willingly."},{"k":"D","t":"consider price more than any other factor."}]},{"q":30,"text":"What are we told about the experiment conducted by Richard Thaler and his colleagues?","opts":[{"k":"A","t":"The Choosers had to guess the correct price of the coffee mug."},{"k":"B","t":"The Sellers valued their coffee mugs more than the Choosers did."},{"k":"C","t":"The Sellers had to persuade the Choosers to buy their coffee mugs."},{"k":"D","t":"The Choosers paid less money for their coffee mugs than the Sellers."}]},{"q":31,"text":"In Jack Knetsch's demonstration, the second group of students were:","opts":[{"k":"A","t":"given a choice of several different products at the beginning."},{"k":"B","t":"asked to choose between what they had and a new product."},{"k":"C","t":"allowed to keep both of the products they were shown."},{"k":"D","t":"forced to give back the first product they had been given."}]},{"q":32,"text":"What was the end result of Knetsch's demonstration?","opts":[{"k":"A","t":"The majority of students reacted in a logical way."},{"k":"B","t":"Most of the students preferred chocolate bars to coffee mugs."},{"k":"C","t":"Almost all of the students were unwilling to swap their products."},{"k":"D","t":"Half of the students with coffee mugs swapped them for chocolate bars."}]}]},{"type":"matching_matrix","title":"Questions 33–35","instructionsHtml":"Complete each sentence with the correct ending, A-F, below.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F"],"items":[{"q":33,"text":"The theory of relative advantage is based on the assumption that"},{"q":34,"text":"The 2002 Nobel Prize for economics was awarded for a study that explained why"},{"q":35,"text":"According to the first characteristic described by Kahneman and Tversky"}],"boxTitle":"List of Options","boxItems":[{"k":"A","t":"consumers do not follow expected purchasing patterns."},{"k":"B","t":"people will always buy products that are better than those they already own."},{"k":"C","t":"the \"status quo bias\" is purely theoretical."},{"k":"D","t":"consumers have their own idea of the value of a product."},{"k":"E","t":"innovations require expensive marketing campaigns."},{"k":"F","t":"\"loss aversion\" can be measured."}]},{"type":"ynng","title":"Questions 36–40","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":36,"text":"Everett Rogers' theory explains the psychology behind the choices consumers make."},{"q":37,"text":"\"Loss aversion\" helps to explain why people fail to buy new products."},{"q":38,"text":"Developers always believe their latest product will be a success."},{"q":39,"text":"Developers waste too much time perfecting new products."},{"q":40,"text":"A product champion is a person who develops a best-selling new product."}]}],"answerKey":{"27":{"ans":["A"],"sents":["s8"],"note":"47% công ty khởi nghiệp tiên phong tung sản phẩm mới sau đó phải đóng cửa."},"28":{"ans":["D"],"sents":["s9","s10"],"note":"Đổ lỗi cho ý tưởng tồi là quá đơn giản; nguyên nhân sâu xa nằm ở tâm lý thay đổi hành vi."},"29":{"ans":["A"],"sents":["s21"],"note":"Người tiêu dùng đánh giá sản phẩm mới dựa trên sự so sánh với sản phẩm họ đã sở hữu."},"30":{"ans":["B"],"sents":["s32"],"note":"Người bán (Sellers) định giá chiếc cốc cao gấp ít nhất hai lần so với người chọn (Choosers)."},"31":{"ans":["B"],"sents":["s35"],"note":"Nhóm thứ hai được tặng cốc và sau đó có quyền đổi sang thanh sô-cô-la."},"32":{"ans":["C"],"sents":["s39","s40"],"note":"Khoảng 90% sinh viên không muốn đổi món đồ mình đang có."},"33":{"ans":["B"],"sents":["s14","s15"],"note":"Nội dung câu 33 bị khuyết trong HTML gốc (bản đề gốc nói về thuyết 'relative advantage' cho rằng người tiêu dùng sẽ luôn mua sản phẩm tốt hơn)."},"34":{"ans":["A"],"sents":["s17"],"note":"Giải Nobel Kinh tế 2002 trao cho nghiên cứu lý giải vì sao người tiêu dùng không tuân theo các khuôn mẫu mua sắm như dự đoán."},"35":{"ans":["D"],"sents":["s20"],"note":"Đặc điểm đầu tiên: người tiêu dùng đánh giá sản phẩm theo giá trị chủ quan/cảm nhận riêng."},"36":{"ans":["NO"],"sents":["s16"],"note":"Lý thuyết của Everett Rogers thất bại trong việc phản ánh các thiên kiến tâm lý."},"37":{"ans":["YES"],"sents":["s24","s25"],"note":"Ác cảm mất mát khiến người dùng coi trọng thứ đang có hơn thứ mới."},"38":{"ans":["YES"],"sents":["s47"],"note":"Các nhà phát triển luôn tin chắc rằng sản phẩm mới của họ hoạt động hiệu quả."},"39":{"ans":["NOT GIVEN"],"sents":["s46"],"note":"Bài đọc chỉ nói họ làm việc nhiều năm, không nói họ lãng phí thời gian để hoàn thiện."},"40":{"ans":["NO"],"sents":["s48"],"note":"'Product champion' chỉ nhà phát triển tin tưởng vào sáng tạo của mình chứ không phải người làm ra sản phẩm bán chạy nhất."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p27","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

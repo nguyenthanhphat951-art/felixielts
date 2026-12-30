@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeconds":1200,"topPill":"File 26 · Practice 6 · Q27–40","kicker":"26. Computing, AI & Digital Technology (Tin học, AI & Công nghệ số) · Practice 6 · Questions 27–40 · Đáp án chờ cập nhật","title":"Robots and us","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Three leaders in their fields answer questions about our relationships with robot"}]},{"label":"","sentences":[{"id":"s2","text":"When asked ‘Should robots be used to colonise other planets?’, cosmology and astrophysics Professor Martin Rees said he believed the solar system would be mapped by robotic craft by the end of the century."},{"id":"s3","text":"‘The next step would be mining of asteroids, enabl ing fabrication of large structures in space without having to bring all the raw materials from Earth…."},{"id":"s4","text":"I think this is more realistic and benign than the … “terraforming”* of planets.’"},{"id":"s5","text":"He maintains that colonised planets ‘should be preserved with a status that is analogous to Antarctica here on Earth.’"},{"id":"s6","text":"On the question of using robots to colonise other planets and exploit mineral resources, engineering Professor Daniel Wolpert replied, ‘I don’t see a pressing need to colonise other planets unless we can bring [these] resources back to Earth."},{"id":"s7","text":"The vast majority of Earth is currently inaccessible to us."},{"id":"s8","text":"Using robots to gather resources nearer to home would seem to be a better use of our robotic tools.’"}]},{"label":"","sentences":[{"id":"s9","text":"Meanwhile, for anthropology Professor Kathleen Richardson, the idea of ‘colonisation’ of other planets seemed morally dubious: ‘I think whether we do something on Earth or on Mars we should always do it in the spirit of a genuine interest in “the Other”, n ot to impose a particular model, but to meet “the Other”.”"}]},{"label":"","sentences":[{"id":"s10","text":"In response to the second question, ‘How soon will machine intelligence outstrip human intelligence?’, Rees mentions robots that are advanced enough to beat humans at chess, but then goes on to say, ‘Robots are still limited in their ability to sense their environment: they can’t yet recognise and move the pieces on a real chessboard as cleverly as a child can."},{"id":"s11","text":"Later this century, however, their more advanced successors may relate to their surroundings, and to people, as adeptly as we do."},{"id":"s12","text":"Moral questions th en arise. … Should we feel guilty about exploiting [sophisticated robots]?"},{"id":"s13","text":"Should we fret if they are underemployed, frustrated, or bored?’"}]},{"label":"","sentences":[{"id":"s14","text":"Wolpert’s response to the question about machine intelligence outstripping human intelligence was this: ‘In a limited sense it already has."},{"id":"s15","text":"Machines can already navigate, remember and search for items with an ability that far outstrips humans."},{"id":"s16","text":"However, there is no machine that can identify visual objects or speech with the reliability and flexibility of humans…."},{"id":"s17","text":"Expecting a machine close to the creative intelligence of a human within the next 50 years would be highly ambitious.’"}]},{"label":"","sentences":[{"id":"s18","text":"Richardson believes that our fear of machines becoming too advanced has more to do with human nature than anything intrinsic to the machines themselves."},{"id":"s19","text":"In her view, it stems from humans’ tendency to personify inanimate objects: we create machines based on representations of ourselves, imagine that machines think and behave as we do, and therefore see them as an autonomous threat."},{"id":"s20","text":"‘One of the consequences of thinking that the problem lies with machines is that we tend to imagine they are greater and more powerful than they really are and subsequently they become so.’"}]},{"label":"","sentences":[{"id":"s21","text":"This led on to the third question, ‘Should we be scared by advances in artificial intelligence?’"},{"id":"s22","text":"To this question, Rees replied, ‘Those who should be worried are the futurologists who believe in the socalled “singularity”.** … And another worry is that we are increasingly dependent on computer networks, and that these could behave like a single “brain” with a mind of its own, and with goals that may be contrary to human welfare."},{"id":"s23","text":"I think we should ensure that robots remain as no more than “idiot savants” lacking the capacity to outwit us, even though they may greatly surpass us in the ability to calculate and process information.’"}]},{"label":"","sentences":[{"id":"s24","text":"Wolpert’s response was to say that we have already seen the damaging effects of artificial intelligence in the form of computer viruses."},{"id":"s25","text":"‘But in this case,’ he says, ‘the real intelligence is the malicious designer."},{"id":"s26","text":"Critically, the benefits of computers outweigh the damage that computer viruses cause."},{"id":"s27","text":"Similarly, while there may be misuses of robotics in the near future, the benefits that they will bring are likely to outweigh these negative aspects.’"}]},{"label":"","sentences":[{"id":"s28","text":"Richardson’s response to this question was this: ‘We need to ask why fears of artificial intelligence and robots persist; none have in fact risen up and challenged human supremacy.’"},{"id":"s29","text":"She believes that as robots have never shown themselves to be a threat to humans, it seems unlikely that they ever will."},{"id":"s30","text":"In fact, she went on, ‘Not all fear [robots]; many people welcome machine intelligence.’"}]},{"label":"","sentences":[{"id":"s31","text":"In answer to the fourth question, What can science fiction tell us about robotics?’, Rees replied, ‘I sometimes advise students that it’s better to read first-rate science fiction than second-rate science more stimulating, and perhaps no more likely to be wrong.’"}]},{"label":"","sentences":[{"id":"s32","text":"As his response, Wolpert commented, ‘Science fiction has often been remarkable at predicting the future."},{"id":"s33","text":"Science fiction has painted a vivid spectrum of possible futures, from cute and helpful robots to dystopian robotic societies."},{"id":"s34","text":"Interestingly, almost no science fiction envisages a future without robots.’"}]},{"label":"","sentences":[{"id":"s35","text":"Finally, on the question of science fiction, Richardson pointed out that in modern society, people tend to think there is reality on the one hand, and fiction and fantasy on the other."},{"id":"s36","text":"She then explained that the division did not always exist, and that scientists and technologists made this separation because they wanted to carve out the sphere of their work."},{"id":"s37","text":"‘But the divide is not so clear cut, and that is why the worlds seem to collide at times,’ she said."},{"id":"s38","text":"‘In some cases, we need to bring these different understandings together to get a whole perspective."},{"id":"s39","text":"Perhaps then, we won’t be so frightened that something we create as a copy of ourselves will be a [threat] to us.’"}]},{"label":"","sentences":[{"id":"s40","text":"*terraforming: modifying a planet’s atmosphere to suit human needs ** singularity: the point when robots will be able to start creating ever more sophisticated versions of themselves"}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–33","instructionsHtml":"Look at the following statements (27-33) and the list of experts below.<br/>Match each statement with the correct expert, A, B or C.<br/>Write the correct letter in boxes 27 – 33 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C"],"items":[{"q":27,"text":"For our own safety, humans will need to restrict the abilities of robots."},{"q":28,"text":"The risk of robots harming us is less serious than humans believe it to be."},{"q":29,"text":"It will take many decades for robot intelligence to be as imaginative as human intelligence."},{"q":30,"text":"We may have to start considering whether we are treating robots fairly."},{"q":31,"text":"Robots are probably of more help to us on Earth than in space."},{"q":32,"text":"The ideas in high-quality science fiction may prove to be just as accurate as those found in the work of mediocre scientists."},{"q":33,"text":"There are those who look forward to robots developing greater intelligence."}],"boxTitle":"List of Experts","boxItems":[{"k":"A","t":"Martin Rees"},{"k":"B","t":"Daniel Wolpert"},{"k":"C","t":"Kathleen Richardson"}]},{"type":"matching_matrix","title":"Questions 34–36","instructionsHtml":"Complete each sentence with the correct ending, A – D , below.<br/>Write the correct letter, A – D , in boxes 34 – 36 on your answer sheet.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":34,"text":"Richardson and Rees express similar views regarding the ethical aspect of"},{"q":35,"text":"Rees and Wolpert share an opinion about the extent of"},{"q":36,"text":"Wolpert disagrees with Richardson on the question of"}],"boxTitle":"List of Options","boxItems":[{"k":"A","t":"robots to explore outer space."},{"k":"B","t":"advances made in machine intelligence so far."},{"k":"C","t":"changes made to other planets for our own benefit."},{"k":"D","t":"the harm already done by artificial intelligence."}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 37 – 40 on your answer sheet.","items":[{"q":37,"text":"What point does Richardson make about fear of machines?","opts":[{"k":"A","t":"It has grown alongside the development of ever more advanced robots."},{"k":"B","t":"It is the result of our inclination to attribute human characteristics to non-human entities."},{"k":"C","t":"It has its origins in basic misunderstandings about how inanimate objects function."},{"k":"D","t":"It demonstrates a key difference between human intelligence and machine intelligence."}]},{"q":38,"text":"What potential advance does Rees see as a cause for concern?","opts":[{"k":"A","t":"robots outnumbering people"},{"k":"B","t":"robots having abilities which humans do not"},{"k":"C","t":"artificial intelligence developing independent thought"},{"k":"D","t":"artificial intelligence taking over every aspect of our lives"}]},{"q":39,"text":"What does Wolpert emphasise in his response to the question about science fiction?","opts":[{"k":"A","t":"how science fiction influences our attitudes to robots"},{"k":"B","t":"how fundamental robots are to the science fiction genre"},{"k":"C","t":"how the image of robots in science fiction has changed over time"},{"k":"D","t":"how reactions to similar portrayals of robots in science fiction may vary"}]},{"q":40,"text":"What is Richardson doing in her comment about reality and fantasy?","opts":[{"k":"A","t":"warning people not to confuse one with the other"},{"k":"B","t":"outlining ways in which one has impacted on the other"},{"k":"C","t":"recommending a change of approach in how people view them"},{"k":"D","t":"explaining why scientists have a different perspective on them from other people"}]}]}],"answerKey":{"27":{"ans":["A"],"sents":["s23"],"note":"Rees cho rằng nên giữ robot ở mức không có khả năng đánh bại trí tuệ con người."},"28":{"ans":["C"],"sents":["s28","s29"],"note":"Richardson thấy robot chưa từng là mối đe dọa và khó có thể trở thành mối đe dọa."},"29":{"ans":["B"],"sents":["s17"],"note":"Wolpert nói kỳ vọng robot có trí tuệ sáng tạo như người trong 50 năm tới là quá tham vọng."},"30":{"ans":["A"],"sents":["s12","s13"],"note":"Rees nêu câu hỏi đạo đức về việc liệu có nên bóc lột robot tinh vi hay không."},"31":{"ans":["B"],"sents":["s7","s8"],"note":"Wolpert thấy dùng robot khai thác tài nguyên ngay trên Trái Đất hữu ích hơn."},"32":{"ans":["A"],"sents":["s31"],"note":"Rees khuyên đọc khoa học viễn tưởng hạng nhất hơn là khoa học hạng hai."},"33":{"ans":["C"],"sents":["s30"],"note":"Richardson nói nhiều người hoan nghênh trí tuệ máy móc chứ không chỉ sợ hãi."},"34":{"ans":["C"],"sents":["s4","s5","s9"],"note":"Cả Rees và Richardson đều thận trọng trước việc cải tạo/thuộc địa hóa hành tinh khác."},"35":{"ans":["B"],"sents":["s10","s16"],"note":"Cả hai đều cho rằng robot hiện vẫn còn hạn chế trong nhận diện và cảm nhận."},"36":{"ans":["D"],"sents":["s24","s28","s29"],"note":"Wolpert nói đã có tác hại qua virus máy tính, còn Richardson nói chưa từng có mối đe dọa nào."},"37":{"ans":["B"],"sents":["s19"],"note":"Nỗi sợ bắt nguồn từ xu hướng nhân cách hóa các đồ vật vô tri của con người."},"38":{"ans":["C"],"sents":["s22"],"note":"Rees lo ngại mạng máy tính hoạt động như bộ não có tư duy độc lập trái lợi ích người."},"39":{"ans":["B"],"sents":["s34"],"note":"Wolpert nhấn mạnh hầu như không tác phẩm viễn tưởng nào thiếu vắng robot."},"40":{"ans":["C"],"sents":["s38"],"note":"Bà khuyến nghị kết hợp hai góc nhìn thực tế và hư cấu để có cái nhìn toàn diện."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":false,"timerSeconds":1200,"topPill":"File 26 · Practice 6 · Q27–40","kicker":"26. Computing, AI & Digital Technology (Tin học, AI & Công nghệ số) · Practice 6 · Questions 27–40","title":"Robots and us","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Three leaders in their fields answer questions about our relationships with robot"}]},{"label":"","sentences":[{"id":"s2","text":"When asked ‘Should robots be used to colonise other planets?’, cosmology and astrophysics Professor Martin Rees said he believed the solar system would be mapped by robotic craft by the end of the century."},{"id":"s3","text":"‘The next step would be mining of asteroids, enabl ing fabrication of large structures in space without having to bring all the raw materials from Earth…."},{"id":"s4","text":"I think this is more realistic and benign than the … “terraforming”* of planets.’"},{"id":"s5","text":"He maintains that colonised planets ‘should be preserved with a status that is analogous to Antarctica here on Earth.’"},{"id":"s6","text":"On the question of using robots to colonise other planets and exploit mineral resources, engineering Professor Daniel Wolpert replied, ‘I don’t see a pressing need to colonise other planets unless we can bring [these] resources back to Earth."},{"id":"s7","text":"The vast majority of Earth is currently inaccessible to us."},{"id":"s8","text":"Using robots to gather resources nearer to home would seem to be a better use of our robotic tools.’"}]},{"label":"","sentences":[{"id":"s9","text":"Meanwhile, for anthropology Professor Kathleen Richardson, the idea of ‘colonisation’ of other planets seemed morally dubious: ‘I think whether we do something on Earth or on Mars we should always do it in the spirit of a genuine interest in “the Other”, n ot to impose a particular model, but to meet “the Other”.”"}]},{"label":"","sentences":[{"id":"s10","text":"In response to the second question, ‘How soon will machine intelligence outstrip human intelligence?’, Rees mentions robots that are advanced enough to beat humans at chess, but then goes on to say, ‘Robots are still limited in their ability to sense their environment: they can’t yet recognise and move the pieces on a real chessboard as cleverly as a child can."},{"id":"s11","text":"Later this century, however, their more advanced successors may relate to their surroundings, and to people, as adeptly as we do."},{"id":"s12","text":"Moral questions th en arise. … Should we feel guilty about exploiting [sophisticated robots]?"},{"id":"s13","text":"Should we fret if they are underemployed, frustrated, or bored?’"}]},{"label":"","sentences":[{"id":"s14","text":"Wolpert’s response to the question about machine intelligence outstripping human intelligence was this: ‘In a limited sense it already has."},{"id":"s15","text":"Machines can already navigate, remember and search for items with an ability that far outstrips humans."},{"id":"s16","text":"However, there is no machine that can identify visual objects or speech with the reliability and flexibility of humans…."},{"id":"s17","text":"Expecting a machine close to the creative intelligence of a human within the next 50 years would be highly ambitious.’"}]},{"label":"","sentences":[{"id":"s18","text":"Richardson believes that our fear of machines becoming too advanced has more to do with human nature than anything intrinsic to the machines themselves."},{"id":"s19","text":"In her view, it stems from humans’ tendency to personify inanimate objects: we create machines based on representations of ourselves, imagine that machines think and behave as we do, and therefore see them as an autonomous threat."},{"id":"s20","text":"‘One of the consequences of thinking that the problem lies with machines is that we tend to imagine they are greater and more powerful than they really are and subsequently they become so.’"}]},{"label":"","sentences":[{"id":"s21","text":"This led on to the third question, ‘Should we be scared by advances in artificial intelligence?’"},{"id":"s22","text":"To this question, Rees replied, ‘Those who should be worried are the futurologists who believe in the socalled “singularity”.** … And another worry is that we are increasingly dependent on computer networks, and that these could behave like a single “brain” with a mind of its own, and with goals that may be contrary to human welfare."},{"id":"s23","text":"I think we should ensure that robots remain as no more than “idiot savants” lacking the capacity to outwit us, even though they may greatly surpass us in the ability to calculate and process information.’"}]},{"label":"","sentences":[{"id":"s24","text":"Wolpert’s response was to say that we have already seen the damaging effects of artificial intelligence in the form of computer viruses."},{"id":"s25","text":"‘But in this case,’ he says, ‘the real intelligence is the malicious designer."},{"id":"s26","text":"Critically, the benefits of computers outweigh the damage that computer viruses cause."},{"id":"s27","text":"Similarly, while there may be misuses of robotics in the near future, the benefits that they will bring are likely to outweigh these negative aspects.’"}]},{"label":"","sentences":[{"id":"s28","text":"Richardson’s response to this question was this: ‘We need to ask why fears of artificial intelligence and robots persist; none have in fact risen up and challenged human supremacy.’"},{"id":"s29","text":"She believes that as robots have never shown themselves to be a threat to humans, it seems unlikely that they ever will."},{"id":"s30","text":"In fact, she went on, ‘Not all fear [robots]; many people welcome machine intelligence.’"}]},{"label":"","sentences":[{"id":"s31","text":"In answer to the fourth question, What can science fiction tell us about robotics?’, Rees replied, ‘I sometimes advise students that it’s better to read first-rate science fiction than second-rate science more stimulating, and perhaps no more likely to be wrong.’"}]},{"label":"","sentences":[{"id":"s32","text":"As his response, Wolpert commented, ‘Science fiction has often been remarkable at predicting the future."},{"id":"s33","text":"Science fiction has painted a vivid spectrum of possible futures, from cute and helpful robots to dystopian robotic societies."},{"id":"s34","text":"Interestingly, almost no science fiction envisages a future without robots.’"}]},{"label":"","sentences":[{"id":"s35","text":"Finally, on the question of science fiction, Richardson pointed out that in modern society, people tend to think there is reality on the one hand, and fiction and fantasy on the other."},{"id":"s36","text":"She then explained that the division did not always exist, and that scientists and technologists made this separation because they wanted to carve out the sphere of their work."},{"id":"s37","text":"‘But the divide is not so clear cut, and that is why the worlds seem to collide at times,’ she said."},{"id":"s38","text":"‘In some cases, we need to bring these different understandings together to get a whole perspective."},{"id":"s39","text":"Perhaps then, we won’t be so frightened that something we create as a copy of ourselves will be a [threat] to us.’"}]},{"label":"","sentences":[{"id":"s40","text":"*terraforming: modifying a planet’s atmosphere to suit human needs ** singularity: the point when robots will be able to start creating ever more sophisticated versions of themselves"}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"matching_matrix","title":"Questions 27–33","instructionsHtml":"Look at the following statements (27-33) and the list of experts below.<br/>Match each statement with the correct expert, A, B or C.<br/>Write the correct letter in boxes 27 – 33 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C"],"items":[{"q":27,"text":"For our own safety, humans will need to restrict the abilities of robots."},{"q":28,"text":"The risk of robots harming us is less serious than humans believe it to be."},{"q":29,"text":"It will take many decades for robot intelligence to be as imaginative as human intelligence."},{"q":30,"text":"We may have to start considering whether we are treating robots fairly."},{"q":31,"text":"Robots are probably of more help to us on Earth than in space."},{"q":32,"text":"The ideas in high-quality science fiction may prove to be just as accurate as those found in the work of mediocre scientists."},{"q":33,"text":"There are those who look forward to robots developing greater intelligence."}],"boxTitle":"List of Experts","boxItems":[{"k":"A","t":"Martin Rees"},{"k":"B","t":"Daniel Wolpert"},{"k":"C","t":"Kathleen Richardson"}]},{"type":"matching_matrix","title":"Questions 34–36","instructionsHtml":"Complete each sentence with the correct ending, A – D , below.<br/>Write the correct letter, A – D , in boxes 34 – 36 on your answer sheet.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":34,"text":"Richardson and Rees express similar views regarding the ethical aspect of"},{"q":35,"text":"Rees and Wolpert share an opinion about the extent of"},{"q":36,"text":"Wolpert disagrees with Richardson on the question of"}],"boxTitle":"List of Options","boxItems":[{"k":"A","t":"robots to explore outer space."},{"k":"B","t":"advances made in machine intelligence so far."},{"k":"C","t":"changes made to other planets for our own benefit."},{"k":"D","t":"the harm already done by artificial intelligence."}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 37 – 40 on your answer sheet.","items":[{"q":37,"text":"What point does Richardson make about fear of machines?","opts":[{"k":"A","t":"It has grown alongside the development of ever more advanced robots."},{"k":"B","t":"It is the result of our inclination to attribute human characteristics to non-human entities."},{"k":"C","t":"It has its origins in basic misunderstandings about how inanimate objects function."},{"k":"D","t":"It demonstrates a key difference between human intelligence and machine intelligence."}]},{"q":38,"text":"What potential advance does Rees see as a cause for concern?","opts":[{"k":"A","t":"robots outnumbering people"},{"k":"B","t":"robots having abilities which humans do not"},{"k":"C","t":"artificial intelligence developing independent thought"},{"k":"D","t":"artificial intelligence taking over every aspect of our lives"}]},{"q":39,"text":"What does Wolpert emphasise in his response to the question about science fiction?","opts":[{"k":"A","t":"how science fiction influences our attitudes to robots"},{"k":"B","t":"how fundamental robots are to the science fiction genre"},{"k":"C","t":"how the image of robots in science fiction has changed over time"},{"k":"D","t":"how reactions to similar portrayals of robots in science fiction may vary"}]},{"q":40,"text":"What is Richardson doing in her comment about reality and fantasy?","opts":[{"k":"A","t":"warning people not to confuse one with the other"},{"k":"B","t":"outlining ways in which one has impacted on the other"},{"k":"C","t":"recommending a change of approach in how people view them"},{"k":"D","t":"explaining why scientists have a different perspective on them from other people"}]}]}],"answerKey":{"27":{"ans":["A"],"sents":["s23"],"note":"Rees cho rằng nên giữ robot ở mức không có khả năng đánh bại trí tuệ con người."},"28":{"ans":["C"],"sents":["s28","s29"],"note":"Richardson thấy robot chưa từng là mối đe dọa và khó có thể trở thành mối đe dọa."},"29":{"ans":["B"],"sents":["s17"],"note":"Wolpert nói kỳ vọng robot có trí tuệ sáng tạo như người trong 50 năm tới là quá tham vọng."},"30":{"ans":["A"],"sents":["s12","s13"],"note":"Rees nêu câu hỏi đạo đức về việc liệu có nên bóc lột robot tinh vi hay không."},"31":{"ans":["B"],"sents":["s7","s8"],"note":"Wolpert thấy dùng robot khai thác tài nguyên ngay trên Trái Đất hữu ích hơn."},"32":{"ans":["A"],"sents":["s31"],"note":"Rees khuyên đọc khoa học viễn tưởng hạng nhất hơn là khoa học hạng hai."},"33":{"ans":["C"],"sents":["s30"],"note":"Richardson nói nhiều người hoan nghênh trí tuệ máy móc chứ không chỉ sợ hãi."},"34":{"ans":["C"],"sents":["s4","s5","s9"],"note":"Cả Rees và Richardson đều thận trọng trước việc cải tạo/thuộc địa hóa hành tinh khác."},"35":{"ans":["B"],"sents":["s10","s16"],"note":"Cả hai đều cho rằng robot hiện vẫn còn hạn chế trong nhận diện và cảm nhận."},"36":{"ans":["D"],"sents":["s24","s28","s29"],"note":"Wolpert nói đã có tác hại qua virus máy tính, còn Richardson nói chưa từng có mối đe dọa nào."},"37":{"ans":["B"],"sents":["s19"],"note":"Nỗi sợ bắt nguồn từ xu hướng nhân cách hóa các đồ vật vô tri của con người."},"38":{"ans":["C"],"sents":["s22"],"note":"Rees lo ngại mạng máy tính hoạt động như bộ não có tư duy độc lập trái lợi ích người."},"39":{"ans":["B"],"sents":["s34"],"note":"Wolpert nhấn mạnh hầu như không tác phẩm viễn tưởng nào thiếu vắng robot."},"40":{"ans":["C"],"sents":["s38"],"note":"Bà khuyến nghị kết hợp hai góc nhìn thực tế và hư cấu để có cái nhìn toàn diện."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p06","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

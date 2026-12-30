@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeconds":1200,"topPill":"File 23 · Practice 1 · Q1–13","kicker":"23. Language, Linguistics & Communication (Ngôn ngữ học & Giao tiếp) · Practice 1 · Questions 1–13 · Đáp án chờ cập nhật","title":"An important language development","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Cuneiform, the world's first known system of handwriting, originated some 6,000 years ago in Sumer in what is now southern Iraq."},{"id":"s2","text":"It was most often inscribed on palm-sized, rectangular clay tablets measuring several centimetres across, although occasionally, larger tablets or cylinders were used."},{"id":"s3","text":"Clay was an excellent medium for writing."},{"id":"s4","text":"Other surfaces which have been employed—for example, parchment, papyrus and paper—are not long-lasting and are easily destroyed by fire and water."},{"id":"s5","text":"But clay has proved to be resistant to those particular kinds of damage."}]},{"label":"","sentences":[{"id":"s6","text":"The word cuneiform actually refers to the marks or signs inscribed in the clay."},{"id":"s7","text":"The original cuneiform signs consisted of a series of lines—triangular, vertical, diagonal and horizontal."},{"id":"s8","text":"Sumerian writers would impress these lines into the wet clay with a stylus—a long, thin, pointed instrument which looked somewhat like a pen."},{"id":"s9","text":"Oddly, the signs were often almost too small to see with the naked eye."},{"id":"s10","text":"Cuneiform signs were used for the writing of at least a dozen languages."},{"id":"s11","text":"This is similar to how the Latin alphabet is used today for writing English, French, Spanish and German, for example."}]},{"label":"","sentences":[{"id":"s12","text":"Before the development of cuneiform, tokens were used by the Sumerians to record certain information."},{"id":"s13","text":"For example, they might take small stones and use them as tokens or representations of something else, like a goat."},{"id":"s14","text":"A number of tokens, then, might mean a herd of goats."},{"id":"s15","text":"These tokens might then be placed in a cloth container and provided to a buyer as a receipt for a transaction, perhaps five tokens for five animals."},{"id":"s16","text":"It was not that different from what we do today when we buy some bread and the clerk gives us back a piece of paper with numbers on it to confirm the exchange."}]},{"label":"","sentences":[{"id":"s17","text":"By the 4th century BCE, the Sumerians had adapted this system to a form of writing."},{"id":"s18","text":"They began putting tokens in a container resembling an envelope, and now made of clay instead of cloth."},{"id":"s19","text":"They then stamped the outside to indicate the number and type of tokens inside."},{"id":"s20","text":"A person could then “read” what was stamped on the container and know what was inside."}]},{"label":"","sentences":[{"id":"s21","text":"Gradually, Sumerians developed symbols for words."},{"id":"s22","text":"When first developed, each symbol looked like the concrete thing it represented."},{"id":"s23","text":"For example, an image which resembled the drawing of a sheep meant just that."},{"id":"s24","text":"Then another level of abstraction was introduced when symbols were developed for intangible ideas such as female, hot or God."},{"id":"s25","text":"Cuneiform, in other words, evolved from a way used primarily to track and store information into a way to represent the world symbolically."},{"id":"s26","text":"Over the centuries, the marks became ever more abstract, finally evolving into signs that looked nothing like what they referred to, just as the letters “h-o-u-s-e” have no visual connection to the place we live in."},{"id":"s27","text":"At this last stage in the evolution of cuneiform, the signs took the form of triangles, which became common cuneiform signs."}]},{"label":"","sentences":[{"id":"s28","text":"As the marks became more abstract, the system became more efficient because there were fewer marks a reader needed to learn."},{"id":"s29","text":"But cuneiform also became more complex because society itself was becoming more complex, so there were more ideas and concepts that needed to be expressed."},{"id":"s30","text":"However, most linguists and historians agree cuneiform developed primarily as a tool for accounting."},{"id":"s31","text":"Of the cuneiform tablets that have been discovered, excavated and translated, about 75 percent contain this type of practical information, rather than artistic or imaginative work."}]},{"label":"","sentences":[{"id":"s32","text":"Cuneiform writing was used for thousands of years, but it eventually ceased to be used in everyday life."},{"id":"s33","text":"In fact, it died out and remained unintelligible for almost 2,000 years."},{"id":"s34","text":"In the late 19th century, a British army officer, Henry Rawlinson, discovered cuneiform inscriptions which had been carved in the surface of rocks in the Behistun mountains in what is present-day Iran."},{"id":"s35","text":"Rawlinson made impressions of the marks on large pieces of paper, as he balanced dangerously on the surrounding rocks."}]},{"label":"","sentences":[{"id":"s36","text":"Rawlinson took his copies home to Britain and studied them for years to determine what each line stood for, and what each group of symbols meant."},{"id":"s37","text":"He found that in the writing on those particular rocks every word was repeated three times in three languages: Old Persian, Elamite and Babylonian."},{"id":"s38","text":"Since the meanings in these languages were already known to linguists, he could thus translate the cuneiform."},{"id":"s39","text":"Eventually, he fully decoded the cuneiform marks and he discovered that they described the life of Darius, a king of the Persian Empire in the 5th century BCE."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–5 on your answer sheet, write:","items":[{"q":1,"text":"Cuneiform tablets were produced in different shapes and sizes."},{"q":2,"text":"When Sumerian writers marked on the clay tablets, the tablets were dry."},{"q":3,"text":"Cuneiform was often difficult to read because of its size."},{"q":4,"text":"A number of languages adopted cuneiform."},{"q":5,"text":"Cuneiform signs can be found in some modern alphabets."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 6–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The development and translation of cuneiform","isHeading":true},{"text":"Before cuneiform","isHeading":true},{"text":"tokens, for example, {{Q6}} were often used","isHeading":false},{"text":"the first tokens were kept in containers made of {{Q7}}","isHeading":false},{"text":"tokens were used as a {{Q8}} to give when selling something","isHeading":false},{"text":"By 4th century BCE","isHeading":true},{"text":"tokens were put in a container that looked like a clay {{Q9}}","isHeading":false},{"text":"Complex, abstract symbols developed","isHeading":true},{"text":"at first, signs looked like what they indicated, e.g. {{Q10}}","isHeading":false},{"text":"then signs became more abstract","isHeading":true},{"text":"eventually, cuneiform signs shaped like {{Q11}} were developed","isHeading":false},{"text":"according to experts, cuneiform was mainly used for {{Q12}}","isHeading":false},{"text":"19th-century translation of cuneiform inscriptions by Henry Rawlinson","isHeading":true},{"text":"Rawlinson found cuneiform inscriptions in the Behistun mountains","isHeading":true},{"text":"Rawlinson copied inscriptions onto {{Q13}}","isHeading":false},{"text":"Rawlinson realised that each word of the inscriptions appeared in different languages","isHeading":false},{"text":"When translated, Rawlinson found the writings were about a 5th-century BCE king","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s2"],"note":"Thẻ đất sét chữ hình nêm có nhiều kích cỡ và hình dáng (hình chữ nhật nhỏ, thẻ lớn, hình trụ)."},"2":{"ans":["FALSE"],"sents":["s8"],"note":"Người Sumer khắc chữ lên đất sét ướt (wet clay), không phải đất sét khô."},"3":{"ans":["TRUE"],"sents":["s9"],"note":"Các ký hiệu thường quá nhỏ đến mức khó nhìn bằng mắt thường."},"4":{"ans":["TRUE"],"sents":["s10"],"note":"Chữ hình nêm được dùng để viết ít nhất mười hai ngôn ngữ khác nhau."},"5":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài chỉ so sánh với bảng chữ cái Latin, không nói ký hiệu chữ hình nêm có trong bảng chữ cái hiện đại."},"6":{"ans":["stones"],"sents":["s13"],"note":"Trước khi có chữ hình nêm, người Sumer dùng những viên đá nhỏ làm thẻ (tokens)."},"7":{"ans":["cloth"],"sents":["s15"],"note":"Các thẻ ban đầu được đặt trong đồ đựng bằng vải (cloth container)."},"8":{"ans":["receipt"],"sents":["s15"],"note":"Thẻ được đưa cho người mua như biên lai (receipt) cho giao dịch."},"9":{"ans":["envelope"],"sents":["s18"],"note":"Đến thế kỷ 4 TCN, thẻ được bỏ vào đồ đựng bằng đất sét giống chiếc phong bì (envelope)."},"10":{"ans":["sheep"],"sents":["s23"],"note":"Ban đầu mỗi ký hiệu giống vật thật, ví dụ hình vẽ con cừu (sheep)."},"11":{"ans":["triangles"],"sents":["s27"],"note":"Ở giai đoạn cuối, các ký hiệu có hình tam giác (triangles)."},"12":{"ans":["accounting"],"sents":["s30"],"note":"Giới chuyên môn cho rằng chữ hình nêm chủ yếu là công cụ kế toán (accounting)."},"13":{"ans":["paper"],"sents":["s35"],"note":"Rawlinson in lại các ký hiệu trên những tờ giấy (paper) lớn."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":false,"timerSeconds":1200,"topPill":"File 23 · Practice 1 · Q1–13","kicker":"23. Language, Linguistics & Communication (Ngôn ngữ học & Giao tiếp) · Practice 1 · Questions 1–13","title":"An important language development","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Cuneiform, the world's first known system of handwriting, originated some 6,000 years ago in Sumer in what is now southern Iraq."},{"id":"s2","text":"It was most often inscribed on palm-sized, rectangular clay tablets measuring several centimetres across, although occasionally, larger tablets or cylinders were used."},{"id":"s3","text":"Clay was an excellent medium for writing."},{"id":"s4","text":"Other surfaces which have been employed—for example, parchment, papyrus and paper—are not long-lasting and are easily destroyed by fire and water."},{"id":"s5","text":"But clay has proved to be resistant to those particular kinds of damage."}]},{"label":"","sentences":[{"id":"s6","text":"The word cuneiform actually refers to the marks or signs inscribed in the clay."},{"id":"s7","text":"The original cuneiform signs consisted of a series of lines—triangular, vertical, diagonal and horizontal."},{"id":"s8","text":"Sumerian writers would impress these lines into the wet clay with a stylus—a long, thin, pointed instrument which looked somewhat like a pen."},{"id":"s9","text":"Oddly, the signs were often almost too small to see with the naked eye."},{"id":"s10","text":"Cuneiform signs were used for the writing of at least a dozen languages."},{"id":"s11","text":"This is similar to how the Latin alphabet is used today for writing English, French, Spanish and German, for example."}]},{"label":"","sentences":[{"id":"s12","text":"Before the development of cuneiform, tokens were used by the Sumerians to record certain information."},{"id":"s13","text":"For example, they might take small stones and use them as tokens or representations of something else, like a goat."},{"id":"s14","text":"A number of tokens, then, might mean a herd of goats."},{"id":"s15","text":"These tokens might then be placed in a cloth container and provided to a buyer as a receipt for a transaction, perhaps five tokens for five animals."},{"id":"s16","text":"It was not that different from what we do today when we buy some bread and the clerk gives us back a piece of paper with numbers on it to confirm the exchange."}]},{"label":"","sentences":[{"id":"s17","text":"By the 4th century BCE, the Sumerians had adapted this system to a form of writing."},{"id":"s18","text":"They began putting tokens in a container resembling an envelope, and now made of clay instead of cloth."},{"id":"s19","text":"They then stamped the outside to indicate the number and type of tokens inside."},{"id":"s20","text":"A person could then “read” what was stamped on the container and know what was inside."}]},{"label":"","sentences":[{"id":"s21","text":"Gradually, Sumerians developed symbols for words."},{"id":"s22","text":"When first developed, each symbol looked like the concrete thing it represented."},{"id":"s23","text":"For example, an image which resembled the drawing of a sheep meant just that."},{"id":"s24","text":"Then another level of abstraction was introduced when symbols were developed for intangible ideas such as female, hot or God."},{"id":"s25","text":"Cuneiform, in other words, evolved from a way used primarily to track and store information into a way to represent the world symbolically."},{"id":"s26","text":"Over the centuries, the marks became ever more abstract, finally evolving into signs that looked nothing like what they referred to, just as the letters “h-o-u-s-e” have no visual connection to the place we live in."},{"id":"s27","text":"At this last stage in the evolution of cuneiform, the signs took the form of triangles, which became common cuneiform signs."}]},{"label":"","sentences":[{"id":"s28","text":"As the marks became more abstract, the system became more efficient because there were fewer marks a reader needed to learn."},{"id":"s29","text":"But cuneiform also became more complex because society itself was becoming more complex, so there were more ideas and concepts that needed to be expressed."},{"id":"s30","text":"However, most linguists and historians agree cuneiform developed primarily as a tool for accounting."},{"id":"s31","text":"Of the cuneiform tablets that have been discovered, excavated and translated, about 75 percent contain this type of practical information, rather than artistic or imaginative work."}]},{"label":"","sentences":[{"id":"s32","text":"Cuneiform writing was used for thousands of years, but it eventually ceased to be used in everyday life."},{"id":"s33","text":"In fact, it died out and remained unintelligible for almost 2,000 years."},{"id":"s34","text":"In the late 19th century, a British army officer, Henry Rawlinson, discovered cuneiform inscriptions which had been carved in the surface of rocks in the Behistun mountains in what is present-day Iran."},{"id":"s35","text":"Rawlinson made impressions of the marks on large pieces of paper, as he balanced dangerously on the surrounding rocks."}]},{"label":"","sentences":[{"id":"s36","text":"Rawlinson took his copies home to Britain and studied them for years to determine what each line stood for, and what each group of symbols meant."},{"id":"s37","text":"He found that in the writing on those particular rocks every word was repeated three times in three languages: Old Persian, Elamite and Babylonian."},{"id":"s38","text":"Since the meanings in these languages were already known to linguists, he could thus translate the cuneiform."},{"id":"s39","text":"Eventually, he fully decoded the cuneiform marks and he discovered that they described the life of Darius, a king of the Persian Empire in the 5th century BCE."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–5 on your answer sheet, write:","items":[{"q":1,"text":"Cuneiform tablets were produced in different shapes and sizes."},{"q":2,"text":"When Sumerian writers marked on the clay tablets, the tablets were dry."},{"q":3,"text":"Cuneiform was often difficult to read because of its size."},{"q":4,"text":"A number of languages adopted cuneiform."},{"q":5,"text":"Cuneiform signs can be found in some modern alphabets."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 6–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The development and translation of cuneiform","isHeading":true},{"text":"Before cuneiform","isHeading":true},{"text":"tokens, for example, {{Q6}} were often used","isHeading":false},{"text":"the first tokens were kept in containers made of {{Q7}}","isHeading":false},{"text":"tokens were used as a {{Q8}} to give when selling something","isHeading":false},{"text":"By 4th century BCE","isHeading":true},{"text":"tokens were put in a container that looked like a clay {{Q9}}","isHeading":false},{"text":"Complex, abstract symbols developed","isHeading":true},{"text":"at first, signs looked like what they indicated, e.g. {{Q10}}","isHeading":false},{"text":"then signs became more abstract","isHeading":true},{"text":"eventually, cuneiform signs shaped like {{Q11}} were developed","isHeading":false},{"text":"according to experts, cuneiform was mainly used for {{Q12}}","isHeading":false},{"text":"19th-century translation of cuneiform inscriptions by Henry Rawlinson","isHeading":true},{"text":"Rawlinson found cuneiform inscriptions in the Behistun mountains","isHeading":true},{"text":"Rawlinson copied inscriptions onto {{Q13}}","isHeading":false},{"text":"Rawlinson realised that each word of the inscriptions appeared in different languages","isHeading":false},{"text":"When translated, Rawlinson found the writings were about a 5th-century BCE king","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s2"],"note":"Thẻ đất sét chữ hình nêm có nhiều kích cỡ và hình dáng (hình chữ nhật nhỏ, thẻ lớn, hình trụ)."},"2":{"ans":["FALSE"],"sents":["s8"],"note":"Người Sumer khắc chữ lên đất sét ướt (wet clay), không phải đất sét khô."},"3":{"ans":["TRUE"],"sents":["s9"],"note":"Các ký hiệu thường quá nhỏ đến mức khó nhìn bằng mắt thường."},"4":{"ans":["TRUE"],"sents":["s10"],"note":"Chữ hình nêm được dùng để viết ít nhất mười hai ngôn ngữ khác nhau."},"5":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài chỉ so sánh với bảng chữ cái Latin, không nói ký hiệu chữ hình nêm có trong bảng chữ cái hiện đại."},"6":{"ans":["stones"],"sents":["s13"],"note":"Trước khi có chữ hình nêm, người Sumer dùng những viên đá nhỏ làm thẻ (tokens)."},"7":{"ans":["cloth"],"sents":["s15"],"note":"Các thẻ ban đầu được đặt trong đồ đựng bằng vải (cloth container)."},"8":{"ans":["receipt"],"sents":["s15"],"note":"Thẻ được đưa cho người mua như biên lai (receipt) cho giao dịch."},"9":{"ans":["envelope"],"sents":["s18"],"note":"Đến thế kỷ 4 TCN, thẻ được bỏ vào đồ đựng bằng đất sét giống chiếc phong bì (envelope)."},"10":{"ans":["sheep"],"sents":["s23"],"note":"Ban đầu mỗi ký hiệu giống vật thật, ví dụ hình vẽ con cừu (sheep)."},"11":{"ans":["triangles"],"sents":["s27"],"note":"Ở giai đoạn cuối, các ký hiệu có hình tam giác (triangles)."},"12":{"ans":["accounting"],"sents":["s30"],"note":"Giới chuyên môn cho rằng chữ hình nêm chủ yếu là công cụ kế toán (accounting)."},"13":{"ans":["paper"],"sents":["s35"],"note":"Rawlinson in lại các ký hiệu trên những tờ giấy (paper) lớn."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p01","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

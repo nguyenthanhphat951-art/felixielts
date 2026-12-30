@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeconds":1200,"topPill":"File 12 · Practice 3 · Q1–13","kicker":"12. Architecture, Buildings & Urban Planning (Kiến trúc, Công trình & Đô thị) · Practice 3 · Questions 1–13 · Đáp án chờ cập nhật","title":"The world's first cities","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The world's first cities The creation of Mesopotamian cities The inhabitants of Mesopotamia - which now forms part of eastern Syria, southeastern Turkey and Iraq - lived for thousands of years on individual farms and in small, isolated communities, working relentlessly just to meet their basic needs."},{"id":"s2","text":"But then, about 6,000 years ago something remarkable happened."},{"id":"s3","text":"The people left the security of their family homes and villages and came together with others to create something far more complex and difficult: the world's first city, called Uruk There is not much left now of Uruk, which is about 250 kilometres south of Iraq's capital Baghdad, but enough does remain to show that this initial experiment in urban living was extraordinarily successful."},{"id":"s4","text":"At its height, around 5,000 years ago, Uruk was home to more than 40,000 people."},{"id":"s5","text":"The outlines of the city walls indicate an enclosed area of about 600 hectares."},{"id":"s6","text":"The archaeological record of Uruk reveals the intensive building and rebuilding which went on for four or five centuries after the city's initial establishment."},{"id":"s7","text":"In that period the people of Uruk built a dozen or so large public buildings."},{"id":"s8","text":"They would carefully level what had stood before, and then build another structure on top, often trying out a different building material or an innovative technique."},{"id":"s9","text":"They seemed to be searching for ways in which architecture could express the revolutionary new social structures that had come into being there."},{"id":"s10","text":"Soon Uruk was not the only Mesopotamian city."},{"id":"s11","text":"People all across the flat plains of southern Mesopotamia were enjoying many of the benefits of city life."},{"id":"s12","text":"By about 4,500 years ago, 80 per cent of the Mesopotamian population lived in cities over 40 hectares in size, with populations of between 15,000 and 30,000 people."},{"id":"s13","text":"The emergence of these thriving communities, made up mostly of individuals and groups with no blood ties, was unprecedented in human history."},{"id":"s14","text":"Why did these extraordinary advances happen?"},{"id":"s15","text":"Reasons for the creation of cities in Mesopotamia Smaller communities in Mesopotamia sometimes decided to come together to make it easier to defend themselves from their enemies."},{"id":"s16","text":"But the underlying reason for the creation of cities can be found in the harshness of this particular environment."},{"id":"s17","text":"The area was a place of extremes, where narrow strips of fertile river valleys were bounded by"},{"id":"s18","text":"thousands of kilometres of desert and unproductive wetlands."},{"id":"s19","text":"As the small amount of rainfall in the region was incapable of sustaining anything but very limited agriculture, it was only through sophisticated irrigation that isolated pieces of land were kept fertile."},{"id":"s20","text":"The Tigris and the Euphrates rivers provided water for irrigation, and were also the basis of a communication system that led to the spread of the latest concepts in farming."},{"id":"s21","text":"In such a region, the only way for humans to prosper was by forming groups that could work together."},{"id":"s22","text":"The threat of famine, which could be caused by a prolonged drought or the sudden change in the course of a river, forced people to look outside their families, and work with their neighbours to create an elaborate system of dams, channels and canals to manage water."},{"id":"s23","text":"These projects needed specific skills and labour from outside the farmer's family, and this established more firmly the patterns of dependence that are at the heart of civilisation."},{"id":"s24","text":"Changes in the organisation of farming The intensive farming that came about in Mesopotamia was more efficient and productive and therefore generated a surplus of food, allowing crops in years of good harvests to be stored as protection against future less successful years."},{"id":"s25","text":"It also allowed more land for the production of a wider range of crops."},{"id":"s26","text":"It created a world where there was a need for traders and for skilled craftsmen: in short, it was the beginning of industry and consumerism."},{"id":"s27","text":"The concept of specialisation emerged within the population - with increasing numbers of soldiers, builders, musicians, doctors, fortune tellers - all supported directly or indirectly by agriculture."},{"id":"s28","text":"At the same time, this increased the control that powerful institutions, gradually emerging in the early cities, had over the urban population."},{"id":"s29","text":"Although large numbers of people were freed from the struggle of subsistence farming, they were now totally dependent on the institutions that employed them for their daily sustenance."},{"id":"s30","text":"The role of the temples The earliest and most powerful of these institutions was centred on the religious temple."},{"id":"s31","text":"Ever more temple structures were erected in the form of massive pyramids which had enormous storerooms for the output from the farming estates."},{"id":"s32","text":"Over time, the temples acquired these farms for themselves, and appointed a large number of staff to administer them and to deal with the storage of produce."},{"id":"s33","text":"The temples' greatest advantage was that each citizen was expected to give up some time to work for the temples."},{"id":"s34","text":"Th is meant that temples could easily store huge amounts of agricultural produce which could be used to buy yet more land."},{"id":"s35","text":"In addition, the revenues generated allowed the temples to serve as primitive kinds of banks making loans to people in difficult economic times."}]},{"label":"","sentences":[{"id":"s36","text":"The emergence of writing"}]},{"label":"","sentences":[{"id":"s37","text":"We know a surprising amount about these times thanks to the development of an important new technology: writing."},{"id":"s38","text":"In Mesopotamia basic records were inscribed in wet clay, unlike the fragile papyrus used in ancient Egypt and Greece."},{"id":"s39","text":"These first writings were largely lists of people and things, simple bookkeeping."},{"id":"s40","text":"But within several hundred years, writing systems had become more advanced capable of recording concepts as well as lists."},{"id":"s41","text":"The clay tablets used for writing were tough, and the fires that often burnt down the archives where they were stored usually merely baked them for future generations"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1-6 on your answer sheet, write","items":[{"q":1,"text":"Some physical evidence of Uruk still exists in Iraq."},{"q":2,"text":"The people of Uruk lived in large apartment buildings."},{"q":3,"text":"Builders in Uruk frequently experimented with new construction methods."},{"q":4,"text":"Urban settlements were unusual in Mesopotamia 4,500 years ago."},{"q":5,"text":"The Tigris and the Euphrates rivers were important for the interchange of ideas."},{"q":6,"text":"When there were food shortages, farmers relied mainly on the help of their relatives"}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Early changes in Mesopotamia • Changes in organisation of farming Improved agricultural methods led to: - a food {{Q7}} being used as insurance - a wider range of crops being grown - the development of industry and consumerism - increased specialisation amongst workers - -greater control by institutions • Temples - were built in the shape of large {{Q8}} - had large {{Q9}}where produce was kept - many needed {{Q10}}to manage the farms - acted as {{Q11}}in hard economic periods • The development of writing - people wrote on surfaces made of {{Q12}} - written records remained undamaged after {{Q13}} archives they were kept in","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s3"],"note":"Dù không còn nhiều, di tích Uruk ở Iraq vẫn còn đủ để nghiên cứu."},"2":{"ans":["NOT GIVEN"],"sents":["s7"],"note":"Bài đọc chỉ nhắc đến các công trình công cộng lớn, không nói căn hộ."},"3":{"ans":["TRUE"],"sents":["s8"],"note":"Thợ xây ở Uruk thường thử nghiệm vật liệu mới hoặc kỹ thuật sáng tạo."},"4":{"ans":["FALSE"],"sents":["s12"],"note":"Cách đây 4.500 năm, 80% dân số Lưỡng Hà sống trong các thành phố."},"5":{"ans":["TRUE"],"sents":["s20"],"note":"Hai sông Tigris và Euphrates là nền tảng giao tiếp giúp lan tỏa ý tưởng nông nghiệp."},"6":{"ans":["FALSE"],"sents":["s22"],"note":"Nguy cơ nạn đói buộc người dân phải hợp tác bên ngoài gia đình với hàng xóm."},"7":{"ans":["surplus"],"sents":["s24"],"note":"Nông nghiệp thâm canh tạo ra lương thực dư thừa (surplus) để dự trữ."},"8":{"ans":["pyramids"],"sents":["s31"],"note":"Các đền thờ được xây dựng theo hình dạng kim tự tháp (pyramids) lớn."},"9":{"ans":["storerooms"],"sents":["s31"],"note":"Đền thờ có những kho chứa (storerooms) khổng lồ cho nông sản."},"10":{"ans":["staff"],"sents":["s32"],"note":"Đền thờ bổ nhiệm nhiều nhân viên (staff) quản lý trang trại và lưu trữ."},"11":{"ans":["banks"],"sents":["s35"],"note":"Đền thờ đóng vai trò như ngân hàng (banks) sơ khai cho vay lúc khó khăn."},"12":{"ans":["clay"],"sents":["s38"],"note":"Hồ sơ được khắc lên đất sét (clay) ướt."},"13":{"ans":["fires"],"sents":["s41"],"note":"Các đám cháy (fires) ở kho lưu trữ thường chỉ làm chín cứng bảng đất sét."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":false,"timerSeconds":1200,"topPill":"File 12 · Practice 3 · Q1–13","kicker":"12. Architecture, Buildings & Urban Planning (Kiến trúc, Công trình & Đô thị) · Practice 3 · Questions 1–13","title":"The world's first cities","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The world's first cities The creation of Mesopotamian cities The inhabitants of Mesopotamia - which now forms part of eastern Syria, southeastern Turkey and Iraq - lived for thousands of years on individual farms and in small, isolated communities, working relentlessly just to meet their basic needs."},{"id":"s2","text":"But then, about 6,000 years ago something remarkable happened."},{"id":"s3","text":"The people left the security of their family homes and villages and came together with others to create something far more complex and difficult: the world's first city, called Uruk There is not much left now of Uruk, which is about 250 kilometres south of Iraq's capital Baghdad, but enough does remain to show that this initial experiment in urban living was extraordinarily successful."},{"id":"s4","text":"At its height, around 5,000 years ago, Uruk was home to more than 40,000 people."},{"id":"s5","text":"The outlines of the city walls indicate an enclosed area of about 600 hectares."},{"id":"s6","text":"The archaeological record of Uruk reveals the intensive building and rebuilding which went on for four or five centuries after the city's initial establishment."},{"id":"s7","text":"In that period the people of Uruk built a dozen or so large public buildings."},{"id":"s8","text":"They would carefully level what had stood before, and then build another structure on top, often trying out a different building material or an innovative technique."},{"id":"s9","text":"They seemed to be searching for ways in which architecture could express the revolutionary new social structures that had come into being there."},{"id":"s10","text":"Soon Uruk was not the only Mesopotamian city."},{"id":"s11","text":"People all across the flat plains of southern Mesopotamia were enjoying many of the benefits of city life."},{"id":"s12","text":"By about 4,500 years ago, 80 per cent of the Mesopotamian population lived in cities over 40 hectares in size, with populations of between 15,000 and 30,000 people."},{"id":"s13","text":"The emergence of these thriving communities, made up mostly of individuals and groups with no blood ties, was unprecedented in human history."},{"id":"s14","text":"Why did these extraordinary advances happen?"},{"id":"s15","text":"Reasons for the creation of cities in Mesopotamia Smaller communities in Mesopotamia sometimes decided to come together to make it easier to defend themselves from their enemies."},{"id":"s16","text":"But the underlying reason for the creation of cities can be found in the harshness of this particular environment."},{"id":"s17","text":"The area was a place of extremes, where narrow strips of fertile river valleys were bounded by"},{"id":"s18","text":"thousands of kilometres of desert and unproductive wetlands."},{"id":"s19","text":"As the small amount of rainfall in the region was incapable of sustaining anything but very limited agriculture, it was only through sophisticated irrigation that isolated pieces of land were kept fertile."},{"id":"s20","text":"The Tigris and the Euphrates rivers provided water for irrigation, and were also the basis of a communication system that led to the spread of the latest concepts in farming."},{"id":"s21","text":"In such a region, the only way for humans to prosper was by forming groups that could work together."},{"id":"s22","text":"The threat of famine, which could be caused by a prolonged drought or the sudden change in the course of a river, forced people to look outside their families, and work with their neighbours to create an elaborate system of dams, channels and canals to manage water."},{"id":"s23","text":"These projects needed specific skills and labour from outside the farmer's family, and this established more firmly the patterns of dependence that are at the heart of civilisation."},{"id":"s24","text":"Changes in the organisation of farming The intensive farming that came about in Mesopotamia was more efficient and productive and therefore generated a surplus of food, allowing crops in years of good harvests to be stored as protection against future less successful years."},{"id":"s25","text":"It also allowed more land for the production of a wider range of crops."},{"id":"s26","text":"It created a world where there was a need for traders and for skilled craftsmen: in short, it was the beginning of industry and consumerism."},{"id":"s27","text":"The concept of specialisation emerged within the population - with increasing numbers of soldiers, builders, musicians, doctors, fortune tellers - all supported directly or indirectly by agriculture."},{"id":"s28","text":"At the same time, this increased the control that powerful institutions, gradually emerging in the early cities, had over the urban population."},{"id":"s29","text":"Although large numbers of people were freed from the struggle of subsistence farming, they were now totally dependent on the institutions that employed them for their daily sustenance."},{"id":"s30","text":"The role of the temples The earliest and most powerful of these institutions was centred on the religious temple."},{"id":"s31","text":"Ever more temple structures were erected in the form of massive pyramids which had enormous storerooms for the output from the farming estates."},{"id":"s32","text":"Over time, the temples acquired these farms for themselves, and appointed a large number of staff to administer them and to deal with the storage of produce."},{"id":"s33","text":"The temples' greatest advantage was that each citizen was expected to give up some time to work for the temples."},{"id":"s34","text":"Th is meant that temples could easily store huge amounts of agricultural produce which could be used to buy yet more land."},{"id":"s35","text":"In addition, the revenues generated allowed the temples to serve as primitive kinds of banks making loans to people in difficult economic times."}]},{"label":"","sentences":[{"id":"s36","text":"The emergence of writing"}]},{"label":"","sentences":[{"id":"s37","text":"We know a surprising amount about these times thanks to the development of an important new technology: writing."},{"id":"s38","text":"In Mesopotamia basic records were inscribed in wet clay, unlike the fragile papyrus used in ancient Egypt and Greece."},{"id":"s39","text":"These first writings were largely lists of people and things, simple bookkeeping."},{"id":"s40","text":"But within several hundred years, writing systems had become more advanced capable of recording concepts as well as lists."},{"id":"s41","text":"The clay tablets used for writing were tough, and the fires that often burnt down the archives where they were stored usually merely baked them for future generations"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1-6 on your answer sheet, write","items":[{"q":1,"text":"Some physical evidence of Uruk still exists in Iraq."},{"q":2,"text":"The people of Uruk lived in large apartment buildings."},{"q":3,"text":"Builders in Uruk frequently experimented with new construction methods."},{"q":4,"text":"Urban settlements were unusual in Mesopotamia 4,500 years ago."},{"q":5,"text":"The Tigris and the Euphrates rivers were important for the interchange of ideas."},{"q":6,"text":"When there were food shortages, farmers relied mainly on the help of their relatives"}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Early changes in Mesopotamia","isHeading":true},{"text":"• Changes in organisation of farming Improved agricultural methods led to: - a food {{Q7}} being used as insurance - a wider range of crops being grown - the development of industry and consumerism - increased specialisation amongst workers - -greater control by institutions","isHeading":false},{"text":"• Temples - were built in the shape of large {{Q8}} - had large {{Q9}}where produce was kept - many needed {{Q10}}to manage the farms - acted as {{Q11}}in hard economic periods","isHeading":false},{"text":"• The development of writing - people wrote on surfaces made of {{Q12}} - written records remained undamaged after {{Q13}} archives they were kept in","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s3"],"note":"Dù không còn nhiều, di tích Uruk ở Iraq vẫn còn đủ để nghiên cứu."},"2":{"ans":["NOT GIVEN"],"sents":["s7"],"note":"Bài đọc chỉ nhắc đến các công trình công cộng lớn, không nói căn hộ."},"3":{"ans":["TRUE"],"sents":["s8"],"note":"Thợ xây ở Uruk thường thử nghiệm vật liệu mới hoặc kỹ thuật sáng tạo."},"4":{"ans":["FALSE"],"sents":["s12"],"note":"Cách đây 4.500 năm, 80% dân số Lưỡng Hà sống trong các thành phố."},"5":{"ans":["TRUE"],"sents":["s20"],"note":"Hai sông Tigris và Euphrates là nền tảng giao tiếp giúp lan tỏa ý tưởng nông nghiệp."},"6":{"ans":["FALSE"],"sents":["s22"],"note":"Nguy cơ nạn đói buộc người dân phải hợp tác bên ngoài gia đình với hàng xóm."},"7":{"ans":["surplus"],"sents":["s24"],"note":"Nông nghiệp thâm canh tạo ra lương thực dư thừa (surplus) để dự trữ."},"8":{"ans":["pyramids"],"sents":["s31"],"note":"Các đền thờ được xây dựng theo hình dạng kim tự tháp (pyramids) lớn."},"9":{"ans":["storerooms"],"sents":["s31"],"note":"Đền thờ có những kho chứa (storerooms) khổng lồ cho nông sản."},"10":{"ans":["staff"],"sents":["s32"],"note":"Đền thờ bổ nhiệm nhiều nhân viên (staff) quản lý trang trại và lưu trữ."},"11":{"ans":["banks"],"sents":["s35"],"note":"Đền thờ đóng vai trò như ngân hàng (banks) sơ khai cho vay lúc khó khăn."},"12":{"ans":["clay"],"sents":["s38"],"note":"Hồ sơ được khắc lên đất sét (clay) ướt."},"13":{"ans":["fires"],"sents":["s41"],"note":"Các đám cháy (fires) ở kho lưu trữ thường chỉ làm chín cứng bảng đất sét."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p03","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

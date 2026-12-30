@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeconds":1200,"topPill":"File 21 · Practice 1 · Q1–13","kicker":"21. Workplace, Management & Career (Môi trường làm việc, Quản trị & Nghề nghiệp) · Practice 1 · Questions 1–13 · Đáp án chờ cập nhật","title":"The Importance of Business Cards","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The exchanging of business cards is as close to a universal ritual as you can find in the business world."}]},{"label":"","sentences":[{"id":"s2","text":"The ritual may be universal, but the details of business cards and how they are swapped vary across countries."},{"id":"s3","text":"Americans throw their cards casually across a table; the Japanese make the exchange of cards a formal ceremony."},{"id":"s4","text":"While there are cards that are discreet and understated, others are crammed full of details and titles."},{"id":"s5","text":"Some businesspeople hand out 24-carat gold cards, and there are kindergarten children who have cards with not only their own contact details, but also with the job descriptions of their parents and even grandparents."},{"id":"s6","text":"This practice has become so common in parts of New York, for example, that the use of such cards is now prohibited by some of these institutions."}]},{"label":"","sentences":[{"id":"s7","text":"Cards have been around a long time in one form or another."},{"id":"s8","text":"The Chinese invented calling cards in the 15th century to give people notice that they intended to pay them a visit, but these were for social purposes only."},{"id":"s9","text":"Then, in the 17th century, European businesspeople invented a new type of card to act as miniature advertisements, signalling the advent of the business card."}]},{"label":"","sentences":[{"id":"s10","text":"In today’s world, business cards can cause people to have strong emotional reactions."},{"id":"s11","text":"According to one experienced company director, very few things can provoke more heated discussion at a board meeting than the composition of the company’s business cards."}]},{"label":"","sentences":[{"id":"s12","text":"Lots of companies try to promote themselves by altering the form of the card."},{"id":"s13","text":"Employees at one famous toy company give out little plastic figures with their contact details stamped on them."},{"id":"s14","text":"One fast food company hands out cards shaped like a portion of French fries."},{"id":"s15","text":"A Canadian divorce lawyer once gave out cards that could be torn in two – one half for each of the spouses."},{"id":"s16","text":"For many business commentators, such gimmicky business cards prove that the use of a physical business card is nearly at an end."},{"id":"s17","text":"After all, why bother exchanging bits of thick paper at all when you can simply swap electronic versions by smartphone?"}]},{"label":"","sentences":[{"id":"s18","text":"However, one can just as well argue the opposite: that business cards are here to stay, and in a business world full of meetings and correspondence, it is more important than ever that your card is unique."},{"id":"s19","text":"Attempts to reinvent business cards for the digital age have not been successful."},{"id":"s20","text":"Even at the latest technology conferences, people still greet each other by handing out little rectangles made from paper rather than using a digital alternative."}]},{"label":"","sentences":[{"id":"s21","text":"To understand business cards, it is necessary to understand how business works."},{"id":"s22","text":"That business cards are thriving in a digital age is a forceful reminder that there is much about business that is timeless."},{"id":"s23","text":"According to Kate Jones, a business lecturer, there is one eternal and inescapable issue."},{"id":"s24","text":"Her 2006 study of more than 200 business executives in North America found that trust was the key element for running a successful business."},{"id":"s25","text":"It is vital to be able to look someone in the eye and decide what sort of person they are."},{"id":"s26","text":"In this way, you can transform acquaintanceships into relationships."}]},{"label":"","sentences":[{"id":"s27","text":"A good proportion of business life will always be about building social connections – having dinner or playing sport with clients and colleagues – and while computers can deal with administrative tasks, it is still human beings that have to focus on the emotional."},{"id":"s28","text":"The rapid advance of globalisation means that this relationship building process is becoming ever more demanding."},{"id":"s29","text":"Managers have to put more effort in when dealing with international counterparts, especially when there is not a common language, which is so often the case these days."},{"id":"s30","text":"A recent UK survey showed that chief executives of global organisations now routinely spend three out of every four weeks on international travel."},{"id":"s31","text":"It is in these situations that business cards are doubly useful, as they are a quick way of establishing connections."},{"id":"s32","text":"Cards can also remind you that you have actually met someone in a face-to-face meeting rather than just searched for them on the internet."},{"id":"s33","text":"Looking through piles of different cards can enhance your memory in ways that simply looking through uniform electronic lists would never do."}]},{"label":"","sentences":[{"id":"s34","text":"Janet McIntyre is a leading expert on business cards in today’s world."},{"id":"s35","text":"She maintains that as companies become more complex, cards are essential in determining the exact status of every contact you meet in multinational corporations."},{"id":"s36","text":"Janet also explains how exchanging business cards can be an effective way of initiating a conversation, because it gives people a ritual to follow when they first meet a new business contact."}]},{"label":"","sentences":[{"id":"s37","text":"The business world is obsessed with the idea of creating and inventing new things that will change the way we do everything, and this does lead to progress."},{"id":"s38","text":"But there are lots of things that do not need to be changed and in Janet McIntyre’s view, tradition also has an equally valuable role to play."},{"id":"s39","text":"Therefore the practice of exchanging business cards is likely to continue in the business world."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>Write:","items":[{"q":1,"text":"Children’s business cards have been banned in some kindergartens."},{"q":2,"text":"It was the Chinese who first began the practice of using business cards."},{"q":3,"text":"Designing business cards can be a controversial process for some companies."},{"q":4,"text":"A famous toy company has boosted their sales by using one type of unusual business card."},{"q":5,"text":"Some business commentators predict a decline in the use of paper business cards."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below. Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"How business works – Kate Jones’s research","isHeading":true},{"text":"The most important aspect of business is having {{Q6}} in others.","isHeading":false},{"text":"{{Q7}} do not have the ability to establish the good relationships essential to business.","isHeading":false},{"text":"Business and globalisation","isHeading":true},{"text":"Managers must work harder when they don’t share the same {{Q8}} with their contacts.","isHeading":false},{"text":"A\tUK survey indicates that {{Q9}} takes up the largest part of business leaders’ time.","isHeading":false},{"text":"A business person’s {{Q10}} of a meeting can be improved by looking at business cards.","isHeading":false},{"text":"Janet McIntyre","isHeading":true},{"text":"Business cards clearly show the {{Q11}} of each person in a large company.","isHeading":false},{"text":"The ritual of swapping business cards is a good way of starting a {{Q12}} at the beginning of a business relationship.","isHeading":false},{"text":"Janet feels that in the business world, {{Q13}} is just as important as innovation.","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s5","s6"],"note":"Trẻ mẫu giáo có danh thiếp và một số cơ sở ở New York đã cấm sử dụng chúng."},"2":{"ans":["FALSE"],"sents":["s8","s9"],"note":"Danh thiếp Trung Quốc chỉ dùng cho xã giao; danh thiếp thương mại do người châu Âu sáng tạo."},"3":{"ans":["TRUE"],"sents":["s11"],"note":"Thành phần danh thiếp có thể gây tranh cãi gay gắt tại cuộc họp hội đồng quản trị."},"4":{"ans":["NOT GIVEN"],"sents":["s13"],"note":"Bài chỉ nói công ty đồ chơi phát danh thiếp hình nhựa, không nói doanh số tăng."},"5":{"ans":["TRUE"],"sents":["s16"],"note":"Nhiều nhà bình luận cho rằng danh thiếp giấy sắp đi đến hồi kết."},"6":{"ans":["trust"],"sents":["s24"],"note":"Nghiên cứu chỉ ra niềm tin (trust) là yếu tố then chốt để kinh doanh thành công."},"7":{"ans":["computers"],"sents":["s27"],"note":"Máy tính xử lý hành chính nhưng chỉ con người mới xây dựng quan hệ cảm xúc."},"8":{"ans":["language"],"sents":["s29"],"note":"Nhà quản lý phải nỗ lực hơn khi không có chung ngôn ngữ với đối tác quốc tế."},"9":{"ans":["travel"],"sents":["s30"],"note":"CEO toàn cầu dành 3/4 thời gian cho việc đi công tác quốc tế."},"10":{"ans":["memory"],"sents":["s33"],"note":"Xem lại danh thiếp giúp cải thiện trí nhớ về người đã gặp mặt trực tiếp."},"11":{"ans":["status"],"sents":["s35"],"note":"Danh thiếp giúp xác định chính xác vị thế của mỗi liên hệ trong tập đoàn lớn."},"12":{"ans":["conversation"],"sents":["s36"],"note":"Trao đổi danh thiếp là cách hiệu quả để mở đầu cuộc trò chuyện."},"13":{"ans":["tradition"],"sents":["s38"],"note":"Janet McIntyre cho rằng truyền thống cũng quan trọng ngang với sự đổi mới."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":false,"timerSeconds":1200,"topPill":"File 21 · Practice 1 · Q1–13","kicker":"21. Workplace, Management & Career (Môi trường làm việc, Quản trị & Nghề nghiệp) · Practice 1 · Questions 1–13","title":"The Importance of Business Cards","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The exchanging of business cards is as close to a universal ritual as you can find in the business world."}]},{"label":"","sentences":[{"id":"s2","text":"The ritual may be universal, but the details of business cards and how they are swapped vary across countries."},{"id":"s3","text":"Americans throw their cards casually across a table; the Japanese make the exchange of cards a formal ceremony."},{"id":"s4","text":"While there are cards that are discreet and understated, others are crammed full of details and titles."},{"id":"s5","text":"Some businesspeople hand out 24-carat gold cards, and there are kindergarten children who have cards with not only their own contact details, but also with the job descriptions of their parents and even grandparents."},{"id":"s6","text":"This practice has become so common in parts of New York, for example, that the use of such cards is now prohibited by some of these institutions."}]},{"label":"","sentences":[{"id":"s7","text":"Cards have been around a long time in one form or another."},{"id":"s8","text":"The Chinese invented calling cards in the 15th century to give people notice that they intended to pay them a visit, but these were for social purposes only."},{"id":"s9","text":"Then, in the 17th century, European businesspeople invented a new type of card to act as miniature advertisements, signalling the advent of the business card."}]},{"label":"","sentences":[{"id":"s10","text":"In today’s world, business cards can cause people to have strong emotional reactions."},{"id":"s11","text":"According to one experienced company director, very few things can provoke more heated discussion at a board meeting than the composition of the company’s business cards."}]},{"label":"","sentences":[{"id":"s12","text":"Lots of companies try to promote themselves by altering the form of the card."},{"id":"s13","text":"Employees at one famous toy company give out little plastic figures with their contact details stamped on them."},{"id":"s14","text":"One fast food company hands out cards shaped like a portion of French fries."},{"id":"s15","text":"A Canadian divorce lawyer once gave out cards that could be torn in two – one half for each of the spouses."},{"id":"s16","text":"For many business commentators, such gimmicky business cards prove that the use of a physical business card is nearly at an end."},{"id":"s17","text":"After all, why bother exchanging bits of thick paper at all when you can simply swap electronic versions by smartphone?"}]},{"label":"","sentences":[{"id":"s18","text":"However, one can just as well argue the opposite: that business cards are here to stay, and in a business world full of meetings and correspondence, it is more important than ever that your card is unique."},{"id":"s19","text":"Attempts to reinvent business cards for the digital age have not been successful."},{"id":"s20","text":"Even at the latest technology conferences, people still greet each other by handing out little rectangles made from paper rather than using a digital alternative."}]},{"label":"","sentences":[{"id":"s21","text":"To understand business cards, it is necessary to understand how business works."},{"id":"s22","text":"That business cards are thriving in a digital age is a forceful reminder that there is much about business that is timeless."},{"id":"s23","text":"According to Kate Jones, a business lecturer, there is one eternal and inescapable issue."},{"id":"s24","text":"Her 2006 study of more than 200 business executives in North America found that trust was the key element for running a successful business."},{"id":"s25","text":"It is vital to be able to look someone in the eye and decide what sort of person they are."},{"id":"s26","text":"In this way, you can transform acquaintanceships into relationships."}]},{"label":"","sentences":[{"id":"s27","text":"A good proportion of business life will always be about building social connections – having dinner or playing sport with clients and colleagues – and while computers can deal with administrative tasks, it is still human beings that have to focus on the emotional."},{"id":"s28","text":"The rapid advance of globalisation means that this relationship building process is becoming ever more demanding."},{"id":"s29","text":"Managers have to put more effort in when dealing with international counterparts, especially when there is not a common language, which is so often the case these days."},{"id":"s30","text":"A recent UK survey showed that chief executives of global organisations now routinely spend three out of every four weeks on international travel."},{"id":"s31","text":"It is in these situations that business cards are doubly useful, as they are a quick way of establishing connections."},{"id":"s32","text":"Cards can also remind you that you have actually met someone in a face-to-face meeting rather than just searched for them on the internet."},{"id":"s33","text":"Looking through piles of different cards can enhance your memory in ways that simply looking through uniform electronic lists would never do."}]},{"label":"","sentences":[{"id":"s34","text":"Janet McIntyre is a leading expert on business cards in today’s world."},{"id":"s35","text":"She maintains that as companies become more complex, cards are essential in determining the exact status of every contact you meet in multinational corporations."},{"id":"s36","text":"Janet also explains how exchanging business cards can be an effective way of initiating a conversation, because it gives people a ritual to follow when they first meet a new business contact."}]},{"label":"","sentences":[{"id":"s37","text":"The business world is obsessed with the idea of creating and inventing new things that will change the way we do everything, and this does lead to progress."},{"id":"s38","text":"But there are lots of things that do not need to be changed and in Janet McIntyre’s view, tradition also has an equally valuable role to play."},{"id":"s39","text":"Therefore the practice of exchanging business cards is likely to continue in the business world."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>Write:","items":[{"q":1,"text":"Children’s business cards have been banned in some kindergartens."},{"q":2,"text":"It was the Chinese who first began the practice of using business cards."},{"q":3,"text":"Designing business cards can be a controversial process for some companies."},{"q":4,"text":"A famous toy company has boosted their sales by using one type of unusual business card."},{"q":5,"text":"Some business commentators predict a decline in the use of paper business cards."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below. Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"How business works – Kate Jones’s research","isHeading":true},{"text":"The most important aspect of business is having {{Q6}} in others.","isHeading":false},{"text":"{{Q7}} do not have the ability to establish the good relationships essential to business.","isHeading":false},{"text":"Business and globalisation","isHeading":true},{"text":"Managers must work harder when they don’t share the same {{Q8}} with their contacts.","isHeading":false},{"text":"A\tUK survey indicates that {{Q9}} takes up the largest part of business leaders’ time.","isHeading":false},{"text":"A business person’s {{Q10}} of a meeting can be improved by looking at business cards.","isHeading":false},{"text":"Janet McIntyre","isHeading":true},{"text":"Business cards clearly show the {{Q11}} of each person in a large company.","isHeading":false},{"text":"The ritual of swapping business cards is a good way of starting a {{Q12}} at the beginning of a business relationship.","isHeading":false},{"text":"Janet feels that in the business world, {{Q13}} is just as important as innovation.","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s5","s6"],"note":"Trẻ mẫu giáo có danh thiếp và một số cơ sở ở New York đã cấm sử dụng chúng."},"2":{"ans":["FALSE"],"sents":["s8","s9"],"note":"Danh thiếp Trung Quốc chỉ dùng cho xã giao; danh thiếp thương mại do người châu Âu sáng tạo."},"3":{"ans":["TRUE"],"sents":["s11"],"note":"Thành phần danh thiếp có thể gây tranh cãi gay gắt tại cuộc họp hội đồng quản trị."},"4":{"ans":["NOT GIVEN"],"sents":["s13"],"note":"Bài chỉ nói công ty đồ chơi phát danh thiếp hình nhựa, không nói doanh số tăng."},"5":{"ans":["TRUE"],"sents":["s16"],"note":"Nhiều nhà bình luận cho rằng danh thiếp giấy sắp đi đến hồi kết."},"6":{"ans":["trust"],"sents":["s24"],"note":"Nghiên cứu chỉ ra niềm tin (trust) là yếu tố then chốt để kinh doanh thành công."},"7":{"ans":["computers"],"sents":["s27"],"note":"Máy tính xử lý hành chính nhưng chỉ con người mới xây dựng quan hệ cảm xúc."},"8":{"ans":["language"],"sents":["s29"],"note":"Nhà quản lý phải nỗ lực hơn khi không có chung ngôn ngữ với đối tác quốc tế."},"9":{"ans":["travel"],"sents":["s30"],"note":"CEO toàn cầu dành 3/4 thời gian cho việc đi công tác quốc tế."},"10":{"ans":["memory"],"sents":["s33"],"note":"Xem lại danh thiếp giúp cải thiện trí nhớ về người đã gặp mặt trực tiếp."},"11":{"ans":["status"],"sents":["s35"],"note":"Danh thiếp giúp xác định chính xác vị thế của mỗi liên hệ trong tập đoàn lớn."},"12":{"ans":["conversation"],"sents":["s36"],"note":"Trao đổi danh thiếp là cách hiệu quả để mở đầu cuộc trò chuyện."},"13":{"ans":["tradition"],"sents":["s38"],"note":"Janet McIntyre cho rằng truyền thống cũng quan trọng ngang với sự đổi mới."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_21_p01","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

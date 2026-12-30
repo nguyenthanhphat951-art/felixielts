@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeconds":1200,"topPill":"File 23 · Practice 19 · Q27–40","kicker":"23. Language, Linguistics & Communication (Ngôn ngữ học & Giao tiếp) · Practice 19 · Questions 27–40 · Đáp án chờ cập nhật","title":"Is the era of artificial speech translation upon us?","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Once the stuff of science fiction, technology that enables people to talk using different languages is now here."},{"id":"s2","text":"But how effective is it?"},{"id":"s3","text":"Noise, Alex Waibel tells me, is one of the major challenges that artificial speech translation has to meet."},{"id":"s4","text":"A device may be able to recognize speech in a laboratory, or a meeting room, but will struggle to cope with the kind of background noise I can hear in my office surrounding Professor Waibel as he speaks to me from Kyoto station in Japan."},{"id":"s5","text":"I’m struggling to follow him in English, on a scratchy line that reminds me we are nearly 10,000 kilometers apart – and that distance is still an obstacle to communic ation even if you’re speaking the same language, as we are."},{"id":"s6","text":"We haven’t reached the future yet."},{"id":"s7","text":"If we had, Waibel would have been able to speak more comfortably in his native German and I would have been able to hear his words in English."},{"id":"s8","text":"At Karlsruhe Institute of Technology, where he is a professor of computer science, Waibel and his colleagues already give lectures in German that their students can follow in English via an electronic translator."},{"id":"s9","text":"The system generates text that students can read on their laptops or phones, so the process is somewhat similar to subtitling."},{"id":"s10","text":"It helps that lecturers speak clearly, don’t have to compete with background chatter, and say much the same thing each year."},{"id":"s11","text":"The idea of artificial speech translation has been around for a long time."},{"id":"s12","text":"Douglas Adams’ science fiction novel, The Hitchhiker’s Guide to the Galaxy , published in 1979, featured a life form called the ‘Babel fish’ which, when placed in the ear, enabled a listener to understand any language in the universe."},{"id":"s13","text":"It came to represent one of those devices that technology enthusiasts dream of long before they become practically realizable, like TVs flat enough to hang on walls: objects that we once could only dream of having but that are now commonplace."},{"id":"s14","text":"Now devices that look like prototype Babel fish have started to appear, riding a wave of advances in artificial translation and voice recognition."}]},{"label":"","sentences":[{"id":"s15","text":"At this stage, however, they seem to be regarded as eye-catching novelties rather than steps towards what Waibel calls ‘making a language - transparent society.’"},{"id":"s16","text":"They tend to be domestic devices or applications suitable for hotel check-ins, for example, providing a practical alternative to speaking traveler’s English."},{"id":"s17","text":"The efficiency of the translator is less important than the social function."},{"id":"s18","text":"However, ‘Professionals are less inclined to be patient in a conversation,’ founder and CEO at Waverly Labs, Andrew Ochoa, observes."},{"id":"s19","text":"To redress this, Waverly is now preparing a new model for professional applications, which entails performance improvements in speech recognition, translation accuracy and the time it takes to deliver the translated speech."}]},{"label":"","sentences":[{"id":"s20","text":"For a conversation, both speakers need to have devices called Pilots (translator earpieces) in their ears."},{"id":"s21","text":"‘We find that there’s a barrier with sharing one of the earphones with a stranger,’ says Ochoa."}]},{"label":"","sentences":[{"id":"s22","text":"That can’t have been totally unexpected."},{"id":"s23","text":"The problem would be solved if earpiece translators became sufficiently prevalent that strangers would be likely to already have their own in their ears."},{"id":"s24","text":"Whether that happens, and how quickly, will probably depend not so much on the earpieces themselves, but on the prevalence of voice-controlled devices and artificial translation in general."}]},{"label":"","sentences":[{"id":"s25","text":"Waibel highlights the significance of certain Asian nations, noting that voice translation has really taken off in countries such as Japan with a range of systems."},{"id":"s26","text":"There is still a long way to go, though."},{"id":"s27","text":"A translation system needs to be simultaneous, like the translator’s voice speaking over the foreign politician being interviewed on the TV, rather than in sections that oblige speakers to pause after every few remarks and wait for the translation to be delivered."},{"id":"s28","text":"It needs to work offline, for situations w here internet access isn’t possible, and to address apprehensions about the amount of private speech data accumulating in the cloud, having been sent to servers for processing."}]},{"label":"","sentences":[{"id":"s29","text":"Systems not only need to cope with physical challenges such as noise, they will also need to be socially aware by addressing people in the right way."},{"id":"s30","text":"Some cultural traditions demand solemn respect for academic status, for example, and it is only polite to respect this."},{"id":"s31","text":"Etiquette-sensitive artificial translators could relieve people of the need to know these differing cultural norms."},{"id":"s32","text":"At the same time, they might help to preserve local customs, slowing the spread of habits associated with international English, such as its readiness to get on first-name terms."}]},{"label":"","sentences":[{"id":"s33","text":"Professors and other professionals will not outsource language awareness to software, though."},{"id":"s34","text":"If the technology matures into seamless, ubiquitous artificial speech translation, it will actually add value to language skills."},{"id":"s35","text":"Whether it will help people conduct their family lives or relationships is open to question — though one noteworthy possibility is that it could overcome the language barriers that often arise between generations after migration, leaving children and their grandparents without a shared language."}]},{"label":"","sentences":[{"id":"s36","text":"Whatever uses it is put to, though, it will never be as good as the real thing."},{"id":"s37","text":"Even if voice- morphing technology simulates the speaker’s voice, their lip movements won’t match, and they will look like they are in a dubbed movie."},{"id":"s38","text":"The contrast will underline the value of shared languages, and the value of learning them."},{"id":"s39","text":"Sharing a language can promote a sense of belonging and community, as with the international scientists who use English as a lingua franca, where their predecessors used Latin."},{"id":"s40","text":"Though the practical need for a common language will diminish, the social value of sharing one will"},{"id":"s41","text":"persist."},{"id":"s42","text":"And software will never be a substitute for the subtle but vital understanding that comes with knowledge of a language."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–30","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 27 – 30 on your answer sheet.","items":[{"q":27,"text":"What does the reader learn about the conversation in the first paragraph?","opts":[{"k":"A","t":"The speakers are communicating in different languages."},{"k":"B","t":"Neither of the speakers is familiar with their environment."},{"k":"C","t":"The topic of the conversation is difficult for both speakers."},{"k":"D","t":"Aspects of the conversation are challenging for both speakers."}]},{"q":28,"text":"What assists the electronic translator during lectures at Karlsruhe Institute of Technology? A the repeated content of lectures","opts":[{"k":"B","t":"the students’ reading skills"},{"k":"C","t":"the languages used"},{"k":"D","t":"the lecturers’ technical ability"}]},{"q":29,"text":"When referring to The Hitchhiker’s Guide to the Galaxy , the writer suggests that A the Babel fish was considered undesirable at the time.","opts":[{"k":"B","t":"this book was not seriously intending to predict the future."},{"k":"C","t":"artificial speech translation was not a surprising development."},{"k":"D","t":"some speech translation techniques are better than others."}]},{"q":30,"text":"What does the writer say about sharing earpieces?","opts":[{"k":"A","t":"It is something people will get used to doing."},{"k":"B","t":"The reluctance to do this is understandable."},{"k":"C","t":"The equipment will be unnecessary in the future."},{"k":"D","t":"It is something few people need to worry about."}]}]},{"type":"matching_matrix","title":"Questions 31–34","instructionsHtml":"Complete each sentence with the correct ending, A – F , below.<br/>Write the correct letter, A – F , in boxes 31 – 34 on your answer sheet.","colHeader":"Statement / Item","letters":["B","C","D","E","F"],"items":[{"q":31,"text":"Speech translation methods are developing fast in Japan"},{"q":32,"text":"TV interviews that use translation voiceover methods are successful"},{"q":33,"text":"Future translation systems should address people appropriately"},{"q":34,"text":"Users may be able to maintain their local customs A but there are concerns about this."}],"boxTitle":"List of Options","boxItems":[{"k":"B","t":"as systems do not need to conform to standard practices."},{"k":"C","t":"but they are far from perfect."},{"k":"D","t":"despite the noise issues."},{"k":"E","t":"because translation is immediate."},{"k":"F","t":"and have an awareness of good manners."}]},{"type":"ynng","title":"Questions 35–40","instructionsHtml":"Do the following statements agree with the views of the writer in Reading Passage 3?<br/>In boxes 35 – 40 on your answer sheet, write","items":[{"q":35,"text":"Language translation systems will be seen as very useful throughout the academic and professional worlds."},{"q":36,"text":"The overall value of automated translation to family life is yet to be shown."},{"q":37,"text":"Automated translation could make life more difficult for immigrant families."},{"q":38,"text":"Visual aspects of language translation are being considered by scientists."},{"q":39,"text":"International scientists have found English easier to translate into other languages than Latin."},{"q":40,"text":"As far as language is concerned, there is a difference between people’s social and practical needs."}]}],"answerKey":{"27":{"ans":["D"],"sents":["s4","s5"],"note":"Tiếng ồn nền, đường truyền rè và khoảng cách xa gây khó khăn cho cuộc trò chuyện."},"28":{"ans":["A"],"sents":["s10"],"note":"Giảng viên nói rõ, ít tạp âm và lặp lại nội dung giống nhau mỗi năm (option A gộp vào câu hỏi trong HTML)."},"29":{"ans":["C"],"sents":["s13","s14"],"note":"Nhắc đến cá Babel như các công nghệ từng mơ ước nhưng nay dần thành hiện thực."},"30":{"ans":["B"],"sents":["s21","s22"],"note":"Sự ngại ngùng khi dùng chung tai nghe với người lạ là điều không hề bất ngờ/dễ hiểu."},"31":{"ans":["C"],"sents":["s25","s26"],"note":"Dịch giọng nói phát triển nhanh ở Nhật nhưng vẫn còn chặng đường dài để hoàn thiện."},"32":{"ans":["E"],"sents":["s27"],"note":"Phỏng vấn TV dùng phiên dịch lồng tiếng hiệu quả vì dịch đồng thời/tức thì."},"33":{"ans":["F"],"sents":["s29","s30","s31"],"note":"Hệ thống tương lai cần xưng hô đúng mực và nhận biết quy tắc lịch sự."},"34":{"ans":["B"],"sents":["s32"],"note":"Giữ gìn phong tục địa phương vì hệ thống không cần rập khuôn theo thói quen tiếng Anh quốc tế."},"35":{"ans":["NO"],"sents":["s33"],"note":"Giáo sư và giới chuyên môn sẽ không giao phó hoàn toàn nhận thức ngôn ngữ cho phần mềm."},"36":{"ans":["YES"],"sents":["s35"],"note":"Giá trị của dịch tự động với đời sống gia đình vẫn còn bỏ ngỏ (open to question)."},"37":{"ans":["NO"],"sents":["s35"],"note":"Công nghệ có thể vượt qua rào cản ngôn ngữ giữa các thế hệ gia đình di cư."},"38":{"ans":["NOT GIVEN"],"sents":["s37"],"note":"Bài chỉ nói khẩu hình không khớp chứ không nói nhà khoa học đang nghiên cứu khía cạnh hình ảnh."},"39":{"ans":["NOT GIVEN"],"sents":["s39"],"note":"Bài không so sánh độ dễ dịch giữa tiếng Anh và tiếng Latin."},"40":{"ans":["YES"],"sents":["s40","s41"],"note":"Dù nhu cầu thực tế giảm, giá trị xã hội của việc dùng chung ngôn ngữ vẫn còn mãi."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":false,"timerSeconds":1200,"topPill":"File 23 · Practice 19 · Q27–40","kicker":"23. Language, Linguistics & Communication (Ngôn ngữ học & Giao tiếp) · Practice 19 · Questions 27–40","title":"Is the era of artificial speech translation upon us?","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Once the stuff of science fiction, technology that enables people to talk using different languages is now here."},{"id":"s2","text":"But how effective is it?"},{"id":"s3","text":"Noise, Alex Waibel tells me, is one of the major challenges that artificial speech translation has to meet."},{"id":"s4","text":"A device may be able to recognize speech in a laboratory, or a meeting room, but will struggle to cope with the kind of background noise I can hear in my office surrounding Professor Waibel as he speaks to me from Kyoto station in Japan."},{"id":"s5","text":"I’m struggling to follow him in English, on a scratchy line that reminds me we are nearly 10,000 kilometers apart – and that distance is still an obstacle to communic ation even if you’re speaking the same language, as we are."},{"id":"s6","text":"We haven’t reached the future yet."},{"id":"s7","text":"If we had, Waibel would have been able to speak more comfortably in his native German and I would have been able to hear his words in English."},{"id":"s8","text":"At Karlsruhe Institute of Technology, where he is a professor of computer science, Waibel and his colleagues already give lectures in German that their students can follow in English via an electronic translator."},{"id":"s9","text":"The system generates text that students can read on their laptops or phones, so the process is somewhat similar to subtitling."},{"id":"s10","text":"It helps that lecturers speak clearly, don’t have to compete with background chatter, and say much the same thing each year."},{"id":"s11","text":"The idea of artificial speech translation has been around for a long time."},{"id":"s12","text":"Douglas Adams’ science fiction novel, The Hitchhiker’s Guide to the Galaxy , published in 1979, featured a life form called the ‘Babel fish’ which, when placed in the ear, enabled a listener to understand any language in the universe."},{"id":"s13","text":"It came to represent one of those devices that technology enthusiasts dream of long before they become practically realizable, like TVs flat enough to hang on walls: objects that we once could only dream of having but that are now commonplace."},{"id":"s14","text":"Now devices that look like prototype Babel fish have started to appear, riding a wave of advances in artificial translation and voice recognition."}]},{"label":"","sentences":[{"id":"s15","text":"At this stage, however, they seem to be regarded as eye-catching novelties rather than steps towards what Waibel calls ‘making a language - transparent society.’"},{"id":"s16","text":"They tend to be domestic devices or applications suitable for hotel check-ins, for example, providing a practical alternative to speaking traveler’s English."},{"id":"s17","text":"The efficiency of the translator is less important than the social function."},{"id":"s18","text":"However, ‘Professionals are less inclined to be patient in a conversation,’ founder and CEO at Waverly Labs, Andrew Ochoa, observes."},{"id":"s19","text":"To redress this, Waverly is now preparing a new model for professional applications, which entails performance improvements in speech recognition, translation accuracy and the time it takes to deliver the translated speech."}]},{"label":"","sentences":[{"id":"s20","text":"For a conversation, both speakers need to have devices called Pilots (translator earpieces) in their ears."},{"id":"s21","text":"‘We find that there’s a barrier with sharing one of the earphones with a stranger,’ says Ochoa."}]},{"label":"","sentences":[{"id":"s22","text":"That can’t have been totally unexpected."},{"id":"s23","text":"The problem would be solved if earpiece translators became sufficiently prevalent that strangers would be likely to already have their own in their ears."},{"id":"s24","text":"Whether that happens, and how quickly, will probably depend not so much on the earpieces themselves, but on the prevalence of voice-controlled devices and artificial translation in general."}]},{"label":"","sentences":[{"id":"s25","text":"Waibel highlights the significance of certain Asian nations, noting that voice translation has really taken off in countries such as Japan with a range of systems."},{"id":"s26","text":"There is still a long way to go, though."},{"id":"s27","text":"A translation system needs to be simultaneous, like the translator’s voice speaking over the foreign politician being interviewed on the TV, rather than in sections that oblige speakers to pause after every few remarks and wait for the translation to be delivered."},{"id":"s28","text":"It needs to work offline, for situations w here internet access isn’t possible, and to address apprehensions about the amount of private speech data accumulating in the cloud, having been sent to servers for processing."}]},{"label":"","sentences":[{"id":"s29","text":"Systems not only need to cope with physical challenges such as noise, they will also need to be socially aware by addressing people in the right way."},{"id":"s30","text":"Some cultural traditions demand solemn respect for academic status, for example, and it is only polite to respect this."},{"id":"s31","text":"Etiquette-sensitive artificial translators could relieve people of the need to know these differing cultural norms."},{"id":"s32","text":"At the same time, they might help to preserve local customs, slowing the spread of habits associated with international English, such as its readiness to get on first-name terms."}]},{"label":"","sentences":[{"id":"s33","text":"Professors and other professionals will not outsource language awareness to software, though."},{"id":"s34","text":"If the technology matures into seamless, ubiquitous artificial speech translation, it will actually add value to language skills."},{"id":"s35","text":"Whether it will help people conduct their family lives or relationships is open to question — though one noteworthy possibility is that it could overcome the language barriers that often arise between generations after migration, leaving children and their grandparents without a shared language."}]},{"label":"","sentences":[{"id":"s36","text":"Whatever uses it is put to, though, it will never be as good as the real thing."},{"id":"s37","text":"Even if voice- morphing technology simulates the speaker’s voice, their lip movements won’t match, and they will look like they are in a dubbed movie."},{"id":"s38","text":"The contrast will underline the value of shared languages, and the value of learning them."},{"id":"s39","text":"Sharing a language can promote a sense of belonging and community, as with the international scientists who use English as a lingua franca, where their predecessors used Latin."},{"id":"s40","text":"Though the practical need for a common language will diminish, the social value of sharing one will"},{"id":"s41","text":"persist."},{"id":"s42","text":"And software will never be a substitute for the subtle but vital understanding that comes with knowledge of a language."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–30","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 27 – 30 on your answer sheet.","items":[{"q":27,"text":"What does the reader learn about the conversation in the first paragraph?","opts":[{"k":"A","t":"The speakers are communicating in different languages."},{"k":"B","t":"Neither of the speakers is familiar with their environment."},{"k":"C","t":"The topic of the conversation is difficult for both speakers."},{"k":"D","t":"Aspects of the conversation are challenging for both speakers."}]},{"q":28,"text":"What assists the electronic translator during lectures at Karlsruhe Institute of Technology?","opts":[{"k":"A","t":"the repeated content of lectures"},{"k":"B","t":"the students’ reading skills"},{"k":"C","t":"the languages used"},{"k":"D","t":"the lecturers’ technical ability"}]},{"q":29,"text":"When referring to The Hitchhiker’s Guide to the Galaxy , the writer suggests that","opts":[{"k":"A","t":"the Babel fish was considered undesirable at the time."},{"k":"B","t":"this book was not seriously intending to predict the future."},{"k":"C","t":"artificial speech translation was not a surprising development."},{"k":"D","t":"some speech translation techniques are better than others."}]},{"q":30,"text":"What does the writer say about sharing earpieces?","opts":[{"k":"A","t":"It is something people will get used to doing."},{"k":"B","t":"The reluctance to do this is understandable."},{"k":"C","t":"The equipment will be unnecessary in the future."},{"k":"D","t":"It is something few people need to worry about."}]}]},{"type":"matching_matrix","title":"Questions 31–34","instructionsHtml":"Complete each sentence with the correct ending, A – F , below.<br/>Write the correct letter, A – F , in boxes 31 – 34 on your answer sheet.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F"],"items":[{"q":31,"text":"Speech translation methods are developing fast in Japan"},{"q":32,"text":"TV interviews that use translation voiceover methods are successful"},{"q":33,"text":"Future translation systems should address people appropriately"},{"q":34,"text":"Users may be able to maintain their local customs"}],"boxTitle":"List of Options","boxItems":[{"k":"A","t":"but there are concerns about this."},{"k":"B","t":"as systems do not need to conform to standard practices."},{"k":"C","t":"but they are far from perfect."},{"k":"D","t":"despite the noise issues."},{"k":"E","t":"because translation is immediate."},{"k":"F","t":"and have an awareness of good manners."}]},{"type":"ynng","title":"Questions 35–40","instructionsHtml":"Do the following statements agree with the views of the writer in Reading Passage 3?<br/>In boxes 35 – 40 on your answer sheet, write","items":[{"q":35,"text":"Language translation systems will be seen as very useful throughout the academic and professional worlds."},{"q":36,"text":"The overall value of automated translation to family life is yet to be shown."},{"q":37,"text":"Automated translation could make life more difficult for immigrant families."},{"q":38,"text":"Visual aspects of language translation are being considered by scientists."},{"q":39,"text":"International scientists have found English easier to translate into other languages than Latin."},{"q":40,"text":"As far as language is concerned, there is a difference between people’s social and practical needs."}]}],"answerKey":{"27":{"ans":["D"],"sents":["s4","s5"],"note":"Tiếng ồn nền, đường truyền rè và khoảng cách xa gây khó khăn cho cuộc trò chuyện."},"28":{"ans":["A"],"sents":["s10"],"note":"Giảng viên nói rõ, ít tạp âm và lặp lại nội dung giống nhau mỗi năm (option A gộp vào câu hỏi trong HTML)."},"29":{"ans":["C"],"sents":["s13","s14"],"note":"Nhắc đến cá Babel như các công nghệ từng mơ ước nhưng nay dần thành hiện thực."},"30":{"ans":["B"],"sents":["s21","s22"],"note":"Sự ngại ngùng khi dùng chung tai nghe với người lạ là điều không hề bất ngờ/dễ hiểu."},"31":{"ans":["C"],"sents":["s25","s26"],"note":"Dịch giọng nói phát triển nhanh ở Nhật nhưng vẫn còn chặng đường dài để hoàn thiện."},"32":{"ans":["E"],"sents":["s27"],"note":"Phỏng vấn TV dùng phiên dịch lồng tiếng hiệu quả vì dịch đồng thời/tức thì."},"33":{"ans":["F"],"sents":["s29","s30","s31"],"note":"Hệ thống tương lai cần xưng hô đúng mực và nhận biết quy tắc lịch sự."},"34":{"ans":["B"],"sents":["s32"],"note":"Giữ gìn phong tục địa phương vì hệ thống không cần rập khuôn theo thói quen tiếng Anh quốc tế."},"35":{"ans":["NO"],"sents":["s33"],"note":"Giáo sư và giới chuyên môn sẽ không giao phó hoàn toàn nhận thức ngôn ngữ cho phần mềm."},"36":{"ans":["YES"],"sents":["s35"],"note":"Giá trị của dịch tự động với đời sống gia đình vẫn còn bỏ ngỏ (open to question)."},"37":{"ans":["NO"],"sents":["s35"],"note":"Công nghệ có thể vượt qua rào cản ngôn ngữ giữa các thế hệ gia đình di cư."},"38":{"ans":["NOT GIVEN"],"sents":["s37"],"note":"Bài chỉ nói khẩu hình không khớp chứ không nói nhà khoa học đang nghiên cứu khía cạnh hình ảnh."},"39":{"ans":["NOT GIVEN"],"sents":["s39"],"note":"Bài không so sánh độ dễ dịch giữa tiếng Anh và tiếng Latin."},"40":{"ans":["YES"],"sents":["s40","s41"],"note":"Dù nhu cầu thực tế giảm, giá trị xã hội của việc dùng chung ngôn ngữ vẫn còn mãi."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_23_p19","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeconds":1200,"topPill":"File 15 · Practice 20 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 20 · Questions 1–13 · Đáp án chờ cập nhật","title":"The Industrial Revolution in Britain","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Industrial Revolution began in Britain in the mid-1700s and by the 1830s and 1840s has spread to many other parts of the world, including the United States."},{"id":"s2","text":"In Britain, it was a period when a largely rural, agrarian* society was transformed into an industrialised, urban one."},{"id":"s3","text":"Goods that had once been crafted by hand started to be produced in mass quantities by machines in factories, thanks to the invention of steam power and the introduction of new machines and manufacturing techniques in textiles, iron-making and other industries."}]},{"label":"","sentences":[{"id":"s4","text":"The foundations of the Industrial Revolution date back to the early 1700s, when the English inventor Thomas Newcomen designed the first modern steam engine."},{"id":"s5","text":"Called the ‘atmospheric steam engine’, Newcomen’s invention was originally used to power machines t hat pumped water out of mines."},{"id":"s6","text":"In the 1760s, the Scottish engineer James Watt started to adapt one of Newcomen’s models, and succeeded in making it far more efficient."},{"id":"s7","text":"Watt later worked with the English manufacturer Matthew Boulton to invent a new steam engine driven by both the forward and backward strokes of the piston, while the gear mechanism it was connected to produced rotary motion."},{"id":"s8","text":"It was a key innovation that would allow steam power to spread across British industries."}]},{"label":"","sentences":[{"id":"s9","text":"The demand for coal, which was a relatively cheap energy source, grew rapidly during the Industrial Revolution, as it was needed to run not only the factories used to produce manufactured goods, but also steam-powered transportation."},{"id":"s10","text":"In the early 1800s, the English engineer Richard Trevithick built a steam-powered locomotive, and by 1830 goods and passengers were being transported between the industrial centres of Manchester and Liverpool."},{"id":"s11","text":"In addition, steam-powered boats and ships were widely used to carry goods along Britain’s canals as well as across the Atlantic."}]},{"label":"","sentences":[{"id":"s12","text":"Britain had produced textiles like wool, linen and cotton, for hundreds of years, but prior to the Industrial Revolution, the British textile business was a true ‘cottage industry’, with the work performed in small workshops or even homes by individual spinners, weavers and dyers."},{"id":"s13","text":"Starting in the mid-1700s, innovations like the spinning jenny and the power loom made weaving cloth and spinning yarn and thread much easier."},{"id":"s14","text":"With these machines, relatively little labour was required to produce cloth, and the new, mechanised textile factories that opened around the country were quickly able to meet customer demand for cloth both at home and abroad."}]},{"label":"","sentences":[{"id":"s15","text":"The British iron industry also underwent major change as it adopted new innovations."},{"id":"s16","text":"Chief among the new techniques was the smelting of iron ore with coke (a material made by heating coal) instead of the traditional charcoal."},{"id":"s17","text":"This method was cheaper and produced metals that were of a higher quality, enabling Britain’s iron and steel production to expand in response to demand created by the Napoleonic Wars (1803-15) and the expansion of the railways from the 1830s."}]},{"label":"","sentences":[{"id":"s18","text":"The latter part of the Industrial Revolution also saw key advances in communication methods, as people increasingly saw the need to communicate efficiently over long distances."},{"id":"s19","text":"In 1837, British inventors William Cooke and Charles Wheatstone patented the first commercial telegraphy system."},{"id":"s20","text":"In the 1830s and 1840s, Samuel Morse and other inventors worked on their own versions in the United States."},{"id":"s21","text":"Cooke and Wheatstone’s system was soon used for railway signalling in the UK."},{"id":"s22","text":"As the speed of the new locomotives increased, it was essential to have a fast and effective means of avoiding collisions."}]},{"label":"","sentences":[{"id":"s23","text":"The impact of the Industrial Revolution on people’s lives was immense."},{"id":"s24","text":"Although many people in Britain had begun moving to the cities from rural areas before the Industrial Revolution, this accelerated dramatically with industrialisation, as the rise of large factories turned smaller towns into major cities in just a few decades."},{"id":"s25","text":"This rapid urbanisation brought significant challenges, as overcrowded cities suffered from pollution and inadequate sanitation."}]},{"label":"","sentences":[{"id":"s26","text":"Although industrialisation increased the country’s economic output overall and improved the standard of living for the middle and upper classes, many poor people continued to struggle."},{"id":"s27","text":"Factory workers had to work long hours in dangerous conditions for extremely low wages."},{"id":"s28","text":"These conditions along with the rapid pace of change fuelled opposition to industrialisation."},{"id":"s29","text":"A group of British workers who became known as ‘Luddites’ were British weavers and textile workers who objected to the increased use of mechanised looms and knitting frames."},{"id":"s30","text":"Many had spent years learning their craft, and they feared that unskilled machine operators were robbing them of their livelihood."},{"id":"s31","text":"A few desperate weavers began breaking into factories and smashing textile machines."},{"id":"s32","text":"They called themselves Luddites after Ned Ludd, a young apprentice who was rumoured to have wrecked a textile machine in 1779."}]},{"label":"","sentences":[{"id":"s33","text":"The first major instances of machine breaking took place in 1811 in the city of Nottingham, and the practice soon spread across the country."},{"id":"s34","text":"Machine-breaking Luddites attacked and burned factories, and in some cases they even exchanged gunfire with company guards and soldiers."},{"id":"s35","text":"The workers wanted employers to stop installing new machinery, but the British government responded to the uprisings by making machine-breaking punishable by death."},{"id":"s36","text":"The unrest finally reached its peak in April 1812, when a few Luddites were shot during an attack on a mill near Huddersfield."},{"id":"s37","text":"In the days that followed, other Luddites were arrested, and dozens were hanged or transported to Australia."},{"id":"s38","text":"By 1813, the Luddite resistance had all but vanished."}]},{"label":"","sentences":[{"id":"s39","text":"* agrarian: relating to the land, especially the use of land for farming"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–7","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1 – 7 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Britain’s Industrial Revolution Steam power ● Newcomen’s steam engine was used in mines to remove water. ● In Watt and Boulton’s steam engine, the movement of the {{Q1}} was linked to a gear system. ● A greater supply of {{Q2}} was required to power steam engines. Textile industry ● Before the Industrial Revolution, spinners and weavers worked at home and in {{Q3}} . ● Not as much {{Q4}} was needed to produce cloth once the spinning jenny and power loom were invented. Iron industry ● Smelting of iron ore with coke resulted in material that was better {{Q5}} . ● Demand for iron increased with the growth of the {{Q6}} . Communications ● Cooke and Wheatstone patented the first telegraphy system. ● The telegraphy system was used to prevent locomotives colliding. Urbanisation ● Small towns turned into cities very quickly. ● The new cities were dirty, crowded and lacked sufficient {{Q7}} .","isHeading":false}]},{"type":"tfng","title":"Questions 8–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 8 – 13 on your answer sheet, write","items":[{"q":8,"text":"Britain’s canal network grew rapidly so that more goods could be transported around the country."},{"q":9,"text":"Costs in the iron industry rose when the technique of smelting iron ore with coke was introduced."},{"q":10,"text":"Samuel Morse’s communication system was more reliable than that developed by William Cooke and Charles Wheatstone."},{"q":11,"text":"The economic benefits of industrialisation were limited to certain sectors of society."},{"q":12,"text":"Some skilled weavers believed that the introduction of the new textile machines would lead to job losses."},{"q":13,"text":"There was some sympathy among local people for the Luddites who were arrested near Huddersfield."}]}],"answerKey":{"1":{"ans":["piston"],"sents":["s7"],"note":"Chuyển động tới lui của pít-tông (piston) nối với hệ thống bánh răng."},"2":{"ans":["coal"],"sents":["s9"],"note":"Nhu cầu than đá (coal) tăng nhanh để chạy động cơ hơi nước."},"3":{"ans":["workshops"],"sents":["s12"],"note":"Công việc dệt may diễn ra tại nhà hoặc các xưởng nhỏ (workshops)."},"4":{"ans":["labour"],"sents":["s14"],"note":"Cần tương đối ít sức lao động (labour) hơn nhờ máy móc mới."},"5":{"ans":["quality"],"sents":["s17"],"note":"Phương pháp mới tạo kim loại có chất lượng (quality) cao hơn."},"6":{"ans":["railways"],"sents":["s17"],"note":"Sự mở rộng của đường sắt (railways) làm tăng nhu cầu sắt thép."},"7":{"ans":["sanitation"],"sents":["s25"],"note":"Các thành phố mới thiếu hệ thống vệ sinh (sanitation) đầy đủ."},"8":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài chỉ nói tàu hơi nước chạy trên kênh đào, không nói mạng lưới kênh đào tăng nhanh."},"9":{"ans":["FALSE"],"sents":["s17"],"note":"Phương pháp luyện quặng bằng than cốc rẻ hơn (cheaper)."},"10":{"ans":["NOT GIVEN"],"sents":["s19","s20"],"note":"Bài không so sánh độ tin cậy giữa hệ thống của Morse và Cooke-Wheatstone."},"11":{"ans":["TRUE"],"sents":["s26"],"note":"Mức sống tầng lớp trung và thượng lưu tăng trong khi nhiều người nghèo vẫn chật vật."},"12":{"ans":["TRUE"],"sents":["s30"],"note":"Nhiều thợ dệt lành nghề lo sợ máy móc sẽ cướp mất sinh kế của họ."},"13":{"ans":["NOT GIVEN"],"sents":["s36","s37"],"note":"Bài không nói tới sự cảm thông của người dân địa phương đối với nhóm Luddites bị bắt."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":false,"timerSeconds":1200,"topPill":"File 15 · Practice 20 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 20 · Questions 1–13","title":"The Industrial Revolution in Britain","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Industrial Revolution began in Britain in the mid-1700s and by the 1830s and 1840s has spread to many other parts of the world, including the United States."},{"id":"s2","text":"In Britain, it was a period when a largely rural, agrarian* society was transformed into an industrialised, urban one."},{"id":"s3","text":"Goods that had once been crafted by hand started to be produced in mass quantities by machines in factories, thanks to the invention of steam power and the introduction of new machines and manufacturing techniques in textiles, iron-making and other industries."}]},{"label":"","sentences":[{"id":"s4","text":"The foundations of the Industrial Revolution date back to the early 1700s, when the English inventor Thomas Newcomen designed the first modern steam engine."},{"id":"s5","text":"Called the ‘atmospheric steam engine’, Newcomen’s invention was originally used to power machines t hat pumped water out of mines."},{"id":"s6","text":"In the 1760s, the Scottish engineer James Watt started to adapt one of Newcomen’s models, and succeeded in making it far more efficient."},{"id":"s7","text":"Watt later worked with the English manufacturer Matthew Boulton to invent a new steam engine driven by both the forward and backward strokes of the piston, while the gear mechanism it was connected to produced rotary motion."},{"id":"s8","text":"It was a key innovation that would allow steam power to spread across British industries."}]},{"label":"","sentences":[{"id":"s9","text":"The demand for coal, which was a relatively cheap energy source, grew rapidly during the Industrial Revolution, as it was needed to run not only the factories used to produce manufactured goods, but also steam-powered transportation."},{"id":"s10","text":"In the early 1800s, the English engineer Richard Trevithick built a steam-powered locomotive, and by 1830 goods and passengers were being transported between the industrial centres of Manchester and Liverpool."},{"id":"s11","text":"In addition, steam-powered boats and ships were widely used to carry goods along Britain’s canals as well as across the Atlantic."}]},{"label":"","sentences":[{"id":"s12","text":"Britain had produced textiles like wool, linen and cotton, for hundreds of years, but prior to the Industrial Revolution, the British textile business was a true ‘cottage industry’, with the work performed in small workshops or even homes by individual spinners, weavers and dyers."},{"id":"s13","text":"Starting in the mid-1700s, innovations like the spinning jenny and the power loom made weaving cloth and spinning yarn and thread much easier."},{"id":"s14","text":"With these machines, relatively little labour was required to produce cloth, and the new, mechanised textile factories that opened around the country were quickly able to meet customer demand for cloth both at home and abroad."}]},{"label":"","sentences":[{"id":"s15","text":"The British iron industry also underwent major change as it adopted new innovations."},{"id":"s16","text":"Chief among the new techniques was the smelting of iron ore with coke (a material made by heating coal) instead of the traditional charcoal."},{"id":"s17","text":"This method was cheaper and produced metals that were of a higher quality, enabling Britain’s iron and steel production to expand in response to demand created by the Napoleonic Wars (1803-15) and the expansion of the railways from the 1830s."}]},{"label":"","sentences":[{"id":"s18","text":"The latter part of the Industrial Revolution also saw key advances in communication methods, as people increasingly saw the need to communicate efficiently over long distances."},{"id":"s19","text":"In 1837, British inventors William Cooke and Charles Wheatstone patented the first commercial telegraphy system."},{"id":"s20","text":"In the 1830s and 1840s, Samuel Morse and other inventors worked on their own versions in the United States."},{"id":"s21","text":"Cooke and Wheatstone’s system was soon used for railway signalling in the UK."},{"id":"s22","text":"As the speed of the new locomotives increased, it was essential to have a fast and effective means of avoiding collisions."}]},{"label":"","sentences":[{"id":"s23","text":"The impact of the Industrial Revolution on people’s lives was immense."},{"id":"s24","text":"Although many people in Britain had begun moving to the cities from rural areas before the Industrial Revolution, this accelerated dramatically with industrialisation, as the rise of large factories turned smaller towns into major cities in just a few decades."},{"id":"s25","text":"This rapid urbanisation brought significant challenges, as overcrowded cities suffered from pollution and inadequate sanitation."}]},{"label":"","sentences":[{"id":"s26","text":"Although industrialisation increased the country’s economic output overall and improved the standard of living for the middle and upper classes, many poor people continued to struggle."},{"id":"s27","text":"Factory workers had to work long hours in dangerous conditions for extremely low wages."},{"id":"s28","text":"These conditions along with the rapid pace of change fuelled opposition to industrialisation."},{"id":"s29","text":"A group of British workers who became known as ‘Luddites’ were British weavers and textile workers who objected to the increased use of mechanised looms and knitting frames."},{"id":"s30","text":"Many had spent years learning their craft, and they feared that unskilled machine operators were robbing them of their livelihood."},{"id":"s31","text":"A few desperate weavers began breaking into factories and smashing textile machines."},{"id":"s32","text":"They called themselves Luddites after Ned Ludd, a young apprentice who was rumoured to have wrecked a textile machine in 1779."}]},{"label":"","sentences":[{"id":"s33","text":"The first major instances of machine breaking took place in 1811 in the city of Nottingham, and the practice soon spread across the country."},{"id":"s34","text":"Machine-breaking Luddites attacked and burned factories, and in some cases they even exchanged gunfire with company guards and soldiers."},{"id":"s35","text":"The workers wanted employers to stop installing new machinery, but the British government responded to the uprisings by making machine-breaking punishable by death."},{"id":"s36","text":"The unrest finally reached its peak in April 1812, when a few Luddites were shot during an attack on a mill near Huddersfield."},{"id":"s37","text":"In the days that followed, other Luddites were arrested, and dozens were hanged or transported to Australia."},{"id":"s38","text":"By 1813, the Luddite resistance had all but vanished."}]},{"label":"","sentences":[{"id":"s39","text":"* agrarian: relating to the land, especially the use of land for farming"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–7","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1 – 7 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Britain’s Industrial Revolution Steam power","isHeading":true},{"text":"• Newcomen’s steam engine was used in mines to remove water.","isHeading":false},{"text":"• In Watt and Boulton’s steam engine, the movement of the {{Q1}} was linked to a gear system.","isHeading":false},{"text":"• A greater supply of {{Q2}} was required to power steam engines. Textile industry","isHeading":false},{"text":"• Before the Industrial Revolution, spinners and weavers worked at home and in {{Q3}} .","isHeading":false},{"text":"• Not as much {{Q4}} was needed to produce cloth once the spinning jenny and power loom were invented. Iron industry","isHeading":false},{"text":"• Smelting of iron ore with coke resulted in material that was better {{Q5}} .","isHeading":false},{"text":"• Demand for iron increased with the growth of the {{Q6}} . Communications","isHeading":false},{"text":"• Cooke and Wheatstone patented the first telegraphy system.","isHeading":false},{"text":"• The telegraphy system was used to prevent locomotives colliding. Urbanisation","isHeading":false},{"text":"• Small towns turned into cities very quickly.","isHeading":false},{"text":"• The new cities were dirty, crowded and lacked sufficient {{Q7}} .","isHeading":false}]},{"type":"tfng","title":"Questions 8–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 8 – 13 on your answer sheet, write","items":[{"q":8,"text":"Britain’s canal network grew rapidly so that more goods could be transported around the country."},{"q":9,"text":"Costs in the iron industry rose when the technique of smelting iron ore with coke was introduced."},{"q":10,"text":"Samuel Morse’s communication system was more reliable than that developed by William Cooke and Charles Wheatstone."},{"q":11,"text":"The economic benefits of industrialisation were limited to certain sectors of society."},{"q":12,"text":"Some skilled weavers believed that the introduction of the new textile machines would lead to job losses."},{"q":13,"text":"There was some sympathy among local people for the Luddites who were arrested near Huddersfield."}]}],"answerKey":{"1":{"ans":["piston"],"sents":["s7"],"note":"Chuyển động tới lui của pít-tông (piston) nối với hệ thống bánh răng."},"2":{"ans":["coal"],"sents":["s9"],"note":"Nhu cầu than đá (coal) tăng nhanh để chạy động cơ hơi nước."},"3":{"ans":["workshops"],"sents":["s12"],"note":"Công việc dệt may diễn ra tại nhà hoặc các xưởng nhỏ (workshops)."},"4":{"ans":["labour"],"sents":["s14"],"note":"Cần tương đối ít sức lao động (labour) hơn nhờ máy móc mới."},"5":{"ans":["quality"],"sents":["s17"],"note":"Phương pháp mới tạo kim loại có chất lượng (quality) cao hơn."},"6":{"ans":["railways"],"sents":["s17"],"note":"Sự mở rộng của đường sắt (railways) làm tăng nhu cầu sắt thép."},"7":{"ans":["sanitation"],"sents":["s25"],"note":"Các thành phố mới thiếu hệ thống vệ sinh (sanitation) đầy đủ."},"8":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài chỉ nói tàu hơi nước chạy trên kênh đào, không nói mạng lưới kênh đào tăng nhanh."},"9":{"ans":["FALSE"],"sents":["s17"],"note":"Phương pháp luyện quặng bằng than cốc rẻ hơn (cheaper)."},"10":{"ans":["NOT GIVEN"],"sents":["s19","s20"],"note":"Bài không so sánh độ tin cậy giữa hệ thống của Morse và Cooke-Wheatstone."},"11":{"ans":["TRUE"],"sents":["s26"],"note":"Mức sống tầng lớp trung và thượng lưu tăng trong khi nhiều người nghèo vẫn chật vật."},"12":{"ans":["TRUE"],"sents":["s30"],"note":"Nhiều thợ dệt lành nghề lo sợ máy móc sẽ cướp mất sinh kế của họ."},"13":{"ans":["NOT GIVEN"],"sents":["s36","s37"],"note":"Bài không nói tới sự cảm thông của người dân địa phương đối với nhóm Luddites bị bắt."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p20","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeconds":1200,"topPill":"File 08 · Practice 35 · Q27–40","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 35 · Questions 27–40 · Đáp án chờ cập nhật","title":"Australia’s Megafauna Controversy","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Diprotodon (a rhinoceros-sized wombat), an example of Australia’s now extinct megafauna"}]},{"label":"","sentences":[{"id":"s2","text":"Just how long did humans live side by side with megafauna in Australia?"},{"id":"s3","text":"Barry Brook, Richard Gillespie and Paul Martin dispute previous claims of a lengthy coexistence."}]},{"label":"","sentences":[{"id":"s4","text":"Over the past 50 millennia, Australia has witnessed the extinction of many species of large animals, including a rhinoceros-sized wombat and goannas the size of crocodiles."},{"id":"s5","text":"Debate about the possible cause of these extinctions has continued for more than 150 years, and one of the crucial questions raised is how long humans and megafauna coexisted in Australia."},{"id":"s6","text":"We need to know the overlap of time to make an informed choice between the two main theories regarding the causes of these extinctions."},{"id":"s7","text":"If humans and megafauna coexisted for a protracted period, then climate change is the more likely cause."},{"id":"s8","text":"However, if the megafauna became extinct shortly after the arrival of humans, then humans are the likely culprits."}]},{"label":"","sentences":[{"id":"s9","text":"The archaeological site at Cuddie Springs in eastern Australia appears to be well preserved."},{"id":"s10","text":"This dusty claypan holds within its sediments a rich cache of flaked stone and seed-grinding tools, and side by side with these clear signals of human culture are the bones of a dozen or more species of megafauna."},{"id":"s11","text":"Drs Judith Field and Stephen Wroe of the University of Sydney, who excavated the site, claim that it provides unequivocal evidence of a long overlap of humans and megafauna, and conclude that aridity leading up to the last Ice Age brought about their eventual demise."},{"id":"s12","text":"In the long-standing explanation of this site, artefacts such as stone tools and extinct animal remains were deposited over many thousands of years in an ephemeral lake—a body of water existing for a relatively short time—and remained in place and undisturbed until the present day."}]},{"label":"","sentences":[{"id":"s13","text":"There is no disputing the close association of bones and stones at Cuddie Springs, as both are found 1 to 1.7 metres below the modern surface."},{"id":"s14","text":"The dating of these layers is accurate: ages for the sediments were obtained through radiocarbon dating of charcoal fragments and luminescence dating of sand grains from the same levels (revealing when a sample was last exposed to sunlight)."},{"id":"s15","text":"Intriguingly, some of the stone tools show surface features indicating their use for processing plants, and a few even have well-preserved blood and hair residues suggesting they were used in butchering animals."}]},{"label":"","sentences":[{"id":"s16","text":"But is the case proposed by Field and Wroe clear-cut?"},{"id":"s17","text":"We carried out a reanalysis of the scientific data from Cuddie Springs that brings into question their conclusions."},{"id":"s18","text":"The amount of anthropological evidence found at the site is remarkable: we estimate there are more than 3 tonnes of charcoal and more than 300 tonnes of stone buried there."},{"id":"s19","text":"Field and Wroe estimate that there are approximately 20 million artefacts."},{"id":"s20","text":"This plethora of tools is hard to reconcile with a site that was only available for occupation when the lake was dry."},{"id":"s21","text":"Furthermore, no cultural features such as oven pits have been discovered."},{"id":"s22","text":"If the sediment layers have remained undisturbed since being laid down, as Field and Wroe contend, then the ages of those sediments should increase with depth."},{"id":"s23","text":"However, our analysis revealed a number of inconsistencies."}]},{"label":"","sentences":[{"id":"s24","text":"First, the charcoal samples are all roughly 36,000 years old."},{"id":"s25","text":"Second, sand in the two upper levels is considerably younger than charcoal from the same levels."},{"id":"s26","text":"Third, Field and Wroe say that the tools and seed-grinding stones used for plant and animal processing are ancient, yet they are very similar to implements found elsewhere that were in use only a few thousand years ago."},{"id":"s27","text":"Also interesting is the fact that a deep drill core made a mere 60 metres from the site recovered no stone artefact or fossil bones whatsoever."},{"id":"s28","text":"These points suggest strongly that the sediments have been moved about and some of the old charcoal has been re-deposited in younger layers."},{"id":"s29","text":"Indeed, one sample of cow bone found 1 metre below the surface came from sediments where charcoal dated at 6,000 and 23,000 years old is mixed with 17,000-year-old sand."},{"id":"s30","text":"The megafauna bones themselves have not yet been dated, although new technological developments make this a possibility in the near future."}]},{"label":"","sentences":[{"id":"s31","text":"We propose that the archaeologists have actually been sampling the debris carried by ancient flood channels beneath the site, including charcoal transported from bushfires that intermittently occurred within the catchment."},{"id":"s32","text":"Flood events more likely explain the accumulation of megafauna remains, and could have mixed old bones with fresh deposits."},{"id":"s33","text":"European graziers also disturbed the site in 1876 by constructing a well to provide water for their cattle."},{"id":"s34","text":"Given the expense of well-digging, we speculate that the graziers made sure it was protected from the damage caused by cattle hooves by lining the surface with small stones collected from further afield, including prehistoric quarries."},{"id":"s35","text":"This idea is consistent with the thin layer of stones spread over a large area, with cattle occasionally breaking through the gravel surface and forcing the stone and even cattle bones deeper into the waterlogged soil."}]},{"label":"","sentences":[{"id":"s36","text":"The lack of conclusive evidence that humans and megafauna coexisted for a lengthy period casts doubt on Field and Wroe’s assertion that climate change was responsible for the extinction of Australia’s megafauna."},{"id":"s37","text":"However, we do not suggest that newly arrived, well-armed hunters systematically slaughtered all the large beasts they encountered."},{"id":"s38","text":"Recent studies based on the biology of modern-day large mammals, combined with observations of people who still practise a traditional hunter-gatherer lifestyle, reveal an unexpected paradox and suggest a further possible explanation as to what happened."},{"id":"s39","text":"Using a mathematical model, it was found that a group of 10 people killing only one juvenile Diprotodon each year would be sufficient to bring about the extinction of that species within 1,000 years."},{"id":"s40","text":"This suggests that here, as in other parts of the world, the arrival of humans in lands previously inhabited only by animals created a volatile combination in which large animals fared badly."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"ynng","title":"Questions 27–30","instructionsHtml":"Do the following statements agree with the claims of the writer in Reading Passage 3?<br/>In boxes 27–30 on your answer sheet, write:","items":[{"q":27,"text":"Field and Wroe argue that findings at the Cuddie Springs site show that people lived in this area at the same time as megafauna."},{"q":28,"text":"Field and Wroe believe it is likely that smaller megafauna species survived the last Ice Age."},{"q":29,"text":"The writers believe that the dating of earth up to 1.7m below the present surface at Cuddie Springs is unreliable."},{"q":30,"text":"Some artefacts found at Cuddie Springs were preserved well enough to reveal their function."}]},{"type":"rich_completion","title":"Questions 31–35","instructionsHtml":"Complete the summary using the list of words, A–I, below.<br/>Write the correct letter, A–I, in boxes 31–35 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The writers’ arguments against Field and Wroe’s analysis of the scientific data from Cuddie Springs","isHeading":false},{"text":"One objection to Field and Wroe’s interpretation is the large quantity of charcoal, {{Q31}} and artefacts found at Cuddie Springs. Such large numbers of artefacts would be impossible if the area had been covered with {{Q32}} for a period. There is also a complete lack of man-made structures, for instance those used for {{Q33}}","isHeading":false},{"text":"Other evidence that casts doubt on Field and Wroe’s claim is the fact that while some material in the highest levels of sediment is 36,000 years old, the {{Q34}} in the same levels is much more recent. The tools used to process plants and animals may also be newer than Field and Wroe believe. Further evidence against human occupation of the area is the absence of tools and {{Q35}} a short distance away.","isHeading":false}]},{"type":"ynng","title":"Questions 36–40","instructionsHtml":"Do the following statements agree with the claims of the writer in Reading Passage 3?<br/>In boxes 36–40 on your answer sheet, write:","items":[{"q":36,"text":"Graziers deliberately placed stones from prehistoric sites on the surface of Cuddie Springs."},{"q":37,"text":"According to the writers, the European graziers were the first people to dig below the surface at Cuddie Springs."},{"q":38,"text":"The writers believe that megafauna became extinct because they were systematically hunted by humans."},{"q":39,"text":"Mathematical models have been used to predict how few animals early humans needed to kill to cause extinction."},{"q":40,"text":"The writers suggest that the extinction of megafauna in Australia was unique."}]}],"answerKey":{"27":{"ans":["YES"],"sents":["s11"],"note":"Field và Wroe cho rằng Cuddie Springs là bằng chứng rõ ràng về việc người và thú lớn sống cùng thời."},"28":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài không nhắc quan điểm của Field và Wroe về loài thú lớn kích thước nhỏ hơn sống sót sau Kỷ Băng Hà."},"29":{"ans":["NO"],"sents":["s13","s14"],"note":"Các tác giả khẳng định việc định tuổi các lớp trầm tích sâu 1–1,7m là chính xác ('accurate')."},"30":{"ans":["YES"],"sents":["s15"],"note":"Một số công cụ đá giữ được dấu vết bề mặt, máu và lông cho thấy chức năng xử lý thực vật và xẻ thịt."},"31":{"ans":["B"],"sents":["s18","s19"],"note":"Số lượng lớn than củi, đá ('stone', B) và hiện vật được tìm thấy tại Cuddie Springs."},"32":{"ans":["F"],"sents":["s20"],"note":"Khó có nhiều hiện vật vậy nếu khu vực từng bị ngập nước ('water', F) trong một thời gian."},"33":{"ans":["D"],"sents":["s21"],"note":"Không phát hiện công trình nhân tạo nào như hố lò nấu ăn ('cooking', D)."},"34":{"ans":["C"],"sents":["s24","s25"],"note":"Than khoảng 36.000 năm tuổi trong khi cát ('sand', C) ở hai tầng trên lại trẻ hơn đáng kể."},"35":{"ans":["G"],"sents":["s27"],"note":"Mẫu khoan cách đó 60m không tìm thấy công cụ đá hay xương hóa thạch ('fossil bones', G) nào."},"36":{"ans":["YES"],"sents":["s34"],"note":"Tác giả suy đoán chủ trại lót bề mặt bằng đá nhỏ gom từ các mỏ đá tiền sử để bảo vệ giếng."},"37":{"ans":["NOT GIVEN"],"sents":["s33"],"note":"Bài chỉ nói chủ trại đào giếng năm 1876, không khẳng định họ là người đầu tiên đào sâu xuống lòng đất tại đó."},"38":{"ans":["NO"],"sents":["s37"],"note":"Tác giả không cho rằng thợ săn có hệ thống tàn sát toàn bộ các loài thú lớn."},"39":{"ans":["YES"],"sents":["s39"],"note":"Mô hình toán học cho thấy nhóm 10 người chỉ cần giết 1 cá thể non mỗi năm cũng đủ gây tuyệt chủng trong 1.000 năm."},"40":{"ans":["NO"],"sents":["s40"],"note":"Bài nói ở đây cũng giống như những nơi khác trên thế giới ('as in other parts of the world'), không phải duy nhất."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":false,"timerSeconds":1200,"topPill":"File 08 · Practice 35 · Q27–40","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 35 · Questions 27–40","title":"Australia’s Megafauna Controversy","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Diprotodon (a rhinoceros-sized wombat), an example of Australia’s now extinct megafauna"}]},{"label":"","sentences":[{"id":"s2","text":"Just how long did humans live side by side with megafauna in Australia?"},{"id":"s3","text":"Barry Brook, Richard Gillespie and Paul Martin dispute previous claims of a lengthy coexistence."}]},{"label":"","sentences":[{"id":"s4","text":"Over the past 50 millennia, Australia has witnessed the extinction of many species of large animals, including a rhinoceros-sized wombat and goannas the size of crocodiles."},{"id":"s5","text":"Debate about the possible cause of these extinctions has continued for more than 150 years, and one of the crucial questions raised is how long humans and megafauna coexisted in Australia."},{"id":"s6","text":"We need to know the overlap of time to make an informed choice between the two main theories regarding the causes of these extinctions."},{"id":"s7","text":"If humans and megafauna coexisted for a protracted period, then climate change is the more likely cause."},{"id":"s8","text":"However, if the megafauna became extinct shortly after the arrival of humans, then humans are the likely culprits."}]},{"label":"","sentences":[{"id":"s9","text":"The archaeological site at Cuddie Springs in eastern Australia appears to be well preserved."},{"id":"s10","text":"This dusty claypan holds within its sediments a rich cache of flaked stone and seed-grinding tools, and side by side with these clear signals of human culture are the bones of a dozen or more species of megafauna."},{"id":"s11","text":"Drs Judith Field and Stephen Wroe of the University of Sydney, who excavated the site, claim that it provides unequivocal evidence of a long overlap of humans and megafauna, and conclude that aridity leading up to the last Ice Age brought about their eventual demise."},{"id":"s12","text":"In the long-standing explanation of this site, artefacts such as stone tools and extinct animal remains were deposited over many thousands of years in an ephemeral lake—a body of water existing for a relatively short time—and remained in place and undisturbed until the present day."}]},{"label":"","sentences":[{"id":"s13","text":"There is no disputing the close association of bones and stones at Cuddie Springs, as both are found 1 to 1.7 metres below the modern surface."},{"id":"s14","text":"The dating of these layers is accurate: ages for the sediments were obtained through radiocarbon dating of charcoal fragments and luminescence dating of sand grains from the same levels (revealing when a sample was last exposed to sunlight)."},{"id":"s15","text":"Intriguingly, some of the stone tools show surface features indicating their use for processing plants, and a few even have well-preserved blood and hair residues suggesting they were used in butchering animals."}]},{"label":"","sentences":[{"id":"s16","text":"But is the case proposed by Field and Wroe clear-cut?"},{"id":"s17","text":"We carried out a reanalysis of the scientific data from Cuddie Springs that brings into question their conclusions."},{"id":"s18","text":"The amount of anthropological evidence found at the site is remarkable: we estimate there are more than 3 tonnes of charcoal and more than 300 tonnes of stone buried there."},{"id":"s19","text":"Field and Wroe estimate that there are approximately 20 million artefacts."},{"id":"s20","text":"This plethora of tools is hard to reconcile with a site that was only available for occupation when the lake was dry."},{"id":"s21","text":"Furthermore, no cultural features such as oven pits have been discovered."},{"id":"s22","text":"If the sediment layers have remained undisturbed since being laid down, as Field and Wroe contend, then the ages of those sediments should increase with depth."},{"id":"s23","text":"However, our analysis revealed a number of inconsistencies."}]},{"label":"","sentences":[{"id":"s24","text":"First, the charcoal samples are all roughly 36,000 years old."},{"id":"s25","text":"Second, sand in the two upper levels is considerably younger than charcoal from the same levels."},{"id":"s26","text":"Third, Field and Wroe say that the tools and seed-grinding stones used for plant and animal processing are ancient, yet they are very similar to implements found elsewhere that were in use only a few thousand years ago."},{"id":"s27","text":"Also interesting is the fact that a deep drill core made a mere 60 metres from the site recovered no stone artefact or fossil bones whatsoever."},{"id":"s28","text":"These points suggest strongly that the sediments have been moved about and some of the old charcoal has been re-deposited in younger layers."},{"id":"s29","text":"Indeed, one sample of cow bone found 1 metre below the surface came from sediments where charcoal dated at 6,000 and 23,000 years old is mixed with 17,000-year-old sand."},{"id":"s30","text":"The megafauna bones themselves have not yet been dated, although new technological developments make this a possibility in the near future."}]},{"label":"","sentences":[{"id":"s31","text":"We propose that the archaeologists have actually been sampling the debris carried by ancient flood channels beneath the site, including charcoal transported from bushfires that intermittently occurred within the catchment."},{"id":"s32","text":"Flood events more likely explain the accumulation of megafauna remains, and could have mixed old bones with fresh deposits."},{"id":"s33","text":"European graziers also disturbed the site in 1876 by constructing a well to provide water for their cattle."},{"id":"s34","text":"Given the expense of well-digging, we speculate that the graziers made sure it was protected from the damage caused by cattle hooves by lining the surface with small stones collected from further afield, including prehistoric quarries."},{"id":"s35","text":"This idea is consistent with the thin layer of stones spread over a large area, with cattle occasionally breaking through the gravel surface and forcing the stone and even cattle bones deeper into the waterlogged soil."}]},{"label":"","sentences":[{"id":"s36","text":"The lack of conclusive evidence that humans and megafauna coexisted for a lengthy period casts doubt on Field and Wroe’s assertion that climate change was responsible for the extinction of Australia’s megafauna."},{"id":"s37","text":"However, we do not suggest that newly arrived, well-armed hunters systematically slaughtered all the large beasts they encountered."},{"id":"s38","text":"Recent studies based on the biology of modern-day large mammals, combined with observations of people who still practise a traditional hunter-gatherer lifestyle, reveal an unexpected paradox and suggest a further possible explanation as to what happened."},{"id":"s39","text":"Using a mathematical model, it was found that a group of 10 people killing only one juvenile Diprotodon each year would be sufficient to bring about the extinction of that species within 1,000 years."},{"id":"s40","text":"This suggests that here, as in other parts of the world, the arrival of humans in lands previously inhabited only by animals created a volatile combination in which large animals fared badly."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"ynng","title":"Questions 27–30","instructionsHtml":"Do the following statements agree with the claims of the writer in Reading Passage 3?<br/>In boxes 27–30 on your answer sheet, write:","items":[{"q":27,"text":"Field and Wroe argue that findings at the Cuddie Springs site show that people lived in this area at the same time as megafauna."},{"q":28,"text":"Field and Wroe believe it is likely that smaller megafauna species survived the last Ice Age."},{"q":29,"text":"The writers believe that the dating of earth up to 1.7m below the present surface at Cuddie Springs is unreliable."},{"q":30,"text":"Some artefacts found at Cuddie Springs were preserved well enough to reveal their function."}]},{"type":"rich_completion","title":"Questions 31–35","instructionsHtml":"Complete the summary using the list of words, A–I, below.<br/>Write the correct letter, A–I, in boxes 31–35 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The writers’ arguments against Field and Wroe’s analysis of the scientific data from Cuddie Springs","isHeading":false},{"text":"One objection to Field and Wroe’s interpretation is the large quantity of charcoal, {{Q31}} and artefacts found at Cuddie Springs. Such large numbers of artefacts would be impossible if the area had been covered with {{Q32}} for a period. There is also a complete lack of man-made structures, for instance those used for {{Q33}}","isHeading":false},{"text":"Other evidence that casts doubt on Field and Wroe’s claim is the fact that while some material in the highest levels of sediment is 36,000 years old, the {{Q34}} in the same levels is much more recent. The tools used to process plants and animals may also be newer than Field and Wroe believe. Further evidence against human occupation of the area is the absence of tools and {{Q35}} a short distance away.","isHeading":false}]},{"type":"ynng","title":"Questions 36–40","instructionsHtml":"Do the following statements agree with the claims of the writer in Reading Passage 3?<br/>In boxes 36–40 on your answer sheet, write:","items":[{"q":36,"text":"Graziers deliberately placed stones from prehistoric sites on the surface of Cuddie Springs."},{"q":37,"text":"According to the writers, the European graziers were the first people to dig below the surface at Cuddie Springs."},{"q":38,"text":"The writers believe that megafauna became extinct because they were systematically hunted by humans."},{"q":39,"text":"Mathematical models have been used to predict how few animals early humans needed to kill to cause extinction."},{"q":40,"text":"The writers suggest that the extinction of megafauna in Australia was unique."}]}],"answerKey":{"27":{"ans":["YES"],"sents":["s11"],"note":"Field và Wroe cho rằng Cuddie Springs là bằng chứng rõ ràng về việc người và thú lớn sống cùng thời."},"28":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài không nhắc quan điểm của Field và Wroe về loài thú lớn kích thước nhỏ hơn sống sót sau Kỷ Băng Hà."},"29":{"ans":["NO"],"sents":["s13","s14"],"note":"Các tác giả khẳng định việc định tuổi các lớp trầm tích sâu 1–1,7m là chính xác ('accurate')."},"30":{"ans":["YES"],"sents":["s15"],"note":"Một số công cụ đá giữ được dấu vết bề mặt, máu và lông cho thấy chức năng xử lý thực vật và xẻ thịt."},"31":{"ans":["B"],"sents":["s18","s19"],"note":"Số lượng lớn than củi, đá ('stone', B) và hiện vật được tìm thấy tại Cuddie Springs."},"32":{"ans":["F"],"sents":["s20"],"note":"Khó có nhiều hiện vật vậy nếu khu vực từng bị ngập nước ('water', F) trong một thời gian."},"33":{"ans":["D"],"sents":["s21"],"note":"Không phát hiện công trình nhân tạo nào như hố lò nấu ăn ('cooking', D)."},"34":{"ans":["C"],"sents":["s24","s25"],"note":"Than khoảng 36.000 năm tuổi trong khi cát ('sand', C) ở hai tầng trên lại trẻ hơn đáng kể."},"35":{"ans":["G"],"sents":["s27"],"note":"Mẫu khoan cách đó 60m không tìm thấy công cụ đá hay xương hóa thạch ('fossil bones', G) nào."},"36":{"ans":["YES"],"sents":["s34"],"note":"Tác giả suy đoán chủ trại lót bề mặt bằng đá nhỏ gom từ các mỏ đá tiền sử để bảo vệ giếng."},"37":{"ans":["NOT GIVEN"],"sents":["s33"],"note":"Bài chỉ nói chủ trại đào giếng năm 1876, không khẳng định họ là người đầu tiên đào sâu xuống lòng đất tại đó."},"38":{"ans":["NO"],"sents":["s37"],"note":"Tác giả không cho rằng thợ săn có hệ thống tàn sát toàn bộ các loài thú lớn."},"39":{"ans":["YES"],"sents":["s39"],"note":"Mô hình toán học cho thấy nhóm 10 người chỉ cần giết 1 cá thể non mỗi năm cũng đủ gây tuyệt chủng trong 1.000 năm."},"40":{"ans":["NO"],"sents":["s40"],"note":"Bài nói ở đây cũng giống như những nơi khác trên thế giới ('as in other parts of the world'), không phải duy nhất."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p35","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

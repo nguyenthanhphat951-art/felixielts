@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeconds":1200,"topPill":"File 08 · Practice 3 · Q1–13","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 3 · Questions 1–13 · Đáp án chờ cập nhật","title":"Bats to the rescue","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"How Madagascar’s bats are helping to save the rainforest"}]},{"label":"","sentences":[{"id":"s2","text":"There are few places in the world where relations between agriculture and conservation are more strained."},{"id":"s3","text":"Madagascar’s forests are being converted to agricultural land at a rate of one percent every year."},{"id":"s4","text":"Much of this destruction is fuelled by the cultivat ion of the country’s main staple crop: rice."},{"id":"s5","text":"And"},{"id":"s6","text":"a key reason for this destruction is that insect pests are destroying vast quantities of what is grown by local subsistence farmers, leading them to clear forest to create new paddy fields."},{"id":"s7","text":"The result is devastating habitat and biodiversity loss on the island, but not all species are suffering."},{"id":"s8","text":"In fact, some of the island’s insectivorous bats are currently thriving and this has important implications for farmers and conservationists alike."}]},{"label":"","sentences":[{"id":"s9","text":"Enter University of Cambridge zoologist Ricardo Rocha."},{"id":"s10","text":"He’s passionate about conservation, and bats."},{"id":"s11","text":"More specifically, he’s interested in how bats are responding to human activity and deforestation in particular."},{"id":"s12","text":"Rocha’s new study shows that several speci es of bats are giving Madagascar’s rice farmers"},{"id":"s13","text":"a vital pest control service by feasting on plagues of insects."},{"id":"s14","text":"And this, he believes, can ease the financial pressure on farmers to turn forest into fields."}]},{"label":"","sentences":[{"id":"s15","text":"Bats comprise roughly one-fifth of all mammal species in Madagascar and thirty-six recorded bat species are native to the island, making it one of the most important regions for conservation of this animal group anywhere in the world."}]},{"label":"","sentences":[{"id":"s16","text":"Co-leading an international team of scientists, Rocha found that several species of indigenous bats are taking advantage of habitat modification to hunt insects swarming above the country’s rice fields."},{"id":"s17","text":"They include the Malagasy mouse-eared bat, Major’s lo ng-fingered bat, the Malagasy white-bellied free-tailed bat and Peters’ wrinkle-lipped bat."}]},{"label":"","sentences":[{"id":"s18","text":"‘These winner species are providing a valuable free service to Madagascar as biological pest suppressors,’ says Rocha."},{"id":"s19","text":"‘We found that six species of bat are preying on rice pests, including the paddy swarming caterpillar and grass webworm."},{"id":"s20","text":"The damage which these insects cause puts the"},{"id":"s21","text":"island’s farmers under huge financial pressure and that encourages deforestation.’"},{"id":"s22","text":"The study, now published in the journal Agriculture, Ecosystems and Environment , set out to investigate the feeding activity of insectivorous bats in the farmland bordering the Ranomafana National Park in the southeast of the country."}]},{"label":"","sentences":[{"id":"s23","text":"Rocha and his team used state-of-the-art ultrasonic recorders to record over a thousand bat ‘feeling buzzes’ (echolocation sequences used by bats to target their prey) at 54 sites, in order to identify the favourite feeding spots of the bats."},{"id":"s24","text":"The next used DNA barcoding techniques to analyse droppings collected from bats at the different sites."}]},{"label":"","sentences":[{"id":"s25","text":"The recordings revealed that bat activity over rice fields was much higher than it was in continuous forest – seven times higher over rice fields which were on flat ground, and sixteen times higher over fields on the sides of hills – leaving no doubt that the animals are preferentially foraging in these manmade ecosystems."},{"id":"s26","text":"The researchers suggest that the bats favour these fields because lack of water and nutrient run-off make these crops more susceptible to insect pest infestations."},{"id":"s27","text":"DNA analysis showed that all six species of bat had fed on economically important insect pests."},{"id":"s28","text":"While the findings indicated that rice farming benefits most from the bats, the scientists also found indications that the bats were consuming pests of other crops, including the black twig borer (which infests coffee plants), the sugarcane cicada, the macadamia nut-borer, and the sober tabby (a pest of citrus fruits)."}]},{"label":"","sentences":[{"id":"s29","text":"‘The effectiveness of bats as pest controllers has already been proven in the USA and Catalonia,’ said co-author James Kemp, from the University of Lisbon."},{"id":"s30","text":"‘But our study is the first to show this happening in Madagascar, where the stakes for both farmers and conservationists are so high.’"}]},{"label":"","sentences":[{"id":"s31","text":"Local people may have a further reason to be grateful to their bats."},{"id":"s32","text":"While the animal is often associated with spreading disease, Rocha and his team found evidence that Malagasy bats feed not just on crop pests but also on mosquitoes – carriers of malaria, Rift Valley fever virus and elephantiasis – as well as blackflies, which spread river blindness."}]},{"label":"","sentences":[{"id":"s33","text":"Rocha points out that the relationship is complicated."},{"id":"s34","text":"When food is scarce, bats become a crucial source of protein for local people."},{"id":"s35","text":"Even the children will hunt them."},{"id":"s36","text":"And as well as roosting in trees, the bats sometimes roost in buildings, but are not welcomed there because they make them unclean."},{"id":"s37","text":"At the same time, however, they are associated with sacred caves and the ancestors, so they can be viewed as beings between worlds, which makes them very significant in the culture of the people."},{"id":"s38","text":"And one potential problem is that while these bats are benefiting from farming, at the same time deforestation is reducing the places where they can roost, which could have long-term effects on their numbers."},{"id":"s39","text":"Rocha says, ‘With the right help, we hope that farmers can promote this mutually beneficial relationship by installing bat houses.’"}]},{"label":"","sentences":[{"id":"s40","text":"Rocha and his colleagues believe that maximising bat populations can help to boost crop yields and promote sustainable livelihoods."},{"id":"s41","text":"The team is now calling for further research to quantify this contribution."},{"id":"s42","text":"‘I’m very optimistic,’ says Rocha."},{"id":"s43","text":"‘If we give n ature a hand, we can speed up the process of regeneration.’"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1-6 on your answer sheet, write","items":[{"q":1,"text":"Many Madagascan forests are being destroyed by attacks from insects."},{"q":2,"text":"Loss of habitat has badly affected insectivorous bats in Madagascar."},{"q":3,"text":"Ricardo Rocha has carried out studies of bats in different parts of the world."},{"q":4,"text":"Habitat modification has resulted in indigenous bats in Madagascar becoming useful to farmers."},{"q":5,"text":"The Malagasy mouse-eared bat is more common than other indigenous bat species in Madagascar."},{"q":6,"text":"Bats may feed on paddy swarming caterpillars and grass webworms."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the table below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The study carried out by Rocha’s team","isHeading":true},{"text":"Aim ● to investigate the feeding habits of bats in farmland near the Ranomafana National Park Method ● ultrasonic recording to identify favourite feeding spots ● DNA analysis of bat {{Q7}} Findings ● the bats – were most active in rice fields located on hills – ate pests of rice, {{Q8}}, sugarcane, nuts and fruit – prevent the spread of disease by eating {{Q9}} and blackflies ● local attitudes to bats are mixed: – they provide food rich in {{Q10}} – the buildings where they roost become {{Q11}} – they play an important role in local {{Q12}} Recommendation ● farmers should provide special {{Q13}} to support the bat population","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s6"],"note":"Côn trùng phá hoại mùa màng chứ không phá rừng; chính nông dân mới chặt rừng làm ruộng lúa mới."},"2":{"ans":["FALSE"],"sents":["s7","s8"],"note":"Không phải mọi loài đều bị ảnh hưởng xấu; thực tế một số loài dơi ăn côn trùng đang phát triển mạnh."},"3":{"ans":["NOT GIVEN"],"sents":["s29","s30"],"note":"Bài chỉ nói Rocha nghiên cứu tại Madagascar và nhắc nghiên cứu ở Mỹ/Catalonia của người khác, không rõ Rocha có làm ở nơi khác không."},"4":{"ans":["TRUE"],"sents":["s16","s18"],"note":"Các loài dơi bản địa tận dụng sự thay đổi môi trường để săn sâu bọ trên ruộng lúa, mang lại dịch vụ kiểm soát sâu hại miễn phí cho nông dân."},"5":{"ans":["NOT GIVEN"],"sents":["s17"],"note":"Bài chỉ liệt kê 4 loài dơi, không so sánh độ phổ biến của dơi tai chuột Malagasy với loài khác."},"6":{"ans":["TRUE"],"sents":["s19"],"note":"Sáu loài dơi ăn các loài sâu hại lúa bao gồm sâu keo (paddy swarming caterpillar) và grass webworm."},"7":{"ans":["droppings"],"sents":["s24"],"note":"Nhóm dùng kỹ thuật mã vạch DNA để phân tích phân dơi ('droppings')."},"8":{"ans":["coffee"],"sents":["s28"],"note":"Dơi ăn cả sâu hại cây cà phê ('coffee plants'), mía, mắc ca và trái cây họ cam quýt."},"9":{"ans":["mosquitoes"],"sents":["s32"],"note":"Chúng ăn cả muỗi ('mosquitoes') và ruồi đen, góp phần ngăn ngừa lây lan dịch bệnh."},"10":{"ans":["protein"],"sents":["s34"],"note":"Khi khan hiếm thực phẩm, dơi là nguồn cung cấp chất đạm ('protein') quan trọng cho người dân."},"11":{"ans":["unclean"],"sents":["s36"],"note":"Người dân không thích dơi đậu trong nhà vì chúng làm nhà cửa mất vệ sinh ('unclean')."},"12":{"ans":["culture"],"sents":["s37"],"note":"Dơi gắn với hang động linh thiêng và tổ tiên nên rất quan trọng trong văn hóa ('culture') địa phương."},"13":{"ans":["houses"],"sents":["s39"],"note":"Rocha hy vọng nông dân lắp đặt nhà cho dơi ('bat houses') để hỗ trợ quần thể dơi."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":false,"timerSeconds":1200,"topPill":"File 08 · Practice 3 · Q1–13","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 3 · Questions 1–13","title":"Bats to the rescue","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"How Madagascar’s bats are helping to save the rainforest"}]},{"label":"","sentences":[{"id":"s2","text":"There are few places in the world where relations between agriculture and conservation are more strained."},{"id":"s3","text":"Madagascar’s forests are being converted to agricultural land at a rate of one percent every year."},{"id":"s4","text":"Much of this destruction is fuelled by the cultivat ion of the country’s main staple crop: rice."},{"id":"s5","text":"And"},{"id":"s6","text":"a key reason for this destruction is that insect pests are destroying vast quantities of what is grown by local subsistence farmers, leading them to clear forest to create new paddy fields."},{"id":"s7","text":"The result is devastating habitat and biodiversity loss on the island, but not all species are suffering."},{"id":"s8","text":"In fact, some of the island’s insectivorous bats are currently thriving and this has important implications for farmers and conservationists alike."}]},{"label":"","sentences":[{"id":"s9","text":"Enter University of Cambridge zoologist Ricardo Rocha."},{"id":"s10","text":"He’s passionate about conservation, and bats."},{"id":"s11","text":"More specifically, he’s interested in how bats are responding to human activity and deforestation in particular."},{"id":"s12","text":"Rocha’s new study shows that several speci es of bats are giving Madagascar’s rice farmers"},{"id":"s13","text":"a vital pest control service by feasting on plagues of insects."},{"id":"s14","text":"And this, he believes, can ease the financial pressure on farmers to turn forest into fields."}]},{"label":"","sentences":[{"id":"s15","text":"Bats comprise roughly one-fifth of all mammal species in Madagascar and thirty-six recorded bat species are native to the island, making it one of the most important regions for conservation of this animal group anywhere in the world."}]},{"label":"","sentences":[{"id":"s16","text":"Co-leading an international team of scientists, Rocha found that several species of indigenous bats are taking advantage of habitat modification to hunt insects swarming above the country’s rice fields."},{"id":"s17","text":"They include the Malagasy mouse-eared bat, Major’s lo ng-fingered bat, the Malagasy white-bellied free-tailed bat and Peters’ wrinkle-lipped bat."}]},{"label":"","sentences":[{"id":"s18","text":"‘These winner species are providing a valuable free service to Madagascar as biological pest suppressors,’ says Rocha."},{"id":"s19","text":"‘We found that six species of bat are preying on rice pests, including the paddy swarming caterpillar and grass webworm."},{"id":"s20","text":"The damage which these insects cause puts the"},{"id":"s21","text":"island’s farmers under huge financial pressure and that encourages deforestation.’"},{"id":"s22","text":"The study, now published in the journal Agriculture, Ecosystems and Environment , set out to investigate the feeding activity of insectivorous bats in the farmland bordering the Ranomafana National Park in the southeast of the country."}]},{"label":"","sentences":[{"id":"s23","text":"Rocha and his team used state-of-the-art ultrasonic recorders to record over a thousand bat ‘feeling buzzes’ (echolocation sequences used by bats to target their prey) at 54 sites, in order to identify the favourite feeding spots of the bats."},{"id":"s24","text":"The next used DNA barcoding techniques to analyse droppings collected from bats at the different sites."}]},{"label":"","sentences":[{"id":"s25","text":"The recordings revealed that bat activity over rice fields was much higher than it was in continuous forest – seven times higher over rice fields which were on flat ground, and sixteen times higher over fields on the sides of hills – leaving no doubt that the animals are preferentially foraging in these manmade ecosystems."},{"id":"s26","text":"The researchers suggest that the bats favour these fields because lack of water and nutrient run-off make these crops more susceptible to insect pest infestations."},{"id":"s27","text":"DNA analysis showed that all six species of bat had fed on economically important insect pests."},{"id":"s28","text":"While the findings indicated that rice farming benefits most from the bats, the scientists also found indications that the bats were consuming pests of other crops, including the black twig borer (which infests coffee plants), the sugarcane cicada, the macadamia nut-borer, and the sober tabby (a pest of citrus fruits)."}]},{"label":"","sentences":[{"id":"s29","text":"‘The effectiveness of bats as pest controllers has already been proven in the USA and Catalonia,’ said co-author James Kemp, from the University of Lisbon."},{"id":"s30","text":"‘But our study is the first to show this happening in Madagascar, where the stakes for both farmers and conservationists are so high.’"}]},{"label":"","sentences":[{"id":"s31","text":"Local people may have a further reason to be grateful to their bats."},{"id":"s32","text":"While the animal is often associated with spreading disease, Rocha and his team found evidence that Malagasy bats feed not just on crop pests but also on mosquitoes – carriers of malaria, Rift Valley fever virus and elephantiasis – as well as blackflies, which spread river blindness."}]},{"label":"","sentences":[{"id":"s33","text":"Rocha points out that the relationship is complicated."},{"id":"s34","text":"When food is scarce, bats become a crucial source of protein for local people."},{"id":"s35","text":"Even the children will hunt them."},{"id":"s36","text":"And as well as roosting in trees, the bats sometimes roost in buildings, but are not welcomed there because they make them unclean."},{"id":"s37","text":"At the same time, however, they are associated with sacred caves and the ancestors, so they can be viewed as beings between worlds, which makes them very significant in the culture of the people."},{"id":"s38","text":"And one potential problem is that while these bats are benefiting from farming, at the same time deforestation is reducing the places where they can roost, which could have long-term effects on their numbers."},{"id":"s39","text":"Rocha says, ‘With the right help, we hope that farmers can promote this mutually beneficial relationship by installing bat houses.’"}]},{"label":"","sentences":[{"id":"s40","text":"Rocha and his colleagues believe that maximising bat populations can help to boost crop yields and promote sustainable livelihoods."},{"id":"s41","text":"The team is now calling for further research to quantify this contribution."},{"id":"s42","text":"‘I’m very optimistic,’ says Rocha."},{"id":"s43","text":"‘If we give n ature a hand, we can speed up the process of regeneration.’"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1-6 on your answer sheet, write","items":[{"q":1,"text":"Many Madagascan forests are being destroyed by attacks from insects."},{"q":2,"text":"Loss of habitat has badly affected insectivorous bats in Madagascar."},{"q":3,"text":"Ricardo Rocha has carried out studies of bats in different parts of the world."},{"q":4,"text":"Habitat modification has resulted in indigenous bats in Madagascar becoming useful to farmers."},{"q":5,"text":"The Malagasy mouse-eared bat is more common than other indigenous bat species in Madagascar."},{"q":6,"text":"Bats may feed on paddy swarming caterpillars and grass webworms."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the table below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7-13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The study carried out by Rocha’s team","isHeading":true},{"text":"Aim","isHeading":true},{"text":"• to investigate the feeding habits of bats in farmland near the Ranomafana National Park Method","isHeading":false},{"text":"• ultrasonic recording to identify favourite feeding spots","isHeading":false},{"text":"• DNA analysis of bat {{Q7}} Findings","isHeading":false},{"text":"• the bats – were most active in rice fields located on hills – ate pests of rice, {{Q8}}, sugarcane, nuts and fruit – prevent the spread of disease by eating {{Q9}} and blackflies","isHeading":false},{"text":"• local attitudes to bats are mixed: – they provide food rich in {{Q10}} – the buildings where they roost become {{Q11}} – they play an important role in local {{Q12}} Recommendation","isHeading":false},{"text":"• farmers should provide special {{Q13}} to support the bat population","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s6"],"note":"Côn trùng phá hoại mùa màng chứ không phá rừng; chính nông dân mới chặt rừng làm ruộng lúa mới."},"2":{"ans":["FALSE"],"sents":["s7","s8"],"note":"Không phải mọi loài đều bị ảnh hưởng xấu; thực tế một số loài dơi ăn côn trùng đang phát triển mạnh."},"3":{"ans":["NOT GIVEN"],"sents":["s29","s30"],"note":"Bài chỉ nói Rocha nghiên cứu tại Madagascar và nhắc nghiên cứu ở Mỹ/Catalonia của người khác, không rõ Rocha có làm ở nơi khác không."},"4":{"ans":["TRUE"],"sents":["s16","s18"],"note":"Các loài dơi bản địa tận dụng sự thay đổi môi trường để săn sâu bọ trên ruộng lúa, mang lại dịch vụ kiểm soát sâu hại miễn phí cho nông dân."},"5":{"ans":["NOT GIVEN"],"sents":["s17"],"note":"Bài chỉ liệt kê 4 loài dơi, không so sánh độ phổ biến của dơi tai chuột Malagasy với loài khác."},"6":{"ans":["TRUE"],"sents":["s19"],"note":"Sáu loài dơi ăn các loài sâu hại lúa bao gồm sâu keo (paddy swarming caterpillar) và grass webworm."},"7":{"ans":["droppings"],"sents":["s24"],"note":"Nhóm dùng kỹ thuật mã vạch DNA để phân tích phân dơi ('droppings')."},"8":{"ans":["coffee"],"sents":["s28"],"note":"Dơi ăn cả sâu hại cây cà phê ('coffee plants'), mía, mắc ca và trái cây họ cam quýt."},"9":{"ans":["mosquitoes"],"sents":["s32"],"note":"Chúng ăn cả muỗi ('mosquitoes') và ruồi đen, góp phần ngăn ngừa lây lan dịch bệnh."},"10":{"ans":["protein"],"sents":["s34"],"note":"Khi khan hiếm thực phẩm, dơi là nguồn cung cấp chất đạm ('protein') quan trọng cho người dân."},"11":{"ans":["unclean"],"sents":["s36"],"note":"Người dân không thích dơi đậu trong nhà vì chúng làm nhà cửa mất vệ sinh ('unclean')."},"12":{"ans":["culture"],"sents":["s37"],"note":"Dơi gắn với hang động linh thiêng và tổ tiên nên rất quan trọng trong văn hóa ('culture') địa phương."},"13":{"ans":["houses"],"sents":["s39"],"note":"Rocha hy vọng nông dân lắp đặt nhà cho dơi ('bat houses') để hỗ trợ quần thể dơi."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p03","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

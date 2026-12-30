@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeconds":1200,"topPill":"File 08 · Practice 7 · Q1–13","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 7 · Questions 1–13 · Đáp án chờ cập nhật","title":"THE EXTINCTION OF CAVE BEARS","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Hervé Bocherens, an evolutionary biologist at the University of Tübingen, Germany, says his colleagues find his research methods a little “crude”."},{"id":"s2","text":"He dissolves 30,000- year-old animal bones in hydrochloric acid, which is strong enough to burn through metal, soaks the bone solution in lye, cooks it at about 200 degrees Fahrenheit, and freeze-dries it — until what’s left is a speck of powder weighing less than one one hundredth of an ounce."},{"id":"s3","text":"The method may be harsh, but the yield is precious — the biography of a cave bear as told through its chemical components."},{"id":"s4","text":"Bocherens is at the forefront of research on the bear — a European species that died out 25,000 years ago."},{"id":"s5","text":"People have been excavating cave bear remains for hundreds of years."},{"id":"s6","text":"In the Middle Ages, the massive skulls were attributed to dragons — but the past decade has seen a burst of discoveries about how the bears lived and why they became extinct."},{"id":"s7","text":"An abundance of bones has been found from Spain to Romania in caves where the animals once hibernated."},{"id":"s8","text":"“Caves are good places to preserve bones, and cave bears had the good sense to die there,” Bocherens says."},{"id":"s9","text":"Along with mammoths, lions, and woolly rhinos, cave bears (Ursus spelaeus) were once among Europe’s most impressive creatures."},{"id":"s10","text":"Males weighed up to 1,500 pounds — 50 percent more than the largest modern grizzly bears."},{"id":"s11","text":"Cave bears had wider heads than today’s bears, and powerful shoulders and forelimbs."},{"id":"s12","text":"But the relationship between humans and cave bears has been mysterious."},{"id":"s13","text":"Were humans prey for the bears, or predators?"},{"id":"s14","text":"Were bears the object of worship or fear?"},{"id":"s15","text":"Initially, cave bears shared the continent of Europe more than 100,000 years ago with Neanderthals, a primitive species of humans."},{"id":"s16","text":"Modern humans arrived in Europe about 40,000 years ago and were soon aware of the bears."},{"id":"s17","text":"They painted images of the animals on cave walls and carved their likeness in fragments of mammoth tusk."},{"id":"s18","text":"The walls of France’s Chauvet cave are painted with lions, hyenas, and bears; dating back 32,000 years, these are perhaps the oldest paintings in the world."},{"id":"s19","text":"The painters weren’t the cave’s only occupants: the floor is covered with 150 cave bear skeletons, and its soft clay still holds paw prints."},{"id":"s20","text":"Most dramatically, a cave bear skull was perched on a stone slab in the centre of one chamber, placed deliberately by some long-gone cave inhabitant."},{"id":"s21","text":"“There’s no way to tell if it was"},{"id":"s22","text":"just curiosity that made someone put a skull on the rock, or if it had religious significance,” says Bocherens."},{"id":"s23","text":"Another discovery, hundreds of miles to the east of Chauvet, would shed light on the relationship between cave bears and humans."},{"id":"s24","text":"The Swabian Jura is a limestone plateau in southwestern Germany that is riddled with caves."},{"id":"s25","text":"A steel gate guards the Hohle Fels cave from vandals and curiosity-seekers."},{"id":"s26","text":"Floodlights in the cave’s main chamber illuminate the ceiling, vaulted like a cathedral above 5,000 square feet of floor space."},{"id":"s27","text":"Long ago, as shown by the bones and tools that archaeologists have found, cave bears and human beings sought shelter here from winter weather."},{"id":"s28","text":"In 2000, University of Tübingen paleobiologist Susanne Münzel unearthed a bear vertebra with a tiny triangular piece of flint embedded in it."},{"id":"s29","text":"The flint was likely"},{"id":"s30","text":"a broken spear point — hard evidence of a successful bear hunt 29,000 years ago."},{"id":"s31","text":"Münzel also found bear bones that had clearly been scraped by stone tools."},{"id":"s32","text":"Evidence for bears being a food source for early humans was shown by cut marks on skulls and leg bones where the flesh had been cut away."},{"id":"s33","text":"Many of the bones were from baby bears, perhaps caught while hibernating."},{"id":"s34","text":"Cave bears disappeared not long after humans spread throughout Europe, and one theory is that hunting led to the bears’ extinction."},{"id":"s35","text":"Hervé Bocherens’ test tubes may hold the clues."},{"id":"s36","text":"Running his white powder through a mass spectrometer, he identifies different isotopes — or chemical forms — of elements such as carbon and nitrogen that reflect what the bears were eating and how quickly they grew."},{"id":"s37","text":"After studying hundreds of bones from dozens of sites in Europe, Bocherens has found that cave bears ate mainly plants."},{"id":"s38","text":"This would have made bears particularly vulnerable to the last Ice Age, which began around 30,000 years ago."},{"id":"s39","text":"This Ice Age shortened or eliminated growing seasons and altered the distribution of plant species across Europe."},{"id":"s40","text":"Cave bears began to move from their old territories, according to a DNA analysis of teeth found near the Danube River."},{"id":"s41","text":"The cave bear population there was relatively stable, with the same genetic patterns showing up generation after generation."},{"id":"s42","text":"But about 28,000 years ago, newcomers with different DNA patterns arrived — a possible sign of hungry bears suddenly on the move."},{"id":"s43","text":"But changes in the climate can’t be solely to blame for the bears’ extinction."},{"id":"s44","text":"According to the latest study by Erik Trinkaus and his colleagues at the Max Planck Institute, cave bear populations began a long, slow decline 50,000 years ago — well before the climate began to change."},{"id":"s45","text":"The new study supports a different explanation for the cave bears’ demise."},{"id":"s46","text":"As Neanderthals, and then a growing population of modern humans, moved into the caves of Europe, cave"},{"id":"s47","text":"bears had fewer safe places to hibernate."},{"id":"s48","text":"An acute housing shortage may have been the final blow for these magnificent beasts."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information in Reading Passage 1?<br/>Write <strong>TRUE</strong> if the statement agrees with the information <strong>FALSE</strong> if it contradicts the information <strong>NOT GIVEN</strong> if there is no information on this","items":[{"q":1,"text":"Bocherens’ findings on cave bears involve measuring the length of complete bones."},{"q":2,"text":"Bocherens was the first person to conduct analytical research on cave bears in a laboratory."},{"q":3,"text":"Cave bears have been extinct for 25,000 years."},{"q":4,"text":"At one time, people thought the excavated remains of bears were those of dragons."},{"q":5,"text":"Modern grizzly bears are similar in size to cave bears."},{"q":6,"text":"Neanderthals understood cave bear behaviour better than modern humans did."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.","placeholder":"Type answer...","lines":[{"text":"Choose ONE WORD ONLY from the passage for each answer. Research into the existence and disappearance of cave bears Evidence from the Chauvet cave in France • Paintings on the walls include bears. • Over a hundred {{Q7}} of cave bears together with paw prints were found on the floor of the cave. • The {{Q8}} of a cave bear was found in a prominent position in the cave. Evidence from the Hohle Fels cave in the Swabian Jura in Germany Bones and tools found in the cave indicate it provided {{Q9}} for both bears and humans. Susanne Münzel’s findings","isHeading":false},{"text":"A spear point in the vertebra of a bear indicates that a hunt had taken place. Marks on the bones of bears indicate the removal of flesh. Hervé Bocherens’ findings","isHeading":false},{"text":"Isotopes from the bones indicate that {{Q10}} were the cave bears’ preferred food. Factors leading to the disappearance of the cave bear • Climate change – The Ice Age changed vegetation growth in {{Q11}} – Bears were forced to migrate. – Support for the above explanation comes from a study of changes in the DNA in the {{Q12}} of the population of cave bears near the Danube River at this time. • Human population expansion – Competition from Neanderthals and modern humans for caves may have reduced opportunities for cave bears to {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2"],"note":"Bocherens hòa tan xương trong axit, sấy đông thành bột mịn để phân tích hóa học chứ không đo chiều dài xương nguyên vẹn."},"2":{"ans":["NOT GIVEN"],"sents":["s4"],"note":"Bài chỉ nói ông đi đầu trong nghiên cứu gấu hang, không nói ông là người đầu tiên nghiên cứu trong phòng thí nghiệm."},"3":{"ans":["TRUE"],"sents":["s4"],"note":"Gấu hang là loài ở châu Âu đã tuyệt chủng cách đây 25.000 năm ('died out 25,000 years ago')."},"4":{"ans":["TRUE"],"sents":["s6"],"note":"Thời Trung cổ, hộp sọ khổng lồ của chúng từng bị cho là xương rồng ('attributed to dragons')."},"5":{"ans":["FALSE"],"sents":["s10"],"note":"Gấu hang đực nặng hơn 50% so với gấu xám hiện đại lớn nhất, nên kích thước không tương đương."},"6":{"ans":["NOT GIVEN"],"sents":["s15","s16"],"note":"Bài không so sánh mức độ hiểu biết về hành vi gấu hang giữa người Neanderthal và người hiện đại."},"7":{"ans":["skeletons"],"sents":["s19"],"note":"Sàn hang Chauvet phủ 150 bộ xương ('skeletons') gấu hang cùng dấu chân."},"8":{"ans":["skull"],"sents":["s20"],"note":"Một hộp sọ ('skull') gấu hang được đặt cố ý trên phiến đá giữa phòng hang."},"9":{"ans":["shelter"],"sents":["s27"],"note":"Cả gấu hang lẫn con người đều tìm nơi trú ẩn ('shelter') trong hang Hohle Fels tránh mùa đông."},"10":{"ans":["plants"],"sents":["s37"],"note":"Phân tích đồng vị cho thấy gấu hang ăn chủ yếu thực vật ('plants')."},"11":{"ans":["Europe"],"sents":["s39"],"note":"Kỷ băng hà làm thay đổi mùa sinh trưởng và phân bố thực vật khắp châu Âu ('Europe')."},"12":{"ans":["teeth"],"sents":["s40"],"note":"Kết luận dựa trên phân tích DNA từ răng ('teeth') tìm thấy gần sông Danube."},"13":{"ans":["hibernate"],"sents":["s47"],"note":"Cạnh tranh hang động khiến gấu hang còn ít nơi an toàn để ngủ đông ('hibernate')."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":false,"timerSeconds":1200,"topPill":"File 08 · Practice 7 · Q1–13","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 7 · Questions 1–13","title":"THE EXTINCTION OF CAVE BEARS","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Hervé Bocherens, an evolutionary biologist at the University of Tübingen, Germany, says his colleagues find his research methods a little “crude”."},{"id":"s2","text":"He dissolves 30,000- year-old animal bones in hydrochloric acid, which is strong enough to burn through metal, soaks the bone solution in lye, cooks it at about 200 degrees Fahrenheit, and freeze-dries it — until what’s left is a speck of powder weighing less than one one hundredth of an ounce."},{"id":"s3","text":"The method may be harsh, but the yield is precious — the biography of a cave bear as told through its chemical components."},{"id":"s4","text":"Bocherens is at the forefront of research on the bear — a European species that died out 25,000 years ago."},{"id":"s5","text":"People have been excavating cave bear remains for hundreds of years."},{"id":"s6","text":"In the Middle Ages, the massive skulls were attributed to dragons — but the past decade has seen a burst of discoveries about how the bears lived and why they became extinct."},{"id":"s7","text":"An abundance of bones has been found from Spain to Romania in caves where the animals once hibernated."},{"id":"s8","text":"“Caves are good places to preserve bones, and cave bears had the good sense to die there,” Bocherens says."},{"id":"s9","text":"Along with mammoths, lions, and woolly rhinos, cave bears (Ursus spelaeus) were once among Europe’s most impressive creatures."},{"id":"s10","text":"Males weighed up to 1,500 pounds — 50 percent more than the largest modern grizzly bears."},{"id":"s11","text":"Cave bears had wider heads than today’s bears, and powerful shoulders and forelimbs."},{"id":"s12","text":"But the relationship between humans and cave bears has been mysterious."},{"id":"s13","text":"Were humans prey for the bears, or predators?"},{"id":"s14","text":"Were bears the object of worship or fear?"},{"id":"s15","text":"Initially, cave bears shared the continent of Europe more than 100,000 years ago with Neanderthals, a primitive species of humans."},{"id":"s16","text":"Modern humans arrived in Europe about 40,000 years ago and were soon aware of the bears."},{"id":"s17","text":"They painted images of the animals on cave walls and carved their likeness in fragments of mammoth tusk."},{"id":"s18","text":"The walls of France’s Chauvet cave are painted with lions, hyenas, and bears; dating back 32,000 years, these are perhaps the oldest paintings in the world."},{"id":"s19","text":"The painters weren’t the cave’s only occupants: the floor is covered with 150 cave bear skeletons, and its soft clay still holds paw prints."},{"id":"s20","text":"Most dramatically, a cave bear skull was perched on a stone slab in the centre of one chamber, placed deliberately by some long-gone cave inhabitant."},{"id":"s21","text":"“There’s no way to tell if it was"},{"id":"s22","text":"just curiosity that made someone put a skull on the rock, or if it had religious significance,” says Bocherens."},{"id":"s23","text":"Another discovery, hundreds of miles to the east of Chauvet, would shed light on the relationship between cave bears and humans."},{"id":"s24","text":"The Swabian Jura is a limestone plateau in southwestern Germany that is riddled with caves."},{"id":"s25","text":"A steel gate guards the Hohle Fels cave from vandals and curiosity-seekers."},{"id":"s26","text":"Floodlights in the cave’s main chamber illuminate the ceiling, vaulted like a cathedral above 5,000 square feet of floor space."},{"id":"s27","text":"Long ago, as shown by the bones and tools that archaeologists have found, cave bears and human beings sought shelter here from winter weather."},{"id":"s28","text":"In 2000, University of Tübingen paleobiologist Susanne Münzel unearthed a bear vertebra with a tiny triangular piece of flint embedded in it."},{"id":"s29","text":"The flint was likely"},{"id":"s30","text":"a broken spear point — hard evidence of a successful bear hunt 29,000 years ago."},{"id":"s31","text":"Münzel also found bear bones that had clearly been scraped by stone tools."},{"id":"s32","text":"Evidence for bears being a food source for early humans was shown by cut marks on skulls and leg bones where the flesh had been cut away."},{"id":"s33","text":"Many of the bones were from baby bears, perhaps caught while hibernating."},{"id":"s34","text":"Cave bears disappeared not long after humans spread throughout Europe, and one theory is that hunting led to the bears’ extinction."},{"id":"s35","text":"Hervé Bocherens’ test tubes may hold the clues."},{"id":"s36","text":"Running his white powder through a mass spectrometer, he identifies different isotopes — or chemical forms — of elements such as carbon and nitrogen that reflect what the bears were eating and how quickly they grew."},{"id":"s37","text":"After studying hundreds of bones from dozens of sites in Europe, Bocherens has found that cave bears ate mainly plants."},{"id":"s38","text":"This would have made bears particularly vulnerable to the last Ice Age, which began around 30,000 years ago."},{"id":"s39","text":"This Ice Age shortened or eliminated growing seasons and altered the distribution of plant species across Europe."},{"id":"s40","text":"Cave bears began to move from their old territories, according to a DNA analysis of teeth found near the Danube River."},{"id":"s41","text":"The cave bear population there was relatively stable, with the same genetic patterns showing up generation after generation."},{"id":"s42","text":"But about 28,000 years ago, newcomers with different DNA patterns arrived — a possible sign of hungry bears suddenly on the move."},{"id":"s43","text":"But changes in the climate can’t be solely to blame for the bears’ extinction."},{"id":"s44","text":"According to the latest study by Erik Trinkaus and his colleagues at the Max Planck Institute, cave bear populations began a long, slow decline 50,000 years ago — well before the climate began to change."},{"id":"s45","text":"The new study supports a different explanation for the cave bears’ demise."},{"id":"s46","text":"As Neanderthals, and then a growing population of modern humans, moved into the caves of Europe, cave"},{"id":"s47","text":"bears had fewer safe places to hibernate."},{"id":"s48","text":"An acute housing shortage may have been the final blow for these magnificent beasts."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information in Reading Passage 1?<br/>Write <strong>TRUE</strong> if the statement agrees with the information <strong>FALSE</strong> if it contradicts the information <strong>NOT GIVEN</strong> if there is no information on this","items":[{"q":1,"text":"Bocherens’ findings on cave bears involve measuring the length of complete bones."},{"q":2,"text":"Bocherens was the first person to conduct analytical research on cave bears in a laboratory."},{"q":3,"text":"Cave bears have been extinct for 25,000 years."},{"q":4,"text":"At one time, people thought the excavated remains of bears were those of dragons."},{"q":5,"text":"Modern grizzly bears are similar in size to cave bears."},{"q":6,"text":"Neanderthals understood cave bear behaviour better than modern humans did."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.","placeholder":"Type answer...","lines":[{"text":"Choose ONE WORD ONLY from the passage for each answer. Research into the existence and disappearance of cave bears Evidence from the Chauvet cave in France","isHeading":false},{"text":"• Paintings on the walls include bears.","isHeading":false},{"text":"• Over a hundred {{Q7}} of cave bears together with paw prints were found on the floor of the cave.","isHeading":false},{"text":"• The {{Q8}} of a cave bear was found in a prominent position in the cave. Evidence from the Hohle Fels cave in the Swabian Jura in Germany Bones and tools found in the cave indicate it provided {{Q9}} for both bears and humans. Susanne Münzel’s findings","isHeading":false},{"text":"A spear point in the vertebra of a bear indicates that a hunt had taken place. Marks on the bones of bears indicate the removal of flesh. Hervé Bocherens’ findings","isHeading":false},{"text":"Isotopes from the bones indicate that {{Q10}} were the cave bears’ preferred food. Factors leading to the disappearance of the cave bear","isHeading":false},{"text":"• Climate change – The Ice Age changed vegetation growth in {{Q11}} – Bears were forced to migrate. – Support for the above explanation comes from a study of changes in the DNA in the {{Q12}} of the population of cave bears near the Danube River at this time.","isHeading":false},{"text":"• Human population expansion – Competition from Neanderthals and modern humans for caves may have reduced opportunities for cave bears to {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2"],"note":"Bocherens hòa tan xương trong axit, sấy đông thành bột mịn để phân tích hóa học chứ không đo chiều dài xương nguyên vẹn."},"2":{"ans":["NOT GIVEN"],"sents":["s4"],"note":"Bài chỉ nói ông đi đầu trong nghiên cứu gấu hang, không nói ông là người đầu tiên nghiên cứu trong phòng thí nghiệm."},"3":{"ans":["TRUE"],"sents":["s4"],"note":"Gấu hang là loài ở châu Âu đã tuyệt chủng cách đây 25.000 năm ('died out 25,000 years ago')."},"4":{"ans":["TRUE"],"sents":["s6"],"note":"Thời Trung cổ, hộp sọ khổng lồ của chúng từng bị cho là xương rồng ('attributed to dragons')."},"5":{"ans":["FALSE"],"sents":["s10"],"note":"Gấu hang đực nặng hơn 50% so với gấu xám hiện đại lớn nhất, nên kích thước không tương đương."},"6":{"ans":["NOT GIVEN"],"sents":["s15","s16"],"note":"Bài không so sánh mức độ hiểu biết về hành vi gấu hang giữa người Neanderthal và người hiện đại."},"7":{"ans":["skeletons"],"sents":["s19"],"note":"Sàn hang Chauvet phủ 150 bộ xương ('skeletons') gấu hang cùng dấu chân."},"8":{"ans":["skull"],"sents":["s20"],"note":"Một hộp sọ ('skull') gấu hang được đặt cố ý trên phiến đá giữa phòng hang."},"9":{"ans":["shelter"],"sents":["s27"],"note":"Cả gấu hang lẫn con người đều tìm nơi trú ẩn ('shelter') trong hang Hohle Fels tránh mùa đông."},"10":{"ans":["plants"],"sents":["s37"],"note":"Phân tích đồng vị cho thấy gấu hang ăn chủ yếu thực vật ('plants')."},"11":{"ans":["Europe"],"sents":["s39"],"note":"Kỷ băng hà làm thay đổi mùa sinh trưởng và phân bố thực vật khắp châu Âu ('Europe')."},"12":{"ans":["teeth"],"sents":["s40"],"note":"Kết luận dựa trên phân tích DNA từ răng ('teeth') tìm thấy gần sông Danube."},"13":{"ans":["hibernate"],"sents":["s47"],"note":"Cạnh tranh hang động khiến gấu hang còn ít nơi an toàn để ngủ đông ('hibernate')."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p07","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

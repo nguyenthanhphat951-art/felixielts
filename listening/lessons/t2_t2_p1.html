@@ -256,14 +256,14 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 }
 .cd-inline-fb.ok { color: var(--ok, #15803d); }
 .cd-inline-fb.bad { color: var(--bad, #b91c1c); }
-.cd-play {
+.cd-play, .cd-locate {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 3px;
   height: 24px;
   min-width: 24px;
-  padding: 0 6px;
+  padding: 0 7px;
   border-radius: 999px;
   border: 1px solid #bdd2fb;
   background: var(--accent-soft, #eef3fe);
@@ -276,7 +276,75 @@ audio { flex: 1; min-width: 260px; height: 40px; }
   transition: background .15s, color .15s;
   flex-shrink: 0;
 }
-.cd-play:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-play:hover, .cd-locate:hover { background: var(--accent, #0d52de); color: #fff; border-color: var(--accent, #0d52de); }
+.cd-locate { background: #fdf2f6; border-color: #f3c1d3; color: #9d174d; margin-left: 4px; }
+.cd-locate:hover { background: #9d174d; border-color: #9d174d; color: #fff; }
+.clip-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  margin-right: 7px;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent, #0d52de);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.clip-chip:hover {
+  background: var(--accent, #0d52de);
+  color: #fff;
+  border-color: var(--accent, #0d52de);
+}
+.clip-status {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent, #0d52de);
+  margin-left: 6px;
+}
+.tr-line.tr-has-ans {
+  border-left: 3px solid #0d52de;
+  background: #eef3fe;
+}
+.map-box {
+  position: relative;
+  overflow: auto;
+  border: 1px solid var(--border, #dce4f5);
+  border-radius: 10px;
+  background: #fff;
+  padding: 8px;
+  margin: 10px 0;
+}
+.map-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  transform-origin: top left;
+  transition: width .15s ease;
+}
+.map-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+.btn-xs {
+  padding: 3px 9px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: var(--ink, #172554);
+  cursor: pointer;
+}
+.btn-xs:hover { background: var(--accent-soft, #eef3fe); border-color: var(--accent, #0d52de); }
+.zoom-val { font-size: 12px; font-weight: 700; color: var(--muted, #475569); min-width: 40px; text-align: center; }
 .cd-mcq-block {
   border: 1px solid var(--border, #dce4f5);
   border-radius: 10px;
@@ -323,7 +391,7 @@ audio { flex: 1; min-width: 260px; height: 40px; }
   color: var(--accent, #0d52de);
   min-width: 16px;
 }
-.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; }
+.cd-mcq-fb { margin-top: 6px; font-size: 12.5px; font-weight: 700; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .cd-mcq-fb.ok { color: var(--ok, #15803d); }
 .cd-mcq-fb.bad { color: var(--bad, #b91c1c); }
 .cd-match-line {
@@ -343,7 +411,6 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .cd-hidden { display: none !important; }
 .q-content p { line-height: 1.8; }
 .q-content .cd-gap-line { margin: 7px 0; }
-
 .q-group-title, .q-content h4.q-sub {
   margin: 16px 0 6px;
   font-size: 15.5px;
@@ -355,6 +422,32 @@ audio { flex: 1; min-width: 260px; height: 40px; }
 .q-inst { font-style: normal; color: var(--muted, #475569); }
 .q-inst strong, .q-content strong { font-weight: 700; font-style: normal; color: var(--ink, #172554); }
 .q-content p.q-inst:has(> strong:only-child) { color: var(--ink, #172554); }
+.cd-tr-qbadge {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #0d52de;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+mark.cd-tr-mark {
+  background: #fef08a;
+  color: #172554;
+  padding: 0 3px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+@keyframes cdFlash {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(13,82,222,0); background: #eef3fe; }
+  30% { box-shadow: 0 0 0 4px rgba(13,82,222,0.28); background: #dce7fd; }
+}
+.cd-locate-flash {
+  animation: cdFlash 1.8s ease-out;
+  border-left: 4px solid #0d52de !important;
+  background: #eef3fe !important;
+}
 </style>
 </head>
 <body>
@@ -382,6 +475,7 @@ audio { flex: 1; min-width: 260px; height: 40px; }
               <button type="button" class="btn btn-sm spd" data-spd="1.25">1.25x</button>
               <button type="button" class="btn btn-sm spd" data-spd="1.5">1.5x</button>
             </div>
+            <span class="clip-status" id="clipStatus"></span>
             
           </div>
         </div>
@@ -394,8 +488,8 @@ audio { flex: 1; min-width: 260px; height: 40px; }
     <div class="q-content"><h4 class="q-sub"><strong>Questions 1–10</strong></h4>
 <p class="q-inst">Complete the form below.</p>
 <p class="q-inst">Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p>
-<p>Oz Housesitters-home Owner Registration Form</p>
-<p>Name: Jenny Hall</p>
+<p><strong>Oz Housesitters-home Owner Registration Form</strong></p>
+<p><strong>Name: Jenny Hall</strong></p>
 <p>Address: 14 1______________ St, Greenfield</p>
 <p>Mobile no: 2______________</p>
 <p>Date required from: 3______________</p>
@@ -721,7 +815,11 @@ document.getElementById('btnReset').addEventListener('click', () => {
   const qContent = document.querySelector('.q-content');
   if (!qContent) return;
 
-  // 1. Cambridge bolding in instructions & convert raw long underscore dividers to <hr>
+  function escRx(s) {
+    return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  // 1. Cambridge bolding, dividers, and bloated single-column MCQ tables split cleanly
   const wlRe = /\b(NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: (?:AND\/OR|OR) A NUMBER)?|ONE WORD (?:ONLY|AND\/OR A NUMBER|OR A NUMBER)|(?:TWO|THREE) WORDS(?: ONLY| (?:AND\/OR|OR) A NUMBER)?|(?:TWO|THREE) letters)\b/gi;
   qContent.querySelectorAll('.q-inst').forEach(el => {
     if (!/<strong\b/i.test(el.innerHTML)) {
@@ -737,11 +835,150 @@ document.getElementById('btnReset').addEventListener('click', () => {
     }
   });
 
-  // 2. Gather audio clip timestamps from existing .clip-btn elements
+  // Unpack multi-question / <br>-separated MCQs trapped inside dummy tables (first column filled, others empty)
+  qContent.querySelectorAll('table').forEach(tbl => {
+    const rows = Array.from(tbl.querySelectorAll('tr'));
+    if (!rows.length) return;
+    const isMcqDump = rows.some(tr => {
+      const tds = Array.from(tr.querySelectorAll('td'));
+      if (!tds.length) return false;
+      const t0 = (tds[0].textContent || '').trim();
+      const restEmpty = tds.slice(1).every(td => !(td.textContent || '').trim());
+      return restEmpty && /(?:^|\n)\s*(?:\d{1,2}(?:-\d{1,2})?)\s+/.test(t0) && /\b[A-E][.)\s]+/.test(t0);
+    });
+    if (!isMcqDump) return;
+    const frag = document.createDocumentFragment();
+    rows.forEach(tr => {
+      const tds = Array.from(tr.querySelectorAll('td'));
+      if (!tds.length) return;
+      const rawHtml = tds[0].innerHTML || '';
+      if (!tds[0].textContent.trim()) return;
+      rawHtml
+        .replace(/<br\s*\/?>/gi, '\n')
+        .replace(/<\/?strong>/gi, '')
+        .split(/\n+/)
+        .map(s => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim())
+        .filter(Boolean)
+        .forEach(line => {
+          const p = document.createElement('p');
+          p.textContent = line;
+          frag.appendChild(p);
+        });
+    });
+    if (frag.childNodes.length) tbl.replaceWith(frag);
+  });
+
+  // Map zoom buttons (l06_1, l06_2, l10_2)
+  document.querySelectorAll('.map-box').forEach(box => {
+    const img = box.querySelector('.map-img');
+    const valEl = box.querySelector('.zoom-val');
+    if (!img) return;
+    let zoom = 100;
+    const applyZoom = () => {
+      img.style.width = zoom + '%';
+      img.style.maxWidth = zoom > 100 ? 'none' : '100%';
+      if (valEl) valEl.textContent = zoom + '%';
+    };
+    box.querySelectorAll('[data-zoom]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const z = btn.dataset.zoom;
+        if (z === 'in') zoom = Math.min(200, zoom + 25);
+        else if (z === 'out') zoom = Math.max(75, zoom - 25);
+        else zoom = 100;
+        applyZoom();
+      });
+    });
+  });
+
+  // 2. Unified Audio Playback Engine (fixes all 76 files lacking playClip / .clip-chip listeners)
+  const audioEl = document.getElementById('player') || document.querySelector('audio');
+  let statusEl = document.getElementById('clipStatus');
+  if (!statusEl) {
+    const inner = document.querySelector('.audio-inner') || document.querySelector('.audio-dock');
+    if (inner) {
+      statusEl = document.createElement('span');
+      statusEl.id = 'clipStatus';
+      statusEl.className = 'clip-status';
+      inner.appendChild(statusEl);
+    }
+  }
+  let cdActiveEnd = null;
+
+  function formatClipStatus(q) {
+    const s = String(q || '').trim();
+    if (!s) return 'Đang phát đoạn âm thanh';
+    if (/^\d+:\d+$/.test(s)) return 'Đang phát đoạn ' + s;
+    return 'Đang phát Q' + s.replace(/^Q/i, '');
+  }
+
+  window.playClip = function (start, end, q) {
+    if (!audioEl) return;
+    const sNum = parseFloat(start);
+    const eNum = parseFloat(end);
+    cdActiveEnd = Number.isFinite(eNum) ? eNum : null;
+    if (statusEl) statusEl.textContent = formatClipStatus(q);
+    const doSeek = () => {
+      if (Number.isFinite(sNum)) {
+        try { audioEl.currentTime = Math.max(0, sNum); } catch (e) {}
+      }
+      audioEl.play().catch(() => {});
+    };
+    if (audioEl.readyState >= 1) doSeek();
+    else {
+      audioEl.addEventListener('loadedmetadata', doSeek, { once: true });
+      if (audioEl.readyState === 0) {
+        try { audioEl.load(); } catch (e) {}
+      }
+    }
+  };
+
+  window.skip = function (sec) {
+    if (!audioEl) return;
+    cdActiveEnd = null;
+    if (statusEl) statusEl.textContent = '';
+    const dur = Number.isFinite(audioEl.duration) ? audioEl.duration : 99999;
+    audioEl.currentTime = Math.max(0, Math.min(dur, (audioEl.currentTime || 0) + sec));
+  };
+
+  if (audioEl && !audioEl.dataset.cdTimeBound) {
+    audioEl.dataset.cdTimeBound = '1';
+    audioEl.addEventListener('timeupdate', () => {
+      if (cdActiveEnd !== null && audioEl.currentTime >= cdActiveEnd) {
+        audioEl.pause();
+        cdActiveEnd = null;
+        if (statusEl) statusEl.textContent = '';
+      }
+    });
+  }
+
+  function bindClipButton(btn) {
+    const fresh = btn.cloneNode(true);
+    btn.replaceWith(fresh);
+    fresh.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      window.playClip(fresh.dataset.start, fresh.dataset.end, fresh.dataset.q);
+    });
+  }
+
+  document.querySelectorAll('.clip-btn[data-start], .clip-chip[data-start]').forEach(bindClipButton);
+
+  // Gather explicit clips (expand range keys like data-q="19-20" into "19" and "20" if ANSWERS splits them)
   const clips = {};
-  document.querySelectorAll('.clip-btn[data-q][data-start][data-end]').forEach(btn => {
+  document.querySelectorAll('.clip-btn[data-q][data-start][data-end], .ev-card .clip-chip[data-q][data-start][data-end]').forEach(btn => {
     const q = String(btn.dataset.q).trim();
-    if (!clips[q]) clips[q] = { start: btn.dataset.start, end: btn.dataset.end };
+    const obj = { start: btn.dataset.start, end: btn.dataset.end };
+    if (!clips[q]) clips[q] = obj;
+    const rng = q.match(/^(\d{1,2})\s*[-–]\s*(\d{1,2})$/);
+    if (rng && !Object.prototype.hasOwnProperty.call(ANSWERS, q)) {
+      const a = parseInt(rng[1], 10);
+      const b = parseInt(rng[2], 10);
+      for (let k = a; k <= b; k++) {
+        if (Object.prototype.hasOwnProperty.call(ANSWERS, String(k)) && !clips[String(k)]) {
+          clips[String(k)] = obj;
+        }
+      }
+    }
   });
 
   function makePlayBtn(qKey) {
@@ -750,17 +987,319 @@ document.getElementById('btnReset').addEventListener('click', () => {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'cd-play';
+    b.dataset.cdPlay = String(qKey);
     b.title = 'Nghe câu ' + qKey;
     b.setAttribute('aria-label', 'Nghe câu ' + qKey);
     b.textContent = '▶';
     b.addEventListener('click', (e) => {
       e.preventDefault();
       e.stopPropagation();
-      if (typeof playClip === 'function') playClip(c.start, c.end, qKey);
+      const cur = clips[String(qKey)] || c;
+      window.playClip(cur.start, cur.end, qKey);
     });
     return b;
   }
 
+  // 3. Transcript & Locate helpers
+  const trBody = document.getElementById('trBody');
+  const btnToggleTr = document.getElementById('btnToggleTr');
+  const trLines = trBody ? Array.from(trBody.querySelectorAll('.tr-line')) : [];
+  const qToTrLine = {};
+
+  // Ensure every .tr-line has a dedicated text <span> wrapper (fixes o1_* missing <span> for <mark>)
+  trLines.forEach(line => {
+    if (!line.querySelector('span:not(.cd-tr-qbadge)')) {
+      const chip = line.querySelector('.clip-chip');
+      const wrap = document.createElement('span');
+      wrap.className = 'cd-tr-text';
+      const nodes = Array.from(line.childNodes).filter(n => n !== chip);
+      nodes.forEach(n => wrap.appendChild(n));
+      line.appendChild(wrap);
+    }
+  });
+
+  function normSearch(s) {
+    return String(s || '').toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+
+  function ansVariantsForSearch(rawKey) {
+    const s = String(rawKey || '').trim();
+    const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+    const out = new Set();
+    for (const p of parts) {
+      const a = normSearch(p.replace(/[()]/g, ''));
+      const b = normSearch(p.replace(/\([^)]*\)/g, ''));
+      if (a && a.length >= 2) out.add(a);
+      if (b && b.length >= 2) out.add(b);
+    }
+    return [...out];
+  }
+
+  function extractAnswerLetters(rawAns) {
+    const s = String(rawAns || '').trim();
+    const parensStrip = s.replace(/\([^)]*\)/g, '').trim();
+    if (/^[A-J](?:\s*(?:,|\/)\s*[A-J])*$/i.test(parensStrip)) {
+      return parensStrip.toUpperCase().split(/[^A-J]+/).filter(Boolean);
+    }
+    return [];
+  }
+
+  function getQuestionSearchText(qKey, rawAns) {
+    const firstQ = String(qKey).split('-')[0];
+    const nextQ = String(parseInt(firstQ, 10) + 1);
+    const ansLetters = extractAnswerLetters(rawAns);
+    const chunks = [];
+
+    const mcq = qContent.querySelector('.cd-mcq-block[data-q="' + qKey + '"]');
+    if (mcq) {
+      const stemEl = mcq.querySelector('.cd-mcq-stem-text');
+      if (stemEl) chunks.push(stemEl.textContent);
+      if (ansLetters.length) {
+        mcq.querySelectorAll('.cd-opt').forEach(opt => {
+          const lt = (opt.querySelector('.cd-opt-letter')?.textContent || '').trim().toUpperCase();
+          if (ansLetters.includes(lt)) chunks.push(opt.textContent);
+        });
+      }
+    }
+
+    if (!chunks.length) {
+      const inlineEl = qContent.querySelector('[data-q="' + qKey + '"], [data-cd-q="' + qKey + '"]');
+      const parentRow = inlineEl ? inlineEl.closest('.cd-match-line, .cd-gap-line, p, li, td, tr') : null;
+      if (parentRow) chunks.push(parentRow.textContent);
+    }
+
+    if (!chunks.length) {
+      const qRx = new RegExp('(?:^|[^0-9])' + firstQ + '(?:\\b|\\s|[.):…_])');
+      const els = qContent.querySelectorAll('p, li, td, th');
+      for (const el of els) {
+        if (el.classList.contains('q-sub') || el.classList.contains('q-inst')) continue;
+        const t = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+        if (!t || /^Questions?\s+\d+/i.test(t) || !qRx.test(t)) continue;
+        if (t.length <= 280) { chunks.push(t); break; }
+        const sliceM = t.match(new RegExp('(?:^|\\s)' + firstQ + '\\s+([\\s\\S]{5,320})'));
+        if (sliceM) {
+          let sub = sliceM[1];
+          const stopAt = sub.search(new RegExp('\\s+' + nextQ + '\\s+[A-Z]'));
+          if (stopAt > 10) sub = sub.slice(0, stopAt);
+          chunks.push(sub);
+          break;
+        }
+      }
+    }
+
+    if (ansLetters.length && !mcq) {
+      qContent.querySelectorAll('p, li, td').forEach(el => {
+        const t = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
+        t.split(/\n+/).forEach(line => {
+          const m = line.trim().match(/^([A-J])(?:[.)]\s*|\s{2,})(.+)$/);
+          if (m && ansLetters.includes(m[1].toUpperCase())) chunks.push(m[2]);
+        });
+      });
+    }
+
+    const parenText = String(rawAns || '').replace(/^[A-J]\s*\(([^)]+)\)/i, '$1');
+    if (parenText !== String(rawAns || '')) chunks.push(parenText);
+
+    return chunks.join(' ');
+  }
+
+  const stopWords = new Set([
+    'the','and','for','with','that','this','from','into','about','what','which','where','when',
+    'your','have','been','were','will','they','their','more','than','some','each','only','most',
+    'many','much','such','also','both','question','questions','are','was','can','you','has','had',
+    'not','but','out','one','two','three','four','five','six','use','get','did','how','why','who',
+    'she','his','her','our','its','per','via','may','any','all','would','could','should','does'
+  ]);
+
+  function buildTranscriptLocate() {
+    if (!trLines.length) return;
+    const lineMeta = trLines.map((el, idx) => {
+      if (!el.id) el.id = 'tr-line-' + idx;
+      const chip = el.querySelector('.clip-chip[data-start][data-end]');
+      const span = el.querySelector('span:not(.cd-tr-qbadge):last-of-type') || el;
+      const txt = span.textContent || el.textContent || '';
+      const isIntroGreeting = idx === 0 && /^(?:[A-Z]+:\s*)?(?:good morning|good afternoon|hello and welcome)/i.test(txt.trim());
+      return {
+        el,
+        idx,
+        norm: normSearch(txt),
+        isIntroGreeting,
+        start: chip ? parseFloat(chip.dataset.start) : null,
+        end: chip ? parseFloat(chip.dataset.end) : null
+      };
+    });
+
+    const qEntries = Object.entries(ANSWERS).sort((a, b) => (parseInt(a[0], 10) || 0) - (parseInt(b[0], 10) || 0));
+    const matchedIdxByPos = new Array(qEntries.length).fill(null);
+
+    qEntries.forEach(([qKey, rawAns], qPos) => {
+      const isLetterOnly = /^[A-J](?:\s*(?:,|\/)\s*[A-J])*$/i.test(String(rawAns).trim());
+      let best = null;
+
+      // Method A: explicit clip timestamp overlap (ignore misplaced intro greeting chip on line 0)
+      if (clips[qKey]) {
+        const cMid = (parseFloat(clips[qKey].start) + parseFloat(clips[qKey].end)) / 2;
+        let minDist = Infinity;
+        for (const lm of lineMeta) {
+          if (lm.start === null || lm.isIntroGreeting) continue;
+          const lMid = (lm.start + lm.end) / 2;
+          const d = Math.abs(cMid - lMid);
+          if (d < minDist && d <= 20) { minDist = d; best = lm; }
+        }
+      }
+
+      // Method B: exact word/number answer match in transcript
+      if (!best && !isLetterOnly) {
+        const vars = ansVariantsForSearch(rawAns);
+        for (const lm of lineMeta) {
+          if (vars.some(v => new RegExp('(^|\\s)' + escRx(v) + '(\\s|$)').test(lm.norm))) {
+            best = lm;
+            break;
+          }
+        }
+      }
+
+      // Method C: keyword overlap from question stem + correct option text + parenthetical clue
+      if (!best) {
+        const qTxt = getQuestionSearchText(qKey, rawAns);
+        const words = [...new Set(normSearch(qTxt).split(' ').filter(w => w.length >= 3 && !stopWords.has(w)))];
+        const expectedIdx = ((qPos + 0.5) / Math.max(1, qEntries.length)) * lineMeta.length;
+        let topScore = 0;
+        for (const lm of lineMeta) {
+          let sc = 0;
+          for (const w of words) if (lm.norm.includes(w)) sc += 1;
+          if (sc > 0) {
+            const adj = sc - 0.002 * Math.abs(lm.idx - expectedIdx);
+            if (adj > topScore) { topScore = adj; best = lm; }
+          }
+        }
+        if (topScore <= 0) best = null;
+      }
+
+      if (best) matchedIdxByPos[qPos] = best.idx;
+    });
+
+    // Method D: chronological interpolation fallback
+    for (let i = 0; i < qEntries.length; i++) {
+      if (matchedIdxByPos[i] !== null) continue;
+      let prevPos = -1, prevIdx = 0;
+      for (let p = i - 1; p >= 0; p--) {
+        if (matchedIdxByPos[p] !== null) { prevPos = p; prevIdx = matchedIdxByPos[p]; break; }
+      }
+      let nextPos = qEntries.length, nextIdx = lineMeta.length - 1;
+      for (let n = i + 1; n < qEntries.length; n++) {
+        if (matchedIdxByPos[n] !== null) { nextPos = n; nextIdx = matchedIdxByPos[n]; break; }
+      }
+      const lo = Math.min(prevIdx, nextIdx);
+      const hi = Math.max(prevIdx, nextIdx);
+      const frac = (i - prevPos) / Math.max(1, nextPos - prevPos);
+      matchedIdxByPos[i] = Math.min(lineMeta.length - 1, Math.max(0, Math.round(lo + (hi - lo) * frac)));
+    }
+
+    qEntries.forEach(([qKey, rawAns], qPos) => {
+      const idx = matchedIdxByPos[qPos];
+      if (idx === null || !lineMeta[idx]) return;
+      const best = lineMeta[idx];
+      const isLetterOnly = /^[A-J](?:\s*(?:,|\/)\s*[A-J])*$/i.test(String(rawAns).trim());
+      qToTrLine[qKey] = best.el;
+      best.el.classList.add('tr-has-ans');
+
+      // Avoid double Q badge if line already has a matching pre-baked Q# clip-chip
+      const hasPreBakedQ = !!best.el.querySelector('.clip-chip[data-q="' + qKey + '"]');
+      if (!hasPreBakedQ && !best.el.querySelector('.cd-tr-qbadge[data-q="' + qKey + '"]')) {
+        const qb = document.createElement('span');
+        qb.className = 'cd-tr-qbadge';
+        qb.dataset.q = qKey;
+        qb.textContent = 'Q' + qKey;
+        const chip = best.el.querySelector('.clip-chip');
+        if (chip && chip.nextSibling) best.el.insertBefore(qb, chip.nextSibling);
+        else best.el.insertBefore(qb, best.el.firstChild);
+      }
+
+      if (!isLetterOnly) {
+        const span = best.el.querySelector('span:not(.cd-tr-qbadge):last-of-type');
+        if (span && !span.querySelector('mark.cd-tr-mark')) {
+          const vars = ansVariantsForSearch(rawAns).filter(v => v.length >= 3);
+          if (vars.length) {
+            const esc = vars.map(escRx).join('|');
+            const re = new RegExp('\\b(' + esc + ')\\b', 'i');
+            span.innerHTML = span.innerHTML.replace(re, '<mark class="cd-tr-mark">$1</mark>');
+          }
+        }
+      }
+
+      // Derive per-question audio clip from matched Whisper transcript .clip-chip if missing
+      if (!clips[qKey] && best.start !== null) {
+        const nextLine = lineMeta[Math.min(lineMeta.length - 1, idx + 1)];
+        const clipStart = Math.max(0, best.start - 0.5);
+        const rawEnd = nextLine && nextLine.end !== null ? Math.max(best.end || clipStart + 10, nextLine.end) : (best.end || clipStart + 12);
+        const clipEnd = Math.min(clipStart + 25, Math.max(clipStart + 10, rawEnd + 3));
+        clips[qKey] = { start: clipStart.toFixed(1), end: clipEnd.toFixed(1) };
+      }
+    });
+
+    // Attach derived per-question ▶ buttons across gaps, MCQs, and remaining answer rows
+    qEntries.forEach(([qKey]) => {
+      if (!clips[qKey]) return;
+      const gapWrap = qContent.querySelector('.cd-gap-wrap[data-cd-q="' + qKey + '"]');
+      if (gapWrap && !gapWrap.querySelector('.cd-play')) {
+        const pb = makePlayBtn(qKey);
+        const fbEl = gapWrap.querySelector('.cd-inline-fb');
+        if (pb) gapWrap.insertBefore(pb, fbEl || null);
+      }
+      const mcqStem = qContent.querySelector('.cd-mcq-block[data-q="' + qKey + '"] .cd-mcq-stem');
+      if (mcqStem && !mcqStem.querySelector('.cd-play')) {
+        const pb = makePlayBtn(qKey);
+        if (pb) mcqStem.appendChild(pb);
+      }
+      const row = document.querySelector('.ans-row[data-q="' + qKey + '"]:not(.cd-hidden)');
+      if (row && !row.querySelector('.cd-play, .clip-btn')) {
+        const pb = makePlayBtn(qKey);
+        const loc = row.querySelector('.cd-locate');
+        if (pb) row.insertBefore(pb, loc || null);
+      }
+    });
+  }
+
+  function locateQuestion(qKey) {
+    const targetLine = qToTrLine[qKey];
+    if (trBody && trBody.classList.contains('hidden')) {
+      trBody.classList.remove('hidden');
+      if (btnToggleTr) btnToggleTr.textContent = 'Ẩn Transcript';
+    }
+    if (targetLine) {
+      trLines.forEach(l => l.classList.remove('cd-locate-flash'));
+      void targetLine.offsetWidth;
+      targetLine.classList.add('cd-locate-flash');
+      targetLine.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const chip = targetLine.querySelector('.clip-chip[data-start][data-end]');
+      if (clips[qKey]) {
+        window.playClip(clips[qKey].start, clips[qKey].end, qKey);
+      } else if (chip) {
+        window.playClip(chip.dataset.start, chip.dataset.end, qKey);
+      }
+    } else if (trBody) {
+      trBody.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  function makeLocateBtn(qKey) {
+    if (!trBody) return null;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'cd-locate cd-hidden';
+    b.dataset.cdLoc = qKey;
+    b.title = 'Xem vị trí đáp án trong Transcript';
+    b.textContent = '📍 Locate';
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      locateQuestion(qKey);
+    });
+    return b;
+  }
+
+  // 4. Inline Gap-Fill, Matching Gaps, MCQ, Multi-Select
   const inlinedQs = new Set();
   const syncFns = [];
 
@@ -769,10 +1308,9 @@ document.getElementById('btnReset').addEventListener('click', () => {
     if (row) row.classList.add('cd-hidden');
   }
 
-  // 3a. Inline Gap-Fill (number directly before blank): "1....", "<strong>1</strong> ___", "3 £ ..."
   const gapRe = /(?:<strong>\s*(\d{1,2})\s*<\/strong>|\b(\d{1,2}))(\s*(?:£|\$|€|‘|'|")?\s*)(?:_{3,}|\.{3,}|\u2026{1,}\.*)/g;
-  qContent.querySelectorAll('p, li, td').forEach(el => {
-    if (el.classList.contains('q-inst') || el.closest('.cd-mcq-block')) return;
+  qContent.querySelectorAll('p, li, td, th').forEach(el => {
+    if (el.closest('.cd-mcq-block')) return;
     const html = el.innerHTML;
     if (!gapRe.test(html)) return;
     gapRe.lastIndex = 0;
@@ -792,15 +1330,16 @@ document.getElementById('btnReset').addEventListener('click', () => {
         '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" aria-label="Question ' + q + '">' +
         playMarkup +
         '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+        (trBody ? '<button type="button" class="cd-locate cd-hidden" data-cd-loc="' + q + '" title="Xem vị trí đáp án trong Transcript">📍 Locate</button>' : '') +
       '</span>';
     });
     if (changed) {
       el.innerHTML = newHtml;
       el.classList.add('cd-gap-line');
+      el.classList.remove('q-inst');
     }
   });
 
-  // 3b. Matching / Map lines: "15 dairy …………………." or "17  Prepping an actor  …………"
   const matchGapRe = /^\s*(?:<strong>\s*)?(\d{1,2})(?:\s*<\/strong>)?\s+([\s\S]+?)\s*(?:_{3,}|\.{3,}|\u2026{1,}\.*)\s*$/;
   qContent.querySelectorAll('p, li, td').forEach(el => {
     if (el.classList.contains('q-inst') || el.classList.contains('cd-gap-line') || el.closest('.cd-mcq-block')) return;
@@ -819,6 +1358,7 @@ document.getElementById('btnReset').addEventListener('click', () => {
       '<input type="text" class="cd-gap-input' + (isLetter ? ' cd-short' : '') + '" data-cd-for="' + q + '" autocomplete="off" placeholder="' + (isLetter ? 'A-J' : '') + '" aria-label="Question ' + q + '">' +
       playMarkup +
       '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      (trBody ? '<button type="button" class="cd-locate cd-hidden" data-cd-loc="' + q + '" title="Xem vị trí đáp án trong Transcript">📍 Locate</button>' : '') +
       '</span>';
     const lblSpan = el.querySelector('.cd-match-label span:last-child');
     if (lblSpan) lblSpan.textContent = label;
@@ -826,169 +1366,253 @@ document.getElementById('btnReset').addEventListener('click', () => {
     else el.style.whiteSpace = 'nowrap';
   });
 
-  // Wire up inline gap inputs two-way with original #in-{q}
-  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
-    const q = inp.dataset.cdFor;
-    const orig = document.getElementById('in-' + q);
-    const origFb = document.getElementById('fb-' + q);
-    const cdFb = document.getElementById('cd-fb-' + q);
-    if (!orig) return;
-    hideOrigRow(q);
-    inp.value = orig.value;
-    inp.addEventListener('input', () => { orig.value = inp.value; });
+  // (Plain matching rows run AFTER MCQ/Multi-Select conversion so split-stem MCQs are never misconverted)
+
+  // Single-choice & Multi-select MCQ conversion (supports <p>, <h4> headings, split stems, single-space options, and inline Option A)
+  const children = Array.from(qContent.children);
+
+  function collectSequentialOptions(startIdx, expectedFirstLetter, maxLetter) {
+    let expectedCode = expectedFirstLetter.charCodeAt(0);
+    const maxCode = maxLetter.charCodeAt(0);
+    const opts = [];
+    const contEls = [];
+    let k = startIdx;
+    while (k < children.length && children[k].tagName === 'P') {
+      const node = children[k];
+      if (node.classList.contains('cd-gap-line') || node.classList.contains('cd-match-line') || node.classList.contains('q-inst') || node.classList.contains('q-sub')) break;
+      const ot = (node.textContent || '').replace(/\u00a0/g, ' ').trim();
+      const hasStrong = /^<(?:strong|b)\b[^>]*>\s*[A-H][.)\s]*<\/(?:strong|b)>/i.test((node.innerHTML || '').trim());
+      const m = ot.match(/^([A-H])(?:[.)]\s*|\s+)(.+)$/);
+      if (m && m[1].toUpperCase().charCodeAt(0) === expectedCode && expectedCode <= maxCode && (hasStrong || /^[A-H][.)]\s*/.test(ot) || ot.length <= 160)) {
+        opts.push({ el: node, letter: m[1].toUpperCase(), text: m[2].trim() });
+        expectedCode++;
+        k++;
+        continue;
+      }
+      // Absorb wrapped 1-line option continuation if we already started collecting options
+      if (opts.length > 0 && ot && ot.length <= 120 && !/^\d{1,2}(?:\s*[–-]\s*\d{1,2})?(?:[.)]\s+|\s+)/.test(ot) && !/^Questions?\s+\d+/i.test(ot) && !(m && m[1].toUpperCase().charCodeAt(0) === expectedCode)) {
+        opts[opts.length - 1].text += ' ' + ot;
+        contEls.push(node);
+        k++;
+        continue;
+      }
+      break;
+    }
+    return { opts, contEls, nextIdx: k };
+  }
+
+  function buildMultiSelectBlock(anchorEl, qKey, qRangeStart, qRangeEnd, stemTextStr, optEls, contEls) {
+    const hasCombinedKey = Object.prototype.hasOwnProperty.call(ANSWERS, qKey);
+    const splitKeys = [];
+    if (!hasCombinedKey) {
+      for (let k = qRangeStart; k <= qRangeEnd; k++) {
+        if (Object.prototype.hasOwnProperty.call(ANSWERS, String(k))) splitKeys.push(String(k));
+      }
+    }
+    const targetKeys = hasCombinedKey ? [qKey] : splitKeys;
+    if (!targetKeys.length || targetKeys.some(k => inlinedQs.has(k))) return false;
+    const origInputs = targetKeys.map(k => document.getElementById('in-' + k)).filter(Boolean);
+    if (origInputs.length !== targetKeys.length) return false;
+
+    const maxPick = Math.max(2, qRangeEnd - qRangeStart + 1);
+    const block = document.createElement('div');
+    block.className = 'cd-mcq-block';
+    block.dataset.q = targetKeys[0];
+    const stem = document.createElement('div');
+    stem.className = 'cd-mcq-stem';
+    const stemText = document.createElement('div');
+    stemText.className = 'cd-mcq-stem-text';
+    const badge = document.createElement('span');
+    badge.className = 'cd-qnum';
+    badge.textContent = qKey;
+    stemText.appendChild(badge);
+    const stSpan = document.createElement('span');
+    stSpan.textContent = stemTextStr;
+    stemText.appendChild(stSpan);
+    stem.appendChild(stemText);
+    const pb = makePlayBtn(targetKeys[0]);
+    if (pb) stem.appendChild(pb);
+    block.appendChild(stem);
+
+    const list = document.createElement('div');
+    list.className = 'cd-opt-list';
+    const boxes = [];
+    optEls.forEach(o => {
+      const lbl = document.createElement('label');
+      lbl.className = 'cd-opt';
+      const cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.value = o.letter;
+      cb.addEventListener('change', () => {
+        const picked = boxes.filter(b => b.checked).map(b => b.value).sort();
+        if (picked.length > maxPick) { cb.checked = false; return; }
+        if (hasCombinedKey) {
+          origInputs[0].value = picked.join(', ');
+        } else {
+          origInputs.forEach((inp, idx) => { inp.value = picked[idx] || ''; });
+        }
+        boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
+      });
+      boxes.push(cb);
+      const lSpan = document.createElement('span');
+      lSpan.className = 'cd-opt-letter';
+      lSpan.textContent = o.letter;
+      const tSpan = document.createElement('span');
+      tSpan.textContent = o.text;
+      lbl.append(cb, lSpan, tSpan);
+      list.appendChild(lbl);
+    });
+    block.appendChild(list);
+
+    const fbDiv = document.createElement('div');
+    fbDiv.className = 'cd-mcq-fb';
+    const fbText = document.createElement('span');
+    fbDiv.appendChild(fbText);
+    const lb = makeLocateBtn(targetKeys[0]);
+    if (lb) fbDiv.appendChild(lb);
+    block.appendChild(fbDiv);
+
+    anchorEl.parentNode.insertBefore(block, anchorEl);
+    optEls.forEach(o => { if (o.el) o.el.remove(); });
+    if (contEls) contEls.forEach(c => c.remove());
+
+    const origFb = document.getElementById('fb-' + targetKeys[0]);
     syncFns.push(() => {
-      inp.value = orig.value;
-      inp.classList.toggle('ok', orig.classList.contains('ok'));
-      inp.classList.toggle('bad', orig.classList.contains('bad'));
-      if (cdFb && origFb) {
-        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
-        cdFb.textContent = origFb.textContent;
+      const valSet = new Set();
+      origInputs.forEach(inp => {
+        String(inp.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean).forEach(l => valSet.add(l));
+      });
+      boxes.forEach(b => {
+        b.checked = valSet.has(b.value);
+        b.closest('.cd-opt').classList.toggle('selected', b.checked);
+      });
+      const allOk = origInputs.every(inp => inp.classList.contains('ok'));
+      const anyBad = origInputs.some(inp => inp.classList.contains('bad'));
+      block.classList.toggle('ok', allOk);
+      block.classList.toggle('bad', !allOk && anyBad);
+      if (origFb) {
+        fbDiv.className = 'cd-mcq-fb' + (allOk ? ' ok' : anyBad ? ' bad' : '');
+        fbText.textContent = targetKeys.length > 1 && anyBad
+          ? targetKeys.map(k => 'Q' + k + ': ' + (ANSWERS[k] || '')).join(' · ')
+          : origFb.textContent;
       }
     });
-  });
-
-  // Wire up inline play buttons
-  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
-    const q = btn.dataset.cdPlay;
-    const c = clips[String(q)];
-    if (!c) return;
-    btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      if (typeof playClip === 'function') playClip(c.start, c.end, q);
-    });
-  });
-
-  // 4. CD-IELTS Single-Choice MCQ & Multi-Select (Choose TWO/THREE)
-  const optRegex = /^([A-G])(?:[.)]\s+|\s{2,})(.+)$/;
-  const singleOptRegex = /^([A-D])(?:[.)]\s+|\s{2,})(.+)$/;
-  const children = Array.from(qContent.children);
+    targetKeys.forEach(k => { inlinedQs.add(k); hideOrigRow(k); });
+    return true;
+  }
 
   for (let i = 0; i < children.length; i++) {
     const el = children[i];
-    if (!el || el.tagName !== 'P' || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
+    if (!el || (el.tagName !== 'P' && el.tagName !== 'H4') || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line')) continue;
     const text = (el.textContent || '').replace(/\u00a0/g, ' ').trim();
 
-    // 4a. Multi-select: "Questions 11 and 12"
+    // Multi-select A: header "Questions X–Y" / "Questions X and Y"
     const multiMatch = text.match(/^Questions?\s+(\d{1,2})\s*(?:and|&|–|-)\s*(\d{1,2})$/i);
     if (multiMatch) {
-      const qKey = multiMatch[1] + '-' + multiMatch[2];
-      if (Object.prototype.hasOwnProperty.call(ANSWERS, qKey) && !inlinedQs.has(qKey)) {
-        const orig = document.getElementById('in-' + qKey);
-        if (orig) {
-          let j = i + 1;
-          let promptEl = null;
-          while (j < children.length && children[j].tagName === 'P' && children[j].classList.contains('q-inst')) {
-            if (/^Which\s+(TWO|THREE)/i.test(children[j].textContent.trim())) promptEl = children[j];
-            j++;
+      const a = parseInt(multiMatch[1], 10);
+      const b = parseInt(multiMatch[2], 10);
+      if (b - a >= 1 && b - a <= 2) {
+        const qKey = a + '-' + b;
+        let j = i + 1;
+        const promptParts = [];
+        const removeEls = [];
+        let isBoxMatching = false;
+        while (j < children.length && children[j].tagName === 'P') {
+          const jt = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+          if (/from the box|write the correct letter/i.test(jt)) { isBoxMatching = true; break; }
+          if (/^[A-H](?:[.)]\s*|\s+)/.test(jt) && /^A(?:[.)]\s*|\s+)/.test(jt)) break;
+          if (/^Questions?\s+\d+/i.test(jt) || /^\d{1,2}(?:\s*[–-]\s*\d{1,2})?(?:[.)]\s+|\s+)/.test(jt)) break;
+          if (children[j].classList.contains('q-inst')) {
+            if (/^Which\s+(TWO|THREE)|^In which\s+(TWO|THREE)/i.test(jt)) {
+              promptParts.push(jt);
+              removeEls.push(children[j]);
+            }
+          } else {
+            promptParts.push(jt);
+            removeEls.push(children[j]);
           }
-          const optEls = [];
-          while (j < children.length && children[j].tagName === 'P') {
-            const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
-            const om = ot.match(optRegex);
-            if (!om) break;
-            optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
-            j++;
+          j++;
+        }
+        if (!isBoxMatching) {
+          const res = collectSequentialOptions(j, 'A', 'H');
+          if (res.opts.length >= 4 && res.opts[0].el && res.opts[0].el.parentNode) {
+            if (buildMultiSelectBlock(res.opts[0].el, qKey, a, b, promptParts.join(' ') || ('Questions ' + qKey), res.opts, res.contEls)) {
+              removeEls.forEach(r => r.remove());
+              i = res.nextIdx - 1;
+              continue;
+            }
           }
-          if (optEls.length >= 4) {
-            const maxPick = Math.max(2, parseInt(multiMatch[2], 10) - parseInt(multiMatch[1], 10) + 1);
-            const block = document.createElement('div');
-            block.className = 'cd-mcq-block';
-            const stem = document.createElement('div');
-            stem.className = 'cd-mcq-stem';
-            const stemText = document.createElement('div');
-            stemText.className = 'cd-mcq-stem-text';
-            const badge = document.createElement('span');
-            badge.className = 'cd-qnum';
-            badge.textContent = qKey;
-            stemText.appendChild(badge);
-            const stSpan = document.createElement('span');
-            stSpan.textContent = promptEl ? promptEl.textContent.trim() : ('Questions ' + qKey);
-            stemText.appendChild(stSpan);
-            stem.appendChild(stemText);
-            const pb = makePlayBtn(qKey);
-            if (pb) stem.appendChild(pb);
-            block.appendChild(stem);
+        }
+      }
+    }
 
-            const list = document.createElement('div');
-            list.className = 'cd-opt-list';
-            const boxes = [];
-            optEls.forEach(o => {
-              const lbl = document.createElement('label');
-              lbl.className = 'cd-opt';
-              const cb = document.createElement('input');
-              cb.type = 'checkbox';
-              cb.value = o.letter;
-              cb.addEventListener('change', () => {
-                const picked = boxes.filter(b => b.checked).map(b => b.value);
-                if (picked.length > maxPick) { cb.checked = false; return; }
-                const finalPicked = boxes.filter(b => b.checked).map(b => b.value).sort();
-                orig.value = finalPicked.join(', ');
-                boxes.forEach(b => b.closest('.cd-opt').classList.toggle('selected', b.checked));
-              });
-              boxes.push(cb);
-              const lSpan = document.createElement('span');
-              lSpan.className = 'cd-opt-letter';
-              lSpan.textContent = o.letter;
-              const tSpan = document.createElement('span');
-              tSpan.textContent = o.text;
-              lbl.append(cb, lSpan, tSpan);
-              list.appendChild(lbl);
-            });
-            block.appendChild(list);
-
-            const fbDiv = document.createElement('div');
-            fbDiv.className = 'cd-mcq-fb';
-            block.appendChild(fbDiv);
-
-            optEls[0].el.parentNode.insertBefore(block, optEls[0].el);
-            optEls.forEach(o => o.el.remove());
-            if (promptEl) promptEl.remove();
-
-            const origFb = document.getElementById('fb-' + qKey);
-            syncFns.push(() => {
-              const vals = (orig.value || '').toUpperCase().split(/[^A-Z]+/).filter(Boolean);
-              boxes.forEach(b => {
-                b.checked = vals.includes(b.value);
-                b.closest('.cd-opt').classList.toggle('selected', b.checked);
-              });
-              block.classList.toggle('ok', orig.classList.contains('ok'));
-              block.classList.toggle('bad', orig.classList.contains('bad'));
-              if (origFb) {
-                fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
-                fbDiv.textContent = origFb.textContent;
-              }
-            });
-            inlinedQs.add(qKey);
-            hideOrigRow(qKey);
-            i = j - 1;
+    // Multi-select B: inline stem starting with "11-12 Which TWO..." or "28-30 Which THREE..." (absorbs wrapped stem lines)
+    const multiInline = text.match(/^(\d{1,2})\s*[–-]\s*(\d{1,2})(?:[.)]\s+|\s+)(.+)$/);
+    if (multiInline) {
+      const a = parseInt(multiInline[1], 10);
+      const b = parseInt(multiInline[2], 10);
+      if (b - a >= 1 && b - a <= 2) {
+        const qKey = a + '-' + b;
+        let j = i + 1;
+        let fullMultiStem = multiInline[3].trim();
+        const extraMultiStemEls = [];
+        while (j < children.length && children[j].tagName === 'P' && extraMultiStemEls.length < 2) {
+          const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+          const hasStrongA = /^<(?:strong|b)\b[^>]*>\s*A[.)\s]*<\/(?:strong|b)>/i.test((children[j].innerHTML || '').trim());
+          const looksLikeA = hasStrongA || /^A[.)]\s+/.test(ot) || (/^A\s+/.test(ot) && children[j + 1] && /^B(?:[.)]\s*|\s+)/.test((children[j + 1].textContent || '').trim()));
+          if (looksLikeA || /^\d{1,2}(?:\s*[–-]\s*\d{1,2})?(?:[.)]\s+|\s+)/.test(ot) || /^Questions?\s+\d+/i.test(ot)) break;
+          fullMultiStem += ' ' + ot;
+          extraMultiStemEls.push(children[j]);
+          j++;
+        }
+        const res = collectSequentialOptions(j, 'A', 'H');
+        if (res.opts.length >= 4 && el.parentNode) {
+          if (buildMultiSelectBlock(el, qKey, a, b, fullMultiStem, res.opts, res.contEls)) {
+            el.remove();
+            extraMultiStemEls.forEach(x => x.remove());
+            i = res.nextIdx - 1;
             continue;
           }
         }
       }
     }
 
-    // 4b. Single-choice MCQ: "11  Question..." or "11. Question..."
-    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s{2,}|\s+)(.+)$/);
+    if (el.tagName !== 'P') continue;
+    const qMatch = text.match(/^(\d{1,2})(?:[.)]\s+|\s+)(.+)$/);
     if (!qMatch) continue;
     const q = qMatch[1];
     if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) continue;
     const orig = document.getElementById('in-' + q);
     if (!orig) continue;
 
-    const optEls = [];
+    // Handle inline "A. option" merged into stem (e.g. t2_t3_p2 Q12) AND split stem lines
     let j = i + 1;
-    while (j < children.length && children[j].tagName === 'P') {
-      const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
-      const om = ot.match(singleOptRegex);
-      if (!om) break;
-      optEls.push({ el: children[j], letter: om[1], text: om[2].trim() });
-      j++;
+    let fullStem = qMatch[2].trim();
+    const extraStemEls = [];
+    let seedOptA = null;
+    const inlineOptAM = fullStem.match(/^([\s\S]+?)\s+(A[.)]\s+([\s\S]+))$/);
+    if (inlineOptAM) {
+      fullStem = inlineOptAM[1].trim();
+      seedOptA = { el: null, letter: 'A', text: inlineOptAM[3].trim() };
+    } else {
+      while (j < children.length && children[j].tagName === 'P' && extraStemEls.length < 2) {
+        const ot = (children[j].textContent || '').replace(/\u00a0/g, ' ').trim();
+        const hasStrongA = /^<(?:strong|b)\b[^>]*>\s*A[.)\s]*<\/(?:strong|b)>/i.test((children[j].innerHTML || '').trim());
+        const isOptAStart = hasStrongA || /^A[.)]\s+/.test(ot) || (/^A\s+/.test(ot) && children[j + 1] && /^B(?:[.)]\s*|\s+)/.test((children[j + 1].textContent || '').trim()));
+        if (isOptAStart || /^\d{1,2}(?:[.)]\s+|\s+)/.test(ot) || /^Questions?\s+\d+/i.test(ot)) break;
+        fullStem += ' ' + ot;
+        extraStemEls.push(children[j]);
+        j++;
+      }
     }
-    if (optEls.length < 3) continue;
+
+    const res = collectSequentialOptions(j, seedOptA ? 'B' : 'A', 'D');
+    const optEls = seedOptA ? [seedOptA, ...res.opts] : res.opts;
+    if (optEls.length < 3 || !el.parentNode) continue;
 
     const block = document.createElement('div');
     block.className = 'cd-mcq-block';
+    block.dataset.q = q;
     const stem = document.createElement('div');
     stem.className = 'cd-mcq-stem';
     const stemText = document.createElement('div');
@@ -998,7 +1622,7 @@ document.getElementById('btnReset').addEventListener('click', () => {
     badge.textContent = q;
     stemText.appendChild(badge);
     const stSpan = document.createElement('span');
-    stSpan.textContent = qMatch[2].trim();
+    stSpan.textContent = fullStem;
     stemText.appendChild(stSpan);
     stem.appendChild(stemText);
     const pb = makePlayBtn(q);
@@ -1032,15 +1656,23 @@ document.getElementById('btnReset').addEventListener('click', () => {
 
     const fbDiv = document.createElement('div');
     fbDiv.className = 'cd-mcq-fb';
+    const fbText = document.createElement('span');
+    fbDiv.appendChild(fbText);
+    const lb = makeLocateBtn(q);
+    if (lb) fbDiv.appendChild(lb);
     block.appendChild(fbDiv);
 
     el.parentNode.insertBefore(block, el);
     el.remove();
-    optEls.forEach(o => o.el.remove());
+    extraStemEls.forEach(x => x.remove());
+    optEls.forEach(o => { if (o.el) o.el.remove(); });
+    res.contEls.forEach(c => c.remove());
 
     const origFb = document.getElementById('fb-' + q);
     syncFns.push(() => {
-      const val = (orig.value || '').trim().toUpperCase();
+      const rawVal = (orig.value || '').trim().toUpperCase();
+      const mLet = rawVal.match(/^([A-J])(?:\s*\(|$)/);
+      const val = mLet ? mLet[1] : rawVal;
       radios.forEach(r => {
         r.checked = (r.value === val);
         r.closest('.cd-opt').classList.toggle('selected', r.checked);
@@ -1049,24 +1681,260 @@ document.getElementById('btnReset').addEventListener('click', () => {
       block.classList.toggle('bad', orig.classList.contains('bad'));
       if (origFb) {
         fbDiv.className = 'cd-mcq-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
-        fbDiv.textContent = origFb.textContent;
+        fbText.textContent = origFb.textContent;
       }
     });
     inlinedQs.add(q);
     hideOrigRow(q);
-    i = j - 1;
+    i = res.nextIdx - 1;
   }
 
-  // 5. Hide redundant clip-bar if any question has inline clip button
+  // Plain matching rows without ___ (runs AFTER MCQ/Multi-select so MCQ stems are never hijacked)
+  qContent.querySelectorAll('p, li, tr').forEach(el => {
+    if (el.classList.contains('q-inst') || el.classList.contains('q-sub') || el.classList.contains('cd-gap-line') || el.classList.contains('cd-match-line') || el.closest('.cd-mcq-block')) return;
+    let targetEl = el;
+    if (el.tagName === 'TR') {
+      const tds = Array.from(el.querySelectorAll('td'));
+      if (!tds.length || !tds.slice(1).every(td => !td.textContent.trim())) return;
+      targetEl = tds[0];
+    }
+    const raw = (targetEl.textContent || '').replace(/\u00a0/g, ' ').trim();
+    const pm = raw.match(/^(\d{1,2})(?:[.)]\s+|\s+)(.+)$/);
+    if (!pm) return;
+    const q = pm[1];
+    const label = pm[2].trim();
+    if (!Object.prototype.hasOwnProperty.call(ANSWERS, q) || inlinedQs.has(q)) return;
+    const ansTrim = String(ANSWERS[q] || '').trim().replace(/\([^)]*\)/g, '').trim();
+    if (!/^[A-J]$/i.test(ansTrim)) return;
+    if (label.length > 75 || /\b(Choose|Write|Complete)\b/i.test(label)) return;
+    const nextEl = el.nextElementSibling;
+    if (nextEl && /^([A-D])(?:[.)]\s*|\s+)/.test((nextEl.textContent || '').trim())) return;
+    if (!document.getElementById('in-' + q)) return;
+    inlinedQs.add(q);
+    const playMarkup = clips[String(q)] ? '<button type="button" class="cd-play" data-cd-play="' + q + '" title="Nghe câu ' + q + '">▶</button>' : '';
+    targetEl.innerHTML = '<span class="cd-match-label"><span class="cd-qnum">' + q + '</span><span></span></span>' +
+      '<span class="cd-gap-wrap" data-cd-q="' + q + '">' +
+      '<input type="text" class="cd-gap-input cd-short" data-cd-for="' + q + '" autocomplete="off" placeholder="A-J" aria-label="Question ' + q + '">' +
+      playMarkup +
+      '<span class="cd-inline-fb" id="cd-fb-' + q + '"></span>' +
+      (trBody ? '<button type="button" class="cd-locate cd-hidden" data-cd-loc="' + q + '" title="Xem vị trí đáp án trong Transcript">📍 Locate</button>' : '') +
+      '</span>';
+    const lblSpan = targetEl.querySelector('.cd-match-label span:last-child');
+    if (lblSpan) lblSpan.textContent = label;
+    if (targetEl.tagName !== 'TD') targetEl.classList.add('cd-match-line');
+  });
+
+  qContent.querySelectorAll('.cd-gap-input').forEach(inp => {
+    const q = inp.dataset.cdFor;
+    const orig = document.getElementById('in-' + q);
+    const origFb = document.getElementById('fb-' + q);
+    const cdFb = document.getElementById('cd-fb-' + q);
+    if (!orig) return;
+    hideOrigRow(q);
+    inp.value = orig.value;
+    inp.addEventListener('input', () => { orig.value = inp.value; });
+    syncFns.push(() => {
+      inp.value = orig.value;
+      inp.classList.toggle('ok', orig.classList.contains('ok'));
+      inp.classList.toggle('bad', orig.classList.contains('bad'));
+      if (cdFb && origFb) {
+        cdFb.className = 'cd-inline-fb' + (origFb.classList.contains('ok') ? ' ok' : origFb.classList.contains('bad') ? ' bad' : '');
+        cdFb.textContent = origFb.textContent;
+      }
+    });
+  });
+
+  qContent.querySelectorAll('button.cd-play[data-cd-play]').forEach(btn => {
+    const q = btn.dataset.cdPlay;
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const c = clips[String(q)];
+      if (c) window.playClip(c.start, c.end, q);
+    });
+  });
+
+  qContent.querySelectorAll('button.cd-locate[data-cd-loc]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      locateQuestion(btn.dataset.cdLoc);
+    });
+  });
+
+  // Locate buttons for remaining visible .ans-row entries
+  document.querySelectorAll('.ans-row[data-q]').forEach(row => {
+    const q = row.dataset.q;
+    if (inlinedQs.has(q)) return;
+    const lb = makeLocateBtn(q);
+    if (lb) row.appendChild(lb);
+  });
+
   const clipBar = document.querySelector('.clip-bar');
-  if (clipBar && inlinedQs.size > 0) {
-    clipBar.classList.add('cd-hidden');
+  if (clipBar && inlinedQs.size > 0) clipBar.classList.add('cd-hidden');
+
+  buildTranscriptLocate();
+
+  // 5. Unified Check / Show / Reset grading
+  function cdNorm(s) {
+    return String(s || '').trim().toLowerCase()
+      .replace(/[()]/g, '')
+      .replace(/\ba\.?\s*m\.?\b/g, 'am')
+      .replace(/\bp\.?\s*m\.?\b/g, 'pm')
+      .replace(/(\d)(am|pm)\b/g, '$1 $2')
+      .replace(/(\d):(\d)/g, '$1.$2')
+      .replace(/(\d)\.(\d)/g, '$1__DOT__$2')
+      .replace(/[£$€.,!?\-–—]/g, ' ')
+      .replace(/__DOT__/g, '.')
+      .replace(/\s+/g, ' ').trim();
   }
 
-  // 6. Hook Check / Show / Reset buttons
-  ['btnCheck', 'btnShow', 'btnReset'].forEach(id => {
-    const btn = document.getElementById(id);
-    if (btn) btn.addEventListener('click', () => setTimeout(() => syncFns.forEach(fn => fn()), 0));
+  function expandParens(str, depth) {
+    const m = str.match(/\(([^)]*)\)/);
+    if (!m || depth >= 4) return [str.replace(/[()]/g, '')];
+    const without = str.slice(0, m.index) + str.slice(m.index + m[0].length);
+    const keeping = str.slice(0, m.index) + m[1] + str.slice(m.index + m[0].length);
+    return [...expandParens(without, depth + 1), ...expandParens(keeping, depth + 1)];
+  }
+
+  function cdVariants(rawKey) {
+    const s = String(rawKey || '').trim();
+    const parts = s.split(/\s*(?:\/|\bor\b|;)\s*/i).map(p => p.trim()).filter(Boolean);
+    const out = new Set();
+    const addPart = (p) => {
+      expandParens(p, 0).forEach(v => {
+        const n = cdNorm(v);
+        if (n) out.add(n);
+      });
+      // Only treat parenthetical content as standalone alternative when prefixed with an option letter (e.g. "D (the competition rules)")
+      const mLet = p.match(/^([A-J])\s*\(([^)]+)\)$/i);
+      if (mLet) {
+        const inner = cdNorm(mLet[2]);
+        if (inner) out.add(inner);
+      }
+    };
+    parts.forEach(addPart);
+    addPart(s);
+    return [...out].filter(Boolean);
+  }
+
+  function getPairBucketKey(q, keyTrim, groupSize) {
+    if (!/^\d+$/.test(String(q))) return keyTrim.toUpperCase();
+    let n = parseInt(q, 10);
+    let startQ = n;
+    while (String(ANSWERS[String(startQ - 1)] || '').trim() === keyTrim) startQ--;
+    const bucket = Math.floor((n - startQ) / Math.max(1, groupSize));
+    return keyTrim.toUpperCase() + '#' + bucket;
+  }
+
+  function isSiblingSharedCommaKey(q, keyTrim) {
+    if (!/^\d+$/.test(String(q))) return false;
+    const n = parseInt(q, 10);
+    return String(ANSWERS[String(n - 1)] || '').trim() === keyTrim || String(ANSWERS[String(n + 1)] || '').trim() === keyTrim;
+  }
+
+  function isAnswerCorrect(q, userRaw, rawKey, usedPair) {
+    const keyTrim = String(rawKey || '').trim();
+    const uNorm = cdNorm(userRaw);
+    if (!uNorm) return false;
+
+    // Multi-select comma-separated letters e.g. "C, E" or "A, C, F"
+    if (/^[A-G](?:\s*,\s*[A-G])+$/i.test(keyTrim)) {
+      const allowedList = keyTrim.toUpperCase().split(/[^A-G]+/).filter(Boolean);
+      const expSet = [...allowedList].sort().join(',');
+      const uCompact = String(userRaw).replace(/\s+/g, '').toUpperCase();
+      const uLetters = /^[A-G]+$/.test(uCompact) ? uCompact.split('').sort().join(',') : '';
+      const uSplit = String(userRaw).toUpperCase().split(/[^A-G]+/).filter(Boolean).sort().join(',');
+      if (expSet === uSplit || expSet === uLetters) return true;
+      // Individual sibling rows sharing "A, C, F" (e.g. o1_t2_p3 Q28-30) accept 1 unique letter per row
+      if (isSiblingSharedCommaKey(q, keyTrim) && /^[A-G]$/i.test(String(userRaw).trim())) {
+        const pick = String(userRaw).trim().toUpperCase();
+        if (!allowedList.includes(pick)) return false;
+        const mKey = 'MULTI:' + getPairBucketKey(q, keyTrim, allowedList.length);
+        if (!usedPair[mKey]) usedPair[mKey] = new Set();
+        if (usedPair[mKey].has(pick)) return false;
+        usedPair[mKey].add(pick);
+        return true;
+      }
+      return false;
+    }
+
+    const vars = cdVariants(keyTrim);
+    let ok = vars.includes(uNorm);
+    if (ok && /^[a-z]\s*\/\s*[a-z]$/i.test(keyTrim) && !uNorm.includes('/')) {
+      const kNorm = getPairBucketKey(q, keyTrim, 2);
+      if (!usedPair[kNorm]) usedPair[kNorm] = new Set();
+      if (usedPair[kNorm].has(uNorm)) ok = false;
+      else usedPair[kNorm].add(uNorm);
+    }
+    return ok;
+  }
+
+  function replaceBtn(id, handler) {
+    const oldBtn = document.getElementById(id);
+    if (!oldBtn) return;
+    const fresh = oldBtn.cloneNode(true);
+    oldBtn.parentNode.replaceChild(fresh, oldBtn);
+    fresh.addEventListener('click', handler);
+  }
+
+  function showLocateButtons(show) {
+    document.querySelectorAll('.cd-locate').forEach(b => b.classList.toggle('cd-hidden', !show));
+  }
+
+  replaceBtn('btnCheck', () => {
+    const inputs = [...document.querySelectorAll('.ans-input')];
+    let ok = 0;
+    const usedPair = {};
+    inputs.forEach(inp => {
+      const q = inp.dataset.q;
+      const key = ANSWERS[q] || '';
+      const isOk = isAnswerCorrect(q, inp.value, key, usedPair);
+      const fb = document.getElementById('fb-' + q);
+      inp.classList.remove('ok', 'bad');
+      if (fb) fb.classList.remove('ok', 'bad');
+      if (isOk) {
+        ok++;
+        inp.classList.add('ok');
+        if (fb) { fb.classList.add('ok'); fb.textContent = '✓ Đúng'; }
+      } else {
+        inp.classList.add('bad');
+        if (fb) { fb.classList.add('bad'); fb.textContent = '✗ ' + key; }
+      }
+    });
+    const sp = document.getElementById('scorePill');
+    if (sp) sp.textContent = 'Đúng ' + ok + '/' + inputs.length;
+    showLocateButtons(true);
+    syncFns.forEach(fn => fn());
+  });
+
+  replaceBtn('btnShow', () => {
+    document.querySelectorAll('.ans-input').forEach(inp => {
+      const q = inp.dataset.q;
+      inp.value = ANSWERS[q] || '';
+      inp.classList.remove('bad');
+      inp.classList.add('ok');
+      const fb = document.getElementById('fb-' + q);
+      if (fb) { fb.className = 'ans-fb ok'; fb.textContent = '✓'; }
+    });
+    const sp = document.getElementById('scorePill');
+    if (sp) sp.textContent = '';
+    showLocateButtons(true);
+    syncFns.forEach(fn => fn());
+  });
+
+  replaceBtn('btnReset', () => {
+    document.querySelectorAll('.ans-input').forEach(inp => {
+      inp.value = '';
+      inp.classList.remove('ok', 'bad');
+      const fb = document.getElementById('fb-' + inp.dataset.q);
+      if (fb) { fb.className = 'ans-fb'; fb.textContent = ''; }
+    });
+    const sp = document.getElementById('scorePill');
+    if (sp) sp.textContent = '';
+    showLocateButtons(false);
+    trLines.forEach(l => l.classList.remove('cd-locate-flash'));
+    syncFns.forEach(fn => fn());
   });
 })();
 </script>

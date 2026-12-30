@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeconds":1200,"topPill":"File 28 · Practice 31 · Q27–40","kicker":"28. Emotions, Stress, Happiness & Child Development (Cảm xúc, Căng thẳng & Trẻ em) · Practice 31 · Questions 27–40 · Đáp án chờ cập nhật","title":"How stress affects our judgement","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Some of the most important decisions of our lives occur while we’re feeling stressed and anxious."},{"id":"s2","text":"From medical decisions to financial and professional ones, we are all sometimes required to weigh up information under stressful conditions."},{"id":"s3","text":"But do we become better or worse at processing and using information under such circumstances?"}]},{"label":"","sentences":[{"id":"s4","text":"My colleague and I, both neuroscientists, wanted to investigate how the mind operates under stress, so we visited some local fire stations."},{"id":"s5","text":"Firefighters’ workdays vary quite a bit."},{"id":"s6","text":"Some are pretty relaxed; they’ll spend their time washing the truck, cleani ng equipment, cooking meals and reading."},{"id":"s7","text":"Other days can be hectic, with numerous life-threatening incidents to attend to; they’ll enter burning homes to rescue trapped residents, and assist with medical emergencies."},{"id":"s8","text":"These ups and downs presented the perfec t setting for an experiment on how people’s ability to use information changes when they feel under pressure."}]},{"label":"","sentences":[{"id":"s9","text":"We found that perceived threat acted as a trigger for a stress reaction that made the task of processing information easier for the firefighters – but only as long as it conveyed bad news."},{"id":"s10","text":"This is how we arrived at these results."},{"id":"s11","text":"We asked the firefighters to estimate their likelihood of experiencing"}]},{"label":"","sentences":[{"id":"s12","text":"40 different adverse events in their life, such as being involved in an accident or becoming a victim of card fraud."},{"id":"s13","text":"We then gave them either good news (that their likelihood of experiencing these events was lower than they’d thought) or bad news (that it was higher) and asked them to provide new estimates."}]},{"label":"","sentences":[{"id":"s14","text":"People are normally quite optimistic – they will ignore bad news and embrace the good."},{"id":"s15","text":"This is what happened when the firefighters were relaxed; but when they were under stress, a different pattern emerged."},{"id":"s16","text":"Under these conditions, they became hyper-vigilant to bad news, even when it had nothing to do with their job (such as learning that the likelihood of card fraud was higher than they’d thought), and altered their beliefs in response."},{"id":"s17","text":"In contrast, stress didn’t change how they responded to good news (such as learning that the likelihood of card fraud was lower than they’d thought)."}]},{"label":"","sentences":[{"id":"s18","text":"Back in our lab, we observed the same pattern in students who were told they had to give a surprise public speech, which would be judged by a panel, recorded and posted online."},{"id":"s19","text":"Sure enough, their cortisol levels spiked, their heart rates went up and they suddenly became better at processing unrelated, yet alarming, information about rates of disease and violence."},{"id":"s20","text":"When we experience stressful events, a physiological change is triggered that causes us to take in warnings and focus on what might go wrong."},{"id":"s21","text":"Brain imaging reveals that this ‘switch’ is related to a sudden boost in a neural signal important for learning, specifically in response to unexpected warning signs, such as faces expressing fear."}]},{"label":"","sentences":[{"id":"s22","text":"Such neural engineering could have helped prehistoric humans to survive."},{"id":"s23","text":"When our ancestors found themselves surrounded by hungry animals, they would have benefited from an increased ability to learn about hazards."},{"id":"s24","text":"In a safe environment, however, it would have been wasteful to be on high alert constantly."},{"id":"s25","text":"So, a neural switch that automatically increases or decreases our ability to process warnings in response to changes in our environment could have been useful."},{"id":"s26","text":"In fact, people with clinical depression and anxiety seem unable to switch away from a state in which they absorb all the negative messages around them."}]},{"label":"","sentences":[{"id":"s27","text":"It is also important to realise that stress travels rapidly from one person to the next."},{"id":"s28","text":"If a co- worker is stressed, we are more likely to tense up and feel stressed ourselves."},{"id":"s29","text":"We don’t even need to be in the same room with someone for their emotions to influence our behaviour."},{"id":"s30","text":"Studies show that if we observe positive feeds on social media, such as images of a pink sunset, we are more likely to post uplifting messages ourselves."},{"id":"s31","text":"If we observe negative posts, such as complaints about a long queue at the coffee shop, we will in turn create more negative posts."},{"id":"s32","text":"In some ways, many of us now live as if we are in danger, constantly ready to tackle demanding emails and text messages, and respond to news alerts and comments on social media."},{"id":"s33","text":"Repeatedly checking your phone, according to a survey conducted by the American Psychological Association, is related to stress."},{"id":"s34","text":"In other words, a preprogrammed physiological reaction, which evolution has equipped us with to help us avoid famished predators, is now being triggered by an online post."},{"id":"s35","text":"Social media posting, according to one study, raises your pulse, makes you sweat, and enlarges your pupils more than most daily activities."}]},{"label":"","sentences":[{"id":"s36","text":"The fact that stress increases the likelihood that we will focus more on alarming messages, together with the fact that it spreads extremely rapidly, can create collective fear that is not always justified."},{"id":"s37","text":"After a stressful public event, such as a natural disaster or major financial crash, there is often a wave of alarming information in traditional and social media, which individuals become very aware of."},{"id":"s38","text":"But that has the effect of exaggerating existing danger."},{"id":"s39","text":"And so, a reliable pattern emerges – stress is"},{"id":"s40","text":"triggered, spreading from one person to the next, which temporarily enhances the likelihood that people will take in negative reports, which increases stress further."},{"id":"s41","text":"As a result, trips are cancelled, even if the disaster took place across the globe; stocks are sold, even when holding on is the best thing to do."},{"id":"s42","text":"The good news, however, is that positive emotions, such as hope, are contagious too, and are powerful in inducing people to act to find solutions."},{"id":"s43","text":"Being aware of the close relationship between pe ople’s emotional state and how they process information can help us frame our messages more effectively and become conscientious agents of change."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–30","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 27 – 30 on your answer sheet.","items":[{"q":27,"text":"In the first paragraph, the writer introduces the topic of the text by A defining some commonly used terms.","opts":[{"k":"B","t":"questioning a widely held assumption."},{"k":"C","t":"mentioning a challenge faced by everyone."},{"k":"D","t":"specifying a situation which makes us most anxious."}]},{"q":28,"text":"What point does the writer make about firefighters in the second paragraph?","opts":[{"k":"A","t":"The regular changes of stress levels in their working lives make them ideal study subjects."},{"k":"B","t":"The strategies they use to handle stress are of particular interest to researchers."},{"k":"C","t":"The stressful nature of their job is typical of many public service professions."},{"k":"D","t":"Their personalities make them especially well-suited to working under stress."}]},{"q":29,"text":"What is the writer doing in the fourth paragraph? A explaining their findings","opts":[{"k":"B","t":"justifying their approach"},{"k":"C","t":"setting out their objectives"},{"k":"D","t":"describing their methodology"}]},{"q":30,"text":"In the seventh paragraph, the writer describes a mechanism in the brain which A enables people to respond more quickly to stressful situations.","opts":[{"k":"B","t":"results in increased ability to control our levels of anxiety."},{"k":"C","t":"produces heightened sensitivity to indications of external threats."},{"k":"D","t":"is activated when there is a need to communicate a sense of danger."}]}]},{"type":"matching_matrix","title":"Questions 31–35","instructionsHtml":"Complete each sentence with the correct ending, A – G , below<br/>Write the correct letter, A – G , in boxes 31 – 35 on your answer sheet.","colHeader":"Statement / Item","letters":["B","C","D","E","F","G"],"items":[{"q":31,"text":"At times when they were relaxed, the firefighters usually"},{"q":32,"text":"The researchers noted that when the firefighters were stressed, they"},{"q":33,"text":"When the firefighters were told good news, they always"},{"q":34,"text":"The students’ cortisol levels and heart rates were affected when the researchers"},{"q":35,"text":"In both experiments, negative information was processed better when the subjects"}],"boxTitle":"List of Options","boxItems":[{"k":"B","t":"took relatively little notice of bad news."},{"k":"C","t":"responded to negative and positive information in the same way."},{"k":"D","t":"were feeling under stress."},{"k":"E","t":"put them in a stressful situation."},{"k":"F","t":"behaved in a similar manner, regardless of the circumstances."},{"k":"G","t":"thought it more likely that they would experience something bad."}]},{"type":"tfng","title":"Questions 36–40","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 3?<br/>In boxes 36 – 40 on your answer sheet, write","items":[{"q":36,"text":"The tone of the content we post on social media tends to reflect the nature of the posts in our feeds."},{"q":37,"text":"Phones have a greater impact on our stress levels than other electronic media devices."},{"q":38,"text":"The more we read about a stressful public event on social media, the less able we are to take the information in."},{"q":39,"text":"Stress created by social media posts can lead us to take unnecessary precautions."},{"q":40,"text":"Our tendency to be affected by other people’s moods can be used in a positive way."}]}],"answerKey":{"27":{"ans":["C"],"sents":["s1","s2"],"note":"Mở bài nêu thách thức ai cũng gặp: phải đưa ra quyết định quan trọng khi căng thẳng."},"28":{"ans":["A"],"sents":["s8"],"note":"Sự thay đổi giữa ngày nhàn rỗi và căng thẳng khiến lính cứu hỏa là đối tượng nghiên cứu lý tưởng."},"29":{"ans":["D"],"sents":["s11","s12","s13"],"note":"Đoạn 4 mô tả quy trình thực hiện thí nghiệm với lính cứu hỏa."},"30":{"ans":["C"],"sents":["s20","s21"],"note":"Cơ chế não tăng tín hiệu thần kinh giúp nhạy cảm hơn với các dấu hiệu cảnh báo mối nguy."},"31":{"ans":["B"],"sents":["s14","s15"],"note":"Khi thư giãn, lính cứu hỏa thường phớt lờ tin xấu và đón nhận tin tốt."},"32":{"ans":["G"],"sents":["s16"],"note":"Khi căng thẳng, họ cảnh giác cao độ với tin xấu và thay đổi niềm tin về rủi ro."},"33":{"ans":["F"],"sents":["s17"],"note":"Căng thẳng không làm thay đổi cách họ phản ứng trước tin tốt."},"34":{"ans":["E"],"sents":["s18","s19"],"note":"Sinh viên tăng cortisol và nhịp tim khi bị đặt vào tình huống thuyết trình gây căng thẳng."},"35":{"ans":["D"],"sents":["s16","s19"],"note":"Ở cả hai thí nghiệm, thông tin tiêu cực được xử lý tốt hơn khi đối tượng đang chịu căng thẳng."},"36":{"ans":["TRUE"],"sents":["s30","s31"],"note":"Nội dung tích cực hay tiêu cực ta đăng tải thường phản ánh bài đăng trên bảng tin."},"37":{"ans":["NOT GIVEN"],"sents":["s33"],"note":"Bài đọc không so sánh tác động gây căng thẳng của điện thoại với thiết bị điện tử khác."},"38":{"ans":["FALSE"],"sents":["s40"],"note":"Căng thẳng lan truyền làm tăng khả năng mọi người tiếp thu các thông tin tiêu cực."},"39":{"ans":["TRUE"],"sents":["s41"],"note":"Nỗi sợ phóng đại khiến người ta hủy chuyến đi hay bán cổ phiếu dù không cần thiết."},"40":{"ans":["TRUE"],"sents":["s42","s43"],"note":"Cảm xúc tích cực như hy vọng cũng lây lan và thúc đẩy tìm giải pháp."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":false,"timerSeconds":1200,"topPill":"File 28 · Practice 31 · Q27–40","kicker":"28. Emotions, Stress, Happiness & Child Development (Cảm xúc, Căng thẳng & Trẻ em) · Practice 31 · Questions 27–40","title":"How stress affects our judgement","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Some of the most important decisions of our lives occur while we’re feeling stressed and anxious."},{"id":"s2","text":"From medical decisions to financial and professional ones, we are all sometimes required to weigh up information under stressful conditions."},{"id":"s3","text":"But do we become better or worse at processing and using information under such circumstances?"}]},{"label":"","sentences":[{"id":"s4","text":"My colleague and I, both neuroscientists, wanted to investigate how the mind operates under stress, so we visited some local fire stations."},{"id":"s5","text":"Firefighters’ workdays vary quite a bit."},{"id":"s6","text":"Some are pretty relaxed; they’ll spend their time washing the truck, cleani ng equipment, cooking meals and reading."},{"id":"s7","text":"Other days can be hectic, with numerous life-threatening incidents to attend to; they’ll enter burning homes to rescue trapped residents, and assist with medical emergencies."},{"id":"s8","text":"These ups and downs presented the perfec t setting for an experiment on how people’s ability to use information changes when they feel under pressure."}]},{"label":"","sentences":[{"id":"s9","text":"We found that perceived threat acted as a trigger for a stress reaction that made the task of processing information easier for the firefighters – but only as long as it conveyed bad news."},{"id":"s10","text":"This is how we arrived at these results."},{"id":"s11","text":"We asked the firefighters to estimate their likelihood of experiencing"}]},{"label":"","sentences":[{"id":"s12","text":"40 different adverse events in their life, such as being involved in an accident or becoming a victim of card fraud."},{"id":"s13","text":"We then gave them either good news (that their likelihood of experiencing these events was lower than they’d thought) or bad news (that it was higher) and asked them to provide new estimates."}]},{"label":"","sentences":[{"id":"s14","text":"People are normally quite optimistic – they will ignore bad news and embrace the good."},{"id":"s15","text":"This is what happened when the firefighters were relaxed; but when they were under stress, a different pattern emerged."},{"id":"s16","text":"Under these conditions, they became hyper-vigilant to bad news, even when it had nothing to do with their job (such as learning that the likelihood of card fraud was higher than they’d thought), and altered their beliefs in response."},{"id":"s17","text":"In contrast, stress didn’t change how they responded to good news (such as learning that the likelihood of card fraud was lower than they’d thought)."}]},{"label":"","sentences":[{"id":"s18","text":"Back in our lab, we observed the same pattern in students who were told they had to give a surprise public speech, which would be judged by a panel, recorded and posted online."},{"id":"s19","text":"Sure enough, their cortisol levels spiked, their heart rates went up and they suddenly became better at processing unrelated, yet alarming, information about rates of disease and violence."},{"id":"s20","text":"When we experience stressful events, a physiological change is triggered that causes us to take in warnings and focus on what might go wrong."},{"id":"s21","text":"Brain imaging reveals that this ‘switch’ is related to a sudden boost in a neural signal important for learning, specifically in response to unexpected warning signs, such as faces expressing fear."}]},{"label":"","sentences":[{"id":"s22","text":"Such neural engineering could have helped prehistoric humans to survive."},{"id":"s23","text":"When our ancestors found themselves surrounded by hungry animals, they would have benefited from an increased ability to learn about hazards."},{"id":"s24","text":"In a safe environment, however, it would have been wasteful to be on high alert constantly."},{"id":"s25","text":"So, a neural switch that automatically increases or decreases our ability to process warnings in response to changes in our environment could have been useful."},{"id":"s26","text":"In fact, people with clinical depression and anxiety seem unable to switch away from a state in which they absorb all the negative messages around them."}]},{"label":"","sentences":[{"id":"s27","text":"It is also important to realise that stress travels rapidly from one person to the next."},{"id":"s28","text":"If a co- worker is stressed, we are more likely to tense up and feel stressed ourselves."},{"id":"s29","text":"We don’t even need to be in the same room with someone for their emotions to influence our behaviour."},{"id":"s30","text":"Studies show that if we observe positive feeds on social media, such as images of a pink sunset, we are more likely to post uplifting messages ourselves."},{"id":"s31","text":"If we observe negative posts, such as complaints about a long queue at the coffee shop, we will in turn create more negative posts."},{"id":"s32","text":"In some ways, many of us now live as if we are in danger, constantly ready to tackle demanding emails and text messages, and respond to news alerts and comments on social media."},{"id":"s33","text":"Repeatedly checking your phone, according to a survey conducted by the American Psychological Association, is related to stress."},{"id":"s34","text":"In other words, a preprogrammed physiological reaction, which evolution has equipped us with to help us avoid famished predators, is now being triggered by an online post."},{"id":"s35","text":"Social media posting, according to one study, raises your pulse, makes you sweat, and enlarges your pupils more than most daily activities."}]},{"label":"","sentences":[{"id":"s36","text":"The fact that stress increases the likelihood that we will focus more on alarming messages, together with the fact that it spreads extremely rapidly, can create collective fear that is not always justified."},{"id":"s37","text":"After a stressful public event, such as a natural disaster or major financial crash, there is often a wave of alarming information in traditional and social media, which individuals become very aware of."},{"id":"s38","text":"But that has the effect of exaggerating existing danger."},{"id":"s39","text":"And so, a reliable pattern emerges – stress is"},{"id":"s40","text":"triggered, spreading from one person to the next, which temporarily enhances the likelihood that people will take in negative reports, which increases stress further."},{"id":"s41","text":"As a result, trips are cancelled, even if the disaster took place across the globe; stocks are sold, even when holding on is the best thing to do."},{"id":"s42","text":"The good news, however, is that positive emotions, such as hope, are contagious too, and are powerful in inducing people to act to find solutions."},{"id":"s43","text":"Being aware of the close relationship between pe ople’s emotional state and how they process information can help us frame our messages more effectively and become conscientious agents of change."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–30","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 27 – 30 on your answer sheet.","items":[{"q":27,"text":"In the first paragraph, the writer introduces the topic of the text by","opts":[{"k":"A","t":"defining some commonly used terms."},{"k":"B","t":"questioning a widely held assumption."},{"k":"C","t":"mentioning a challenge faced by everyone."},{"k":"D","t":"specifying a situation which makes us most anxious."}]},{"q":28,"text":"What point does the writer make about firefighters in the second paragraph?","opts":[{"k":"A","t":"The regular changes of stress levels in their working lives make them ideal study subjects."},{"k":"B","t":"The strategies they use to handle stress are of particular interest to researchers."},{"k":"C","t":"The stressful nature of their job is typical of many public service professions."},{"k":"D","t":"Their personalities make them especially well-suited to working under stress."}]},{"q":29,"text":"What is the writer doing in the fourth paragraph?","opts":[{"k":"A","t":"explaining their findings"},{"k":"B","t":"justifying their approach"},{"k":"C","t":"setting out their objectives"},{"k":"D","t":"describing their methodology"}]},{"q":30,"text":"In the seventh paragraph, the writer describes a mechanism in the brain which","opts":[{"k":"A","t":"enables people to respond more quickly to stressful situations."},{"k":"B","t":"results in increased ability to control our levels of anxiety."},{"k":"C","t":"produces heightened sensitivity to indications of external threats."},{"k":"D","t":"is activated when there is a need to communicate a sense of danger."}]}]},{"type":"matching_matrix","title":"Questions 31–35","instructionsHtml":"Complete each sentence with the correct ending, A – G , below<br/>Write the correct letter, A – G , in boxes 31 – 35 on your answer sheet.","colHeader":"Statement / Item","letters":["B","C","D","E","F","G"],"items":[{"q":31,"text":"At times when they were relaxed, the firefighters usually"},{"q":32,"text":"The researchers noted that when the firefighters were stressed, they"},{"q":33,"text":"When the firefighters were told good news, they always"},{"q":34,"text":"The students’ cortisol levels and heart rates were affected when the researchers"},{"q":35,"text":"In both experiments, negative information was processed better when the subjects"}],"boxTitle":"List of Options","boxItems":[{"k":"B","t":"took relatively little notice of bad news."},{"k":"C","t":"responded to negative and positive information in the same way."},{"k":"D","t":"were feeling under stress."},{"k":"E","t":"put them in a stressful situation."},{"k":"F","t":"behaved in a similar manner, regardless of the circumstances."},{"k":"G","t":"thought it more likely that they would experience something bad."}]},{"type":"tfng","title":"Questions 36–40","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 3?<br/>In boxes 36 – 40 on your answer sheet, write","items":[{"q":36,"text":"The tone of the content we post on social media tends to reflect the nature of the posts in our feeds."},{"q":37,"text":"Phones have a greater impact on our stress levels than other electronic media devices."},{"q":38,"text":"The more we read about a stressful public event on social media, the less able we are to take the information in."},{"q":39,"text":"Stress created by social media posts can lead us to take unnecessary precautions."},{"q":40,"text":"Our tendency to be affected by other people’s moods can be used in a positive way."}]}],"answerKey":{"27":{"ans":["C"],"sents":["s1","s2"],"note":"Mở bài nêu thách thức ai cũng gặp: phải đưa ra quyết định quan trọng khi căng thẳng."},"28":{"ans":["A"],"sents":["s8"],"note":"Sự thay đổi giữa ngày nhàn rỗi và căng thẳng khiến lính cứu hỏa là đối tượng nghiên cứu lý tưởng."},"29":{"ans":["D"],"sents":["s11","s12","s13"],"note":"Đoạn 4 mô tả quy trình thực hiện thí nghiệm với lính cứu hỏa."},"30":{"ans":["C"],"sents":["s20","s21"],"note":"Cơ chế não tăng tín hiệu thần kinh giúp nhạy cảm hơn với các dấu hiệu cảnh báo mối nguy."},"31":{"ans":["B"],"sents":["s14","s15"],"note":"Khi thư giãn, lính cứu hỏa thường phớt lờ tin xấu và đón nhận tin tốt."},"32":{"ans":["G"],"sents":["s16"],"note":"Khi căng thẳng, họ cảnh giác cao độ với tin xấu và thay đổi niềm tin về rủi ro."},"33":{"ans":["F"],"sents":["s17"],"note":"Căng thẳng không làm thay đổi cách họ phản ứng trước tin tốt."},"34":{"ans":["E"],"sents":["s18","s19"],"note":"Sinh viên tăng cortisol và nhịp tim khi bị đặt vào tình huống thuyết trình gây căng thẳng."},"35":{"ans":["D"],"sents":["s16","s19"],"note":"Ở cả hai thí nghiệm, thông tin tiêu cực được xử lý tốt hơn khi đối tượng đang chịu căng thẳng."},"36":{"ans":["TRUE"],"sents":["s30","s31"],"note":"Nội dung tích cực hay tiêu cực ta đăng tải thường phản ánh bài đăng trên bảng tin."},"37":{"ans":["NOT GIVEN"],"sents":["s33"],"note":"Bài đọc không so sánh tác động gây căng thẳng của điện thoại với thiết bị điện tử khác."},"38":{"ans":["FALSE"],"sents":["s40"],"note":"Căng thẳng lan truyền làm tăng khả năng mọi người tiếp thu các thông tin tiêu cực."},"39":{"ans":["TRUE"],"sents":["s41"],"note":"Nỗi sợ phóng đại khiến người ta hủy chuyến đi hay bán cổ phiếu dù không cần thiết."},"40":{"ans":["TRUE"],"sents":["s42","s43"],"note":"Cảm xúc tích cực như hy vọng cũng lây lan và thúc đẩy tìm giải pháp."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_28_p31","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

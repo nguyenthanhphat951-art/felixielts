@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeconds":1200,"topPill":"File 05 · Practice 1 · Q1–13","kicker":"05. History of Everyday Objects & Materials (Lịch sử đồ vật & Vật liệu quen thuộc) · Practice 1 · Questions 1–13 · Đáp án chờ cập nhật","title":"Candles","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"One of the earliest forms of portable illumination, candles have served vital functions for humankind throughout history, a fact chronicled through the use of candles or candle-like objects in virtually every society."},{"id":"s2","text":"Historians believe the original candle may have been invented by early humans who dipped dried branches from trees into animal fat, thus producing a slow-burning and reliable source of light."},{"id":"s3","text":"Ancient Egyptian artworks depict the use of candles by writers and philosophers who worked long after sundown."},{"id":"s4","text":"These early candles were most likely developed from tapers that were made of fibrous materials mixed with wax or with tallow, the white, nearly tasteless fat of cattle or sheep also used to make soap."}]},{"label":"","sentences":[{"id":"s5","text":"A major improvement in candle making materials came in the Middle Ages, when beeswax was preferred over animal or vegetable fats candles were introduced to Europe."},{"id":"s6","text":"Beeswax was preferred over animal or vegetable fats because it smelled pleasant and did not produce as much mess as other fats."},{"id":"s7","text":"During this time, candles were primarily used as a source of illumination."},{"id":"s8","text":"However, this was not their only purpose."},{"id":"s9","text":"In the 15th century, for example, candles were used as a means of keeping time."},{"id":"s10","text":"At auctions, the bidding time was limited by inserting a pin into a candle and letting the wax melt until the pin dropped, thus concluding the period in which a bid could be made."}]},{"label":"","sentences":[{"id":"s11","text":"The growth of the whaling industry in the late 18th century brought another major change in candle making materials, as spermaceti wax, which was extracted from the oil of the sperm whale, became more widely available."},{"id":"s12","text":"Spermaceti wax was popular because it provided a significantly brighter light and burned evenly."},{"id":"s13","text":"Ozokerite, a colorless mineral hydrocarbon wax, was also popular in the 17th and 18th centuries, particularly in warmer weather, when its relatively high melting point meant it remained firm."},{"id":"s14","text":"Paraffin, a wax crystallized from petroleum, became popular during the 1860s."},{"id":"s15","text":"It was eventually blended with spermaceti and ceresin — a byproduct of refined petroleum oil."},{"id":"s16","text":"This created a more durable wax, and, thanks to the fact that it resulted in inexpensive candles of reasonably high quality; its use was widespread by the end of the 19th century."}]},{"label":"","sentences":[{"id":"s17","text":"Additional passage (candle making process & modern candles)"}]},{"label":"","sentences":[{"id":"s18","text":"The candle wick, the length of soft material which runs through the middle of the candle, was made from a variety of natural fibers."},{"id":"s19","text":"In 1824, Frenchman Jean-Jacques Cambaceres introduced an important refinement to wick technology with the plaited wick, which consisted of several strands of material woven together."},{"id":"s20","text":"This burned more evenly than unplaited wicks."},{"id":"s21","text":"Although candle making materials have changed through the years, the art of candle making has remained surprisingly similar to the original production process."}]},{"label":"","sentences":[{"id":"s22","text":"Originally, candles were produced by hand using an approach known as the dipping method."},{"id":"s23","text":"Dating back to the Middle Ages, the method involved the use of wicks made from rushes."},{"id":"s24","text":"These were repeatedly dipped into molten fat until the desired thickness of fat had stuck to them."},{"id":"s25","text":"In the pouring method, which was introduced later, melted beeswax was poured over a suspended cotton wick while the wick was manually twirled."},{"id":"s26","text":"After a sufficient amount of wax had gathered at the bottom of the wick, the candle was reversed and wax was poured from the other end."}]},{"label":"","sentences":[{"id":"s27","text":"It was not until the 1830s that the large-scale manufacture of candles became a reality when British manufacturer Joseph Morgan introduced the first mass-production candle making machine."},{"id":"s28","text":"Today’s modern machines are strikingly similar to Morgan’s original machine, with speed and the quality of the finished product being the only major differences."}]},{"label":"","sentences":[{"id":"s29","text":"In today’s manufacturing process, different substances are often mixed together to create stronger candles with higher melting points."},{"id":"s30","text":"In the United States, for example, standard commercial candles are made of paraffin, stearic acid and beeswax."},{"id":"s31","text":"Some candles also contain small amounts of candelilla, which comes from the stem of the candelilla shrub, or carnauba wax, which is from the leaves of the carnauba palm."}]},{"label":"","sentences":[{"id":"s32","text":"In the many decorative candles that are made, waxes other than beeswax and paraffin are used."},{"id":"s33","text":"One example is bayberry wax, which is derived from the fruit of the bayberry bush and has a distinctive aroma."},{"id":"s34","text":"In decorative candles, non-burning wax is used to make the casing, which is not intended to melt."}]},{"label":"","sentences":[{"id":"s35","text":"Today’s wicks are made of a high grade of cotton or linen."},{"id":"s36","text":"The material is woven (or plaited) so that it will burn in one direction and will curl so that its end remains in the candle flame’s oxidizing zone for even and intense burning."},{"id":"s37","text":"Often, these wicks have a center made of wire that allows them to burn slightly hotter than cotton and remain erect in the melted wax."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Artwork from ancient Egypt indicates that the use of candles was limited to royalty."},{"q":2,"text":"Tallow was produced exclusively for candle making."},{"q":3,"text":"In the Middle Ages, candles made from beeswax were more popular than those made from other substances."},{"q":4,"text":"Keeping time at auctions in the 15th century involved marking lines on the surface of a candle."},{"q":5,"text":"The candles used at auctions had to be of good quality."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.<br/>Write <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Candle making","isHeading":true},{"text":"Advantages of the various types of wax used in candlemaking","isHeading":true},{"text":"• beeswax made less {{Q6}} than animal fats","isHeading":false},{"text":"• spermaceti wax produced a stronger {{Q7}}","isHeading":false},{"text":"• ozokerite did not melt when the {{Q8}} was hot","isHeading":false},{"text":"• paraffin blend made good quality candles which were inexpensive","isHeading":true},{"text":"The candlemaking process","isHeading":true},{"text":"• in the dipping method, wicks were made from rushes","isHeading":true},{"text":"• in the pouring method, melted beeswax was poured over a wick that was made of {{Q9}}","isHeading":false},{"text":"Candlemaking today","isHeading":true},{"text":"• wax can be obtained from the stem of a {{Q10}} called candelilla","isHeading":false},{"text":"• bayberry wax, used in decorative candles, comes from the plant’s {{Q11}}","isHeading":false},{"text":"• the {{Q12}} of a decorative candle is made from wax which can resist heat","isHeading":false},{"text":"• {{Q13}} is often used to keep the wick of a candle upright","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s3"],"note":"Nghệ thuật Ai Cập cổ đại cho thấy nến được dùng bởi các nhà văn và triết gia, không chỉ giới hạn ở hoàng gia."},"2":{"ans":["FALSE"],"sents":["s4"],"note":"Mỡ động vật (tallow) cũng được dùng để làm xà phòng, không phải chỉ riêng để làm nến."},"3":{"ans":["TRUE"],"sents":["s5","s6"],"note":"Vào thời Trung Cổ, sáp ong (beeswax) được ưa chuộng hơn mỡ động vật hay thực vật."},"4":{"ans":["FALSE"],"sents":["s10"],"note":"Thời gian đấu giá được giới hạn bằng cách cắm ghim vào nến chờ sáp chảy cho ghim rơi xuống, không phải vạch đường trên bề mặt nến."},"5":{"ans":["NOT GIVEN"],"sents":["s9","s10"],"note":"Bài đọc không đề cập đến việc nến dùng trong đấu giá có cần chất lượng tốt hay không."},"6":{"ans":["mess"],"sents":["s6"],"note":"Sáp ong ít gây bừa bộn/bẩn hơn các loại mỡ khác (did not produce as much mess)."},"7":{"ans":["light"],"sents":["s12"],"note":"Sáp spermaceti tạo ra ánh sáng mạnh/sáng hơn đáng kể (significantly brighter light)."},"8":{"ans":["weather"],"sents":["s13"],"note":"Ozokerite giữ được độ cứng khi thời tiết nóng (in warmer weather)."},"9":{"ans":["cotton"],"sents":["s25"],"note":"Trong phương pháp rót, sáp ong nóng chảy được rót lên bấc làm bằng bông (cotton wick)."},"10":{"ans":["shrub"],"sents":["s31"],"note":"Sáp candelilla lấy từ thân của một loại cây bụi (stem of the candelilla shrub)."},"11":{"ans":["fruit"],"sents":["s33"],"note":"Sáp bayberry có nguồn gốc từ quả của cây bayberry (fruit of the bayberry bush)."},"12":{"ans":["casing"],"sents":["s34"],"note":"Phần vỏ (casing) của nến trang trí làm từ sáp không cháy và không tan chảy."},"13":{"ans":["wire"],"sents":["s37"],"note":"Lõi dây kim loại (wire) thường được dùng để giúp bấc nến đứng thẳng."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":false,"timerSeconds":1200,"topPill":"File 05 · Practice 1 · Q1–13","kicker":"05. History of Everyday Objects & Materials (Lịch sử đồ vật & Vật liệu quen thuộc) · Practice 1 · Questions 1–13","title":"Candles","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"One of the earliest forms of portable illumination, candles have served vital functions for humankind throughout history, a fact chronicled through the use of candles or candle-like objects in virtually every society."},{"id":"s2","text":"Historians believe the original candle may have been invented by early humans who dipped dried branches from trees into animal fat, thus producing a slow-burning and reliable source of light."},{"id":"s3","text":"Ancient Egyptian artworks depict the use of candles by writers and philosophers who worked long after sundown."},{"id":"s4","text":"These early candles were most likely developed from tapers that were made of fibrous materials mixed with wax or with tallow, the white, nearly tasteless fat of cattle or sheep also used to make soap."}]},{"label":"","sentences":[{"id":"s5","text":"A major improvement in candle making materials came in the Middle Ages, when beeswax was preferred over animal or vegetable fats candles were introduced to Europe."},{"id":"s6","text":"Beeswax was preferred over animal or vegetable fats because it smelled pleasant and did not produce as much mess as other fats."},{"id":"s7","text":"During this time, candles were primarily used as a source of illumination."},{"id":"s8","text":"However, this was not their only purpose."},{"id":"s9","text":"In the 15th century, for example, candles were used as a means of keeping time."},{"id":"s10","text":"At auctions, the bidding time was limited by inserting a pin into a candle and letting the wax melt until the pin dropped, thus concluding the period in which a bid could be made."}]},{"label":"","sentences":[{"id":"s11","text":"The growth of the whaling industry in the late 18th century brought another major change in candle making materials, as spermaceti wax, which was extracted from the oil of the sperm whale, became more widely available."},{"id":"s12","text":"Spermaceti wax was popular because it provided a significantly brighter light and burned evenly."},{"id":"s13","text":"Ozokerite, a colorless mineral hydrocarbon wax, was also popular in the 17th and 18th centuries, particularly in warmer weather, when its relatively high melting point meant it remained firm."},{"id":"s14","text":"Paraffin, a wax crystallized from petroleum, became popular during the 1860s."},{"id":"s15","text":"It was eventually blended with spermaceti and ceresin — a byproduct of refined petroleum oil."},{"id":"s16","text":"This created a more durable wax, and, thanks to the fact that it resulted in inexpensive candles of reasonably high quality; its use was widespread by the end of the 19th century."}]},{"label":"","sentences":[{"id":"s17","text":"Additional passage (candle making process & modern candles)"}]},{"label":"","sentences":[{"id":"s18","text":"The candle wick, the length of soft material which runs through the middle of the candle, was made from a variety of natural fibers."},{"id":"s19","text":"In 1824, Frenchman Jean-Jacques Cambaceres introduced an important refinement to wick technology with the plaited wick, which consisted of several strands of material woven together."},{"id":"s20","text":"This burned more evenly than unplaited wicks."},{"id":"s21","text":"Although candle making materials have changed through the years, the art of candle making has remained surprisingly similar to the original production process."}]},{"label":"","sentences":[{"id":"s22","text":"Originally, candles were produced by hand using an approach known as the dipping method."},{"id":"s23","text":"Dating back to the Middle Ages, the method involved the use of wicks made from rushes."},{"id":"s24","text":"These were repeatedly dipped into molten fat until the desired thickness of fat had stuck to them."},{"id":"s25","text":"In the pouring method, which was introduced later, melted beeswax was poured over a suspended cotton wick while the wick was manually twirled."},{"id":"s26","text":"After a sufficient amount of wax had gathered at the bottom of the wick, the candle was reversed and wax was poured from the other end."}]},{"label":"","sentences":[{"id":"s27","text":"It was not until the 1830s that the large-scale manufacture of candles became a reality when British manufacturer Joseph Morgan introduced the first mass-production candle making machine."},{"id":"s28","text":"Today’s modern machines are strikingly similar to Morgan’s original machine, with speed and the quality of the finished product being the only major differences."}]},{"label":"","sentences":[{"id":"s29","text":"In today’s manufacturing process, different substances are often mixed together to create stronger candles with higher melting points."},{"id":"s30","text":"In the United States, for example, standard commercial candles are made of paraffin, stearic acid and beeswax."},{"id":"s31","text":"Some candles also contain small amounts of candelilla, which comes from the stem of the candelilla shrub, or carnauba wax, which is from the leaves of the carnauba palm."}]},{"label":"","sentences":[{"id":"s32","text":"In the many decorative candles that are made, waxes other than beeswax and paraffin are used."},{"id":"s33","text":"One example is bayberry wax, which is derived from the fruit of the bayberry bush and has a distinctive aroma."},{"id":"s34","text":"In decorative candles, non-burning wax is used to make the casing, which is not intended to melt."}]},{"label":"","sentences":[{"id":"s35","text":"Today’s wicks are made of a high grade of cotton or linen."},{"id":"s36","text":"The material is woven (or plaited) so that it will burn in one direction and will curl so that its end remains in the candle flame’s oxidizing zone for even and intense burning."},{"id":"s37","text":"Often, these wicks have a center made of wire that allows them to burn slightly hotter than cotton and remain erect in the melted wax."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Artwork from ancient Egypt indicates that the use of candles was limited to royalty."},{"q":2,"text":"Tallow was produced exclusively for candle making."},{"q":3,"text":"In the Middle Ages, candles made from beeswax were more popular than those made from other substances."},{"q":4,"text":"Keeping time at auctions in the 15th century involved marking lines on the surface of a candle."},{"q":5,"text":"The candles used at auctions had to be of good quality."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.<br/>Write <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Candle making","isHeading":true},{"text":"Advantages of the various types of wax used in candlemaking","isHeading":true},{"text":"• beeswax made less {{Q6}} than animal fats","isHeading":false},{"text":"• spermaceti wax produced a stronger {{Q7}}","isHeading":false},{"text":"• ozokerite did not melt when the {{Q8}} was hot","isHeading":false},{"text":"• paraffin blend made good quality candles which were inexpensive","isHeading":true},{"text":"The candlemaking process","isHeading":true},{"text":"• in the dipping method, wicks were made from rushes","isHeading":true},{"text":"• in the pouring method, melted beeswax was poured over a wick that was made of {{Q9}}","isHeading":false},{"text":"Candlemaking today","isHeading":true},{"text":"• wax can be obtained from the stem of a {{Q10}} called candelilla","isHeading":false},{"text":"• bayberry wax, used in decorative candles, comes from the plant’s {{Q11}}","isHeading":false},{"text":"• the {{Q12}} of a decorative candle is made from wax which can resist heat","isHeading":false},{"text":"• {{Q13}} is often used to keep the wick of a candle upright","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s3"],"note":"Nghệ thuật Ai Cập cổ đại cho thấy nến được dùng bởi các nhà văn và triết gia, không chỉ giới hạn ở hoàng gia."},"2":{"ans":["FALSE"],"sents":["s4"],"note":"Mỡ động vật (tallow) cũng được dùng để làm xà phòng, không phải chỉ riêng để làm nến."},"3":{"ans":["TRUE"],"sents":["s5","s6"],"note":"Vào thời Trung Cổ, sáp ong (beeswax) được ưa chuộng hơn mỡ động vật hay thực vật."},"4":{"ans":["FALSE"],"sents":["s10"],"note":"Thời gian đấu giá được giới hạn bằng cách cắm ghim vào nến chờ sáp chảy cho ghim rơi xuống, không phải vạch đường trên bề mặt nến."},"5":{"ans":["NOT GIVEN"],"sents":["s9","s10"],"note":"Bài đọc không đề cập đến việc nến dùng trong đấu giá có cần chất lượng tốt hay không."},"6":{"ans":["mess"],"sents":["s6"],"note":"Sáp ong ít gây bừa bộn/bẩn hơn các loại mỡ khác (did not produce as much mess)."},"7":{"ans":["light"],"sents":["s12"],"note":"Sáp spermaceti tạo ra ánh sáng mạnh/sáng hơn đáng kể (significantly brighter light)."},"8":{"ans":["weather"],"sents":["s13"],"note":"Ozokerite giữ được độ cứng khi thời tiết nóng (in warmer weather)."},"9":{"ans":["cotton"],"sents":["s25"],"note":"Trong phương pháp rót, sáp ong nóng chảy được rót lên bấc làm bằng bông (cotton wick)."},"10":{"ans":["shrub"],"sents":["s31"],"note":"Sáp candelilla lấy từ thân của một loại cây bụi (stem of the candelilla shrub)."},"11":{"ans":["fruit"],"sents":["s33"],"note":"Sáp bayberry có nguồn gốc từ quả của cây bayberry (fruit of the bayberry bush)."},"12":{"ans":["casing"],"sents":["s34"],"note":"Phần vỏ (casing) của nến trang trí làm từ sáp không cháy và không tan chảy."},"13":{"ans":["wire"],"sents":["s37"],"note":"Lõi dây kim loại (wire) thường được dùng để giúp bấc nến đứng thẳng."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p01","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

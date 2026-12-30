@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeconds":1200,"topPill":"File 18 · Practice 18 · Q27–40","kicker":"18. Education, Schools & Teaching Methods (Giáo dục, Trường học & Giảng dạy) · Practice 18 · Questions 27–40 · Đáp án chờ cập nhật","title":"The Dunedin study","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The New Zealand city of Dunedin in the early 1970s can easily be made to sound idyllic."},{"id":"s2","text":"There was next to no unemployment and people left their doors unlocked at night."},{"id":"s3","text":"New Zealand was then the ninth richest country in the world and many residents believed that, as a place to bring up children, this was a city without rival."},{"id":"s4","text":"However, Phil Silva, an educational psychologist, was not so certain and decided to take a closer look."},{"id":"s5","text":"Silva identified those children born in the year from April 1, 1972 whose mothers were still living in the city three years later."},{"id":"s6","text":"The parents were asked if they would mind bringing their children in for a health and development assessment."},{"id":"s7","text":"Incredibly, no fewer than 91% agreed to help and 1037 three-year-olds completed half a day of tests and experiments."},{"id":"s8","text":"In the process, the Dunedin Multidisciplinary Health and Development Study was born."}]},{"label":"","sentences":[{"id":"s9","text":"There was precious little money at Silva's disposal, so the assessments were done in a church with the help of dozens of volunteers."},{"id":"s10","text":"Each child was assessed against a range of measures such as height, weight, and head circumference."},{"id":"s11","text":"Language skills were assessed and profiles of behaviour were compiled."},{"id":"s12","text":"However, one set of assessments was never going to satisfy Silva's curiosity, so when the children were five, his same team asked the parents to bring the children back for a second study."},{"id":"s13","text":"Of the original 1037 children, 96% came."},{"id":"s14","text":"The data gathered at age three was updated and new measurement criteria – discipline, nutrition, dental health - were introduced."}]},{"label":"","sentences":[{"id":"s15","text":"By 1978, Silva was able to shock the nation with his findings: one in four children had delayed language development; 15% had ear problems; the researchers had identified one child who was blind and another who might have died from undetected skin cancer."},{"id":"s16","text":"New Zealanders, Silva declared, were more diligent about their cars than their children."},{"id":"s17","text":"Cars were required by law to be regularly checked; if children were treated similarly, ideally at behavioural clinics in schools, problems could be picked up in time to prevent lasting damage."}]},{"label":"","sentences":[{"id":"s18","text":"The parents were asked to bring their children back at ages seven, nine and 11 to the old church for further assessments."},{"id":"s19","text":"Crucially for the study's survival, the politicians were finally starting to take note and government funding began to trickle in."},{"id":"s20","text":"By the time the children returned at age 13, the study had taken up residence in an abandoned building tucked behind the dental school."},{"id":"s21","text":"It wouldn't have been the researchers' first choice, and was certainly not grand, but it was at least a site for the long term and its acquisition represented a landmark in the study's development."},{"id":"s22","text":"It was to this building that the participants returned at ages 15, 18, 21, 26 and, most recently, at 32."}]},{"label":"","sentences":[{"id":"s23","text":"Among the most recent findings are that birth complications - a focus of Silva's original research - don't necessarily set children up for problems as they mature in later life, although the amount a newborn infant weighs is associated with IQ."},{"id":"s24","text":"Paediatric textbooks had insisted for years that breast-feeding protected against medical problems like asthma and allergies."},{"id":"s25","text":"The Dunedin study has shown that assumption to be incorrect."},{"id":"s26","text":"Other findings that challenged the received wisdom include the fact that thumb-sucking does no harm; birth order makes no difference to later development; and pre-schoolers whose mothers work are not disadvantaged."},{"id":"s27","text":"Overall, the study has confirmed the notion that broad personality traits are laid down by the age of three."},{"id":"s28","text":"Along the way, the Dunedin researchers have been able to contradict old assumptions and explode medical myths long held by the profession."}]},{"label":"","sentences":[{"id":"s29","text":"The Dunedin study is important not only because of its findings, however."},{"id":"s30","text":"It also provides a model because of the extraordinary commitment of study members."},{"id":"s31","text":"No other longitudinal research project in the world matches its retention rate of 96% at age 32."},{"id":"s32","text":"Silva concedes that luck has a lot to do with this: Dunedin city was, and largely still is, close-knit, homogeneous and devoted to its university and medical school."},{"id":"s33","text":"It is large enough to produce a study population that produces findings that can be generalised to New Zealand and other developed countries, yet small enough that one in every 10 households has had a child or relative in the study."}]},{"label":"","sentences":[{"id":"s34","text":"More important than circumstance, though, was the approach taken by the researchers."},{"id":"s35","text":"Silva recalls that by year 13, participation had dropped off - only 82% came in for assessments."},{"id":"s36","text":"He realised the most important asset they had was the sample group and these people must be nurtured at all costs."},{"id":"s37","text":"He spent many long hours out in the field, finding those participants who had gone adrift and persuading them to come in."},{"id":"s38","text":"Study members are kept up to date with the steady flow of findings to which they have contributed."},{"id":"s39","text":"Privacy is absolutely paramount: Silva won't even say how many of the study members are now in prison: nothing must erode the trust that's been built up over the years."}]},{"label":"","sentences":[{"id":"s40","text":"Today, more than a quarter of the sample live overseas so the study also has its own travel agent, who does her best to accommodate requests to spend Christmas in Dunedin with family."},{"id":"s41","text":"This is just one example of the enormous effort that goes into maintaining contact and removing obstacles to participation."},{"id":"s42","text":"With such diligence and care, researchers hope the Dunedin study will continue for many years, perhaps generations, to come."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–32","instructionsHtml":"Choose the correct answer.","items":[{"q":27,"text":"What does the writer say about Dunedin in the 1970s?","opts":[{"k":"A","t":"It was the safest city in the country."},{"k":"B","t":"It was less prosperous than other cities."},{"k":"C","t":"Many people were frustrated that they could not find a job."},{"k":"D","t":"It was wealthy and seen as an ideal place to raise children."}]},{"q":28,"text":"What did the writer find surprising about Phil Silva’s original study?","opts":[{"k":"A","t":"That the study was held in a church."},{"k":"B","t":"That the tests took half a day."},{"k":"C","t":"That 91% of parents agreed to help."},{"k":"D","t":"That the study used volunteers."}]},{"q":29,"text":"What was Silva's main finding in 1978?","opts":[{"k":"A","t":"Children had excellent language."},{"k":"B","t":"Many children had developmental problems."},{"k":"C","t":"No children had ear problems."},{"k":"D","t":"All children were healthy."}]},{"q":30,"text":"What was different about the first and second studies?","opts":[{"k":"A","t":"The sample group was smaller in the first study."},{"k":"B","t":"The second study produced conflicting results."},{"k":"C","t":"Helpers were not used in the second study."},{"k":"D","t":"The second study collected additional types of information."}]},{"q":31,"text":"What problem did Silva face when conducting the original study?","opts":[{"k":"A","t":"A shortage of helpers."},{"k":"B","t":"A lack of available funding."},{"k":"C","t":"The bad behaviour of some children."},{"k":"D","t":"The poor language skills of the participants."}]},{"q":32,"text":"Why does the writer mention the new building in the fourth paragraph?","opts":[{"k":"A","t":"To show how generous project funding had become."},{"k":"B","t":"To show that the study was being taken seriously."},{"k":"C","t":"To emphasise the temporary nature of the facilities."},{"k":"D","t":"To highlight that the children disliked the site."}]}]},{"type":"ynng","title":"Questions 33–36","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":33,"text":"Recent results suggest that intellectual development and birth weight are linked."},{"q":34,"text":"Medical textbooks used to claim that breast-fed children were more intelligent."},{"q":35,"text":"Children who suck their thumbs are prone to developmental problems."},{"q":36,"text":"The findings of the Dunedin study have challenged some doctors’ preconceptions"}]},{"type":"rich_completion","title":"Questions 37–40","instructionsHtml":"Complete the summary below by dragging each phrase to the correct gap.","placeholder":"Type answer...","lines":[{"text":"A generalisable research B study members C government funding","isHeading":true},{"text":"A model study","isHeading":true},{"text":"The success of the Dunedin project has been put down to two principal factors: good fortune and Phil Silva's methodology. The demographics of Dunedin mean that residents feel committed to the study, and that it also provides {{Q37}} that can be applied both nationally and internationally, but even more important was Silva's conviction that the {{Q38}} must be looked after; nothing should be done to threaten the study's {{Q39}} and as a result Silva is cautious when questioned, and a lot of work is done tominimise {{Q40}} in order to ensure that the study continues into the future.","isHeading":false}],"wordBankTitle":"Word Bank / Options","wordBank":["D — assessments E loyalty F barriers to involvement","G — confidentiality H results"]}],"answerKey":{"27":{"ans":["D"],"sents":["s1","s3"],"note":"New Zealand giàu thứ 9 thế giới và Dunedin được xem là nơi lý tưởng để nuôi dạy con cái."},"28":{"ans":["C"],"sents":["s7"],"note":"Điều đáng kinh ngạc là có tới 91% phụ huynh đồng ý tham gia nghiên cứu."},"29":{"ans":["B"],"sents":["s15"],"note":"Phát hiện gây sốc năm 1978 là nhiều trẻ chậm phát triển ngôn ngữ, có vấn đề thính giác và sức khỏe."},"30":{"ans":["D"],"sents":["s14"],"note":"Lần khảo sát thứ hai bổ sung thêm các tiêu chí đo lường mới như kỷ luật, dinh dưỡng, răng miệng."},"31":{"ans":["B"],"sents":["s9"],"note":"Silva có rất ít kinh phí nên phải làm khảo sát tại nhà thờ nhờ tình nguyện viên."},"32":{"ans":["B"],"sents":["s19","s21"],"note":"Tòa nhà lâu dài đánh dấu cột mốc khi chính quyền bắt đầu quan tâm và tài trợ cho nghiên cứu."},"33":{"ans":["YES"],"sents":["s23"],"note":"Cân nặng của trẻ sơ sinh có liên hệ với chỉ số IQ."},"34":{"ans":["NOT GIVEN"],"sents":["s24"],"note":"Sách giáo khoa chỉ nói bú mẹ giúp tránh hen suyễn và dị ứng, không nhắc đến trí thông minh."},"35":{"ans":["NO"],"sents":["s26"],"note":"Nghiên cứu chỉ ra mút tay cái không gây hại gì (does no harm)."},"36":{"ans":["YES"],"sents":["s28"],"note":"Kết quả nghiên cứu bác bỏ nhiều giả định cũ và quan niệm y học tồn tại lâu đời."},"37":{"ans":["A"],"sents":["s33"],"note":"Dữ liệu tạo ra nghiên cứu có thể khái quát hóa (generalisable research) cho trong và ngoài nước."},"38":{"ans":["B"],"sents":["s36"],"note":"Silva tin rằng các thành viên nghiên cứu (study members) là tài sản quan trọng nhất cần chăm lo."},"39":{"ans":["G"],"sents":["s39"],"note":"Tính bảo mật (confidentiality = privacy) được đặt lên hàng đầu để giữ lòng tin."},"40":{"ans":["F"],"sents":["s41"],"note":"Nghiên cứu nỗ lực giảm thiểu rào cản tham gia (barriers to involvement = obstacles to participation)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":false,"timerSeconds":1200,"topPill":"File 18 · Practice 18 · Q27–40","kicker":"18. Education, Schools & Teaching Methods (Giáo dục, Trường học & Giảng dạy) · Practice 18 · Questions 27–40","title":"The Dunedin study","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The New Zealand city of Dunedin in the early 1970s can easily be made to sound idyllic."},{"id":"s2","text":"There was next to no unemployment and people left their doors unlocked at night."},{"id":"s3","text":"New Zealand was then the ninth richest country in the world and many residents believed that, as a place to bring up children, this was a city without rival."},{"id":"s4","text":"However, Phil Silva, an educational psychologist, was not so certain and decided to take a closer look."},{"id":"s5","text":"Silva identified those children born in the year from April 1, 1972 whose mothers were still living in the city three years later."},{"id":"s6","text":"The parents were asked if they would mind bringing their children in for a health and development assessment."},{"id":"s7","text":"Incredibly, no fewer than 91% agreed to help and 1037 three-year-olds completed half a day of tests and experiments."},{"id":"s8","text":"In the process, the Dunedin Multidisciplinary Health and Development Study was born."}]},{"label":"","sentences":[{"id":"s9","text":"There was precious little money at Silva's disposal, so the assessments were done in a church with the help of dozens of volunteers."},{"id":"s10","text":"Each child was assessed against a range of measures such as height, weight, and head circumference."},{"id":"s11","text":"Language skills were assessed and profiles of behaviour were compiled."},{"id":"s12","text":"However, one set of assessments was never going to satisfy Silva's curiosity, so when the children were five, his same team asked the parents to bring the children back for a second study."},{"id":"s13","text":"Of the original 1037 children, 96% came."},{"id":"s14","text":"The data gathered at age three was updated and new measurement criteria – discipline, nutrition, dental health - were introduced."}]},{"label":"","sentences":[{"id":"s15","text":"By 1978, Silva was able to shock the nation with his findings: one in four children had delayed language development; 15% had ear problems; the researchers had identified one child who was blind and another who might have died from undetected skin cancer."},{"id":"s16","text":"New Zealanders, Silva declared, were more diligent about their cars than their children."},{"id":"s17","text":"Cars were required by law to be regularly checked; if children were treated similarly, ideally at behavioural clinics in schools, problems could be picked up in time to prevent lasting damage."}]},{"label":"","sentences":[{"id":"s18","text":"The parents were asked to bring their children back at ages seven, nine and 11 to the old church for further assessments."},{"id":"s19","text":"Crucially for the study's survival, the politicians were finally starting to take note and government funding began to trickle in."},{"id":"s20","text":"By the time the children returned at age 13, the study had taken up residence in an abandoned building tucked behind the dental school."},{"id":"s21","text":"It wouldn't have been the researchers' first choice, and was certainly not grand, but it was at least a site for the long term and its acquisition represented a landmark in the study's development."},{"id":"s22","text":"It was to this building that the participants returned at ages 15, 18, 21, 26 and, most recently, at 32."}]},{"label":"","sentences":[{"id":"s23","text":"Among the most recent findings are that birth complications - a focus of Silva's original research - don't necessarily set children up for problems as they mature in later life, although the amount a newborn infant weighs is associated with IQ."},{"id":"s24","text":"Paediatric textbooks had insisted for years that breast-feeding protected against medical problems like asthma and allergies."},{"id":"s25","text":"The Dunedin study has shown that assumption to be incorrect."},{"id":"s26","text":"Other findings that challenged the received wisdom include the fact that thumb-sucking does no harm; birth order makes no difference to later development; and pre-schoolers whose mothers work are not disadvantaged."},{"id":"s27","text":"Overall, the study has confirmed the notion that broad personality traits are laid down by the age of three."},{"id":"s28","text":"Along the way, the Dunedin researchers have been able to contradict old assumptions and explode medical myths long held by the profession."}]},{"label":"","sentences":[{"id":"s29","text":"The Dunedin study is important not only because of its findings, however."},{"id":"s30","text":"It also provides a model because of the extraordinary commitment of study members."},{"id":"s31","text":"No other longitudinal research project in the world matches its retention rate of 96% at age 32."},{"id":"s32","text":"Silva concedes that luck has a lot to do with this: Dunedin city was, and largely still is, close-knit, homogeneous and devoted to its university and medical school."},{"id":"s33","text":"It is large enough to produce a study population that produces findings that can be generalised to New Zealand and other developed countries, yet small enough that one in every 10 households has had a child or relative in the study."}]},{"label":"","sentences":[{"id":"s34","text":"More important than circumstance, though, was the approach taken by the researchers."},{"id":"s35","text":"Silva recalls that by year 13, participation had dropped off - only 82% came in for assessments."},{"id":"s36","text":"He realised the most important asset they had was the sample group and these people must be nurtured at all costs."},{"id":"s37","text":"He spent many long hours out in the field, finding those participants who had gone adrift and persuading them to come in."},{"id":"s38","text":"Study members are kept up to date with the steady flow of findings to which they have contributed."},{"id":"s39","text":"Privacy is absolutely paramount: Silva won't even say how many of the study members are now in prison: nothing must erode the trust that's been built up over the years."}]},{"label":"","sentences":[{"id":"s40","text":"Today, more than a quarter of the sample live overseas so the study also has its own travel agent, who does her best to accommodate requests to spend Christmas in Dunedin with family."},{"id":"s41","text":"This is just one example of the enormous effort that goes into maintaining contact and removing obstacles to participation."},{"id":"s42","text":"With such diligence and care, researchers hope the Dunedin study will continue for many years, perhaps generations, to come."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–32","instructionsHtml":"Choose the correct answer.","items":[{"q":27,"text":"What does the writer say about Dunedin in the 1970s?","opts":[{"k":"A","t":"It was the safest city in the country."},{"k":"B","t":"It was less prosperous than other cities."},{"k":"C","t":"Many people were frustrated that they could not find a job."},{"k":"D","t":"It was wealthy and seen as an ideal place to raise children."}]},{"q":28,"text":"What did the writer find surprising about Phil Silva’s original study?","opts":[{"k":"A","t":"That the study was held in a church."},{"k":"B","t":"That the tests took half a day."},{"k":"C","t":"That 91% of parents agreed to help."},{"k":"D","t":"That the study used volunteers."}]},{"q":29,"text":"What was Silva's main finding in 1978?","opts":[{"k":"A","t":"Children had excellent language."},{"k":"B","t":"Many children had developmental problems."},{"k":"C","t":"No children had ear problems."},{"k":"D","t":"All children were healthy."}]},{"q":30,"text":"What was different about the first and second studies?","opts":[{"k":"A","t":"The sample group was smaller in the first study."},{"k":"B","t":"The second study produced conflicting results."},{"k":"C","t":"Helpers were not used in the second study."},{"k":"D","t":"The second study collected additional types of information."}]},{"q":31,"text":"What problem did Silva face when conducting the original study?","opts":[{"k":"A","t":"A shortage of helpers."},{"k":"B","t":"A lack of available funding."},{"k":"C","t":"The bad behaviour of some children."},{"k":"D","t":"The poor language skills of the participants."}]},{"q":32,"text":"Why does the writer mention the new building in the fourth paragraph?","opts":[{"k":"A","t":"To show how generous project funding had become."},{"k":"B","t":"To show that the study was being taken seriously."},{"k":"C","t":"To emphasise the temporary nature of the facilities."},{"k":"D","t":"To highlight that the children disliked the site."}]}]},{"type":"ynng","title":"Questions 33–36","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":33,"text":"Recent results suggest that intellectual development and birth weight are linked."},{"q":34,"text":"Medical textbooks used to claim that breast-fed children were more intelligent."},{"q":35,"text":"Children who suck their thumbs are prone to developmental problems."},{"q":36,"text":"The findings of the Dunedin study have challenged some doctors’ preconceptions"}]},{"type":"rich_completion","title":"Questions 37–40","instructionsHtml":"Complete the summary below by dragging each phrase to the correct gap.","placeholder":"Type answer...","lines":[{"text":"The success of the Dunedin project has been put down to two principal factors: good fortune and Phil Silva's methodology. The demographics of Dunedin mean that residents feel committed to the study, and that it also provides {{Q37}} that can be applied both nationally and internationally, but even more important was Silva's conviction that the {{Q38}} must be looked after; nothing should be done to threaten the study's {{Q39}} and as a result Silva is cautious when questioned, and a lot of work is done tominimise {{Q40}} in order to ensure that the study continues into the future.","isHeading":false}],"wordBankTitle":"Word Bank / Options","wordBank":["A — generalisable research","B — study members","C — government funding","D — assessments","E — loyalty","F — barriers to involvement","G — confidentiality","H — results"]}],"answerKey":{"27":{"ans":["D"],"sents":["s1","s3"],"note":"New Zealand giàu thứ 9 thế giới và Dunedin được xem là nơi lý tưởng để nuôi dạy con cái."},"28":{"ans":["C"],"sents":["s7"],"note":"Điều đáng kinh ngạc là có tới 91% phụ huynh đồng ý tham gia nghiên cứu."},"29":{"ans":["B"],"sents":["s15"],"note":"Phát hiện gây sốc năm 1978 là nhiều trẻ chậm phát triển ngôn ngữ, có vấn đề thính giác và sức khỏe."},"30":{"ans":["D"],"sents":["s14"],"note":"Lần khảo sát thứ hai bổ sung thêm các tiêu chí đo lường mới như kỷ luật, dinh dưỡng, răng miệng."},"31":{"ans":["B"],"sents":["s9"],"note":"Silva có rất ít kinh phí nên phải làm khảo sát tại nhà thờ nhờ tình nguyện viên."},"32":{"ans":["B"],"sents":["s19","s21"],"note":"Tòa nhà lâu dài đánh dấu cột mốc khi chính quyền bắt đầu quan tâm và tài trợ cho nghiên cứu."},"33":{"ans":["YES"],"sents":["s23"],"note":"Cân nặng của trẻ sơ sinh có liên hệ với chỉ số IQ."},"34":{"ans":["NOT GIVEN"],"sents":["s24"],"note":"Sách giáo khoa chỉ nói bú mẹ giúp tránh hen suyễn và dị ứng, không nhắc đến trí thông minh."},"35":{"ans":["NO"],"sents":["s26"],"note":"Nghiên cứu chỉ ra mút tay cái không gây hại gì (does no harm)."},"36":{"ans":["YES"],"sents":["s28"],"note":"Kết quả nghiên cứu bác bỏ nhiều giả định cũ và quan niệm y học tồn tại lâu đời."},"37":{"ans":["A"],"sents":["s33"],"note":"Dữ liệu tạo ra nghiên cứu có thể khái quát hóa (generalisable research) cho trong và ngoài nước."},"38":{"ans":["B"],"sents":["s36"],"note":"Silva tin rằng các thành viên nghiên cứu (study members) là tài sản quan trọng nhất cần chăm lo."},"39":{"ans":["G"],"sents":["s39"],"note":"Tính bảo mật (confidentiality = privacy) được đặt lên hàng đầu để giữ lòng tin."},"40":{"ans":["F"],"sents":["s41"],"note":"Nghiên cứu nỗ lực giảm thiểu rào cản tham gia (barriers to involvement = obstacles to participation)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p18","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

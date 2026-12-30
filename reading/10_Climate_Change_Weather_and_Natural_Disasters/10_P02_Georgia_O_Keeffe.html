@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeconds":1200,"topPill":"File 10 · Practice 2 · Q1–13","kicker":"10. Climate Change, Weather & Natural Disasters (Biến đổi khí hậu, Thời tiết & Thiên tai) · Practice 2 · Questions 1–13 · Đáp án chờ cập nhật","title":"Georgia O’Keeffe","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"For seven decades, Georgia O’Keeffe (1887-1986) was a major figure in American art."},{"id":"s2","text":"Remarkably, she remained independent from shifting art trends and her work stayed true to her own vision, which was based on finding the essential, abstract forms in nature."},{"id":"s3","text":"With exceptionally keen powers of observation and great finesse with a paintbrush, she recorded subtle nuances of colour, shape, and light that enlivened her paintings and attracted a wide audience."}]},{"label":"","sentences":[{"id":"s4","text":"Born in 1887 near Sun Prairie, Wisconsin to cattle breeders Francis and Ida O’Keeffe, Georgia was raised on their farm along with her six siblings."},{"id":"s5","text":"By the time she graduated from high school in 1905, she had determined to make her way as an artist."},{"id":"s6","text":"She studied the techniques of traditional painting at the Art Institute of Chicago school (1905) and the Art Students League of New York (1907-8)."},{"id":"s7","text":"After attending university and then training college, she became an art teacher and taught in elementary schools, high schools, and colleges in Virginia, Texas, and South Carolina from 1911 to 1918."}]},{"label":"","sentences":[{"id":"s8","text":"During this period, O’Keeffe began to experiment with creating abstract compositions in charcoal, and produced a series of innovative drawings that led her art in a new direction."},{"id":"s9","text":"She sent some of these drawings to a friend in New York, who showed them to art collector and photographer Alfred Stieglitz in January 1916."},{"id":"s10","text":"Stieglitz was impressed, and exhibited the drawings later that year at his gallery on Fifth Avenue, New York City, where the works of many avant-garde artists and photographers were introduced to the American public."}]},{"label":"","sentences":[{"id":"s11","text":"With Stieglitz’s encouragement and promise of financial support, O’Keeffe arrived in New York in June 1918 to begin a career as an artist."},{"id":"s12","text":"For the next three decades, Stieglitz vigorously promoted her work in twenty-two solo exhibitions and numerous group installations."},{"id":"s13","text":"The two were married in 1924."},{"id":"s14","text":"The ups and downs of their personal and professional relationship were recorded in Stieglitz’s celebrated black-and-white portraits of O’Keeffe, taken over the course of twenty years (1917-37)."}]},{"label":"","sentences":[{"id":"s15","text":"By the mid-1920s, O’Keeffe was recognized as one of America’s most important and successful artists, widely known for the architectural pictures that dramatically depict the soaring skyscrapers of New"}]},{"label":"","sentences":[{"id":"s16","text":"York."},{"id":"s17","text":"But most often, she painted botanical subjects, inspired by annual trips to the Stieglitz family summer home."},{"id":"s18","text":"In her magnified images depicting flowers, begun in 1924, O’Keeffe brings the viewer right into the picture."}]},{"label":"","sentences":[{"id":"s19","text":"Enlarging the tiniest details to fill an entire metre-wide canvas emphasized their shapes and lines and made them appear abstract."},{"id":"s20","text":"Such daring compositions helped establish O’Keeffe’s reputation as an innovative modernist."}]},{"label":"","sentences":[{"id":"s21","text":"In 1929, O’Keeffe made her first extended trip to the state of New Mexico."},{"id":"s22","text":"It was a visit that had a lasting impact on her life, and an immediate effect on her work."},{"id":"s23","text":"Over the next two decades she made almost annual trips to New Mexico, staying up to six months there, painting in relative solitude, then returning to New York each winter to exhibit the new work at Stieglitz’s gallery."},{"id":"s24","text":"This pattern continued until she moved permanently to New Mexico in 1949."}]},{"label":"","sentences":[{"id":"s25","text":"There, O’Keeffe found new inspiration: at first, it was the numerous sun-bleached bones she came across in the state’s rugged terrain that sparked her imagination."},{"id":"s26","text":"Two of her earliest and most celebrated Southwestern paintings exquisitely reproduce a cow skull’s weathered surfaces, jagged edges, and irregular openings."},{"id":"s27","text":"Later, she also explored another variation on this theme in her large series of Pelvis pictures, which focused on the contrasts between convex and concave surfaces, and solid and open spaces."},{"id":"s28","text":"However, it was the region’s spectacular landscape, with its unusual geological formations, vivid colours, clarity of light, and exotic vegetation, that held the artist’s imagination for more than four decades."},{"id":"s29","text":"Often, she painted the rocks, cliffs, and mountains in striking close-up, just as she had done with her botanical subjects."}]},{"label":"","sentences":[{"id":"s30","text":"O’Keeffe eventually owned two homes in New Mexico – the first, her summer retreat at Ghost Ranch, was nestled beneath 200-metre cliffs, while the second, used as her winter residence, was in the small town of Abiquiú."},{"id":"s31","text":"While both locales provided a wealth of imagery for her paintings, one feature of the Abiquiú house – the large walled patio with its black door – was particularly inspirational."},{"id":"s32","text":"In more than thirty pictures between 1946 and 1960, she reinvented the patio into an abstract arrangement of geometric shapes."}]},{"label":"","sentences":[{"id":"s33","text":"From the 1950s into the 1970s, O’Keeffe travelled widely, making trips to Asia, the Middle East, and Europe."},{"id":"s34","text":"Flying in planes inspired her last two major series – aerial views of rivers and expansive paintings of the sky viewed from just above clouds."},{"id":"s35","text":"In b oth series, O’Keeffe increased the size of her canvases, sometimes to mural proportions, reflecting perhaps her newly expanded view of the world."},{"id":"s36","text":"When in 1965 she successfully translated one of her cloud motifs to a monumental canvas measuring"}]},{"label":"","sentences":[{"id":"s37","text":"6 metres in length (with the help of assistants), it was an enormous challenge and a special feat for an artist nearing eighty years of age."}]},{"label":"","sentences":[{"id":"s38","text":"The last two decades of the artist’s life were relatively unproductive as ill health and blindness hindered her ability to work."},{"id":"s39","text":"O’Keeffe died in 1986 at the age of ninety-eight, but her rich legacy of some 900 paintings has continued to attract subsequent generations of artists and art lovers who derive inspiration from these very American images."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–7","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1 – 7 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The life and work of Georgia O’Keeffe ● studied art, then worked as a {{Q1}} in various places in the USA ● created drawings using {{Q2}} which were exhibited in New York City ● moved to New York and became famous for her paintings of the city’s {{Q3}} ● produced a series of innovative close-up paintings of {{Q4}} ● went to New Mexico and was initially inspired to paint the many {{Q5}} that could be found there ● continued to paint various features that together formed the dramatic {{Q6}} of New Mexico for over forty years ● travelled widely by plane in later years, and painted pictures of clouds and {{Q7}} seen from above","isHeading":false}]},{"type":"tfng","title":"Questions 8–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 8 – 13 on your answer sheet, write","items":[{"q":8,"text":"Georgia O’Keeffe’s style was greatly influenced by the changing fashions in art over the seven decades of her career."},{"q":9,"text":"When O’Keeffe finished high school, she had already made her mind up about the career that she wanted."},{"q":10,"text":"Alfred Stieglitz first discovered O’Keeffe’s work when she sent some abstract drawings to his gallery in New York City."},{"q":11,"text":"O’Keeffe was the subject of Stieglitz’s photographic work for many years."},{"q":12,"text":"O’Keeffe’s paintings of the patio of her house in Abiquiú were among the artist’s favourite works."},{"q":13,"text":"O’Keeffe produced a greater quantity of work during the 1950s to 1970s than at any other time in her life."}]}],"answerKey":{"1":{"ans":["teacher"],"sents":["s7"],"note":"Sau khi học đại học và cao đẳng sư phạm, bà trở thành giáo viên mỹ thuật ('art teacher') dạy ở nhiều bang."},"2":{"ans":["charcoal"],"sents":["s8"],"note":"Bà thử nghiệm sáng tác tranh trừu tượng bằng than củi ('charcoal')."},"3":{"ans":["skyscrapers"],"sents":["s15","s16"],"note":"Bà nổi tiếng với những bức tranh kiến trúc mô tả các tòa nhà chọc trời ('skyscrapers') của New York."},"4":{"ans":["flowers"],"sents":["s18","s20"],"note":"Các bức tranh phóng đại cận cảnh hoa ('flowers') đã góp phần khẳng định danh tiếng tiên phong của bà."},"5":{"ans":["bones"],"sents":["s25"],"note":"Ban đầu ở New Mexico, bà được truyền cảm hứng từ nhiều mảnh xương phơi nắng ('sun-bleached bones')."},"6":{"ans":["landscape"],"sents":["s28"],"note":"Phong cảnh ngoạn mục ('spectacular landscape') của New Mexico đã giữ chân trí tưởng tượng của bà suốt hơn bốn thập kỷ."},"7":{"ans":["rivers"],"sents":["s34"],"note":"Chuyến bay truyền cảm hứng cho hai loạt tranh cuối: sông ('rivers') nhìn từ trên cao và bầu trời trên mây."},"8":{"ans":["FALSE"],"sents":["s2"],"note":"Đoạn văn nói bà vẫn độc lập với các xu hướng nghệ thuật thay đổi ('remained independent from shifting art trends'), trái với câu hỏi."},"9":{"ans":["TRUE"],"sents":["s5"],"note":"Khi tốt nghiệp trung học năm 1905, bà đã quyết tâm theo đuổi con đường nghệ sĩ ('determined to make her way as an artist')."},"10":{"ans":["FALSE"],"sents":["s9"],"note":"Bà gửi tranh cho một người bạn ở New York, và chính người bạn đó mới cho Stieglitz xem."},"11":{"ans":["TRUE"],"sents":["s14"],"note":"Stieglitz đã chụp chân dung đen trắng của bà suốt hai mươi năm (1917–1937)."},"12":{"ans":["NOT GIVEN"],"sents":["s31","s32"],"note":"Bài chỉ nói khoảng sân có sức truyền cảm hứng đặc biệt và được vẽ hơn 30 bức, không nói đó là tác phẩm bà yêu thích nhất."},"13":{"ans":["NOT GIVEN"],"sents":["s33","s34","s38"],"note":"Bài không so sánh số lượng tác phẩm bà vẽ trong thập niên 1950–1970 với các giai đoạn trước đó."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":false,"timerSeconds":1200,"topPill":"File 10 · Practice 2 · Q1–13","kicker":"10. Climate Change, Weather & Natural Disasters (Biến đổi khí hậu, Thời tiết & Thiên tai) · Practice 2 · Questions 1–13","title":"Georgia O’Keeffe","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"For seven decades, Georgia O’Keeffe (1887-1986) was a major figure in American art."},{"id":"s2","text":"Remarkably, she remained independent from shifting art trends and her work stayed true to her own vision, which was based on finding the essential, abstract forms in nature."},{"id":"s3","text":"With exceptionally keen powers of observation and great finesse with a paintbrush, she recorded subtle nuances of colour, shape, and light that enlivened her paintings and attracted a wide audience."}]},{"label":"","sentences":[{"id":"s4","text":"Born in 1887 near Sun Prairie, Wisconsin to cattle breeders Francis and Ida O’Keeffe, Georgia was raised on their farm along with her six siblings."},{"id":"s5","text":"By the time she graduated from high school in 1905, she had determined to make her way as an artist."},{"id":"s6","text":"She studied the techniques of traditional painting at the Art Institute of Chicago school (1905) and the Art Students League of New York (1907-8)."},{"id":"s7","text":"After attending university and then training college, she became an art teacher and taught in elementary schools, high schools, and colleges in Virginia, Texas, and South Carolina from 1911 to 1918."}]},{"label":"","sentences":[{"id":"s8","text":"During this period, O’Keeffe began to experiment with creating abstract compositions in charcoal, and produced a series of innovative drawings that led her art in a new direction."},{"id":"s9","text":"She sent some of these drawings to a friend in New York, who showed them to art collector and photographer Alfred Stieglitz in January 1916."},{"id":"s10","text":"Stieglitz was impressed, and exhibited the drawings later that year at his gallery on Fifth Avenue, New York City, where the works of many avant-garde artists and photographers were introduced to the American public."}]},{"label":"","sentences":[{"id":"s11","text":"With Stieglitz’s encouragement and promise of financial support, O’Keeffe arrived in New York in June 1918 to begin a career as an artist."},{"id":"s12","text":"For the next three decades, Stieglitz vigorously promoted her work in twenty-two solo exhibitions and numerous group installations."},{"id":"s13","text":"The two were married in 1924."},{"id":"s14","text":"The ups and downs of their personal and professional relationship were recorded in Stieglitz’s celebrated black-and-white portraits of O’Keeffe, taken over the course of twenty years (1917-37)."}]},{"label":"","sentences":[{"id":"s15","text":"By the mid-1920s, O’Keeffe was recognized as one of America’s most important and successful artists, widely known for the architectural pictures that dramatically depict the soaring skyscrapers of New"}]},{"label":"","sentences":[{"id":"s16","text":"York."},{"id":"s17","text":"But most often, she painted botanical subjects, inspired by annual trips to the Stieglitz family summer home."},{"id":"s18","text":"In her magnified images depicting flowers, begun in 1924, O’Keeffe brings the viewer right into the picture."}]},{"label":"","sentences":[{"id":"s19","text":"Enlarging the tiniest details to fill an entire metre-wide canvas emphasized their shapes and lines and made them appear abstract."},{"id":"s20","text":"Such daring compositions helped establish O’Keeffe’s reputation as an innovative modernist."}]},{"label":"","sentences":[{"id":"s21","text":"In 1929, O’Keeffe made her first extended trip to the state of New Mexico."},{"id":"s22","text":"It was a visit that had a lasting impact on her life, and an immediate effect on her work."},{"id":"s23","text":"Over the next two decades she made almost annual trips to New Mexico, staying up to six months there, painting in relative solitude, then returning to New York each winter to exhibit the new work at Stieglitz’s gallery."},{"id":"s24","text":"This pattern continued until she moved permanently to New Mexico in 1949."}]},{"label":"","sentences":[{"id":"s25","text":"There, O’Keeffe found new inspiration: at first, it was the numerous sun-bleached bones she came across in the state’s rugged terrain that sparked her imagination."},{"id":"s26","text":"Two of her earliest and most celebrated Southwestern paintings exquisitely reproduce a cow skull’s weathered surfaces, jagged edges, and irregular openings."},{"id":"s27","text":"Later, she also explored another variation on this theme in her large series of Pelvis pictures, which focused on the contrasts between convex and concave surfaces, and solid and open spaces."},{"id":"s28","text":"However, it was the region’s spectacular landscape, with its unusual geological formations, vivid colours, clarity of light, and exotic vegetation, that held the artist’s imagination for more than four decades."},{"id":"s29","text":"Often, she painted the rocks, cliffs, and mountains in striking close-up, just as she had done with her botanical subjects."}]},{"label":"","sentences":[{"id":"s30","text":"O’Keeffe eventually owned two homes in New Mexico – the first, her summer retreat at Ghost Ranch, was nestled beneath 200-metre cliffs, while the second, used as her winter residence, was in the small town of Abiquiú."},{"id":"s31","text":"While both locales provided a wealth of imagery for her paintings, one feature of the Abiquiú house – the large walled patio with its black door – was particularly inspirational."},{"id":"s32","text":"In more than thirty pictures between 1946 and 1960, she reinvented the patio into an abstract arrangement of geometric shapes."}]},{"label":"","sentences":[{"id":"s33","text":"From the 1950s into the 1970s, O’Keeffe travelled widely, making trips to Asia, the Middle East, and Europe."},{"id":"s34","text":"Flying in planes inspired her last two major series – aerial views of rivers and expansive paintings of the sky viewed from just above clouds."},{"id":"s35","text":"In b oth series, O’Keeffe increased the size of her canvases, sometimes to mural proportions, reflecting perhaps her newly expanded view of the world."},{"id":"s36","text":"When in 1965 she successfully translated one of her cloud motifs to a monumental canvas measuring"}]},{"label":"","sentences":[{"id":"s37","text":"6 metres in length (with the help of assistants), it was an enormous challenge and a special feat for an artist nearing eighty years of age."}]},{"label":"","sentences":[{"id":"s38","text":"The last two decades of the artist’s life were relatively unproductive as ill health and blindness hindered her ability to work."},{"id":"s39","text":"O’Keeffe died in 1986 at the age of ninety-eight, but her rich legacy of some 900 paintings has continued to attract subsequent generations of artists and art lovers who derive inspiration from these very American images."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–7","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1 – 7 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The life and work of Georgia O’Keeffe","isHeading":true},{"text":"• studied art, then worked as a {{Q1}} in various places in the USA","isHeading":false},{"text":"• created drawings using {{Q2}} which were exhibited in New York City","isHeading":false},{"text":"• moved to New York and became famous for her paintings of the city’s {{Q3}}","isHeading":false},{"text":"• produced a series of innovative close-up paintings of {{Q4}}","isHeading":false},{"text":"• went to New Mexico and was initially inspired to paint the many {{Q5}} that could be found there","isHeading":false},{"text":"• continued to paint various features that together formed the dramatic {{Q6}} of New Mexico for over forty years","isHeading":false},{"text":"• travelled widely by plane in later years, and painted pictures of clouds and {{Q7}} seen from above","isHeading":false}]},{"type":"tfng","title":"Questions 8–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 8 – 13 on your answer sheet, write","items":[{"q":8,"text":"Georgia O’Keeffe’s style was greatly influenced by the changing fashions in art over the seven decades of her career."},{"q":9,"text":"When O’Keeffe finished high school, she had already made her mind up about the career that she wanted."},{"q":10,"text":"Alfred Stieglitz first discovered O’Keeffe’s work when she sent some abstract drawings to his gallery in New York City."},{"q":11,"text":"O’Keeffe was the subject of Stieglitz’s photographic work for many years."},{"q":12,"text":"O’Keeffe’s paintings of the patio of her house in Abiquiú were among the artist’s favourite works."},{"q":13,"text":"O’Keeffe produced a greater quantity of work during the 1950s to 1970s than at any other time in her life."}]}],"answerKey":{"1":{"ans":["teacher"],"sents":["s7"],"note":"Sau khi học đại học và cao đẳng sư phạm, bà trở thành giáo viên mỹ thuật ('art teacher') dạy ở nhiều bang."},"2":{"ans":["charcoal"],"sents":["s8"],"note":"Bà thử nghiệm sáng tác tranh trừu tượng bằng than củi ('charcoal')."},"3":{"ans":["skyscrapers"],"sents":["s15","s16"],"note":"Bà nổi tiếng với những bức tranh kiến trúc mô tả các tòa nhà chọc trời ('skyscrapers') của New York."},"4":{"ans":["flowers"],"sents":["s18","s20"],"note":"Các bức tranh phóng đại cận cảnh hoa ('flowers') đã góp phần khẳng định danh tiếng tiên phong của bà."},"5":{"ans":["bones"],"sents":["s25"],"note":"Ban đầu ở New Mexico, bà được truyền cảm hứng từ nhiều mảnh xương phơi nắng ('sun-bleached bones')."},"6":{"ans":["landscape"],"sents":["s28"],"note":"Phong cảnh ngoạn mục ('spectacular landscape') của New Mexico đã giữ chân trí tưởng tượng của bà suốt hơn bốn thập kỷ."},"7":{"ans":["rivers"],"sents":["s34"],"note":"Chuyến bay truyền cảm hứng cho hai loạt tranh cuối: sông ('rivers') nhìn từ trên cao và bầu trời trên mây."},"8":{"ans":["FALSE"],"sents":["s2"],"note":"Đoạn văn nói bà vẫn độc lập với các xu hướng nghệ thuật thay đổi ('remained independent from shifting art trends'), trái với câu hỏi."},"9":{"ans":["TRUE"],"sents":["s5"],"note":"Khi tốt nghiệp trung học năm 1905, bà đã quyết tâm theo đuổi con đường nghệ sĩ ('determined to make her way as an artist')."},"10":{"ans":["FALSE"],"sents":["s9"],"note":"Bà gửi tranh cho một người bạn ở New York, và chính người bạn đó mới cho Stieglitz xem."},"11":{"ans":["TRUE"],"sents":["s14"],"note":"Stieglitz đã chụp chân dung đen trắng của bà suốt hai mươi năm (1917–1937)."},"12":{"ans":["NOT GIVEN"],"sents":["s31","s32"],"note":"Bài chỉ nói khoảng sân có sức truyền cảm hứng đặc biệt và được vẽ hơn 30 bức, không nói đó là tác phẩm bà yêu thích nhất."},"13":{"ans":["NOT GIVEN"],"sents":["s33","s34","s38"],"note":"Bài không so sánh số lượng tác phẩm bà vẽ trong thập niên 1950–1970 với các giai đoạn trước đó."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p02","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

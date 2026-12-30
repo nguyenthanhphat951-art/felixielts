@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeconds":1200,"topPill":"File 26 · Practice 8 · Q27–40","kicker":"26. Computing, AI & Digital Technology (Tin học, AI & Công nghệ số) · Practice 8 · Questions 27–40 · Đáp án chờ cập nhật","title":"Invasion of the Robot Umpires","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"A few years ago, Fred DeJesus from Brooklyn, New York became the first umpire in a minor league baseball game to use something called the Automated Ball-Strike System (ABS), often referred to as the ‘robo - umpire’."},{"id":"s2","text":"Instead of making any judgments himself about a strike”, DeJesus had decisions fed to him through an earpiece, connected to a modified missile-tracking system."},{"id":"s3","text":"The contraption looked like a large black pizza box with one glowing green eye; it was mounted above the press stand."}]},{"label":"","sentences":[{"id":"s4","text":"Major League Baseball (MLB), who had commissioned the system, wanted human umpires to announce the calls, just as they would have done in the past."},{"id":"s5","text":"When the first pitch came in, a recorded voice told DeJesus it was a strike."},{"id":"s6","text":"Previously, calling a strike was a judgment call on the part of the umpire."},{"id":"s7","text":"Even if the batter does not hit the ball, a pitch that passes through the ‘strike zone (an imaginary zone about seventeen inches wide, stretching from the batter’s knees to the middle of his chest) is considered a strike."},{"id":"s8","text":"During that first game, when DeJesus announced calls, there was no heckling and no shouted disagreement."},{"id":"s9","text":"Nobody said a word."},{"id":"s10","text":"For a hundred and fifty years or so, the strike zone has been the game’s animating force - countless arguments between a team’s manager and the umpire have taken place over its boundaries and whether a ball had crossed through it."},{"id":"s11","text":"The rules of play have evolved in various stages."},{"id":"s12","text":"Today, everyone knows that you may scream your disagreement in an umpire’s face, but you must never shout personal abuse at them or touch them."},{"id":"s13","text":"That’s a no-no."},{"id":"s14","text":"When the robo-umpires came, however, the arguments stopped."}]},{"label":"","sentences":[{"id":"s15","text":"During the first robo-umpire season, players complained about some strange calls."},{"id":"s16","text":"In response, MLB decided to tweak the dimensions of the zone, and the following year the consensus was that ABS is profoundly consistent."},{"id":"s17","text":"MLB says the device is near-perfect, precise to within fractions of an inch."},{"id":"s18","text":"“It’ll reduce controversy in the game, and be good for the game,” says Rob Manfred, who is Commissioner for MLB."},{"id":"s19","text":"But the question is whether controversy is worth reducing, or whether it is the sign of a human hand."}]},{"label":"","sentences":[{"id":"s20","text":"A human, at least, yells back."},{"id":"s21","text":"When I spoke with Frank Viola, a coach for a North Carolina team, he said that ABS works as designed, but that it was also unforgiving and pedantic, almost legalistic."},{"id":"s22","text":"“Manfred is a lawyer,” Viola noted."},{"id":"s23","text":"Some pitchers have co mplained that, compared with a human’s, the robot’s strike zone seems too precise."},{"id":"s24","text":"Viola was once a major-league player himself."},{"id":"s25","text":"When he was"},{"id":"s26","text":"pitching, he explained, umpires rewarded skill."},{"id":"s27","text":"“Throw it where you aimed, and it would be a strike, even if it was an inch or two outside."},{"id":"s28","text":"There was a dialogue between pitcher and umpire.”"}]},{"label":"","sentences":[{"id":"s29","text":"The executive tasked with running the experiment for MLB is Morgan Sword, who’s in charge of baseball operations."},{"id":"s30","text":"According to Sword, ABS was part of a larger project to make baseball more exciting since executives are terrified of losing younger fans, as has been the case with horse racing and boxing."},{"id":"s31","text":"He explains how they began the process by asking fans what version of baseball they found most exciting."},{"id":"s32","text":"The results showed that everyone wanted more action: more hits, more defense, more baserunning."},{"id":"s33","text":"This ty pe of baseball essentially hasn’t existed since the 1960s, when the hundred-mile-an-hour fastball, which is difficult to hit and control, entered the game."},{"id":"s34","text":"It flattened the game into strikeouts, walks, and home runs a type of play lacking much action."}]},{"label":"","sentences":[{"id":"s35","text":"Sword’s team brainstormed potential fixes."},{"id":"s36","text":"Any rule that existed, they talked about changing - from changing the bats to changing the geometry of the field."},{"id":"s37","text":"But while all of these were ruled out as potential fixes, ABS was seen as a perfect vehicle for change."},{"id":"s38","text":"According to Sword, once you get the technology right, you can load any strike zone you want into the system."},{"id":"s39","text":"“It might be a triangle, or a blob, or something shaped like Texas."},{"id":"s40","text":"Over time, as baseball evolves, ABS can allow the zone to change with it.”"}]},{"label":"","sentences":[{"id":"s41","text":"“In the past twenty years, sports have moved away from judgment calls."},{"id":"s42","text":"Soccer has Video Assistant Referees (for offside decisions, for example)."},{"id":"s43","text":"Tennis has Hawk-Eye da chon 1 muc (for line calls, for example)."},{"id":"s44","text":"For almost a decade, baseball has used instant replay on the base paths."},{"id":"s45","text":"This is widely liked, even if the precision can sometimes cause problems."},{"id":"s46","text":"But these applications deal with something physical: bases, lines, goals."},{"id":"s47","text":"The boundaries of action are precise, delineated like the keys of a piano."},{"id":"s48","text":"This is not the case with ABS and the strike zone."},{"id":"s49","text":"Historically, a certain discretion has been appreciated.”"}]},{"label":"","sentences":[{"id":"s50","text":"I decided to email Alva Noë, a professor at Berkeley University and a baseball fan, for his opinion."},{"id":"s51","text":"“Hardly a day goes by that I don’t wake up and run through the reasons that this [robo - umpires] is such a terrible idea,” he replied."},{"id":"s52","text":"He later told me, “Th is is part of a movement to use algorithms to take the hard choices of living out of life.”"},{"id":"s53","text":"Perhaps he’s right."},{"id":"s54","text":"We watch baseball to kill time, not to maximize it."},{"id":"s55","text":"Some players I have met take a dissenting stance toward the robots too, believing that accuracy is not the answer."},{"id":"s56","text":"According to Joe Russo, who plays for a New Jersey team, “With"},{"id":"s57","text":"technology, people just want everything to be perfect."},{"id":"s58","text":"That’s not reality."},{"id":"s59","text":"I think perfect would be weird."},{"id":"s60","text":"Your teams are always winning, work is always just great, there ’s always money in your pocket, your car never breaks down."},{"id":"s61","text":"What is there to talk about?”"}]},{"label":"","sentences":[{"id":"s62","text":"*strike: a strike is when the batter swings at a ball and misses or when the batter does not swing at a ball that passes through the strike zone."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"ynng","title":"Questions 27–32","instructionsHtml":"Do the following statements agree with the claims of the writer in Reading Passage 3?<br/>In boxes 27-32 on your answer sheet, write","items":[{"q":27,"text":"When DeJesus first used ABS, he shared decision-making about strikes with it."},{"q":28,"text":"MLB considered it necessary to amend the size of the strike zone when criticisms were received from players."},{"q":29,"text":"MLB is keen to justify the money spent on improving the accuracy of ABS’s calculations."},{"q":30,"text":"The hundred-mile-an-hour fastball led to a more exciting style of play."},{"q":31,"text":"The differing proposals for alterations to the baseball bat led to fierce debate on Sword’s team."},{"q":32,"text":"ABS makes changes to the shape of the strike zone feasible."}]},{"type":"rich_completion","title":"Questions 33–37","instructionsHtml":"Complete the summary using the list of phrases, A – H , below.<br/>Write the correct letter, A – H , in boxes 33-37 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Calls by the umpire Even after ABS was developed, MLB still wanted human umpires to shout out decisions as they had in their {{Q33}} . The umpire’s job had, at one time, required a {{Q34}} about whether a ball was a strike. A ball is considered a strike when the batter does not hit it and it crosses through a {{Q35}} extending approximately from the batter’s knee to his chest. In the past, {{Q36}} over strike calls were not uncommon, but today everyone accepts the complete ban on pushing or shoving the umpire. One difference, however, is that during the first game DeJesus used ABS, strike calls were met with {{Q37}}","isHeading":false},{"text":"A pitch boundary B numerous disputes C team tactics","isHeading":true}],"wordBankTitle":"Word Bank / Options","wordBank":["D — subjective assessment E widespread approval F former roles","G — total silence H perceived area"]},{"type":"mcq","title":"Questions 38–40","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 38 – 40 on your answer sheet.","items":[{"q":38,"text":"What does the writer suggest about ABS in the fifth paragraph?","opts":[{"k":"A","t":"It is bound to make key decisions that are wrong."},{"k":"B","t":"It may reduce some of the appeal of the game."},{"k":"C","t":"It will lead to the disappearance of human umpires."},{"k":"D","t":"It may increase calls for the rules of baseball to be changed."}]},{"q":39,"text":"Morgan Sword says that the introduction of ABS","opts":[{"k":"A","t":"was regarded as an experiment without a guaranteed outcome."},{"k":"B","t":"was intended to keep up with developments in other sports."},{"k":"C","t":"was a response to changing attitudes about the role of sport."},{"k":"D","t":"was an attempt to ensure baseball retained a young audience."}]},{"q":40,"text":"Why does the writer include the views of Noe and Russo?","opts":[{"k":"A","t":"to show that attitudes to technology vary widely"},{"k":"B","t":"to argue that people have unrealistic expectations of sport"},{"k":"C","t":"to indicate that accuracy is not the same thing as enjoyment"},{"k":"D","t":"to suggest that the number of baseball fans needs to increase"}]}]}],"answerKey":{"27":{"ans":["NO"],"sents":["s2"],"note":"DeJesus nhận toàn bộ quyết định qua tai nghe thay vì tự mình phán đoán."},"28":{"ans":["YES"],"sents":["s15","s16"],"note":"Sau phàn nàn của cầu thủ, MLB đã tinh chỉnh lại kích thước vùng strike."},"29":{"ans":["NOT GIVEN"],"sents":["s17"],"note":"Bài không nhắc tới việc MLB biện minh cho số tiền đầu tư vào ABS."},"30":{"ans":["NO"],"sents":["s33","s34"],"note":"Cú ném 100 dặm/giờ làm trận đấu phẳng lặng và thiếu hành động hơn."},"31":{"ans":["NOT GIVEN"],"sents":["s36","s37"],"note":"Bài chỉ nói họ bàn bạc và loại bỏ phương án đổi gậy, không nói có tranh cãi gay gắt."},"32":{"ans":["YES"],"sents":["s38","s39"],"note":"Hệ thống cho phép nạp bất kỳ hình dạng vùng strike nào như tam giác hoặc hình tự do."},"33":{"ans":["F"],"sents":["s4"],"note":"MLB muốn trọng tài người vẫn hô phán quyết như vai trò trước đây của họ."},"34":{"ans":["D"],"sents":["s6"],"note":"Trước đây việc bắt strike đòi hỏi đánh giá chủ quan của trọng tài."},"35":{"ans":["H"],"sents":["s7"],"note":"Vùng strike là một khu vực tưởng tượng từ đầu gối đến giữa ngực người đánh bóng."},"36":{"ans":["B"],"sents":["s10"],"note":"Trong quá khứ có vô số cuộc tranh cãi về ranh giới vùng strike."},"37":{"ans":["G"],"sents":["s8","s9"],"note":"Ở trận đầu tiên dùng ABS, không ai nói một lời phản đối nào."},"38":{"ans":["B"],"sents":["s19","s21","s28"],"note":"ABS cứng nhắc và xóa đi yếu tố con người vốn tạo nên sức hút cho môn thể thao."},"39":{"ans":["D"],"sents":["s30"],"note":"ABS thuộc dự án làm bóng chày hấp dẫn hơn để giữ chân khán giả trẻ."},"40":{"ans":["C"],"sents":["s54","s55","s61"],"note":"Hai người nhấn mạnh sự chính xác hoàn hảo không đồng nghĩa với niềm vui khi xem bóng chày."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":false,"timerSeconds":1200,"topPill":"File 26 · Practice 8 · Q27–40","kicker":"26. Computing, AI & Digital Technology (Tin học, AI & Công nghệ số) · Practice 8 · Questions 27–40","title":"Invasion of the Robot Umpires","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"A few years ago, Fred DeJesus from Brooklyn, New York became the first umpire in a minor league baseball game to use something called the Automated Ball-Strike System (ABS), often referred to as the ‘robo - umpire’."},{"id":"s2","text":"Instead of making any judgments himself about a strike”, DeJesus had decisions fed to him through an earpiece, connected to a modified missile-tracking system."},{"id":"s3","text":"The contraption looked like a large black pizza box with one glowing green eye; it was mounted above the press stand."}]},{"label":"","sentences":[{"id":"s4","text":"Major League Baseball (MLB), who had commissioned the system, wanted human umpires to announce the calls, just as they would have done in the past."},{"id":"s5","text":"When the first pitch came in, a recorded voice told DeJesus it was a strike."},{"id":"s6","text":"Previously, calling a strike was a judgment call on the part of the umpire."},{"id":"s7","text":"Even if the batter does not hit the ball, a pitch that passes through the ‘strike zone (an imaginary zone about seventeen inches wide, stretching from the batter’s knees to the middle of his chest) is considered a strike."},{"id":"s8","text":"During that first game, when DeJesus announced calls, there was no heckling and no shouted disagreement."},{"id":"s9","text":"Nobody said a word."},{"id":"s10","text":"For a hundred and fifty years or so, the strike zone has been the game’s animating force - countless arguments between a team’s manager and the umpire have taken place over its boundaries and whether a ball had crossed through it."},{"id":"s11","text":"The rules of play have evolved in various stages."},{"id":"s12","text":"Today, everyone knows that you may scream your disagreement in an umpire’s face, but you must never shout personal abuse at them or touch them."},{"id":"s13","text":"That’s a no-no."},{"id":"s14","text":"When the robo-umpires came, however, the arguments stopped."}]},{"label":"","sentences":[{"id":"s15","text":"During the first robo-umpire season, players complained about some strange calls."},{"id":"s16","text":"In response, MLB decided to tweak the dimensions of the zone, and the following year the consensus was that ABS is profoundly consistent."},{"id":"s17","text":"MLB says the device is near-perfect, precise to within fractions of an inch."},{"id":"s18","text":"“It’ll reduce controversy in the game, and be good for the game,” says Rob Manfred, who is Commissioner for MLB."},{"id":"s19","text":"But the question is whether controversy is worth reducing, or whether it is the sign of a human hand."}]},{"label":"","sentences":[{"id":"s20","text":"A human, at least, yells back."},{"id":"s21","text":"When I spoke with Frank Viola, a coach for a North Carolina team, he said that ABS works as designed, but that it was also unforgiving and pedantic, almost legalistic."},{"id":"s22","text":"“Manfred is a lawyer,” Viola noted."},{"id":"s23","text":"Some pitchers have co mplained that, compared with a human’s, the robot’s strike zone seems too precise."},{"id":"s24","text":"Viola was once a major-league player himself."},{"id":"s25","text":"When he was"},{"id":"s26","text":"pitching, he explained, umpires rewarded skill."},{"id":"s27","text":"“Throw it where you aimed, and it would be a strike, even if it was an inch or two outside."},{"id":"s28","text":"There was a dialogue between pitcher and umpire.”"}]},{"label":"","sentences":[{"id":"s29","text":"The executive tasked with running the experiment for MLB is Morgan Sword, who’s in charge of baseball operations."},{"id":"s30","text":"According to Sword, ABS was part of a larger project to make baseball more exciting since executives are terrified of losing younger fans, as has been the case with horse racing and boxing."},{"id":"s31","text":"He explains how they began the process by asking fans what version of baseball they found most exciting."},{"id":"s32","text":"The results showed that everyone wanted more action: more hits, more defense, more baserunning."},{"id":"s33","text":"This ty pe of baseball essentially hasn’t existed since the 1960s, when the hundred-mile-an-hour fastball, which is difficult to hit and control, entered the game."},{"id":"s34","text":"It flattened the game into strikeouts, walks, and home runs a type of play lacking much action."}]},{"label":"","sentences":[{"id":"s35","text":"Sword’s team brainstormed potential fixes."},{"id":"s36","text":"Any rule that existed, they talked about changing - from changing the bats to changing the geometry of the field."},{"id":"s37","text":"But while all of these were ruled out as potential fixes, ABS was seen as a perfect vehicle for change."},{"id":"s38","text":"According to Sword, once you get the technology right, you can load any strike zone you want into the system."},{"id":"s39","text":"“It might be a triangle, or a blob, or something shaped like Texas."},{"id":"s40","text":"Over time, as baseball evolves, ABS can allow the zone to change with it.”"}]},{"label":"","sentences":[{"id":"s41","text":"“In the past twenty years, sports have moved away from judgment calls."},{"id":"s42","text":"Soccer has Video Assistant Referees (for offside decisions, for example)."},{"id":"s43","text":"Tennis has Hawk-Eye da chon 1 muc (for line calls, for example)."},{"id":"s44","text":"For almost a decade, baseball has used instant replay on the base paths."},{"id":"s45","text":"This is widely liked, even if the precision can sometimes cause problems."},{"id":"s46","text":"But these applications deal with something physical: bases, lines, goals."},{"id":"s47","text":"The boundaries of action are precise, delineated like the keys of a piano."},{"id":"s48","text":"This is not the case with ABS and the strike zone."},{"id":"s49","text":"Historically, a certain discretion has been appreciated.”"}]},{"label":"","sentences":[{"id":"s50","text":"I decided to email Alva Noë, a professor at Berkeley University and a baseball fan, for his opinion."},{"id":"s51","text":"“Hardly a day goes by that I don’t wake up and run through the reasons that this [robo - umpires] is such a terrible idea,” he replied."},{"id":"s52","text":"He later told me, “Th is is part of a movement to use algorithms to take the hard choices of living out of life.”"},{"id":"s53","text":"Perhaps he’s right."},{"id":"s54","text":"We watch baseball to kill time, not to maximize it."},{"id":"s55","text":"Some players I have met take a dissenting stance toward the robots too, believing that accuracy is not the answer."},{"id":"s56","text":"According to Joe Russo, who plays for a New Jersey team, “With"},{"id":"s57","text":"technology, people just want everything to be perfect."},{"id":"s58","text":"That’s not reality."},{"id":"s59","text":"I think perfect would be weird."},{"id":"s60","text":"Your teams are always winning, work is always just great, there ’s always money in your pocket, your car never breaks down."},{"id":"s61","text":"What is there to talk about?”"}]},{"label":"","sentences":[{"id":"s62","text":"*strike: a strike is when the batter swings at a ball and misses or when the batter does not swing at a ball that passes through the strike zone."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"ynng","title":"Questions 27–32","instructionsHtml":"Do the following statements agree with the claims of the writer in Reading Passage 3?<br/>In boxes 27-32 on your answer sheet, write","items":[{"q":27,"text":"When DeJesus first used ABS, he shared decision-making about strikes with it."},{"q":28,"text":"MLB considered it necessary to amend the size of the strike zone when criticisms were received from players."},{"q":29,"text":"MLB is keen to justify the money spent on improving the accuracy of ABS’s calculations."},{"q":30,"text":"The hundred-mile-an-hour fastball led to a more exciting style of play."},{"q":31,"text":"The differing proposals for alterations to the baseball bat led to fierce debate on Sword’s team."},{"q":32,"text":"ABS makes changes to the shape of the strike zone feasible."}]},{"type":"rich_completion","title":"Questions 33–37","instructionsHtml":"Complete the summary using the list of phrases, A – H , below.<br/>Write the correct letter, A – H , in boxes 33-37 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Calls by the umpire Even after ABS was developed, MLB still wanted human umpires to shout out decisions as they had in their {{Q33}} . The umpire’s job had, at one time, required a {{Q34}} about whether a ball was a strike. A ball is considered a strike when the batter does not hit it and it crosses through a {{Q35}} extending approximately from the batter’s knee to his chest. In the past, {{Q36}} over strike calls were not uncommon, but today everyone accepts the complete ban on pushing or shoving the umpire. One difference, however, is that during the first game DeJesus used ABS, strike calls were met with {{Q37}}","isHeading":false}],"wordBankTitle":"Word Bank / Options","wordBank":["A — pitch boundary","B — numerous disputes","C — team tactics","D — subjective assessment","E — widespread approval","F — former roles","G — total silence","H — perceived area"]},{"type":"mcq","title":"Questions 38–40","instructionsHtml":"Choose the correct letter, A , B , C or D .<br/>Write the correct letter in boxes 38 – 40 on your answer sheet.","items":[{"q":38,"text":"What does the writer suggest about ABS in the fifth paragraph?","opts":[{"k":"A","t":"It is bound to make key decisions that are wrong."},{"k":"B","t":"It may reduce some of the appeal of the game."},{"k":"C","t":"It will lead to the disappearance of human umpires."},{"k":"D","t":"It may increase calls for the rules of baseball to be changed."}]},{"q":39,"text":"Morgan Sword says that the introduction of ABS","opts":[{"k":"A","t":"was regarded as an experiment without a guaranteed outcome."},{"k":"B","t":"was intended to keep up with developments in other sports."},{"k":"C","t":"was a response to changing attitudes about the role of sport."},{"k":"D","t":"was an attempt to ensure baseball retained a young audience."}]},{"q":40,"text":"Why does the writer include the views of Noe and Russo?","opts":[{"k":"A","t":"to show that attitudes to technology vary widely"},{"k":"B","t":"to argue that people have unrealistic expectations of sport"},{"k":"C","t":"to indicate that accuracy is not the same thing as enjoyment"},{"k":"D","t":"to suggest that the number of baseball fans needs to increase"}]}]}],"answerKey":{"27":{"ans":["NO"],"sents":["s2"],"note":"DeJesus nhận toàn bộ quyết định qua tai nghe thay vì tự mình phán đoán."},"28":{"ans":["YES"],"sents":["s15","s16"],"note":"Sau phàn nàn của cầu thủ, MLB đã tinh chỉnh lại kích thước vùng strike."},"29":{"ans":["NOT GIVEN"],"sents":["s17"],"note":"Bài không nhắc tới việc MLB biện minh cho số tiền đầu tư vào ABS."},"30":{"ans":["NO"],"sents":["s33","s34"],"note":"Cú ném 100 dặm/giờ làm trận đấu phẳng lặng và thiếu hành động hơn."},"31":{"ans":["NOT GIVEN"],"sents":["s36","s37"],"note":"Bài chỉ nói họ bàn bạc và loại bỏ phương án đổi gậy, không nói có tranh cãi gay gắt."},"32":{"ans":["YES"],"sents":["s38","s39"],"note":"Hệ thống cho phép nạp bất kỳ hình dạng vùng strike nào như tam giác hoặc hình tự do."},"33":{"ans":["F"],"sents":["s4"],"note":"MLB muốn trọng tài người vẫn hô phán quyết như vai trò trước đây của họ."},"34":{"ans":["D"],"sents":["s6"],"note":"Trước đây việc bắt strike đòi hỏi đánh giá chủ quan của trọng tài."},"35":{"ans":["H"],"sents":["s7"],"note":"Vùng strike là một khu vực tưởng tượng từ đầu gối đến giữa ngực người đánh bóng."},"36":{"ans":["B"],"sents":["s10"],"note":"Trong quá khứ có vô số cuộc tranh cãi về ranh giới vùng strike."},"37":{"ans":["G"],"sents":["s8","s9"],"note":"Ở trận đầu tiên dùng ABS, không ai nói một lời phản đối nào."},"38":{"ans":["B"],"sents":["s19","s21","s28"],"note":"ABS cứng nhắc và xóa đi yếu tố con người vốn tạo nên sức hút cho môn thể thao."},"39":{"ans":["D"],"sents":["s30"],"note":"ABS thuộc dự án làm bóng chày hấp dẫn hơn để giữ chân khán giả trẻ."},"40":{"ans":["C"],"sents":["s54","s55","s61"],"note":"Hai người nhấn mạnh sự chính xác hoàn hảo không đồng nghĩa với niềm vui khi xem bóng chày."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_26_p08","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

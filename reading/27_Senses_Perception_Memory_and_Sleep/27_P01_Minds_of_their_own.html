@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeconds":1200,"topPill":"File 27 · Practice 1 · Q1–13","kicker":"27. Senses, Perception, Memory & Sleep (Giác quan, Nhận thức, Trí nhớ & Giấc ngủ) · Practice 1 · Questions 1–13 · Đáp án chờ cập nhật","title":"Minds of their own","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Virginia Morell explains why animals are smarter than you think."},{"id":"s2","text":"In 1977, Irene Peperberg, a recent graduate of Harvard University, brought a one-year-old African gray parrot named Alex into her laboratory to start teaching him to reproduce the sounds of the English language."},{"id":"s3","text":"‘I thought if he eventually learned to communicate, I could ask him questions about how he sees the world.’"}]},{"label":"","sentences":[{"id":"s4","text":"When Pepperberg began her dialog with Alex, many scientists believed animals were incapable of any thought."},{"id":"s5","text":"They were simply machines, robots programmed to react to stimuli but lacking the ability to think or feel."},{"id":"s6","text":"Although most pet owners would argue otherwise, their claims are highly controversial, Gut instinct is not science and it is all too easy to project human thoughts and feelings onto another creature How, then, does a scientist prove that an animal is capable of thinking-that it is able to acquire information about the world and act on it?"}]},{"label":"","sentences":[{"id":"s7","text":"‘That’s why I started my studies with Alex.’"},{"id":"s8","text":"Pepperberg explained when I interviewed her."},{"id":"s9","text":"They were seated at her desk, on top of his cage - in her laboratory at Brandeis University in Massachusetts."},{"id":"s10","text":"They were clearly a team and because of their work, the motion that animals can think is no longer so fanciful."}]},{"label":"","sentences":[{"id":"s11","text":"Certain skills are considered key signs of higher mental abilities: a grasp of grammar and symbols, self-awareness, good memory, understanding others’ motives, imitating others, and being creative."},{"id":"s12","text":"Bit by bit, in ingenious experiments, researchers have documented these talents in other species, gradually chipping away at what we thought made human beings distinctive, while offering a glimpse of where our own abilities came from: sheep can recognize face; chimpanzees use a variety of tools to probe termite mounds and even use weapons to hunt small mammals dolphins can imitate human postures and Alex - the parrot turned out to be a surprisingly good talker."}]},{"label":"","sentences":[{"id":"s13","text":"Thirty years after Alex studies began, Pepperberg and a changing collection of assistants were still giving him English lessons."},{"id":"s14","text":"The humans, along with two younger parrots, also served as Alex's flock, providing the social input all parrots crave."},{"id":"s15","text":"Like any flock, this one-as small as it was-had its share of drama, Alex dominated his fellow parrots, acted huffy at times around Pepperberg, and barely tolerated the other humans."}]},{"label":"","sentences":[{"id":"s16","text":"Pepperberg bought Alex in a Chicago pet store."},{"id":"s17","text":"She let someone working in the store pick him out because she didn’t want other scientists saying later that she'd deliberately chosen a bird that was especially intelligent for her work."},{"id":"s18","text":"Given that a parrot’s brain is the size of a walnut, most researchers thought Peperberg’ s interspecies communication study would be futile."},{"id":"s19","text":"‘Some people actually called me crazy for trying this with Alex, ‘she said."},{"id":"s20","text":"‘Scientists thought that chimpanzees were better subjects, although, of course, they can’t speak.’"}]},{"label":"","sentences":[{"id":"s21","text":"Under Pepperberg’s patient tutelage, Alex learned how to use his vocal tract to imitate almost one hundred English words, including the sounds for a variety of foods."},{"id":"s22","text":"Alex could also count to six and was learning the sounds for seven and eight."}]},{"label":"","sentences":[{"id":"s23","text":"‘I’m sure he already knows both numbers,’ Pepperberg said."},{"id":"s24","text":"‘But he’s still learning to say the words."},{"id":"s25","text":"It takes far longer to teach him certain sounds than I ever imagined but I don’t have to make him practice.’"}]},{"label":"","sentences":[{"id":"s26","text":"It sounded a bit mad, the idea of a bird having lessons to practice, and willingly doing it."},{"id":"s27","text":"But after listening to and watching Alex, it was difficult to argue with Pepperberg’s explanation for his behaviors."},{"id":"s28","text":"She wasn’t handing him any treats to get him to say the sounds."}]},{"label":"","sentences":[{"id":"s29","text":"‘He has to hear the words over and over before he can correctly imitate them.’"},{"id":"s30","text":"Peperberg said, after pronouncing ‘seven’ for Alex a dozen times."},{"id":"s31","text":"‘I’m not trying to see if Alex can learn a human language."},{"id":"s32","text":"That’s never been the point’."},{"id":"s33","text":"My plan always was to use his imitative skills to get a better understanding of avian cognition.’"}]},{"label":"","sentences":[{"id":"s34","text":"In other words, because Alex was able to produce a close approximation of the sounds of some English words Peperberg could ask him questions about how he understood the world."},{"id":"s35","text":"To show exactly what Alex could do, Pepperberg took him from his cage and carried him to a wooden perch in the middle of the room."},{"id":"s36","text":"She then retrieved a green key and a small green cup from a basket."},{"id":"s37","text":"She held up the two items to Alex."}]},{"label":"","sentences":[{"id":"s38","text":"‘What's the same? she asked."}]},{"label":"","sentences":[{"id":"s39","text":"Without hesitation, Alex’s beak"}]},{"label":"","sentences":[{"id":"s40","text":"Opened: ‘Color’."}]},{"label":"","sentences":[{"id":"s41","text":"‘What’s different’?"},{"id":"s42","text":"Pepperberg asked."}]},{"label":"","sentences":[{"id":"s43","text":"‘Shape,’ Alex said."}]},{"label":"","sentences":[{"id":"s44","text":"For the next 20 minutes, Alex ran through his tests."},{"id":"s45","text":"He did some simple arithmetic, such as adding up yellow blocks among a pile of mixed hues."},{"id":"s46","text":"And then, as if to offer final proof of the mind inside his bird’s brain, Alex spoke up."},{"id":"s47","text":"‘Talk clearly!’ he commanded, when one of the younger birds Peperberg was also teaching gave the wrong pronunciation of the word’ green’."}]},{"label":"","sentences":[{"id":"s48","text":"Don’t try to be smart, ’Pepperberg said, shaking her head."},{"id":"s49","text":"‘He gets bored, so he interrupts the others."},{"id":"s50","text":"He’s like a teenager; he’s moody.’"}]},{"label":"","sentences":[{"id":"s51","text":"Many of Alex’s cognitive skills, such as his ability to understand the concepts of same and different, are generally ascribed only to higher mammals, particularly primates."}]},{"label":"","sentences":[{"id":"s52","text":"But parrots, like great apes, live a long time in complex societies."},{"id":"s53","text":"And like primates, these birds must keep track of changing relationships and environments.’"},{"id":"s54","text":"They need to be able to distinguish when fruit is ripe or unripe.’"},{"id":"s55","text":"Pepperberg noted."},{"id":"s56","text":"‘They also need to categorize things-what is edible, what isn’t –and to recognize predators amongst the many species they encounter."},{"id":"s57","text":"And it helps to have a concept of numbers to keep track of your flock."},{"id":"s58","text":"A long-lived bird can’t do all of this with instinct; cognition must be involved."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Alex had a relatively wide vocabulary range at the start of Pepperberg’s experiment."},{"q":2,"text":"When Pepperberg started talking to Alex, he seemed afraid of humans."},{"q":3,"text":"When Pepperberg started her experiment, the cognitive skills of animals were widely acknowledged in the scientific community."},{"q":4,"text":"The ability to remember things for a long time is thought to indicate a higher mental capacity."},{"q":5,"text":"It has taken scientists a great deal of research to demonstrate that humans share certain abilities with other species."}]},{"type":"rich_completion","title":"Questions 6–10","instructionsHtml":"Complete the notes below<br/>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"The Alex studies","isHeading":true},{"text":"The start of the study","isHeading":true},{"text":"● Alex was selected by a shop assistant to avoid criticism of him for being particularly {{Q6}}","isHeading":false},{"text":"● scientists were doubtful because Alex's {{Q7}} is small","isHeading":false},{"text":"● scientists thought birds were not a good subject - better to study {{Q8}} instead","isHeading":false},{"text":"Alex's training","isHeading":true},{"text":"● number of words Alex can produce in English now: approximately {{Q9}}","isHeading":false},{"text":"● Alex willingly practises sounds - not given treats","isHeading":true},{"text":"● Pepperberg is not trying to teach Alex human language - her aim is to learn about {{Q10}}","isHeading":false}]},{"type":"short_answer","title":"Questions 11–13","instructionsHtml":"Answer the questions below.","placeholder":"Type answer...","items":[{"q":11,"text":"What colour were the two objects shown to Alex?"},{"q":12,"text":"What type of mistake did Alex recognise in a younger bird’s speech?"},{"q":13,"text":"When she talks about his behaviour, which group of animals does Pepperberg compare Alex to?"}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2","s3","s21"],"note":"Ban đầu Pepperberg phải bắt đầu dạy Alex từ đầu các âm tiếng Anh chứ không phải nó đã có vốn từ rộng."},"2":{"ans":["NOT GIVEN"],"sents":["s2","s4"],"note":"Bài không đề cập việc Alex sợ con người khi Pepperberg bắt đầu nói chuyện với nó."},"3":{"ans":["FALSE"],"sents":["s4","s5"],"note":"Khi mới bắt đầu nghiên cứu, nhiều nhà khoa học tin rằng động vật không có khả năng suy nghĩ."},"4":{"ans":["TRUE"],"sents":["s11"],"note":"Bài liệt kê trí nhớ tốt là một trong những dấu hiệu chính của năng lực tinh thần bậc cao."},"5":{"ans":["TRUE"],"sents":["s12"],"note":"Các nhà nghiên cứu phải thực hiện từng thí nghiệm khéo léo để chứng minh các loài khác có năng lực giống người."},"6":{"ans":["intelligent"],"sents":["s17"],"note":"Bà nhờ nhân viên cửa hàng chọn để tránh bị chỉ trích là cố tình chọn con chim đặc biệt thông minh."},"7":{"ans":["brain"],"sents":["s18"],"note":"Các nhà khoa học nghi ngờ vì não của loài vẹt chỉ nhỏ bằng quả óc chó."},"8":{"ans":["chimpanzees"],"sents":["s20"],"note":"Giới khoa học nghĩ tinh tinh là đối tượng nghiên cứu tốt hơn vẹt."},"9":{"ans":["one hundred","100"],"sents":["s21"],"note":"Alex học được cách bắt chước gần một trăm từ tiếng Anh."},"10":{"ans":["avian cognition"],"sents":["s33"],"note":"Mục tiêu của Pepperberg là hiểu rõ hơn về nhận thức ở loài chim."},"11":{"ans":["green"],"sents":["s36"],"note":"Hai vật được giơ cho Alex xem là chìa khóa và cốc đều có màu xanh lá."},"12":{"ans":["pronunciation","wrong pronunciation"],"sents":["s47"],"note":"Alex nhận ra một con vẹt non phát âm sai từ 'green'."},"13":{"ans":["primates","great apes"],"sents":["s52","s53"],"note":"Alex và loài vẹt được so sánh với loài linh trưởng và vượn lớn về đời sống xã hội phức tạp."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":false,"timerSeconds":1200,"topPill":"File 27 · Practice 1 · Q1–13","kicker":"27. Senses, Perception, Memory & Sleep (Giác quan, Nhận thức, Trí nhớ & Giấc ngủ) · Practice 1 · Questions 1–13","title":"Minds of their own","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Virginia Morell explains why animals are smarter than you think."},{"id":"s2","text":"In 1977, Irene Peperberg, a recent graduate of Harvard University, brought a one-year-old African gray parrot named Alex into her laboratory to start teaching him to reproduce the sounds of the English language."},{"id":"s3","text":"‘I thought if he eventually learned to communicate, I could ask him questions about how he sees the world.’"}]},{"label":"","sentences":[{"id":"s4","text":"When Pepperberg began her dialog with Alex, many scientists believed animals were incapable of any thought."},{"id":"s5","text":"They were simply machines, robots programmed to react to stimuli but lacking the ability to think or feel."},{"id":"s6","text":"Although most pet owners would argue otherwise, their claims are highly controversial, Gut instinct is not science and it is all too easy to project human thoughts and feelings onto another creature How, then, does a scientist prove that an animal is capable of thinking-that it is able to acquire information about the world and act on it?"}]},{"label":"","sentences":[{"id":"s7","text":"‘That’s why I started my studies with Alex.’"},{"id":"s8","text":"Pepperberg explained when I interviewed her."},{"id":"s9","text":"They were seated at her desk, on top of his cage - in her laboratory at Brandeis University in Massachusetts."},{"id":"s10","text":"They were clearly a team and because of their work, the motion that animals can think is no longer so fanciful."}]},{"label":"","sentences":[{"id":"s11","text":"Certain skills are considered key signs of higher mental abilities: a grasp of grammar and symbols, self-awareness, good memory, understanding others’ motives, imitating others, and being creative."},{"id":"s12","text":"Bit by bit, in ingenious experiments, researchers have documented these talents in other species, gradually chipping away at what we thought made human beings distinctive, while offering a glimpse of where our own abilities came from: sheep can recognize face; chimpanzees use a variety of tools to probe termite mounds and even use weapons to hunt small mammals dolphins can imitate human postures and Alex - the parrot turned out to be a surprisingly good talker."}]},{"label":"","sentences":[{"id":"s13","text":"Thirty years after Alex studies began, Pepperberg and a changing collection of assistants were still giving him English lessons."},{"id":"s14","text":"The humans, along with two younger parrots, also served as Alex's flock, providing the social input all parrots crave."},{"id":"s15","text":"Like any flock, this one-as small as it was-had its share of drama, Alex dominated his fellow parrots, acted huffy at times around Pepperberg, and barely tolerated the other humans."}]},{"label":"","sentences":[{"id":"s16","text":"Pepperberg bought Alex in a Chicago pet store."},{"id":"s17","text":"She let someone working in the store pick him out because she didn’t want other scientists saying later that she'd deliberately chosen a bird that was especially intelligent for her work."},{"id":"s18","text":"Given that a parrot’s brain is the size of a walnut, most researchers thought Peperberg’ s interspecies communication study would be futile."},{"id":"s19","text":"‘Some people actually called me crazy for trying this with Alex, ‘she said."},{"id":"s20","text":"‘Scientists thought that chimpanzees were better subjects, although, of course, they can’t speak.’"}]},{"label":"","sentences":[{"id":"s21","text":"Under Pepperberg’s patient tutelage, Alex learned how to use his vocal tract to imitate almost one hundred English words, including the sounds for a variety of foods."},{"id":"s22","text":"Alex could also count to six and was learning the sounds for seven and eight."}]},{"label":"","sentences":[{"id":"s23","text":"‘I’m sure he already knows both numbers,’ Pepperberg said."},{"id":"s24","text":"‘But he’s still learning to say the words."},{"id":"s25","text":"It takes far longer to teach him certain sounds than I ever imagined but I don’t have to make him practice.’"}]},{"label":"","sentences":[{"id":"s26","text":"It sounded a bit mad, the idea of a bird having lessons to practice, and willingly doing it."},{"id":"s27","text":"But after listening to and watching Alex, it was difficult to argue with Pepperberg’s explanation for his behaviors."},{"id":"s28","text":"She wasn’t handing him any treats to get him to say the sounds."}]},{"label":"","sentences":[{"id":"s29","text":"‘He has to hear the words over and over before he can correctly imitate them.’"},{"id":"s30","text":"Peperberg said, after pronouncing ‘seven’ for Alex a dozen times."},{"id":"s31","text":"‘I’m not trying to see if Alex can learn a human language."},{"id":"s32","text":"That’s never been the point’."},{"id":"s33","text":"My plan always was to use his imitative skills to get a better understanding of avian cognition.’"}]},{"label":"","sentences":[{"id":"s34","text":"In other words, because Alex was able to produce a close approximation of the sounds of some English words Peperberg could ask him questions about how he understood the world."},{"id":"s35","text":"To show exactly what Alex could do, Pepperberg took him from his cage and carried him to a wooden perch in the middle of the room."},{"id":"s36","text":"She then retrieved a green key and a small green cup from a basket."},{"id":"s37","text":"She held up the two items to Alex."}]},{"label":"","sentences":[{"id":"s38","text":"‘What's the same? she asked."}]},{"label":"","sentences":[{"id":"s39","text":"Without hesitation, Alex’s beak"}]},{"label":"","sentences":[{"id":"s40","text":"Opened: ‘Color’."}]},{"label":"","sentences":[{"id":"s41","text":"‘What’s different’?"},{"id":"s42","text":"Pepperberg asked."}]},{"label":"","sentences":[{"id":"s43","text":"‘Shape,’ Alex said."}]},{"label":"","sentences":[{"id":"s44","text":"For the next 20 minutes, Alex ran through his tests."},{"id":"s45","text":"He did some simple arithmetic, such as adding up yellow blocks among a pile of mixed hues."},{"id":"s46","text":"And then, as if to offer final proof of the mind inside his bird’s brain, Alex spoke up."},{"id":"s47","text":"‘Talk clearly!’ he commanded, when one of the younger birds Peperberg was also teaching gave the wrong pronunciation of the word’ green’."}]},{"label":"","sentences":[{"id":"s48","text":"Don’t try to be smart, ’Pepperberg said, shaking her head."},{"id":"s49","text":"‘He gets bored, so he interrupts the others."},{"id":"s50","text":"He’s like a teenager; he’s moody.’"}]},{"label":"","sentences":[{"id":"s51","text":"Many of Alex’s cognitive skills, such as his ability to understand the concepts of same and different, are generally ascribed only to higher mammals, particularly primates."}]},{"label":"","sentences":[{"id":"s52","text":"But parrots, like great apes, live a long time in complex societies."},{"id":"s53","text":"And like primates, these birds must keep track of changing relationships and environments.’"},{"id":"s54","text":"They need to be able to distinguish when fruit is ripe or unripe.’"},{"id":"s55","text":"Pepperberg noted."},{"id":"s56","text":"‘They also need to categorize things-what is edible, what isn’t –and to recognize predators amongst the many species they encounter."},{"id":"s57","text":"And it helps to have a concept of numbers to keep track of your flock."},{"id":"s58","text":"A long-lived bird can’t do all of this with instinct; cognition must be involved."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Alex had a relatively wide vocabulary range at the start of Pepperberg’s experiment."},{"q":2,"text":"When Pepperberg started talking to Alex, he seemed afraid of humans."},{"q":3,"text":"When Pepperberg started her experiment, the cognitive skills of animals were widely acknowledged in the scientific community."},{"q":4,"text":"The ability to remember things for a long time is thought to indicate a higher mental capacity."},{"q":5,"text":"It has taken scientists a great deal of research to demonstrate that humans share certain abilities with other species."}]},{"type":"rich_completion","title":"Questions 6–10","instructionsHtml":"Complete the notes below<br/>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"The Alex studies","isHeading":true},{"text":"The start of the study","isHeading":true},{"text":"● Alex was selected by a shop assistant to avoid criticism of him for being particularly {{Q6}}","isHeading":false},{"text":"● scientists were doubtful because Alex's {{Q7}} is small","isHeading":false},{"text":"● scientists thought birds were not a good subject - better to study {{Q8}} instead","isHeading":false},{"text":"Alex's training","isHeading":true},{"text":"● number of words Alex can produce in English now: approximately {{Q9}}","isHeading":false},{"text":"● Alex willingly practises sounds - not given treats","isHeading":true},{"text":"● Pepperberg is not trying to teach Alex human language - her aim is to learn about {{Q10}}","isHeading":false}]},{"type":"short_answer","title":"Questions 11–13","instructionsHtml":"Answer the questions below.","placeholder":"Type answer...","items":[{"q":11,"text":"What colour were the two objects shown to Alex?"},{"q":12,"text":"What type of mistake did Alex recognise in a younger bird’s speech?"},{"q":13,"text":"When she talks about his behaviour, which group of animals does Pepperberg compare Alex to?"}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2","s3","s21"],"note":"Ban đầu Pepperberg phải bắt đầu dạy Alex từ đầu các âm tiếng Anh chứ không phải nó đã có vốn từ rộng."},"2":{"ans":["NOT GIVEN"],"sents":["s2","s4"],"note":"Bài không đề cập việc Alex sợ con người khi Pepperberg bắt đầu nói chuyện với nó."},"3":{"ans":["FALSE"],"sents":["s4","s5"],"note":"Khi mới bắt đầu nghiên cứu, nhiều nhà khoa học tin rằng động vật không có khả năng suy nghĩ."},"4":{"ans":["TRUE"],"sents":["s11"],"note":"Bài liệt kê trí nhớ tốt là một trong những dấu hiệu chính của năng lực tinh thần bậc cao."},"5":{"ans":["TRUE"],"sents":["s12"],"note":"Các nhà nghiên cứu phải thực hiện từng thí nghiệm khéo léo để chứng minh các loài khác có năng lực giống người."},"6":{"ans":["intelligent"],"sents":["s17"],"note":"Bà nhờ nhân viên cửa hàng chọn để tránh bị chỉ trích là cố tình chọn con chim đặc biệt thông minh."},"7":{"ans":["brain"],"sents":["s18"],"note":"Các nhà khoa học nghi ngờ vì não của loài vẹt chỉ nhỏ bằng quả óc chó."},"8":{"ans":["chimpanzees"],"sents":["s20"],"note":"Giới khoa học nghĩ tinh tinh là đối tượng nghiên cứu tốt hơn vẹt."},"9":{"ans":["one hundred","100"],"sents":["s21"],"note":"Alex học được cách bắt chước gần một trăm từ tiếng Anh."},"10":{"ans":["avian cognition"],"sents":["s33"],"note":"Mục tiêu của Pepperberg là hiểu rõ hơn về nhận thức ở loài chim."},"11":{"ans":["green"],"sents":["s36"],"note":"Hai vật được giơ cho Alex xem là chìa khóa và cốc đều có màu xanh lá."},"12":{"ans":["pronunciation","wrong pronunciation"],"sents":["s47"],"note":"Alex nhận ra một con vẹt non phát âm sai từ 'green'."},"13":{"ans":["primates","great apes"],"sents":["s52","s53"],"note":"Alex và loài vẹt được so sánh với loài linh trưởng và vượn lớn về đời sống xã hội phức tạp."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_27_p01","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

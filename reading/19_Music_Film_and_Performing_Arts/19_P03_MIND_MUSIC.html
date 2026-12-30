@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeconds":1200,"topPill":"File 19 · Practice 3 · Q1–13","kicker":"19. Music, Film & Performing Arts (Âm nhạc, Điện ảnh & Biểu diễn) · Practice 3 · Questions 1–13 · Đáp án chờ cập nhật","title":"MIND MUSIC","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"Ever had a song stuck in your head, playing on an endless loop?"},{"id":"s2","text":"Scientists call them 'involuntary musical images', or 'earworms', and a wave of new research is shining light on why they occur and what can be learned from them."},{"id":"s3","text":"Some neuroscientists and cognitive psychologists are studying earworms to explore the mysteries of memory and the part of the brain that is beyond our conscious control."},{"id":"s4","text":"The idea that we have full control over our thought processes is an illusion,' says psychologist Lauren Stewart, who founded the master's program in music, mind and brain at Goldsmiths, University of London, UK, where recent research has taken place."},{"id":"s5","text":"Researchers haven't been able to watch what happens in the brain when earworms occur, because they happen unpredictably."},{"id":"s6","text":"Much of what is known about them comes from surveys, questionnaires, diaries and lab experiments."}]},{"label":"B","sentences":[{"id":"s7","text":"A Goldsmiths study published in the journal Memory and Cognition this year showed that the singing we hear in our heads tends to be true to actual recordings."},{"id":"s8","text":"Researchers had 17 volunteers tap to the beat of any earworm they heard during a four-day period while a device attached to their wrist recorded their movements."},{"id":"s9","text":"The tapping tempos were within 10% of the tempos of the original recordings."},{"id":"s10","text":"Another Goldsmiths study, published this year in Consciousness and Cognition, found that people who report hearing earworms often, and find them most intrusive, have slightly different brain structures, with more gray matter in areas associated with processing emotions."}]},{"label":"C","sentences":[{"id":"s11","text":"Studies also show that the music in our heads often starts playing during times of 'low cognitive load', such as while showering, getting dressed, walking, or doing chores."},{"id":"s12","text":"Dr Stewart likens earworms to 'sonic screen savers' that keep the mind entertained while it is otherwise unoccupied."},{"id":"s13","text":"She and her colleagues tested that theory by having volunteers listen to songs and giving them various tasks afterwards."},{"id":"s14","text":"The volunteers who sat idly for the next five minutes were the most likely to report hearing the music in their heads."},{"id":"s15","text":"Dr Stewart observed that the more challenging the activity, the less likely the volunteers were to hear the music."},{"id":"s16","text":"Diary studies also show songs tend to match people's moods and therefore they are not random."},{"id":"s17","text":"If you are energized and upbeat, an earworm that occurs is likely to be uptempo too."}]},{"label":"D","sentences":[{"id":"s18","text":"Songs the brain fixates on are usually those it has been exposed to recently, surveys"},{"id":"s19","text":"show, which is why tunes getting heavy radio play frequently top the earworm charts."},{"id":"s20","text":"Even tunes you may have heard but didn't pay attention to can worm their way into your subconscious, says Ira Hyman, a psychologist at Western Washington University in Bellingham, USA."},{"id":"s21","text":"In an unpublished study there, participants who listened to music while doing other tasks were more likely to report that the songs returned as earworms later on, compared with participants who simply listened."}]},{"label":"E","sentences":[{"id":"s22","text":"Some earworms are just fragments of a song that repeat like a broken record."},{"id":"s23","text":"So, when the mind hits a part of a song it can't remember, it loops back rather than moving on."},{"id":"s24","text":"That could make an earworm even more entrenched, Dr Hyman says."},{"id":"s25","text":"According to a theory known as the Zeigarik effect, named for a Soviet psychologist, Bluma Zeigarnik, unfinished thoughts and activities weigh on the mind more heavily than those that are completed, although experiments exposing students to interrupted songs have yielded mixed results."}]},{"label":"F","sentences":[{"id":"s26","text":"Researchers say they can't pinpoint a spot in the brain where earworms live."},{"id":"s27","text":"Imaging studies by Andrea Halpern at Bucknell University, in Lewisburg, USA, have shown that deliberately imagining music and actually listening to music activate many of the same neurological networks."},{"id":"s28","text":"Dr Halpern's earlier studies showed that when subjects listened to the first few notes of familiar music, areas in the right frontal and superior temporal portions of the brain became activated, along with the supplementary motor area at the top, which is typically involved in remembering sequences."},{"id":"s29","text":"When the same subjects listened to unfamiliar music and were asked to recall it, there was activity in the left frontal portions of the brain instead."}]},{"label":"G","sentences":[{"id":"s30","text":"One factor that makes some songs stick might be repetition. 'Repetition leads to familiarity which leads to anticipation, which is satisfied by hearing the song,' says John Seabrook, author of The Song Machine: Inside the Hit Factory, about how producers pump pop songs full of aural \"hooks', the punchy melodic phrases designed to target the brain and leave it wanting more."},{"id":"s31","text":"The researchers are comparing the melodic structure of 100 often-mentioned songs with 100 similarly popular songs that weren't cited as earworms, to assess the difference."},{"id":"s32","text":"Songs with earworm potential appear to share certain features: a repeating pattern of ups and downs in pitch, and an irregular musical interval."}]},{"label":"H","sentences":[{"id":"s33","text":"The researchers plan next to test their results in reverse, and play ringtones from songs of both the earworm and non earworm variety for volunteers several times"},{"id":"s34","text":"a day to see which ones get stuck."},{"id":"s35","text":"Drs Stewart and Halper are now working together to recruit survey participants for a study looking at whether people at different stages of life experience earworms differently. 'You can argue that older people might get them more often because they know more songs,' Dr Halpern says."}]},{"label":"","sentences":[{"id":"s36","text":"'But the few responses we have so far indicate that they have earworms less often."},{"id":"s37","text":"It could be that they don't play music as often as younger people do."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–4","instructionsHtml":"Answer the questions below.","placeholder":"Type answer...","lines":[{"text":"The reading passage has eight paragraphs, A-H. Which paragraph contains the following information?","isHeading":false},{"text":"Write the correct letter, A-H, in boxes 1-4 on your answer sheet.","isHeading":false},{"text":"1\ta description of the characteristics common to songs with earworms {{Q1}}","isHeading":false},{"text":"2\ta justification for research into earworms {{Q2}}","isHeading":false},{"text":"3\ta description of the brain's reaction to known and unknown songs {{Q3}}","isHeading":false},{"text":"4\tdetails of proposed research into the frequency with which earworms occur indifferent age groups {{Q4}}","isHeading":false}]},{"type":"rich_completion","title":"Questions 5–8","instructionsHtml":"Complete the summary below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 5-8 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Researchers from Goldsmiths concluded that the music we imagine in our minds is quite similar to recordings. They proved this by asking volunteers to record the rhythm of music using a monitor on their {{Q5}} Further research has demonstrated that those who hear earworms more frequently have brains that may deal with {{Q6}} differently from other people, Dr Stewart also believes that the brain is {{Q7}} by earworms when it is not focused on a task. In fact, a reduction in the occurrence of earworms was found to be directly related to how {{Q8}} the task was. Interestingly, volunteers' diaries revealed that the songs they heard inside their head reflected their moods, so the choice of music is not accidental.","isHeading":false}]},{"type":"matching_matrix","title":"Questions 9–13","instructionsHtml":"Look at the following statements and the list of researchers below. Match each statement with the correct person, A, B, C or D.<br/>Write the correct letter A, B, C or D, in boxes 9-13 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F","G","H"],"items":[{"q":9,"text":"Some musicians create music that is intentionally memorable."},{"q":10,"text":"People are unable to completely regulate how they think."},{"q":11,"text":"We can remember songs without knowing that we have heard them."},{"q":12,"text":"Thinking about music has a similar effect on the brain to hearing music."},{"q":13,"text":"Earworms are more persistent when only a short section of the song is constantly replayed."}]}],"answerKey":{"1":{"ans":["G"],"sents":["s32"],"note":"Đoạn G mô tả đặc điểm chung của các bài hát dễ gây earworm."},"2":{"ans":["A"],"sents":["s3"],"note":"Đoạn A giải thích lý do nghiên cứu earworm là để tìm hiểu trí nhớ và tiềm thức."},"3":{"ans":["F"],"sents":["s28","s29"],"note":"Đoạn F mô tả phản ứng khác nhau của não với nhạc quen và nhạc lạ."},"4":{"ans":["H"],"sents":["s35","s36"],"note":"Đoạn H nêu nghiên cứu sắp tới về earworm ở các độ tuổi khác nhau."},"5":{"ans":["wrist"],"sents":["s8"],"note":"Tình nguyện viên đeo thiết bị ghi chuyển động ở cổ tay."},"6":{"ans":["emotions"],"sents":["s10"],"note":"Người hay gặp earworm có nhiều chất xám hơn ở vùng xử lý cảm xúc."},"7":{"ans":["entertained"],"sents":["s12"],"note":"Earworm giúp tâm trí được giải trí khi đang rảnh rỗi."},"8":{"ans":["challenging"],"sents":["s15"],"note":"Hoạt động càng khó thì càng ít khả năng nghe thấy earworm."},"9":{"ans":["D"],"sents":["s30"],"note":"John Seabrook nói các nhà sản xuất chủ đích cài 'hooks' bắt tai vào nhạc pop."},"10":{"ans":["A"],"sents":["s4"],"note":"Lauren Stewart khẳng định việc ta kiểm soát hoàn toàn suy nghĩ chỉ là ảo giác."},"11":{"ans":["B"],"sents":["s20"],"note":"Ira Hyman nói giai điệu ta không chú ý vẫn có thể len vào tiềm thức."},"12":{"ans":["C"],"sents":["s27"],"note":"Andrea Halpern chứng minh tưởng tượng nhạc và nghe nhạc kích hoạt mạng thần kinh giống nhau."},"13":{"ans":["B"],"sents":["s22","s23","s24"],"note":"Ira Hyman giải thích đoạn nhạc lặp đi lặp lại khiến earworm bám chặt hơn."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":false,"timerSeconds":1200,"topPill":"File 19 · Practice 3 · Q1–13","kicker":"19. Music, Film & Performing Arts (Âm nhạc, Điện ảnh & Biểu diễn) · Practice 3 · Questions 1–13","title":"MIND MUSIC","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"Ever had a song stuck in your head, playing on an endless loop?"},{"id":"s2","text":"Scientists call them 'involuntary musical images', or 'earworms', and a wave of new research is shining light on why they occur and what can be learned from them."},{"id":"s3","text":"Some neuroscientists and cognitive psychologists are studying earworms to explore the mysteries of memory and the part of the brain that is beyond our conscious control."},{"id":"s4","text":"The idea that we have full control over our thought processes is an illusion,' says psychologist Lauren Stewart, who founded the master's program in music, mind and brain at Goldsmiths, University of London, UK, where recent research has taken place."},{"id":"s5","text":"Researchers haven't been able to watch what happens in the brain when earworms occur, because they happen unpredictably."},{"id":"s6","text":"Much of what is known about them comes from surveys, questionnaires, diaries and lab experiments."}]},{"label":"B","sentences":[{"id":"s7","text":"A Goldsmiths study published in the journal Memory and Cognition this year showed that the singing we hear in our heads tends to be true to actual recordings."},{"id":"s8","text":"Researchers had 17 volunteers tap to the beat of any earworm they heard during a four-day period while a device attached to their wrist recorded their movements."},{"id":"s9","text":"The tapping tempos were within 10% of the tempos of the original recordings."},{"id":"s10","text":"Another Goldsmiths study, published this year in Consciousness and Cognition, found that people who report hearing earworms often, and find them most intrusive, have slightly different brain structures, with more gray matter in areas associated with processing emotions."}]},{"label":"C","sentences":[{"id":"s11","text":"Studies also show that the music in our heads often starts playing during times of 'low cognitive load', such as while showering, getting dressed, walking, or doing chores."},{"id":"s12","text":"Dr Stewart likens earworms to 'sonic screen savers' that keep the mind entertained while it is otherwise unoccupied."},{"id":"s13","text":"She and her colleagues tested that theory by having volunteers listen to songs and giving them various tasks afterwards."},{"id":"s14","text":"The volunteers who sat idly for the next five minutes were the most likely to report hearing the music in their heads."},{"id":"s15","text":"Dr Stewart observed that the more challenging the activity, the less likely the volunteers were to hear the music."},{"id":"s16","text":"Diary studies also show songs tend to match people's moods and therefore they are not random."},{"id":"s17","text":"If you are energized and upbeat, an earworm that occurs is likely to be uptempo too."}]},{"label":"D","sentences":[{"id":"s18","text":"Songs the brain fixates on are usually those it has been exposed to recently, surveys"},{"id":"s19","text":"show, which is why tunes getting heavy radio play frequently top the earworm charts."},{"id":"s20","text":"Even tunes you may have heard but didn't pay attention to can worm their way into your subconscious, says Ira Hyman, a psychologist at Western Washington University in Bellingham, USA."},{"id":"s21","text":"In an unpublished study there, participants who listened to music while doing other tasks were more likely to report that the songs returned as earworms later on, compared with participants who simply listened."}]},{"label":"E","sentences":[{"id":"s22","text":"Some earworms are just fragments of a song that repeat like a broken record."},{"id":"s23","text":"So, when the mind hits a part of a song it can't remember, it loops back rather than moving on."},{"id":"s24","text":"That could make an earworm even more entrenched, Dr Hyman says."},{"id":"s25","text":"According to a theory known as the Zeigarik effect, named for a Soviet psychologist, Bluma Zeigarnik, unfinished thoughts and activities weigh on the mind more heavily than those that are completed, although experiments exposing students to interrupted songs have yielded mixed results."}]},{"label":"F","sentences":[{"id":"s26","text":"Researchers say they can't pinpoint a spot in the brain where earworms live."},{"id":"s27","text":"Imaging studies by Andrea Halpern at Bucknell University, in Lewisburg, USA, have shown that deliberately imagining music and actually listening to music activate many of the same neurological networks."},{"id":"s28","text":"Dr Halpern's earlier studies showed that when subjects listened to the first few notes of familiar music, areas in the right frontal and superior temporal portions of the brain became activated, along with the supplementary motor area at the top, which is typically involved in remembering sequences."},{"id":"s29","text":"When the same subjects listened to unfamiliar music and were asked to recall it, there was activity in the left frontal portions of the brain instead."}]},{"label":"G","sentences":[{"id":"s30","text":"One factor that makes some songs stick might be repetition. 'Repetition leads to familiarity which leads to anticipation, which is satisfied by hearing the song,' says John Seabrook, author of The Song Machine: Inside the Hit Factory, about how producers pump pop songs full of aural \"hooks', the punchy melodic phrases designed to target the brain and leave it wanting more."},{"id":"s31","text":"The researchers are comparing the melodic structure of 100 often-mentioned songs with 100 similarly popular songs that weren't cited as earworms, to assess the difference."},{"id":"s32","text":"Songs with earworm potential appear to share certain features: a repeating pattern of ups and downs in pitch, and an irregular musical interval."}]},{"label":"H","sentences":[{"id":"s33","text":"The researchers plan next to test their results in reverse, and play ringtones from songs of both the earworm and non earworm variety for volunteers several times"},{"id":"s34","text":"a day to see which ones get stuck."},{"id":"s35","text":"Drs Stewart and Halper are now working together to recruit survey participants for a study looking at whether people at different stages of life experience earworms differently. 'You can argue that older people might get them more often because they know more songs,' Dr Halpern says."}]},{"label":"","sentences":[{"id":"s36","text":"'But the few responses we have so far indicate that they have earworms less often."},{"id":"s37","text":"It could be that they don't play music as often as younger people do."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–4","instructionsHtml":"Answer the questions below.","placeholder":"Type answer...","lines":[{"text":"The reading passage has eight paragraphs, A-H. Which paragraph contains the following information?","isHeading":false},{"text":"Write the correct letter, A-H, in boxes 1-4 on your answer sheet.","isHeading":false},{"text":"1\ta description of the characteristics common to songs with earworms {{Q1}}","isHeading":false},{"text":"2\ta justification for research into earworms {{Q2}}","isHeading":false},{"text":"3\ta description of the brain's reaction to known and unknown songs {{Q3}}","isHeading":false},{"text":"4\tdetails of proposed research into the frequency with which earworms occur indifferent age groups {{Q4}}","isHeading":false}]},{"type":"rich_completion","title":"Questions 5–8","instructionsHtml":"Complete the summary below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 5-8 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Researchers from Goldsmiths concluded that the music we imagine in our minds is quite similar to recordings. They proved this by asking volunteers to record the rhythm of music using a monitor on their {{Q5}} Further research has demonstrated that those who hear earworms more frequently have brains that may deal with {{Q6}} differently from other people, Dr Stewart also believes that the brain is {{Q7}} by earworms when it is not focused on a task. In fact, a reduction in the occurrence of earworms was found to be directly related to how {{Q8}} the task was. Interestingly, volunteers' diaries revealed that the songs they heard inside their head reflected their moods, so the choice of music is not accidental.","isHeading":false}]},{"type":"matching_matrix","title":"Questions 9–13","instructionsHtml":"Look at the following statements and the list of researchers below. Match each statement with the correct person, A, B, C or D.<br/>Write the correct letter A, B, C or D, in boxes 9-13 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":9,"text":"Some musicians create music that is intentionally memorable."},{"q":10,"text":"People are unable to completely regulate how they think."},{"q":11,"text":"We can remember songs without knowing that we have heard them."},{"q":12,"text":"Thinking about music has a similar effect on the brain to hearing music."},{"q":13,"text":"Earworms are more persistent when only a short section of the song is constantly replayed."}],"boxTitle":"List of Researchers","boxItems":[{"k":"A","t":"Lauren Stewart"},{"k":"B","t":"Ira Hyman"},{"k":"C","t":"Andrea Halpern"},{"k":"D","t":"John Seabrook"}]}],"answerKey":{"1":{"ans":["G"],"sents":["s32"],"note":"Đoạn G mô tả đặc điểm chung của các bài hát dễ gây earworm."},"2":{"ans":["A"],"sents":["s3"],"note":"Đoạn A giải thích lý do nghiên cứu earworm là để tìm hiểu trí nhớ và tiềm thức."},"3":{"ans":["F"],"sents":["s28","s29"],"note":"Đoạn F mô tả phản ứng khác nhau của não với nhạc quen và nhạc lạ."},"4":{"ans":["H"],"sents":["s35","s36"],"note":"Đoạn H nêu nghiên cứu sắp tới về earworm ở các độ tuổi khác nhau."},"5":{"ans":["wrist"],"sents":["s8"],"note":"Tình nguyện viên đeo thiết bị ghi chuyển động ở cổ tay."},"6":{"ans":["emotions"],"sents":["s10"],"note":"Người hay gặp earworm có nhiều chất xám hơn ở vùng xử lý cảm xúc."},"7":{"ans":["entertained"],"sents":["s12"],"note":"Earworm giúp tâm trí được giải trí khi đang rảnh rỗi."},"8":{"ans":["challenging"],"sents":["s15"],"note":"Hoạt động càng khó thì càng ít khả năng nghe thấy earworm."},"9":{"ans":["D"],"sents":["s30"],"note":"John Seabrook nói các nhà sản xuất chủ đích cài 'hooks' bắt tai vào nhạc pop."},"10":{"ans":["A"],"sents":["s4"],"note":"Lauren Stewart khẳng định việc ta kiểm soát hoàn toàn suy nghĩ chỉ là ảo giác."},"11":{"ans":["B"],"sents":["s20"],"note":"Ira Hyman nói giai điệu ta không chú ý vẫn có thể len vào tiềm thức."},"12":{"ans":["C"],"sents":["s27"],"note":"Andrea Halpern chứng minh tưởng tượng nhạc và nghe nhạc kích hoạt mạng thần kinh giống nhau."},"13":{"ans":["B"],"sents":["s22","s23","s24"],"note":"Ira Hyman giải thích đoạn nhạc lặp đi lặp lại khiến earworm bám chặt hơn."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_19_p03","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

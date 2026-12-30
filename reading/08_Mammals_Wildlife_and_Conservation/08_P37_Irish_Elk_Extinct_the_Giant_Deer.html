@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeconds":1200,"topPill":"File 08 · Practice 37 · Q28–40","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 37 · Questions 28–40 · Đáp án chờ cập nhật","title":"Irish Elk - Extinct: the Giant Deer","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Toothed cats, mastodons, giant sloths, woolly rhinos, and many other big, shaggy mammals are widely thought to have died out around the end of the last ice age, some 10,500 years ago."}]},{"label":"","sentences":[{"id":"s2","text":"A."}]},{"label":"","sentences":[{"id":"s3","text":"The Irish elk is also known as the giant deer (Megaloceros giganteus)."},{"id":"s4","text":"Analysis of ancient bones and teeth by scientists based in Britain and Russia show the huge herbivore survived until about 5,000 B.C.—more than three millennia later than previously believed."},{"id":"s5","text":"The research team says this suggests additional factors, besides climate change, probably hastened the giant deer's eventual extinction."},{"id":"s6","text":"The factors could include hunting or habitat destruction by humans."}]},{"label":"","sentences":[{"id":"s7","text":"B."}]},{"label":"","sentences":[{"id":"s8","text":"The Irish elk, so-called because its well-preserved remains are often found in lake sediments under peat bogs in Ireland, first appeared about 400,000 years ago in Europe and central Asia."},{"id":"s9","text":"Through a combination of radiocarbon dating of skeletal remains and the mapping of locations where the remains were unearthed, the team shows the Irish elk was widespread across Europe before the last \"big freeze.\""},{"id":"s10","text":"The deer's range later contracted to the Ural Mountains, in modern-day Russia, which separated Europe from Asia."}]},{"label":"","sentences":[{"id":"s11","text":"C."}]},{"label":"","sentences":[{"id":"s12","text":"The giant deer made its last stand in western Siberia, some 3,000 years after the ice sheets receded, said the study's co-author, Adrian Lister, professor of palaeobiology at University College London, England."},{"id":"s13","text":"\"The eastern foothills of the Urals became very densely forested about 8,000 years ago, which could have pushed them on to the plain,\" he said."},{"id":"s14","text":"He added that pollen analysis indicates the region then became very dry in response to further climatic change, leading to the loss of important food plants."},{"id":"s15","text":"\"In combination with human pressures, this could have finally snuffed them out,\" Lister said."}]},{"label":"","sentences":[{"id":"s16","text":"D."}]},{"label":"","sentences":[{"id":"s17","text":"Hunting by humans has often been put forward as a contributory cause of extinctions of the Pleistocene megafauna."},{"id":"s18","text":"The team, though, said their new date for the Irish elk's extinction hints at an additional human-made problem—habitat destruction."},{"id":"s19","text":"Lister said, \"We haven't got just hunting 7,000 years ago—this was also about the time the first Neolithic people settled in the region."},{"id":"s20","text":"They were farmers who would have cleared the land.\""},{"id":"s21","text":"The presence of humans may help explain why the Irish elk was unable to tough out the latest of many climatic fluctuations—periods it had survived in the past."}]},{"label":"","sentences":[{"id":"s22","text":"E."}]},{"label":"","sentences":[{"id":"s23","text":"Meanwhile, Lister cast doubt on another possible explanation for the deer's demise—the male's huge antlers."},{"id":"s24","text":"Some scientists have suggested this exaggerated feature—the result of females preferring stags with the largest antlers, possibly because they advertised a male's fitness—contributed to the mammal's downfall."},{"id":"s25","text":"They say such antlers would have been a serious inconvenience in the dense forests that spread northward after the last ice age."},{"id":"s26","text":"But, Lister said, \"That's a hard argument to make, because the deer previously survived perfectly well through wooded interglacials [warmer periods between ice ages].\""},{"id":"s27","text":"Some research has suggested that a lack of sufficient high-quality forage caused the extinction of the elk."},{"id":"s28","text":"High amounts of calcium and phosphate compounds are required to form antlers, and therefore large quantities of these minerals are required for the massive structures of the Irish elk."},{"id":"s29","text":"The males (and male deer in general) met this requirement partly from their bones, replenishing them from food plants after the antlers were grown or reclaiming the nutrients from discarded antlers (as has been observed in extant deer)."},{"id":"s30","text":"Thus, in the antler growth phase, giant deer were suffering from a condition similar to osteoporosis."},{"id":"s31","text":"When the climate changed at the end of the last glacial period, the vegetation in the animal's habitat also changed towards species that presumably could not deliver sufficient amounts of the required minerals, at least in the western part of its range."}]},{"label":"","sentences":[{"id":"s32","text":"F."}]},{"label":"","sentences":[{"id":"s33","text":"The extinction of megafauna around the world was almost completed by the end of the last ice age."},{"id":"s34","text":"It is believed that megafauna initially came into existence in response to glacial conditions and became extinct with the onset of warmer climates."},{"id":"s35","text":"Tropical and subtropical areas have experienced less radical climatic change."},{"id":"s36","text":"The most dramatic of these changes was the transformation of a vast area of North Africa into the world's largest desert."},{"id":"s37","text":"Significantly, Africa escaped major faunal extinction as did tropical and sub-tropical Asia."},{"id":"s38","text":"The human exodus from Africa and our entrance into the Americas and Australia were also accompanied by climate change."},{"id":"s39","text":"Australia's climate changed from cold-dry to warm-dry."},{"id":"s40","text":"As a result, surface water became scarce."},{"id":"s41","text":"Most inland lakes became completely dry or dry in the warmer seasons."},{"id":"s42","text":"Most large, predominantly browsing animals lost their habitat and retreated to a narrow band in eastern Australia, where there was permanent water and better vegetation."},{"id":"s43","text":"Some animals may have survived until about 7,000 years ago."},{"id":"s44","text":"If people have been in Australia for up to 60,000 years, then megafauna must have co-existed with humans for at least 30,000 years."},{"id":"s45","text":"Regularly hunted modern kangaroos survived not only 10,000 years of Aboriginal hunting, but also an onslaught of commercial shooters."}]},{"label":"","sentences":[{"id":"s46","text":"G."}]},{"label":"","sentences":[{"id":"s47","text":"The group of scientists led by A.J."},{"id":"s48","text":"Stuart focused on northern Eurasia, which he was taking as Europe plus Siberia, essentially, where they've got the best data that animals became extinct in Europe during the Late Pleistocene."},{"id":"s49","text":"Some cold-adapted animals go through into the last part of the cold stage, and then become extinct up there."},{"id":"s50","text":"So you've actually got two phases of extinction."},{"id":"s51","text":"Now, neither of these coincide—these are Neanderthals here being replaced by modern humans."},{"id":"s52","text":"There's no obvious coincidence between the arrival of humans or climatic change alone and these extinctions."},{"id":"s53","text":"There's a climatic change here, so there's a double effect here."},{"id":"s54","text":"Again, as animals come through to the last part of the cold stage, here there's a fundamental change in the climate, reorganization of vegetation, and the combination of the climatic change and the presence of humans—of advanced Paleolithic humans—causes this wave of extinction."},{"id":"s55","text":"There's a profound difference between the North American data and that of Europe, which summarize that the extinctions in northern Eurasia, in Europe, are moderate and staggered, and in North America severe and sudden."},{"id":"s56","text":"And these things relate to the differences in the timing of human arrival."},{"id":"s57","text":"The extinctions follow from human predation, but only at times of fundamental changes in the environment."}]}],"questionNumbers":[28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 28–32","instructionsHtml":"Complete the following summary of the paragraphs of Reading Passage 3, using <strong>NO MORE THAN THREE WORDS</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"It is commonly believed that large woolly mammals became extinct about {{Q28}} at the end of the last ice age. Having been preserved well in Europe and central Asia, the remains of the Irish elk was initially found approximately {{Q29}} Around {{Q30}} they were driven to live in the plain after being restricted to the Ural Mountains. Hunting was considered as one of the important factors of Irish elk's extinction. However, another major problem could be habitat destruction that happened due to settlement of Neolithic people, around until {{Q31}} the Irish elk was able to withstand climatic fluctuation.","isHeading":false},{"text":"Some scientists think that the huge antlers may also have possibly contributed to the Irish elk's extinction, but this explanation was highly controversial as they lived pleasantly during the {{Q32}}","isHeading":false}]},{"type":"short_answer","title":"Questions 33–35","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","items":[{"q":33,"text":"What man-made issue besides hunting suggested that the advent of humans resulted in the extinction of Irish elk?"},{"q":34,"text":"What kind of physical characteristic eventually contributed to the extinction of Irish elk?"},{"q":35,"text":"What kind of nutrient substance was needed in maintaining the huge size of Irish elk?"}]},{"type":"matching_matrix","title":"Questions 36–39","instructionsHtml":"Choose the letter A–D and write the correct letter in boxes 36–39.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":36,"text":"the continents where humans imposed little impact on large mammals’ extinction"},{"q":37,"text":"the continents where the climatic change was mild and fauna remains"},{"q":38,"text":"the continents where both humans and climatic change are the causes"},{"q":39,"text":"the continents where the climatic change alone caused a massive extinction"}],"boxTitle":"List of Options","boxItems":[{"k":"A","t":"Eurasia"},{"k":"B","t":"Australia"},{"k":"C","t":"Asia"},{"k":"D","t":"Africa"}]},{"type":"mcq","title":"Question 40","instructionsHtml":"Answer the questions below.","items":[{"q":40,"text":"Which statement is true according to Stuart team’s finding?","opts":[{"k":"A","t":"Neanderthals rather than modern humans caused the extinction in Europe"},{"k":"B","t":"Paleolithic humans in Europe alone killed the big animals such as Giant deer"},{"k":"C","t":"Climatic change was not solely responsible for the megafauna extinction in Europe"},{"k":"D","t":"Moderate and staggered extinction was mainly the result of fundamental climatic change"}]}]}],"answerKey":{"28":{"ans":["10,500 years ago"],"sents":["s1"],"note":"Các loài thú lông xù lớn được cho là tuyệt chủng cách đây khoảng 10.500 năm ('10,500 years ago')."},"29":{"ans":["400,000 years ago"],"sents":["s8"],"note":"Hươu khổng lồ xuất hiện lần đầu khoảng 400.000 năm trước ('400,000 years ago')."},"30":{"ans":["8,000 years ago"],"sents":["s13"],"note":"Rừng rậm xuất hiện khoảng 8.000 năm trước ('8,000 years ago') đẩy chúng ra đồng bằng."},"31":{"ans":["7,000 years ago"],"sents":["s19"],"note":"Khoảng 7.000 năm trước ('7,000 years ago'), người Đồ Đá Mới bắt đầu định cư và khai phá đất."},"32":{"ans":["wooded interglacials"],"sents":["s26"],"note":"Loài hươu này từng sống rất tốt qua các giai đoạn gian băng có rừng ('wooded interglacials')."},"33":{"ans":["habitat destruction"],"sents":["s6","s18"],"note":"Vấn đề do con người gây ra ngoài săn bắn là phá hủy môi trường sống ('habitat destruction')."},"34":{"ans":["huge antlers"],"sents":["s23","s24"],"note":"Đặc điểm cơ thể được đề cập là bộ gạc khổng lồ ('huge antlers') của con đực."},"35":{"ans":["calcium and phosphate"],"sents":["s28"],"note":"Cần lượng lớn canxi và phốt phát ('calcium and phosphate') để hình thành gạc lớn."},"36":{"ans":["B"],"sents":["s44","s45"],"note":"Ở Úc (B), con người và thú lớn cùng tồn tại ít nhất 30.000 năm và chuột túi sống sót qua 10.000 năm săn bắt."},"37":{"ans":["D"],"sents":["s35","s37"],"note":"Châu Phi (D) trải qua biến đổi khí hậu ôn hòa hơn và tránh được tuyệt chủng hệ động vật lớn."},"38":{"ans":["A"],"sents":["s54"],"note":"Ở Á-Âu (A), sự kết hợp biến đổi khí hậu và con người gây nên làn sóng tuyệt chủng."},"39":{"ans":["B"],"sents":["s39","s42"],"note":"Tại Úc (B), khí hậu khô nóng khiến nước mặt cạn kiệt và nhiều loài ăn lá mất môi trường sống."},"40":{"ans":["C"],"sents":["s52","s54","s57"],"note":"Theo nhóm Stuart, biến đổi khí hậu không phải nguyên nhân duy nhất ở châu Âu mà kết hợp với con người (C)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":false,"timerSeconds":1200,"topPill":"File 08 · Practice 37 · Q28–40","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 37 · Questions 28–40","title":"Irish Elk - Extinct: the Giant Deer","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Toothed cats, mastodons, giant sloths, woolly rhinos, and many other big, shaggy mammals are widely thought to have died out around the end of the last ice age, some 10,500 years ago."}]},{"label":"","sentences":[{"id":"s2","text":"A."}]},{"label":"","sentences":[{"id":"s3","text":"The Irish elk is also known as the giant deer (Megaloceros giganteus)."},{"id":"s4","text":"Analysis of ancient bones and teeth by scientists based in Britain and Russia show the huge herbivore survived until about 5,000 B.C.—more than three millennia later than previously believed."},{"id":"s5","text":"The research team says this suggests additional factors, besides climate change, probably hastened the giant deer's eventual extinction."},{"id":"s6","text":"The factors could include hunting or habitat destruction by humans."}]},{"label":"","sentences":[{"id":"s7","text":"B."}]},{"label":"","sentences":[{"id":"s8","text":"The Irish elk, so-called because its well-preserved remains are often found in lake sediments under peat bogs in Ireland, first appeared about 400,000 years ago in Europe and central Asia."},{"id":"s9","text":"Through a combination of radiocarbon dating of skeletal remains and the mapping of locations where the remains were unearthed, the team shows the Irish elk was widespread across Europe before the last \"big freeze.\""},{"id":"s10","text":"The deer's range later contracted to the Ural Mountains, in modern-day Russia, which separated Europe from Asia."}]},{"label":"","sentences":[{"id":"s11","text":"C."}]},{"label":"","sentences":[{"id":"s12","text":"The giant deer made its last stand in western Siberia, some 3,000 years after the ice sheets receded, said the study's co-author, Adrian Lister, professor of palaeobiology at University College London, England."},{"id":"s13","text":"\"The eastern foothills of the Urals became very densely forested about 8,000 years ago, which could have pushed them on to the plain,\" he said."},{"id":"s14","text":"He added that pollen analysis indicates the region then became very dry in response to further climatic change, leading to the loss of important food plants."},{"id":"s15","text":"\"In combination with human pressures, this could have finally snuffed them out,\" Lister said."}]},{"label":"","sentences":[{"id":"s16","text":"D."}]},{"label":"","sentences":[{"id":"s17","text":"Hunting by humans has often been put forward as a contributory cause of extinctions of the Pleistocene megafauna."},{"id":"s18","text":"The team, though, said their new date for the Irish elk's extinction hints at an additional human-made problem—habitat destruction."},{"id":"s19","text":"Lister said, \"We haven't got just hunting 7,000 years ago—this was also about the time the first Neolithic people settled in the region."},{"id":"s20","text":"They were farmers who would have cleared the land.\""},{"id":"s21","text":"The presence of humans may help explain why the Irish elk was unable to tough out the latest of many climatic fluctuations—periods it had survived in the past."}]},{"label":"","sentences":[{"id":"s22","text":"E."}]},{"label":"","sentences":[{"id":"s23","text":"Meanwhile, Lister cast doubt on another possible explanation for the deer's demise—the male's huge antlers."},{"id":"s24","text":"Some scientists have suggested this exaggerated feature—the result of females preferring stags with the largest antlers, possibly because they advertised a male's fitness—contributed to the mammal's downfall."},{"id":"s25","text":"They say such antlers would have been a serious inconvenience in the dense forests that spread northward after the last ice age."},{"id":"s26","text":"But, Lister said, \"That's a hard argument to make, because the deer previously survived perfectly well through wooded interglacials [warmer periods between ice ages].\""},{"id":"s27","text":"Some research has suggested that a lack of sufficient high-quality forage caused the extinction of the elk."},{"id":"s28","text":"High amounts of calcium and phosphate compounds are required to form antlers, and therefore large quantities of these minerals are required for the massive structures of the Irish elk."},{"id":"s29","text":"The males (and male deer in general) met this requirement partly from their bones, replenishing them from food plants after the antlers were grown or reclaiming the nutrients from discarded antlers (as has been observed in extant deer)."},{"id":"s30","text":"Thus, in the antler growth phase, giant deer were suffering from a condition similar to osteoporosis."},{"id":"s31","text":"When the climate changed at the end of the last glacial period, the vegetation in the animal's habitat also changed towards species that presumably could not deliver sufficient amounts of the required minerals, at least in the western part of its range."}]},{"label":"","sentences":[{"id":"s32","text":"F."}]},{"label":"","sentences":[{"id":"s33","text":"The extinction of megafauna around the world was almost completed by the end of the last ice age."},{"id":"s34","text":"It is believed that megafauna initially came into existence in response to glacial conditions and became extinct with the onset of warmer climates."},{"id":"s35","text":"Tropical and subtropical areas have experienced less radical climatic change."},{"id":"s36","text":"The most dramatic of these changes was the transformation of a vast area of North Africa into the world's largest desert."},{"id":"s37","text":"Significantly, Africa escaped major faunal extinction as did tropical and sub-tropical Asia."},{"id":"s38","text":"The human exodus from Africa and our entrance into the Americas and Australia were also accompanied by climate change."},{"id":"s39","text":"Australia's climate changed from cold-dry to warm-dry."},{"id":"s40","text":"As a result, surface water became scarce."},{"id":"s41","text":"Most inland lakes became completely dry or dry in the warmer seasons."},{"id":"s42","text":"Most large, predominantly browsing animals lost their habitat and retreated to a narrow band in eastern Australia, where there was permanent water and better vegetation."},{"id":"s43","text":"Some animals may have survived until about 7,000 years ago."},{"id":"s44","text":"If people have been in Australia for up to 60,000 years, then megafauna must have co-existed with humans for at least 30,000 years."},{"id":"s45","text":"Regularly hunted modern kangaroos survived not only 10,000 years of Aboriginal hunting, but also an onslaught of commercial shooters."}]},{"label":"","sentences":[{"id":"s46","text":"G."}]},{"label":"","sentences":[{"id":"s47","text":"The group of scientists led by A.J."},{"id":"s48","text":"Stuart focused on northern Eurasia, which he was taking as Europe plus Siberia, essentially, where they've got the best data that animals became extinct in Europe during the Late Pleistocene."},{"id":"s49","text":"Some cold-adapted animals go through into the last part of the cold stage, and then become extinct up there."},{"id":"s50","text":"So you've actually got two phases of extinction."},{"id":"s51","text":"Now, neither of these coincide—these are Neanderthals here being replaced by modern humans."},{"id":"s52","text":"There's no obvious coincidence between the arrival of humans or climatic change alone and these extinctions."},{"id":"s53","text":"There's a climatic change here, so there's a double effect here."},{"id":"s54","text":"Again, as animals come through to the last part of the cold stage, here there's a fundamental change in the climate, reorganization of vegetation, and the combination of the climatic change and the presence of humans—of advanced Paleolithic humans—causes this wave of extinction."},{"id":"s55","text":"There's a profound difference between the North American data and that of Europe, which summarize that the extinctions in northern Eurasia, in Europe, are moderate and staggered, and in North America severe and sudden."},{"id":"s56","text":"And these things relate to the differences in the timing of human arrival."},{"id":"s57","text":"The extinctions follow from human predation, but only at times of fundamental changes in the environment."}]}],"questionNumbers":[28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 28–32","instructionsHtml":"Complete the following summary of the paragraphs of Reading Passage 3, using <strong>NO MORE THAN THREE WORDS</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"It is commonly believed that large woolly mammals became extinct about {{Q28}} at the end of the last ice age. Having been preserved well in Europe and central Asia, the remains of the Irish elk was initially found approximately {{Q29}} Around {{Q30}} they were driven to live in the plain after being restricted to the Ural Mountains. Hunting was considered as one of the important factors of Irish elk's extinction. However, another major problem could be habitat destruction that happened due to settlement of Neolithic people, around until {{Q31}} the Irish elk was able to withstand climatic fluctuation.","isHeading":false},{"text":"Some scientists think that the huge antlers may also have possibly contributed to the Irish elk's extinction, but this explanation was highly controversial as they lived pleasantly during the {{Q32}}","isHeading":false}]},{"type":"short_answer","title":"Questions 33–35","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","items":[{"q":33,"text":"What man-made issue besides hunting suggested that the advent of humans resulted in the extinction of Irish elk?"},{"q":34,"text":"What kind of physical characteristic eventually contributed to the extinction of Irish elk?"},{"q":35,"text":"What kind of nutrient substance was needed in maintaining the huge size of Irish elk?"}]},{"type":"matching_matrix","title":"Questions 36–39","instructionsHtml":"Choose the letter A–D and write the correct letter in boxes 36–39.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":36,"text":"the continents where humans imposed little impact on large mammals’ extinction"},{"q":37,"text":"the continents where the climatic change was mild and fauna remains"},{"q":38,"text":"the continents where both humans and climatic change are the causes"},{"q":39,"text":"the continents where the climatic change alone caused a massive extinction"}],"boxTitle":"List of Options","boxItems":[{"k":"A","t":"Eurasia"},{"k":"B","t":"Australia"},{"k":"C","t":"Asia"},{"k":"D","t":"Africa"}]},{"type":"mcq","title":"Question 40","instructionsHtml":"Answer the questions below.","items":[{"q":40,"text":"Which statement is true according to Stuart team’s finding?","opts":[{"k":"A","t":"Neanderthals rather than modern humans caused the extinction in Europe"},{"k":"B","t":"Paleolithic humans in Europe alone killed the big animals such as Giant deer"},{"k":"C","t":"Climatic change was not solely responsible for the megafauna extinction in Europe"},{"k":"D","t":"Moderate and staggered extinction was mainly the result of fundamental climatic change"}]}]}],"answerKey":{"28":{"ans":["10,500 years ago"],"sents":["s1"],"note":"Các loài thú lông xù lớn được cho là tuyệt chủng cách đây khoảng 10.500 năm ('10,500 years ago')."},"29":{"ans":["400,000 years ago"],"sents":["s8"],"note":"Hươu khổng lồ xuất hiện lần đầu khoảng 400.000 năm trước ('400,000 years ago')."},"30":{"ans":["8,000 years ago"],"sents":["s13"],"note":"Rừng rậm xuất hiện khoảng 8.000 năm trước ('8,000 years ago') đẩy chúng ra đồng bằng."},"31":{"ans":["7,000 years ago"],"sents":["s19"],"note":"Khoảng 7.000 năm trước ('7,000 years ago'), người Đồ Đá Mới bắt đầu định cư và khai phá đất."},"32":{"ans":["wooded interglacials"],"sents":["s26"],"note":"Loài hươu này từng sống rất tốt qua các giai đoạn gian băng có rừng ('wooded interglacials')."},"33":{"ans":["habitat destruction"],"sents":["s6","s18"],"note":"Vấn đề do con người gây ra ngoài săn bắn là phá hủy môi trường sống ('habitat destruction')."},"34":{"ans":["huge antlers"],"sents":["s23","s24"],"note":"Đặc điểm cơ thể được đề cập là bộ gạc khổng lồ ('huge antlers') của con đực."},"35":{"ans":["calcium and phosphate"],"sents":["s28"],"note":"Cần lượng lớn canxi và phốt phát ('calcium and phosphate') để hình thành gạc lớn."},"36":{"ans":["B"],"sents":["s44","s45"],"note":"Ở Úc (B), con người và thú lớn cùng tồn tại ít nhất 30.000 năm và chuột túi sống sót qua 10.000 năm săn bắt."},"37":{"ans":["D"],"sents":["s35","s37"],"note":"Châu Phi (D) trải qua biến đổi khí hậu ôn hòa hơn và tránh được tuyệt chủng hệ động vật lớn."},"38":{"ans":["A"],"sents":["s54"],"note":"Ở Á-Âu (A), sự kết hợp biến đổi khí hậu và con người gây nên làn sóng tuyệt chủng."},"39":{"ans":["B"],"sents":["s39","s42"],"note":"Tại Úc (B), khí hậu khô nóng khiến nước mặt cạn kiệt và nhiều loài ăn lá mất môi trường sống."},"40":{"ans":["C"],"sents":["s52","s54","s57"],"note":"Theo nhóm Stuart, biến đổi khí hậu không phải nguyên nhân duy nhất ở châu Âu mà kết hợp với con người (C)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p37","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

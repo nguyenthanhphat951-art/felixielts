@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeconds":1200,"topPill":"File 15 · Practice 5 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 5 · Questions 1–13 · Đáp án chờ cập nhật","title":"Charles Heaphy and the settlement of New Zealand","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"How did the work of an English artist influence European migration to New Zealand?"}]},{"label":"A","sentences":[{"id":"s2","text":"In the early 19th century, the London-based New Zealand Company was set up to promote the colonisation of the North and South Islands of New Zealand."},{"id":"s3","text":"It hoped to encourage British migrants to settle there and buy land."},{"id":"s4","text":"To do this, it needed to capture the public imagination, and used paintings and drawings of the landscape for this purpose."},{"id":"s5","text":"Eighteen was a young age for someone to become a hired artist and explorer for this kind of major land-trading company, but Charles Heaphy took on this role after 18 months producing technical drawings for a British railway company, and a further two years studying occasionally at the Royal Academy's school of painting."},{"id":"s6","text":"His family had possibly lacked the financial means to enable him to continue at the Academy, but he was luckily introduced to someone in the New Zealand Company."},{"id":"s7","text":"Heaphy was offered, and accepted, a position on 6 May 1839threedays before the Company's ship, Tory, departed Plymouth for New Zealand with its cargo of settlers."}]},{"label":"B","sentences":[{"id":"s8","text":"From his diaries, we can see that Heaphy was enthusiastic about this role."},{"id":"s9","text":"In addition to employment and position, it offered him the chance to explore a relatively little-known country."},{"id":"s10","text":"There was, however, some urgency placed on the young artist, as a large consignment of settlers was due to leave England a few months later, and so he needed to explore the country before they departed as efficiently as he could."},{"id":"s11","text":"His record of his travels through New Zealand is less comprehensive than those of some contemporaries, but what he did end up committing to paper and in paintings left an often vivid impression of travelling through various parts of the country."}]},{"label":"C","sentences":[{"id":"s12","text":"As is so often the case, though, his high expectations were dampened on arrival."},{"id":"s13","text":"On first sighting New Zealand's South Island, Heaphy commented that the high mountain ranges seemed to leave no space for farming, and that the country in general hardly seemed worth settling."},{"id":"s14","text":"However, Heaphy hoped there might be other agricultural opportunities somewhere in the interior."},{"id":"s15","text":"Queen Chalotte Sound was the first place Heaphy visited."},{"id":"s16","text":"He remained unconvinced for years afterwards that it possessed the greatest habour in the country but accepted that the few patches of fertile ground in the area were insufficient for a major settlement."},{"id":"s17","text":"From there, he went to Port Nicholson and was clearly impressed."}]},{"label":"D","sentences":[{"id":"s18","text":"However, his interpretations of this and many of the other locations he travelled through in the country were possibly not as' neutral' as they may appear."},{"id":"s19","text":"His choice of scenes, and the organisation of elements in many of his paintings suggest that his artistic view of the landscape was perhaps restricted by the requirements placed on him by his employer, the New Zealand Company."},{"id":"s20","text":"Indeed, his paintings of Port Nicholson could easily be mistaken for paintings of English country villages."}]},{"label":"E","sentences":[{"id":"s21","text":"Although Heaphy travelled widely around New Zealand, his explorations frequently were superficial at best, and there is a sense from Heaphy's records that as he observed the North Island, he"},{"id":"s22","text":"and his colleagues' minds had already been made up regarding the superiority of Port Nicholson."},{"id":"s23","text":"This was the site they nominated for the New Zealand Company's headquarters."}]},{"label":"F","sentences":[{"id":"s24","text":"As ever more New Zealand Company migrants were being tempted to settle in New Zealand, the pressing demand for land forced officials to reconsider regions that they had previously ruled out."},{"id":"s25","text":"Heaphy accompanied one journey north from Port Nicholson to assess what parts of the country might be useful to establish new townships and farming districts on."},{"id":"s26","text":"One of the first places Heaphy's team went to was Porirua."},{"id":"s27","text":"They found that the hills between Port Nicholson and Porirua were easy to cross and did not form the barrier they had expected, and were also of exceedingly rich and fertile soil, making them a potential location for agriculture."},{"id":"s28","text":"Heaphy depicted this possible place for settlement as having the beautiful appearance of a park, and thought most of it was fit for cultivation."},{"id":"s29","text":"Its harbour was also suitably deep."}]},{"label":"G","sentences":[{"id":"s30","text":"From there Heaphy sailed further north, eventually reaching the Manawatu Plains."},{"id":"s31","text":"His assessment was again favourable, praising the level aspect of the plains and the way they were watered by numerous rivers."},{"id":"s32","text":"These, he said, were deep enough for the passage of small ships."},{"id":"s33","text":"Writing to the New Zealand Company, he was confident that the countryside there was well adapted for settlement, but explained that this could only be accomplished by the growth of the population of places already colonised."},{"id":"s34","text":"In the future, he envisaged, the region would become a major agricultural centre."}]},{"label":"H","sentences":[{"id":"s35","text":"As for the Taranaki region, Heaphy was even more impressed."},{"id":"s36","text":"His artistic response, Mt Egmont from the Southward, shows an image of the mountain that became his most famous painting."},{"id":"s37","text":"Despite the work being highly symmetrical, and the proportions being exaggerated, Heaphy turned this scene into a great piece of artistic propaganda."},{"id":"s38","text":"The foreground, with its small cleared section above a sandy shore, would have looked inviting to any would-be farmer, as would the forest in the middle ground, suggesting a ready supply of trees which could be exploited for the construction of homes and ships."}]},{"label":"I","sentences":[{"id":"s39","text":"Other beneficial aspects of living in New Zealand were discovered by Heaphy as he travelled around."},{"id":"s40","text":"He was convinced it had the best climate in the world, and claimed that since the formation of the first Company settlement in Port Nicholson, almost no-one there had fallen sick."},{"id":"s41","text":"Indeed, Heaphy boasted that during his explorations, he had slept outside in all seasons and had never experienced a day's illness, certainly not the respiratory kind common in congested English cities."},{"id":"s42","text":"He certainly concluded that for anyone migrating to New Zealand, good prospects awaited."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Charles Heaphy gained employment with a railway company in Britain before he went to New Zealand."},{"q":2,"text":"Heaphy completed his studies at the Royal Academy."},{"q":3,"text":"Heaphy's written records were generally more detailed than his paintings of New Zealand."},{"q":4,"text":"Heaphy's first impression of the New Zealand landscape was a positive one."},{"q":5,"text":"Heaphy believed that Queen Charlotte Sound was a poor choice for new migrants."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.","placeholder":"Type answer...","lines":[{"text":"Write ONE WORD ONLY from the passage for each answer. Heaphy's observations of places in New Zealand Porirua  Heaphy said the {{Q6}}of the surrounding hills was of good quality.  He described the land as looking like a {{Q7}} Manawatu Plains  Heaphy noted that its many {{Q8}} could be useful for transport  He said a larger {{Q9}} was needed before Manawatu could be settled. The Taranaki region  Heaphy's painting of a {{Q10}} was impressive but inaccurate.  He gave the impression that there were plenty of {{Q11}} for building. New Zealand in general  Heaphy wrote favourably about the excellent {{Q12}} that New Zealand had.  He implied in his writing that there was not as much {{Q13}}in New Zealand as there was in England.","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s5"],"note":"Heaphy làm 18 tháng vẽ kỹ thuật cho một công ty đường sắt ở Anh trước khi sang New Zealand."},"2":{"ans":["FALSE"],"sents":["s5","s6"],"note":"Ông chỉ học thỉnh thoảng tại Học viện Hoàng gia và gia đình không đủ điều kiện để ông tiếp tục."},"3":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài so sánh ghi chép của ông với người cùng thời, không so sánh độ chi tiết giữa ghi chép và tranh vẽ."},"4":{"ans":["FALSE"],"sents":["s12","s13"],"note":"Kỳ vọng của ông bị dội gáo nước lạnh khi thấy dãy núi cao như không còn chỗ canh tác."},"5":{"ans":["TRUE"],"sents":["s16"],"note":"Heaphy thừa nhận vài mảnh đất màu mỡ ở Queen Charlotte Sound không đủ cho khu định cư lớn."},"6":{"ans":["soil"],"sents":["s27"],"note":"Đất (soil) trên những ngọn đồi quanh đó vô cùng giàu màu mỡ."},"7":{"ans":["park"],"sents":["s28"],"note":"Ông mô tả vùng đất có vẻ đẹp giống một công viên (park)."},"8":{"ans":["rivers"],"sents":["s31","s32"],"note":"Nhiều con sông (rivers) đủ sâu cho tàu nhỏ đi lại."},"9":{"ans":["population"],"sents":["s33"],"note":"Cần sự gia tăng dân số (population) ở những nơi đã định cư trước đó."},"10":{"ans":["mountain"],"sents":["s36","s37"],"note":"Bức tranh vẽ ngọn núi (mountain) Mt Egmont bị phóng đại tỷ lệ."},"11":{"ans":["trees"],"sents":["s38"],"note":"Nguồn cung cây gỗ (trees) sẵn có để xây nhà và đóng tàu."},"12":{"ans":["climate"],"sents":["s40"],"note":"Ông tin New Zealand có khí hậu (climate) tốt nhất thế giới."},"13":{"ans":["illness"],"sents":["s40","s41"],"note":"Ông khoe chưa bao giờ mắc bệnh (illness), nhất là bệnh hô hấp phổ biến ở thành phố Anh."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":false,"timerSeconds":1200,"topPill":"File 15 · Practice 5 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 5 · Questions 1–13","title":"Charles Heaphy and the settlement of New Zealand","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"How did the work of an English artist influence European migration to New Zealand?"}]},{"label":"A","sentences":[{"id":"s2","text":"In the early 19th century, the London-based New Zealand Company was set up to promote the colonisation of the North and South Islands of New Zealand."},{"id":"s3","text":"It hoped to encourage British migrants to settle there and buy land."},{"id":"s4","text":"To do this, it needed to capture the public imagination, and used paintings and drawings of the landscape for this purpose."},{"id":"s5","text":"Eighteen was a young age for someone to become a hired artist and explorer for this kind of major land-trading company, but Charles Heaphy took on this role after 18 months producing technical drawings for a British railway company, and a further two years studying occasionally at the Royal Academy's school of painting."},{"id":"s6","text":"His family had possibly lacked the financial means to enable him to continue at the Academy, but he was luckily introduced to someone in the New Zealand Company."},{"id":"s7","text":"Heaphy was offered, and accepted, a position on 6 May 1839threedays before the Company's ship, Tory, departed Plymouth for New Zealand with its cargo of settlers."}]},{"label":"B","sentences":[{"id":"s8","text":"From his diaries, we can see that Heaphy was enthusiastic about this role."},{"id":"s9","text":"In addition to employment and position, it offered him the chance to explore a relatively little-known country."},{"id":"s10","text":"There was, however, some urgency placed on the young artist, as a large consignment of settlers was due to leave England a few months later, and so he needed to explore the country before they departed as efficiently as he could."},{"id":"s11","text":"His record of his travels through New Zealand is less comprehensive than those of some contemporaries, but what he did end up committing to paper and in paintings left an often vivid impression of travelling through various parts of the country."}]},{"label":"C","sentences":[{"id":"s12","text":"As is so often the case, though, his high expectations were dampened on arrival."},{"id":"s13","text":"On first sighting New Zealand's South Island, Heaphy commented that the high mountain ranges seemed to leave no space for farming, and that the country in general hardly seemed worth settling."},{"id":"s14","text":"However, Heaphy hoped there might be other agricultural opportunities somewhere in the interior."},{"id":"s15","text":"Queen Chalotte Sound was the first place Heaphy visited."},{"id":"s16","text":"He remained unconvinced for years afterwards that it possessed the greatest habour in the country but accepted that the few patches of fertile ground in the area were insufficient for a major settlement."},{"id":"s17","text":"From there, he went to Port Nicholson and was clearly impressed."}]},{"label":"D","sentences":[{"id":"s18","text":"However, his interpretations of this and many of the other locations he travelled through in the country were possibly not as' neutral' as they may appear."},{"id":"s19","text":"His choice of scenes, and the organisation of elements in many of his paintings suggest that his artistic view of the landscape was perhaps restricted by the requirements placed on him by his employer, the New Zealand Company."},{"id":"s20","text":"Indeed, his paintings of Port Nicholson could easily be mistaken for paintings of English country villages."}]},{"label":"E","sentences":[{"id":"s21","text":"Although Heaphy travelled widely around New Zealand, his explorations frequently were superficial at best, and there is a sense from Heaphy's records that as he observed the North Island, he"},{"id":"s22","text":"and his colleagues' minds had already been made up regarding the superiority of Port Nicholson."},{"id":"s23","text":"This was the site they nominated for the New Zealand Company's headquarters."}]},{"label":"F","sentences":[{"id":"s24","text":"As ever more New Zealand Company migrants were being tempted to settle in New Zealand, the pressing demand for land forced officials to reconsider regions that they had previously ruled out."},{"id":"s25","text":"Heaphy accompanied one journey north from Port Nicholson to assess what parts of the country might be useful to establish new townships and farming districts on."},{"id":"s26","text":"One of the first places Heaphy's team went to was Porirua."},{"id":"s27","text":"They found that the hills between Port Nicholson and Porirua were easy to cross and did not form the barrier they had expected, and were also of exceedingly rich and fertile soil, making them a potential location for agriculture."},{"id":"s28","text":"Heaphy depicted this possible place for settlement as having the beautiful appearance of a park, and thought most of it was fit for cultivation."},{"id":"s29","text":"Its harbour was also suitably deep."}]},{"label":"G","sentences":[{"id":"s30","text":"From there Heaphy sailed further north, eventually reaching the Manawatu Plains."},{"id":"s31","text":"His assessment was again favourable, praising the level aspect of the plains and the way they were watered by numerous rivers."},{"id":"s32","text":"These, he said, were deep enough for the passage of small ships."},{"id":"s33","text":"Writing to the New Zealand Company, he was confident that the countryside there was well adapted for settlement, but explained that this could only be accomplished by the growth of the population of places already colonised."},{"id":"s34","text":"In the future, he envisaged, the region would become a major agricultural centre."}]},{"label":"H","sentences":[{"id":"s35","text":"As for the Taranaki region, Heaphy was even more impressed."},{"id":"s36","text":"His artistic response, Mt Egmont from the Southward, shows an image of the mountain that became his most famous painting."},{"id":"s37","text":"Despite the work being highly symmetrical, and the proportions being exaggerated, Heaphy turned this scene into a great piece of artistic propaganda."},{"id":"s38","text":"The foreground, with its small cleared section above a sandy shore, would have looked inviting to any would-be farmer, as would the forest in the middle ground, suggesting a ready supply of trees which could be exploited for the construction of homes and ships."}]},{"label":"I","sentences":[{"id":"s39","text":"Other beneficial aspects of living in New Zealand were discovered by Heaphy as he travelled around."},{"id":"s40","text":"He was convinced it had the best climate in the world, and claimed that since the formation of the first Company settlement in Port Nicholson, almost no-one there had fallen sick."},{"id":"s41","text":"Indeed, Heaphy boasted that during his explorations, he had slept outside in all seasons and had never experienced a day's illness, certainly not the respiratory kind common in congested English cities."},{"id":"s42","text":"He certainly concluded that for anyone migrating to New Zealand, good prospects awaited."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–5","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Charles Heaphy gained employment with a railway company in Britain before he went to New Zealand."},{"q":2,"text":"Heaphy completed his studies at the Royal Academy."},{"q":3,"text":"Heaphy's written records were generally more detailed than his paintings of New Zealand."},{"q":4,"text":"Heaphy's first impression of the New Zealand landscape was a positive one."},{"q":5,"text":"Heaphy believed that Queen Charlotte Sound was a poor choice for new migrants."}]},{"type":"rich_completion","title":"Questions 6–13","instructionsHtml":"Complete the notes below.","placeholder":"Type answer...","lines":[{"text":"Write ONE WORD ONLY from the passage for each answer. Heaphy's observations of places in New Zealand Porirua  Heaphy said the {{Q6}}of the surrounding hills was of good quality.  He described the land as looking like a {{Q7}} Manawatu Plains  Heaphy noted that its many {{Q8}} could be useful for transport  He said a larger {{Q9}} was needed before Manawatu could be settled. The Taranaki region  Heaphy's painting of a {{Q10}} was impressive but inaccurate.  He gave the impression that there were plenty of {{Q11}} for building. New Zealand in general  Heaphy wrote favourably about the excellent {{Q12}} that New Zealand had.  He implied in his writing that there was not as much {{Q13}}in New Zealand as there was in England.","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s5"],"note":"Heaphy làm 18 tháng vẽ kỹ thuật cho một công ty đường sắt ở Anh trước khi sang New Zealand."},"2":{"ans":["FALSE"],"sents":["s5","s6"],"note":"Ông chỉ học thỉnh thoảng tại Học viện Hoàng gia và gia đình không đủ điều kiện để ông tiếp tục."},"3":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài so sánh ghi chép của ông với người cùng thời, không so sánh độ chi tiết giữa ghi chép và tranh vẽ."},"4":{"ans":["FALSE"],"sents":["s12","s13"],"note":"Kỳ vọng của ông bị dội gáo nước lạnh khi thấy dãy núi cao như không còn chỗ canh tác."},"5":{"ans":["TRUE"],"sents":["s16"],"note":"Heaphy thừa nhận vài mảnh đất màu mỡ ở Queen Charlotte Sound không đủ cho khu định cư lớn."},"6":{"ans":["soil"],"sents":["s27"],"note":"Đất (soil) trên những ngọn đồi quanh đó vô cùng giàu màu mỡ."},"7":{"ans":["park"],"sents":["s28"],"note":"Ông mô tả vùng đất có vẻ đẹp giống một công viên (park)."},"8":{"ans":["rivers"],"sents":["s31","s32"],"note":"Nhiều con sông (rivers) đủ sâu cho tàu nhỏ đi lại."},"9":{"ans":["population"],"sents":["s33"],"note":"Cần sự gia tăng dân số (population) ở những nơi đã định cư trước đó."},"10":{"ans":["mountain"],"sents":["s36","s37"],"note":"Bức tranh vẽ ngọn núi (mountain) Mt Egmont bị phóng đại tỷ lệ."},"11":{"ans":["trees"],"sents":["s38"],"note":"Nguồn cung cây gỗ (trees) sẵn có để xây nhà và đóng tàu."},"12":{"ans":["climate"],"sents":["s40"],"note":"Ông tin New Zealand có khí hậu (climate) tốt nhất thế giới."},"13":{"ans":["illness"],"sents":["s40","s41"],"note":"Ông khoe chưa bao giờ mắc bệnh (illness), nhất là bệnh hô hấp phổ biến ở thành phố Anh."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p05","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

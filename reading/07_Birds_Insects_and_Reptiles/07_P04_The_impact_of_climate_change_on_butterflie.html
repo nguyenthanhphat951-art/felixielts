@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeconds":1200,"topPill":"File 07 · Practice 4 · Q1–13","kicker":"07. Birds, Insects & Reptiles (Chim, Côn trùng & Bò sát) · Practice 4 · Questions 1–13 · Đáp án chờ cập nhật","title":"The impact of climate change on butterflies in Britain","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"According to conservationists, populations of around two thirds of butterfly species have declined in Britain over the past 40 years."},{"id":"s2","text":"If this trend continues, it might have unpredictable knock-on effects for other species in the ecosystem."},{"id":"s3","text":"Butterfly eggs develop into caterpillars and these insects, which are the second stage in a new butterfly’s lifecycle, consume vast quantities of plant material, and in turn act as prey for birds as well as bats and other small mammals."},{"id":"s4","text":"Only by arming themselves with an understanding of why butterfly numbers are down can conservationists hope to halt or reverse the decline."}]},{"label":"","sentences":[{"id":"s5","text":"Butterflies prefer outdoor conditions to be ‘just right’, which means neither too hot nor too cold."},{"id":"s6","text":"Under the conditions of climate change, the temperature at any given time in summer is generally getting warmer, leaving butterflies with the challenge of how to deal with this."},{"id":"s7","text":"One of the main ways in which species are ensuring conditions suit them is by changing the time of year at which they are active and reproduce."},{"id":"s8","text":"Scientists refer to the timing of such lifecycle events as ‘phenology’, so when an animal or plant starts to do something earlier in the year than it usually does, it is said to be ‘advancing its phenology’."}]},{"label":"","sentences":[{"id":"s9","text":"These advances have been observed already in a wide range of butterflies – indeed, most species are advancing their phenology to some extent."},{"id":"s10","text":"In Britain, as the average spring temperature has increased by roughly 0.5°C over the past 20 years, species have advanced by between three days and"},{"id":"s11","text":"a week on average, to keep in line with cooler temperatures."},{"id":"s12","text":"Is this a sign that butterflies are well equipped to cope with climate change, and readily adjust to new temperatures?"},{"id":"s13","text":"Or are these populations under stress, being dragged along unwillingly by unnaturally fast changes?"},{"id":"s14","text":"The answer is still unknown, but a new study is seeking to answer these questions."}]},{"label":"","sentences":[{"id":"s15","text":"First, the researchers pulled together data from millions of records that had been submitted by butterfly enthusiasts – people who spend their free time observing the activities of different species."},{"id":"s16","text":"This provided information on 130 species of butterflies in Great Britain every year for a 20-year period."},{"id":"s17","text":"They then estimated the abundance and distribution of each species across this time, along with how far north in the country they had moved."},{"id":"s18","text":"The data also, crucially, allowed researchers to estimate subtle changes in what time of the year each species was changing into an adult butterfly."}]},{"label":"","sentences":[{"id":"s19","text":"Analyzing the trends in each variable, the researchers discovered that species with more flexible lifecycles were more likely to be able to benefit from an earlier emergence driven by climate change."},{"id":"s20","text":"Some species are able to go from caterpillar to butterfly twice or more per year, so that the individual butterflies you see flying in the spring are the grandchildren or great-grandchildren of the individuals seen a year previously."}]},{"label":"","sentences":[{"id":"s21","text":"Among these species, researchers observed that those which have been advancing their phenology the most over the 20-year study period also had the most positive trends in abundance, distribution and northwards extent."},{"id":"s22","text":"For these species, such as Britain’s t iniest butterfly, the dainty Small Blue, whose colonies are up to a hundred strong, some develop into butterflies early in spring, allowing their summer generations to complete another reproductive cycle by autumn so that more population growth occurs."}]},{"label":"","sentences":[{"id":"s23","text":"Other species, however, are less flexible and restricted to a single reproductive cycle per year."},{"id":"s24","text":"For these species, there was no evidence of any benefit to emerging earlier."},{"id":"s25","text":"Indeed, worryingly, it was found that the species in this group that specialize in very specific habitat types, often related to the caterpillar’s preferred diet, actually tended to be most at harm from advancing phenology."},{"id":"s26","text":"The beautiful High Brown Fritillary, often described as Britain’s most endangered butterfly, is in this group."},{"id":"s27","text":"It is found only in coppiced woodland and limestone pavement habitats."},{"id":"s28","text":"It is also a single-generation butterfly that has advanced its phenology."},{"id":"s29","text":"This suggests that climate change, while undoubtedly not the sole cause, might have played a part in the downfall of this species."}]},{"label":"","sentences":[{"id":"s30","text":"All is not lost, however."},{"id":"s31","text":"Many of Britain’s single-generation species show the capacity, in continental Europe, to add a second generation in years that are sufficiently warm."},{"id":"s32","text":"Therefore, as the climate continues to warm, species like the Silver-studded Blue might be able to switch to multiple generations in the UK as well, and so begin to extract benefits from the additional warmth, potentially leading to population increases."}]},{"label":"","sentences":[{"id":"s33","text":"More immediately, conservationists can arm themselves with all this knowledge to spot the warning signs of species that may be at risk."},{"id":"s34","text":"The White Admiral of southern England, a much sought-after butterfly, experienced a significant increase in numbers from the 1920s but has shown a considerable decline in the past 20 years."},{"id":"s35","text":"This may be because the caterpillar exists solely on a diet of a plant called honeysuckle."},{"id":"s36","text":"But it is also likely to be due to climate change."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1 – 6 on your answer sheet, write","items":[{"q":1,"text":"Forty years ago, there were fewer butterflies in Britain than at present."},{"q":2,"text":"Caterpillars are eaten by a number of different predators."},{"q":3,"text":"‘Phenology’ is a term used to describe a creature’s ability to alter the location of a lifecycle event."},{"q":4,"text":"Some species of butterfly have a reduced lifespan due to spring temperature increases."},{"q":5,"text":"There is a clear reason for the adaptations that butterflies are making to climate change."},{"q":6,"text":"The data used in the study was taken from the work of amateur butterfly watchers."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7 – 13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Butterflies in the UK The Small Blue ● lives in large {{Q7}} ● first appears at the start of {{Q8}} ● completes more than one reproductive cycle per year The High Brown Fritillary ● has one reproductive cycle ● is considered to be more {{Q9}} than other species ● its caterpillars occupy a limited range of {{Q10}} The Silver-studded Blue ● is already able to reproduce twice a year in warm areas of {{Q11}} The White Admiral ● is found in {{Q12}} areas of England ● both climate change and the {{Q13}} of the caterpillar are possible reasons for decline","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s1"],"note":"Khoảng 2/3 loài bướm giảm trong 40 năm qua, nên trước đây nhiều hơn chứ không phải ít hơn."},"2":{"ans":["TRUE"],"sents":["s3"],"note":"Sâu bướm là con mồi của chim, dơi và các động vật có vú nhỏ khác."},"3":{"ans":["FALSE"],"sents":["s8"],"note":"Phenology chỉ thời điểm (timing) diễn ra sự kiện vòng đời, không phải địa điểm (location)."},"4":{"ans":["NOT GIVEN"],"sents":["s10","s11"],"note":"Bài không đề cập việc bướm bị giảm tuổi thọ do nhiệt độ mùa xuân tăng."},"5":{"ans":["FALSE"],"sents":["s12","s13","s14"],"note":"Câu trả lời cho nguyên nhân của sự thích nghi này vẫn chưa được biết rõ (still unknown)."},"6":{"ans":["TRUE"],"sents":["s15"],"note":"Dữ liệu lấy từ hàng triệu ghi chép của những người yêu thích quan sát bướm nghiệp dư."},"7":{"ans":["colonies"],"sents":["s22"],"note":"Đàn (colonies) của Small Blue lên tới hàng trăm cá thể."},"8":{"ans":["spring"],"sents":["s22"],"note":"Một số cá thể phát triển thành bướm sớm vào mùa xuân (early in spring)."},"9":{"ans":["endangered"],"sents":["s26"],"note":"High Brown Fritillary được mô tả là loài bướm có nguy cơ tuyệt chủng cao nhất ở Anh."},"10":{"ans":["habitats"],"sents":["s25","s27"],"note":"Loài này chỉ sống ở một số kiểu môi trường sống (habitats) rất hạn chế."},"11":{"ans":["Europe"],"sents":["s31"],"note":"Ở lục địa châu Âu (continental Europe), nhiều loài một thế hệ có thể thêm thế hệ thứ hai vào năm ấm."},"12":{"ans":["southern"],"sents":["s34"],"note":"White Admiral sinh sống ở miền nam nước Anh (southern England)."},"13":{"ans":["diet"],"sents":["s35"],"note":"Nguyên nhân suy giảm có thể do chế độ ăn (diet) chỉ gồm cây kim ngân hoa của sâu bướm."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":false,"timerSeconds":1200,"topPill":"File 07 · Practice 4 · Q1–13","kicker":"07. Birds, Insects & Reptiles (Chim, Côn trùng & Bò sát) · Practice 4 · Questions 1–13","title":"The impact of climate change on butterflies in Britain","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"According to conservationists, populations of around two thirds of butterfly species have declined in Britain over the past 40 years."},{"id":"s2","text":"If this trend continues, it might have unpredictable knock-on effects for other species in the ecosystem."},{"id":"s3","text":"Butterfly eggs develop into caterpillars and these insects, which are the second stage in a new butterfly’s lifecycle, consume vast quantities of plant material, and in turn act as prey for birds as well as bats and other small mammals."},{"id":"s4","text":"Only by arming themselves with an understanding of why butterfly numbers are down can conservationists hope to halt or reverse the decline."}]},{"label":"","sentences":[{"id":"s5","text":"Butterflies prefer outdoor conditions to be ‘just right’, which means neither too hot nor too cold."},{"id":"s6","text":"Under the conditions of climate change, the temperature at any given time in summer is generally getting warmer, leaving butterflies with the challenge of how to deal with this."},{"id":"s7","text":"One of the main ways in which species are ensuring conditions suit them is by changing the time of year at which they are active and reproduce."},{"id":"s8","text":"Scientists refer to the timing of such lifecycle events as ‘phenology’, so when an animal or plant starts to do something earlier in the year than it usually does, it is said to be ‘advancing its phenology’."}]},{"label":"","sentences":[{"id":"s9","text":"These advances have been observed already in a wide range of butterflies – indeed, most species are advancing their phenology to some extent."},{"id":"s10","text":"In Britain, as the average spring temperature has increased by roughly 0.5°C over the past 20 years, species have advanced by between three days and"},{"id":"s11","text":"a week on average, to keep in line with cooler temperatures."},{"id":"s12","text":"Is this a sign that butterflies are well equipped to cope with climate change, and readily adjust to new temperatures?"},{"id":"s13","text":"Or are these populations under stress, being dragged along unwillingly by unnaturally fast changes?"},{"id":"s14","text":"The answer is still unknown, but a new study is seeking to answer these questions."}]},{"label":"","sentences":[{"id":"s15","text":"First, the researchers pulled together data from millions of records that had been submitted by butterfly enthusiasts – people who spend their free time observing the activities of different species."},{"id":"s16","text":"This provided information on 130 species of butterflies in Great Britain every year for a 20-year period."},{"id":"s17","text":"They then estimated the abundance and distribution of each species across this time, along with how far north in the country they had moved."},{"id":"s18","text":"The data also, crucially, allowed researchers to estimate subtle changes in what time of the year each species was changing into an adult butterfly."}]},{"label":"","sentences":[{"id":"s19","text":"Analyzing the trends in each variable, the researchers discovered that species with more flexible lifecycles were more likely to be able to benefit from an earlier emergence driven by climate change."},{"id":"s20","text":"Some species are able to go from caterpillar to butterfly twice or more per year, so that the individual butterflies you see flying in the spring are the grandchildren or great-grandchildren of the individuals seen a year previously."}]},{"label":"","sentences":[{"id":"s21","text":"Among these species, researchers observed that those which have been advancing their phenology the most over the 20-year study period also had the most positive trends in abundance, distribution and northwards extent."},{"id":"s22","text":"For these species, such as Britain’s t iniest butterfly, the dainty Small Blue, whose colonies are up to a hundred strong, some develop into butterflies early in spring, allowing their summer generations to complete another reproductive cycle by autumn so that more population growth occurs."}]},{"label":"","sentences":[{"id":"s23","text":"Other species, however, are less flexible and restricted to a single reproductive cycle per year."},{"id":"s24","text":"For these species, there was no evidence of any benefit to emerging earlier."},{"id":"s25","text":"Indeed, worryingly, it was found that the species in this group that specialize in very specific habitat types, often related to the caterpillar’s preferred diet, actually tended to be most at harm from advancing phenology."},{"id":"s26","text":"The beautiful High Brown Fritillary, often described as Britain’s most endangered butterfly, is in this group."},{"id":"s27","text":"It is found only in coppiced woodland and limestone pavement habitats."},{"id":"s28","text":"It is also a single-generation butterfly that has advanced its phenology."},{"id":"s29","text":"This suggests that climate change, while undoubtedly not the sole cause, might have played a part in the downfall of this species."}]},{"label":"","sentences":[{"id":"s30","text":"All is not lost, however."},{"id":"s31","text":"Many of Britain’s single-generation species show the capacity, in continental Europe, to add a second generation in years that are sufficiently warm."},{"id":"s32","text":"Therefore, as the climate continues to warm, species like the Silver-studded Blue might be able to switch to multiple generations in the UK as well, and so begin to extract benefits from the additional warmth, potentially leading to population increases."}]},{"label":"","sentences":[{"id":"s33","text":"More immediately, conservationists can arm themselves with all this knowledge to spot the warning signs of species that may be at risk."},{"id":"s34","text":"The White Admiral of southern England, a much sought-after butterfly, experienced a significant increase in numbers from the 1920s but has shown a considerable decline in the past 20 years."},{"id":"s35","text":"This may be because the caterpillar exists solely on a diet of a plant called honeysuckle."},{"id":"s36","text":"But it is also likely to be due to climate change."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1 – 6 on your answer sheet, write","items":[{"q":1,"text":"Forty years ago, there were fewer butterflies in Britain than at present."},{"q":2,"text":"Caterpillars are eaten by a number of different predators."},{"q":3,"text":"‘Phenology’ is a term used to describe a creature’s ability to alter the location of a lifecycle event."},{"q":4,"text":"Some species of butterfly have a reduced lifespan due to spring temperature increases."},{"q":5,"text":"There is a clear reason for the adaptations that butterflies are making to climate change."},{"q":6,"text":"The data used in the study was taken from the work of amateur butterfly watchers."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7 – 13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Butterflies in the UK The Small Blue","isHeading":true},{"text":"• lives in large {{Q7}}","isHeading":false},{"text":"• first appears at the start of {{Q8}}","isHeading":false},{"text":"• completes more than one reproductive cycle per year The High Brown Fritillary","isHeading":false},{"text":"• has one reproductive cycle","isHeading":false},{"text":"• is considered to be more {{Q9}} than other species","isHeading":false},{"text":"• its caterpillars occupy a limited range of {{Q10}} The Silver-studded Blue","isHeading":false},{"text":"• is already able to reproduce twice a year in warm areas of {{Q11}} The White Admiral","isHeading":false},{"text":"• is found in {{Q12}} areas of England","isHeading":false},{"text":"• both climate change and the {{Q13}} of the caterpillar are possible reasons for decline","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s1"],"note":"Khoảng 2/3 loài bướm giảm trong 40 năm qua, nên trước đây nhiều hơn chứ không phải ít hơn."},"2":{"ans":["TRUE"],"sents":["s3"],"note":"Sâu bướm là con mồi của chim, dơi và các động vật có vú nhỏ khác."},"3":{"ans":["FALSE"],"sents":["s8"],"note":"Phenology chỉ thời điểm (timing) diễn ra sự kiện vòng đời, không phải địa điểm (location)."},"4":{"ans":["NOT GIVEN"],"sents":["s10","s11"],"note":"Bài không đề cập việc bướm bị giảm tuổi thọ do nhiệt độ mùa xuân tăng."},"5":{"ans":["FALSE"],"sents":["s12","s13","s14"],"note":"Câu trả lời cho nguyên nhân của sự thích nghi này vẫn chưa được biết rõ (still unknown)."},"6":{"ans":["TRUE"],"sents":["s15"],"note":"Dữ liệu lấy từ hàng triệu ghi chép của những người yêu thích quan sát bướm nghiệp dư."},"7":{"ans":["colonies"],"sents":["s22"],"note":"Đàn (colonies) của Small Blue lên tới hàng trăm cá thể."},"8":{"ans":["spring"],"sents":["s22"],"note":"Một số cá thể phát triển thành bướm sớm vào mùa xuân (early in spring)."},"9":{"ans":["endangered"],"sents":["s26"],"note":"High Brown Fritillary được mô tả là loài bướm có nguy cơ tuyệt chủng cao nhất ở Anh."},"10":{"ans":["habitats"],"sents":["s25","s27"],"note":"Loài này chỉ sống ở một số kiểu môi trường sống (habitats) rất hạn chế."},"11":{"ans":["Europe"],"sents":["s31"],"note":"Ở lục địa châu Âu (continental Europe), nhiều loài một thế hệ có thể thêm thế hệ thứ hai vào năm ấm."},"12":{"ans":["southern"],"sents":["s34"],"note":"White Admiral sinh sống ở miền nam nước Anh (southern England)."},"13":{"ans":["diet"],"sents":["s35"],"note":"Nguyên nhân suy giảm có thể do chế độ ăn (diet) chỉ gồm cây kim ngân hoa của sâu bướm."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p04","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

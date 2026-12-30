@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeconds":1200,"topPill":"File 18 · Practice 15 · Q27–40","kicker":"18. Education, Schools & Teaching Methods (Giáo dục, Trường học & Giảng dạy) · Practice 15 · Questions 27–40 · Đáp án chờ cập nhật","title":"An enterprise education programme in Hong Kong","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Teen Entrepreneurs Competition (TEC) is an enterprise education programme developed by the Business Studies Division at the Hong Kong Institute of Education (HKIED) - the major training body for school teachers in Hong Kong."},{"id":"s2","text":"It has the following key objectives: to enable secondary school business students to integrate their conceptual learning with real business practices; to promote a collaborative approach to enterprise education; and to build up formal links between HKIEd, schools and entrepreneurs."}]},{"label":"","sentences":[{"id":"s3","text":"Among the various enterprise programmes in Hong Kong, TEC is unique as it is principally organised by pre-service teachers on their B.Ed course."},{"id":"s4","text":"At the beginning of the academic year, these pre-service teachers form an executive committee."},{"id":"s5","text":"They are advised by tutors in the Business Studies Division and some of them are selected to act as TEC instructors."},{"id":"s6","text":"These instructors attend a series of training sessions that cover the concepts of entrepreneurship and practical skills for business start-ups."},{"id":"s7","text":"They are then sent to the schools to co-work with teachers and meet the competition teams."}]},{"label":"","sentences":[{"id":"s8","text":"Over a three-month period, the teams are required to brainstorm an innovative business start-up that is suitable for the Chinese New Year."},{"id":"s9","text":"They then draft a business proposal, turn this into a real business by sourcing or creating their products, and set up a market stall at the HKIEd campus."},{"id":"s10","text":"The teams' business ideas and sales performance are assessed by an adjudicating panel that is made up of entrepreneurs, school principals, teachers, students and customers."}]},{"label":"","sentences":[{"id":"s11","text":"TEC has run annually for three years and has received favourable responses from both the education and local communities."},{"id":"s12","text":"In a recent evaluation survey, most participants ranked themselves in the satisfactory performance category and considered they had gained practical skills to run a small business."},{"id":"s13","text":"A typical response was: 'I understand enterprise better and have developed a good team spint."},{"id":"s14","text":"Moreover, positive views were obtained from some participants despite the fact that they had not had a good experience."},{"id":"s15","text":"For example, one participant reflected: 'I initially received a lot of criticism and even thought about giving up."},{"id":"s16","text":"However, I eventually learned to work in a systematic way.\""}]},{"label":"","sentences":[{"id":"s17","text":"The positive evaluation outcomes came not only from participants but from other stakeholders as well."},{"id":"s18","text":"The adjudicators commented that most of the business plans demonstrated an adequate understanding and application of entrepreneurship in the context of seasonal sales."},{"id":"s19","text":"In addition, the school teachers stated that TEC was a good platform in that it enabled their students to engage in business."},{"id":"s20","text":"They felt the zero drop-out rate strongly supported their views on the promising future of TEC."}]},{"label":"","sentences":[{"id":"s21","text":"The positive post-activity evaluations were indications of the programme's success, but an assessment of how well TEC met its objectives will clarify how sustainable it is as an enterprise education programme."},{"id":"s22","text":"One objective was to provide participant with the opportunity to integrate conceptual learning with real business situations."},{"id":"s23","text":"The research studies that were carried out indicated that the school students taking part in TEC were able to apply entrepreneurial knowledge gained in their studies to the authentic business situations created by the programme."},{"id":"s24","text":"In fact, participants not only succeeded in doing this, but also increased their overall understanding of business enterprise."}]},{"label":"","sentences":[{"id":"s25","text":"However, the financial and manpower support required by this kind of practical experience is beyond the resources of many schools."},{"id":"s26","text":"In fact, most teachers have little choice but to adopt a limited range of teaching methods, mostly based around traditional ones."},{"id":"s27","text":"Moreover, the dominant examination-orientated culture leads teachers to concentrate on written tests rather than explore practical experiences."},{"id":"s28","text":"TEC, however, is able to empower participants to be active learning agents, and provides a feasible means of filling the gap in educational provision."}]},{"label":"","sentences":[{"id":"s29","text":"The research studies also demonstrated that the objective of promoting a collaborative approach to enterprise education was met."},{"id":"s30","text":"From the very start of the programme considerable emphasis was placed on collaboration and teamwork."},{"id":"s31","text":"The participants had to cope in a learning environment which was full of ever-changing challenges, and this meant they had to find ways to deal with events as they occurred."},{"id":"s32","text":"This involved participants taking responsibility for their assigned role within the team and working closely with other team members."},{"id":"s33","text":"Moreover, at certain points, participants had to collaborate with other TEC stakeholders such as entrepreneurs and members of the local community."}]},{"label":"","sentences":[{"id":"s34","text":"The third aim was to develop a network between business and the business education field."},{"id":"s35","text":"Local entrepreneurs acted as sponsors and had an important role in ensuring the programme was financially viable."},{"id":"s36","text":"The network broadly consisted of three tiers."},{"id":"s37","text":"The first tier was made up of key players, including the participants, the teachers, the instructors and the executive committee."},{"id":"s38","text":"There was close collaboration amongst these groups: members of the committee communicated regularly with instructors to disseminate information to participants, and the school teachers and instructors met often to provide suitable guidance to participants."},{"id":"s39","text":"The second tier was an organisational level that mainly consisted of the participating schools and the HKIEd."},{"id":"s40","text":"The contribution of the teacher training institute was to provide logistical support for implementing the programme, including the provision of a venue and a credible point of contact between the schools and the committee."},{"id":"s41","text":"Finally, the third tier consisted of the entrepreneurs who served as judges or sponsors, community groups, the local press and the customers themselves."},{"id":"s42","text":"The positive responses of all these stakeholders and their continuing support is a vote of confidence for the sustainability of TEC in Hong Kong."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–32","instructionsHtml":"Complete the summery using the list of words, A-K, below.","placeholder":"Type answer...","lines":[{"text":"A management B venture C resources D workshops","isHeading":true},{"text":"I outcomes J aims K network","isHeading":true},{"text":"The Teen Entrepreneurs Competition - an outline","isHeading":true},{"text":"The Teen Entrepreneurs Competition (TEC) is an enterprise education initiative developed by the Hong Kong Institute of Education (HKIEd). The executive committee that organises the event is made up of pre-service teachers who receive from {{Q27}} HKIEd staff.","isHeading":false},{"text":"The {{Q28}} of the programme include giving secondary school students the opportunity to get involved in authentic business tasks and developing a {{Q29}} consisting of the institute local business people and schools The teams that take part receive practical support from a group of instructors Before meeting the teams. the instructors go to {{Q30}} where they develop practical skills and are taught a range of entrepreneunal {{Q31}}","isHeading":false},{"text":"The competition requires teams to come up with a new business {{Q32}} for the Chinese New Year. The teams also write business plans and purchase or make their products. The judges who include business people and education professionals consider their business performance and sales.","isHeading":false}],"wordBankTitle":"Word Bank / Options","wordBank":["E — companies F guidance G finance H theories"]},{"type":"ynng","title":"Questions 33–36","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":33,"text":"The questionnaire results indicated that relatively few participants were satisfied with their performance in TEC."},{"q":34,"text":"One participant was initially tempted to withdraw from the competition."},{"q":35,"text":"School teachers believed that some of their students were better suited to taking part in the competition than others."},{"q":36,"text":"School teachers thought that participants sustained interest in the programme confirmed their positive opinion of it."}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct answer.","items":[{"q":37,"text":"In the sixth paragraph what point does the writer make about the TEC programme?","opts":[{"k":"A","t":"The programme enabled participants to put theory into practice."},{"k":"B","t":"There is little agreement on how sustainable the programme is."},{"k":"C","t":"The participants evaluations of the programme were inconsistent."},{"k":"D","t":"The programme showed how little participants knew about business."}]},{"q":38,"text":"What does the writer say about the objective of promoting a collaborative approach?","opts":[{"k":"A","t":"Different participants adopted different strategies."},{"k":"B","t":"The results of the research studies were inconclusive."},{"k":"C","t":"The nature of the situations ensured that participants co-operated."},{"k":"D","t":"Some participants were unable to develop the relevant skills."}]},{"q":39,"text":"What does the writer say about TEC's connections with the business world?","opts":[{"k":"A","t":"Entrepreneurs offered valuable professional advice."},{"k":"B","t":"There were a few communication problems with the entrepreneurs."},{"k":"C","t":"Some entrepreneurs were unwilling to provide a suitable venue."},{"k":"D","t":"Entrepreneurs helped to make the programme workable in terms of costs."}]},{"q":40,"text":"According to the final paragraph, the Hong Kong Institute of Education","opts":[{"k":"A","t":"has voted to continue offering the programme"},{"k":"B","t":"was central in securing support from community groups"},{"k":"C","t":"has improved its reputation as a result of the programme"},{"k":"D","t":"was a useful link between the other contributors"}]}]}],"answerKey":{"27":{"ans":["F"],"sents":["s5"],"note":"Sinh viên sư phạm được các giảng viên HKIEd cố vấn và hướng dẫn (guidance = advised)."},"28":{"ans":["J"],"sents":["s2"],"note":"Các mục tiêu (aims = objectives) của chương trình bao gồm thực hành kinh doanh thực tế."},"29":{"ans":["K"],"sents":["s2","s34"],"note":"Xây dựng mạng lưới (network = formal links) giữa viện, doanh nhân và trường học."},"30":{"ans":["D"],"sents":["s6"],"note":"Người hướng dẫn tham gia các buổi tập huấn/hội thảo (workshops = training sessions)."},"31":{"ans":["H"],"sents":["s6"],"note":"Họ được dạy các khái niệm/lý thuyết (theories = concepts) về khởi nghiệp."},"32":{"ans":["B"],"sents":["s8"],"note":"Các đội lên ý tưởng cho một dự án kinh doanh (venture = business start-up) dịp Tết."},"33":{"ans":["NO"],"sents":["s12"],"note":"Phần lớn người tham gia đánh giá kết quả của mình ở mức hài lòng, không phải chỉ một số ít."},"34":{"ans":["YES"],"sents":["s15"],"note":"Một thí sinh kể ban đầu bị chỉ trích nhiều và từng nghĩ đến việc bỏ cuộc."},"35":{"ans":["NOT GIVEN"],"sents":["s19","s20"],"note":"Bài không đề cập việc giáo viên cho rằng một số học sinh phù hợp tham gia hơn số khác."},"36":{"ans":["YES"],"sents":["s20"],"note":"Giáo viên thấy tỷ lệ bỏ cuộc bằng 0 củng cố mạnh mẽ nhận định tích cực về chương trình."},"37":{"ans":["A"],"sents":["s22","s23"],"note":"Học sinh vận dụng được kiến thức lý thuyết đã học vào tình huống kinh doanh thực tế."},"38":{"ans":["C"],"sents":["s31","s32"],"note":"Môi trường nhiều thử thách biến đổi liên tục buộc các thành viên phải phối hợp chặt chẽ."},"39":{"ans":["D"],"sents":["s35"],"note":"Doanh nhân địa phương tài trợ để đảm bảo chương trình khả thi về mặt tài chính."},"40":{"ans":["D"],"sents":["s40"],"note":"HKIEd đóng vai trò đầu mối liên lạc đáng tin cậy giữa nhà trường và ban tổ chức."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":false,"timerSeconds":1200,"topPill":"File 18 · Practice 15 · Q27–40","kicker":"18. Education, Schools & Teaching Methods (Giáo dục, Trường học & Giảng dạy) · Practice 15 · Questions 27–40","title":"An enterprise education programme in Hong Kong","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Teen Entrepreneurs Competition (TEC) is an enterprise education programme developed by the Business Studies Division at the Hong Kong Institute of Education (HKIED) - the major training body for school teachers in Hong Kong."},{"id":"s2","text":"It has the following key objectives: to enable secondary school business students to integrate their conceptual learning with real business practices; to promote a collaborative approach to enterprise education; and to build up formal links between HKIEd, schools and entrepreneurs."}]},{"label":"","sentences":[{"id":"s3","text":"Among the various enterprise programmes in Hong Kong, TEC is unique as it is principally organised by pre-service teachers on their B.Ed course."},{"id":"s4","text":"At the beginning of the academic year, these pre-service teachers form an executive committee."},{"id":"s5","text":"They are advised by tutors in the Business Studies Division and some of them are selected to act as TEC instructors."},{"id":"s6","text":"These instructors attend a series of training sessions that cover the concepts of entrepreneurship and practical skills for business start-ups."},{"id":"s7","text":"They are then sent to the schools to co-work with teachers and meet the competition teams."}]},{"label":"","sentences":[{"id":"s8","text":"Over a three-month period, the teams are required to brainstorm an innovative business start-up that is suitable for the Chinese New Year."},{"id":"s9","text":"They then draft a business proposal, turn this into a real business by sourcing or creating their products, and set up a market stall at the HKIEd campus."},{"id":"s10","text":"The teams' business ideas and sales performance are assessed by an adjudicating panel that is made up of entrepreneurs, school principals, teachers, students and customers."}]},{"label":"","sentences":[{"id":"s11","text":"TEC has run annually for three years and has received favourable responses from both the education and local communities."},{"id":"s12","text":"In a recent evaluation survey, most participants ranked themselves in the satisfactory performance category and considered they had gained practical skills to run a small business."},{"id":"s13","text":"A typical response was: 'I understand enterprise better and have developed a good team spint."},{"id":"s14","text":"Moreover, positive views were obtained from some participants despite the fact that they had not had a good experience."},{"id":"s15","text":"For example, one participant reflected: 'I initially received a lot of criticism and even thought about giving up."},{"id":"s16","text":"However, I eventually learned to work in a systematic way.\""}]},{"label":"","sentences":[{"id":"s17","text":"The positive evaluation outcomes came not only from participants but from other stakeholders as well."},{"id":"s18","text":"The adjudicators commented that most of the business plans demonstrated an adequate understanding and application of entrepreneurship in the context of seasonal sales."},{"id":"s19","text":"In addition, the school teachers stated that TEC was a good platform in that it enabled their students to engage in business."},{"id":"s20","text":"They felt the zero drop-out rate strongly supported their views on the promising future of TEC."}]},{"label":"","sentences":[{"id":"s21","text":"The positive post-activity evaluations were indications of the programme's success, but an assessment of how well TEC met its objectives will clarify how sustainable it is as an enterprise education programme."},{"id":"s22","text":"One objective was to provide participant with the opportunity to integrate conceptual learning with real business situations."},{"id":"s23","text":"The research studies that were carried out indicated that the school students taking part in TEC were able to apply entrepreneurial knowledge gained in their studies to the authentic business situations created by the programme."},{"id":"s24","text":"In fact, participants not only succeeded in doing this, but also increased their overall understanding of business enterprise."}]},{"label":"","sentences":[{"id":"s25","text":"However, the financial and manpower support required by this kind of practical experience is beyond the resources of many schools."},{"id":"s26","text":"In fact, most teachers have little choice but to adopt a limited range of teaching methods, mostly based around traditional ones."},{"id":"s27","text":"Moreover, the dominant examination-orientated culture leads teachers to concentrate on written tests rather than explore practical experiences."},{"id":"s28","text":"TEC, however, is able to empower participants to be active learning agents, and provides a feasible means of filling the gap in educational provision."}]},{"label":"","sentences":[{"id":"s29","text":"The research studies also demonstrated that the objective of promoting a collaborative approach to enterprise education was met."},{"id":"s30","text":"From the very start of the programme considerable emphasis was placed on collaboration and teamwork."},{"id":"s31","text":"The participants had to cope in a learning environment which was full of ever-changing challenges, and this meant they had to find ways to deal with events as they occurred."},{"id":"s32","text":"This involved participants taking responsibility for their assigned role within the team and working closely with other team members."},{"id":"s33","text":"Moreover, at certain points, participants had to collaborate with other TEC stakeholders such as entrepreneurs and members of the local community."}]},{"label":"","sentences":[{"id":"s34","text":"The third aim was to develop a network between business and the business education field."},{"id":"s35","text":"Local entrepreneurs acted as sponsors and had an important role in ensuring the programme was financially viable."},{"id":"s36","text":"The network broadly consisted of three tiers."},{"id":"s37","text":"The first tier was made up of key players, including the participants, the teachers, the instructors and the executive committee."},{"id":"s38","text":"There was close collaboration amongst these groups: members of the committee communicated regularly with instructors to disseminate information to participants, and the school teachers and instructors met often to provide suitable guidance to participants."},{"id":"s39","text":"The second tier was an organisational level that mainly consisted of the participating schools and the HKIEd."},{"id":"s40","text":"The contribution of the teacher training institute was to provide logistical support for implementing the programme, including the provision of a venue and a credible point of contact between the schools and the committee."},{"id":"s41","text":"Finally, the third tier consisted of the entrepreneurs who served as judges or sponsors, community groups, the local press and the customers themselves."},{"id":"s42","text":"The positive responses of all these stakeholders and their continuing support is a vote of confidence for the sustainability of TEC in Hong Kong."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–32","instructionsHtml":"Complete the summery using the list of words, A-K, below.","placeholder":"Type answer...","lines":[{"text":"The Teen Entrepreneurs Competition - an outline","isHeading":true},{"text":"The Teen Entrepreneurs Competition (TEC) is an enterprise education initiative developed by the Hong Kong Institute of Education (HKIEd). The executive committee that organises the event is made up of pre-service teachers who receive from {{Q27}} HKIEd staff.","isHeading":false},{"text":"The {{Q28}} of the programme include giving secondary school students the opportunity to get involved in authentic business tasks and developing a {{Q29}} consisting of the institute local business people and schools The teams that take part receive practical support from a group of instructors Before meeting the teams. the instructors go to {{Q30}} where they develop practical skills and are taught a range of entrepreneunal {{Q31}}","isHeading":false},{"text":"The competition requires teams to come up with a new business {{Q32}} for the Chinese New Year. The teams also write business plans and purchase or make their products. The judges who include business people and education professionals consider their business performance and sales.","isHeading":false}],"wordBankTitle":"Word Bank / Options","wordBank":["A — management","B — venture","C — resources","D — workshops","E — companies","F — guidance","G — finance","H — theories","I — outcomes","J — aims","K — network"]},{"type":"ynng","title":"Questions 33–36","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":33,"text":"The questionnaire results indicated that relatively few participants were satisfied with their performance in TEC."},{"q":34,"text":"One participant was initially tempted to withdraw from the competition."},{"q":35,"text":"School teachers believed that some of their students were better suited to taking part in the competition than others."},{"q":36,"text":"School teachers thought that participants sustained interest in the programme confirmed their positive opinion of it."}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct answer.","items":[{"q":37,"text":"In the sixth paragraph what point does the writer make about the TEC programme?","opts":[{"k":"A","t":"The programme enabled participants to put theory into practice."},{"k":"B","t":"There is little agreement on how sustainable the programme is."},{"k":"C","t":"The participants evaluations of the programme were inconsistent."},{"k":"D","t":"The programme showed how little participants knew about business."}]},{"q":38,"text":"What does the writer say about the objective of promoting a collaborative approach?","opts":[{"k":"A","t":"Different participants adopted different strategies."},{"k":"B","t":"The results of the research studies were inconclusive."},{"k":"C","t":"The nature of the situations ensured that participants co-operated."},{"k":"D","t":"Some participants were unable to develop the relevant skills."}]},{"q":39,"text":"What does the writer say about TEC's connections with the business world?","opts":[{"k":"A","t":"Entrepreneurs offered valuable professional advice."},{"k":"B","t":"There were a few communication problems with the entrepreneurs."},{"k":"C","t":"Some entrepreneurs were unwilling to provide a suitable venue."},{"k":"D","t":"Entrepreneurs helped to make the programme workable in terms of costs."}]},{"q":40,"text":"According to the final paragraph, the Hong Kong Institute of Education","opts":[{"k":"A","t":"has voted to continue offering the programme"},{"k":"B","t":"was central in securing support from community groups"},{"k":"C","t":"has improved its reputation as a result of the programme"},{"k":"D","t":"was a useful link between the other contributors"}]}]}],"answerKey":{"27":{"ans":["F"],"sents":["s5"],"note":"Sinh viên sư phạm được các giảng viên HKIEd cố vấn và hướng dẫn (guidance = advised)."},"28":{"ans":["J"],"sents":["s2"],"note":"Các mục tiêu (aims = objectives) của chương trình bao gồm thực hành kinh doanh thực tế."},"29":{"ans":["K"],"sents":["s2","s34"],"note":"Xây dựng mạng lưới (network = formal links) giữa viện, doanh nhân và trường học."},"30":{"ans":["D"],"sents":["s6"],"note":"Người hướng dẫn tham gia các buổi tập huấn/hội thảo (workshops = training sessions)."},"31":{"ans":["H"],"sents":["s6"],"note":"Họ được dạy các khái niệm/lý thuyết (theories = concepts) về khởi nghiệp."},"32":{"ans":["B"],"sents":["s8"],"note":"Các đội lên ý tưởng cho một dự án kinh doanh (venture = business start-up) dịp Tết."},"33":{"ans":["NO"],"sents":["s12"],"note":"Phần lớn người tham gia đánh giá kết quả của mình ở mức hài lòng, không phải chỉ một số ít."},"34":{"ans":["YES"],"sents":["s15"],"note":"Một thí sinh kể ban đầu bị chỉ trích nhiều và từng nghĩ đến việc bỏ cuộc."},"35":{"ans":["NOT GIVEN"],"sents":["s19","s20"],"note":"Bài không đề cập việc giáo viên cho rằng một số học sinh phù hợp tham gia hơn số khác."},"36":{"ans":["YES"],"sents":["s20"],"note":"Giáo viên thấy tỷ lệ bỏ cuộc bằng 0 củng cố mạnh mẽ nhận định tích cực về chương trình."},"37":{"ans":["A"],"sents":["s22","s23"],"note":"Học sinh vận dụng được kiến thức lý thuyết đã học vào tình huống kinh doanh thực tế."},"38":{"ans":["C"],"sents":["s31","s32"],"note":"Môi trường nhiều thử thách biến đổi liên tục buộc các thành viên phải phối hợp chặt chẽ."},"39":{"ans":["D"],"sents":["s35"],"note":"Doanh nhân địa phương tài trợ để đảm bảo chương trình khả thi về mặt tài chính."},"40":{"ans":["D"],"sents":["s40"],"note":"HKIEd đóng vai trò đầu mối liên lạc đáng tin cậy giữa nhà trường và ban tổ chức."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p15","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

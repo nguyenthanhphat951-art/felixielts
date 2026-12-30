@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeconds":1200,"topPill":"File 01 · Practice 9 · Q14–26","kicker":"01. Sports, Games & Leisure (Thể thao, Trò chơi & Giải trí) · Practice 9 · Questions 14–26 · Đáp án chờ cập nhật","title":"Athletes and stress","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"It isn’t easy being a professional athlete."},{"id":"s2","text":"Not only are the physical demands greater than most people could handle, athletes also face intense psychological pressure during competition."},{"id":"s3","text":"This is something that British tennis player Emma Raducanu wrote about on social media following her withdrawal from the 2021 Wimbledon tournament."},{"id":"s4","text":"Though the young player had been doing well in the tournament, she began having difficulty regulating her breathing and heart rate during a match, which she later attributed to ‘the accumulation of the excitement and the buzz’."}]},{"label":"B","sentences":[{"id":"s5","text":"For athletes, some level of performance stress is almost unavoidable."},{"id":"s6","text":"But there are many different factors that dictate just how people’s minds and bodies respond to stressful events."},{"id":"s7","text":"Typically, stress is the result of an exchange between two factors: demands and resources."},{"id":"s8","text":"An athlete may feel stressed about an event if they feel the demands on them are greater than they can handle."},{"id":"s9","text":"These demands include the high level of physical and mental effort required to succeed, and also the athlete’s concerns about the difficulty of the event, their chance of succeeding, and any potential dangers such as injury."},{"id":"s10","text":"Resources, on the other hand, are a person’s ability to cope with these demands."},{"id":"s11","text":"These include factors such as the competitor’s degree of confidence, how muc h they believe they can control the situation’s outcome, and whether they’re looking forward to the event or not."}]},{"label":"C","sentences":[{"id":"s12","text":"Each new demand or change in circumstances affects whether a person responds positively or negatively to stress."},{"id":"s13","text":"Typically, the more resources a person feels they have in handling the situation, the more positive their stress response."},{"id":"s14","text":"This positive stress response is called a challenge state."},{"id":"s15","text":"But should the person feel there are too many demands placed on them, the more likely they are to experience a negative stress response – known as a threat state."},{"id":"s16","text":"Research shows that the challenge states lead to good performance, while threat states lead to poorer performance."},{"id":"s17","text":"So, in Emma Raducanu’s case, a much larger audience, higher expectations and facing a more skilful opponent, may all have led her to feel there were greater demands being placed on her at Wimbledon – but she didn’t have the resources to tackle them."},{"id":"s18","text":"This led to her experiencing a threat response."}]},{"label":"D","sentences":[{"id":"s19","text":"Our challenge and threat responses essentially influence how our body responds to stressful situations, as both affect the production of adrenaline and cortisol – also known as ‘stress hormones’."},{"id":"s20","text":"During a challenge state, adrenaline increases the amount of blood pumped from the heart and expands the blood vessels, which allows more energy to be delivered to the muscles and brain."},{"id":"s21","text":"This"},{"id":"s22","text":"increase of blood and decrease of pressure in the blood vessels has been consistently related to superior sport performance in everything from cricket batting, to golf putting and football penalty taking."},{"id":"s23","text":"But during a threat state, cortisol inhibits the positive effect of adrenaline, resulting in tighter blood vessels, higher blood pressure, slower psychological responses, and a faster heart rate."},{"id":"s24","text":"In short,"},{"id":"s25","text":"a threat state makes people more anxious – they make worse decisions and perform more poorly."},{"id":"s26","text":"In tennis players, cortisol has been associated with more unsuccessful serves and greater anxiety."}]},{"label":"E","sentences":[{"id":"s27","text":"That said, anxiety is also a common experience for athletes when they’re under pressure."},{"id":"s28","text":"Anxiety can increase heart rate and perspiration, cause heart palpitations, muscle tremors and shortness of breath, as well as headaches, nausea, stomach pain, weakness and a desire to escape in more extreme cases."},{"id":"s29","text":"Anxiety can also reduce concentration and self-control and cause overthinking."},{"id":"s30","text":"The intensity with which a person experiences anxiety depends on the demands and resources they have."},{"id":"s31","text":"Anxiety may also manifest itself in the form of excitement or nervousness depending on the stress response."},{"id":"s32","text":"Negative stress responses can be damaging to both physical and mental health – and repeated episodes of anxiety coupled with negative responses can increase risk of heart disease and depression."}]},{"label":"F","sentences":[{"id":"s33","text":"But there are many ways athletes can ensure they respond positively under pressure."},{"id":"s34","text":"Positive stress responses can be promoted through the language that they and others – such as coaches or parents — use."},{"id":"s35","text":"Psychologists can also help athletes change how they see their physiological responses – such as helping them see a higher heart rate as excitement, rather than nerves."},{"id":"s36","text":"Developing psychological skills, such as visualisation, can also help decrease physiological responses to threat."},{"id":"s37","text":"Visualisation may involve the athlete recreating a mental picture of a time when they performed well, or picturing themselves doing well in the future."},{"id":"s38","text":"This can help create a feeling of control over the stressful event."},{"id":"s39","text":"Recreating competitive pressure during training can also help athletes learn how to deal with stress."},{"id":"s40","text":"An example of this might be scoring athletes against their peers to create a sense of competition."},{"id":"s41","text":"This would increase the demands which players experience compared to a normal training session, while still allowing them to practise coping with stress."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–18","instructionsHtml":"Reading Passage 2 has six paragraphs, A – F .<br/>Which paragraph contains the following information?<br/>Write the correct letter, A – F , in boxes 14 – 18 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Information","letters":["A","B","C","D","E","F"],"items":[{"q":14,"text":"reference to two chemical compounds which impact on performance"},{"q":15,"text":"examples of strategies for minimising the effects of stress"},{"q":16,"text":"how a sportsperson accounted for their own experience of stress"},{"q":17,"text":"study results indicating links between stress responses and performance"},{"q":18,"text":"mention of people who can influence how athletes perceive their stress responses"}]},{"type":"rich_completion","title":"Questions 19–22","instructionsHtml":"Complete the sentences below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 19 – 22 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"19\tPerformance stress involves many demands on the athlete, for example, coping with the possible risk of {{Q19}} .","isHeading":false},{"text":"20\tCortisol can cause tennis players to produce fewer good {{Q20}} .","isHeading":false},{"text":"21\tPsychologists can help athletes to view their physiological responses as the effect of a positive feeling such as {{Q21}} . {{Q22}} is an example of a psychological technique which can reduce an athlete’s stress responses.","isHeading":false}]},{"type":"mcq_multi","title":"Questions 23–24","instructionsHtml":"Choose <strong>TWO letters</strong>, A – E .<br/>Write the correct letters in boxes 23 and 24 on your answer sheet.","qNums":[23,24],"selectCount":2,"stem":"Which TWO facts about Emma Raducanu’s withdrawal from the Wimbledon tournament are mentioned in the text? A the stage at which she dropped out of the tournament","opts":[{"k":"B","t":"symptoms of her performance stress at the tournament"},{"k":"C","t":"measures which she had taken to manage her stress levels"},{"k":"D","t":"aspects of the Wimbledon tournament which increased her stress levels"},{"k":"E","t":"reactions to her social media posts about her experience at Wimbledon"}]},{"type":"mcq_multi","title":"Questions 25–26","instructionsHtml":"Choose <strong>TWO letters</strong>, A – E .<br/>Write the correct letters in boxes 25 and 26 on your answer sheet.","qNums":[25,26],"selectCount":2,"stem":"Which TWO facts about anxiety are mentioned in Paragraph E of the text? A the factors which determine how severe it may be","opts":[{"k":"B","t":"how long it takes for its effects to become apparent"},{"k":"C","t":"which of its symptoms is most frequently encountered"},{"k":"D","t":"the types of athletes who are most likely to suffer from it"},{"k":"E","t":"the harm that can result if athletes experience it too often"}]}],"answerKey":{"14":{"ans":["D"],"sents":["s19"],"note":"Đoạn D nhắc tới hai hợp chất hóa học là adrenaline và cortisol ảnh hưởng hiệu suất."},"15":{"ans":["F"],"sents":["s33","s36","s39"],"note":"Đoạn F đưa ra các ví dụ chiến lược giảm căng thẳng như hình dung (visualisation) và mô phỏng áp lực."},"16":{"ans":["A"],"sents":["s4"],"note":"Đoạn A kể Emma Raducanu tự lý giải trải nghiệm của mình do sự tích tụ hứng khởi."},"17":{"ans":["C"],"sents":["s16"],"note":"Đoạn C dẫn kết quả nghiên cứu nối liền trạng thái thách thức/đe dọa với hiệu suất thi đấu."},"18":{"ans":["F"],"sents":["s34","s35"],"note":"Đoạn F nhắc đến huấn luyện viên, phụ huynh và nhà tâm lý học có thể tác động nhận thức của VĐV."},"19":{"ans":["injury"],"sents":["s9"],"note":"Yêu cầu áp lực gồm cả lo ngại nguy cơ tiềm ẩn như chấn thương (injury)."},"20":{"ans":["serves"],"sents":["s26"],"note":"Ở tay vợt tennis, cortisol gắn với nhiều cú giao bóng (serves) không thành công hơn."},"21":{"ans":["excitement"],"sents":["s35"],"note":"Nhà tâm lý giúp VĐV xem nhịp tim tăng như cảm giác phấn khích (excitement) thay vì lo âu."},"22":{"ans":["visualisation"],"sents":["s36"],"note":"Hình dung (visualisation) là kỹ thuật tâm lý giúp giảm phản ứng sinh lý với mối đe dọa."},"23":{"ans":["B"],"sents":["s4"],"note":"Bài đề cập triệu chứng căng thẳng của Emma là khó kiểm soát hơi thở và nhịp tim."},"24":{"ans":["D"],"sents":["s17"],"note":"Bài nêu các yếu tố ở Wimbledon làm tăng áp lực: khán giả đông, kỳ vọng cao, đối thủ giỏi hơn."},"25":{"ans":["A"],"sents":["s30"],"note":"Đoạn E nêu mức độ lo âu phụ thuộc vào sự cân bằng giữa đòi hỏi và nguồn lực."},"26":{"ans":["E"],"sents":["s32"],"note":"Đoạn E chỉ rõ lo âu lặp lại làm tăng nguy cơ bệnh tim và trầm cảm."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":false,"timerSeconds":1200,"topPill":"File 01 · Practice 9 · Q14–26","kicker":"01. Sports, Games & Leisure (Thể thao, Trò chơi & Giải trí) · Practice 9 · Questions 14–26","title":"Athletes and stress","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"It isn’t easy being a professional athlete."},{"id":"s2","text":"Not only are the physical demands greater than most people could handle, athletes also face intense psychological pressure during competition."},{"id":"s3","text":"This is something that British tennis player Emma Raducanu wrote about on social media following her withdrawal from the 2021 Wimbledon tournament."},{"id":"s4","text":"Though the young player had been doing well in the tournament, she began having difficulty regulating her breathing and heart rate during a match, which she later attributed to ‘the accumulation of the excitement and the buzz’."}]},{"label":"B","sentences":[{"id":"s5","text":"For athletes, some level of performance stress is almost unavoidable."},{"id":"s6","text":"But there are many different factors that dictate just how people’s minds and bodies respond to stressful events."},{"id":"s7","text":"Typically, stress is the result of an exchange between two factors: demands and resources."},{"id":"s8","text":"An athlete may feel stressed about an event if they feel the demands on them are greater than they can handle."},{"id":"s9","text":"These demands include the high level of physical and mental effort required to succeed, and also the athlete’s concerns about the difficulty of the event, their chance of succeeding, and any potential dangers such as injury."},{"id":"s10","text":"Resources, on the other hand, are a person’s ability to cope with these demands."},{"id":"s11","text":"These include factors such as the competitor’s degree of confidence, how muc h they believe they can control the situation’s outcome, and whether they’re looking forward to the event or not."}]},{"label":"C","sentences":[{"id":"s12","text":"Each new demand or change in circumstances affects whether a person responds positively or negatively to stress."},{"id":"s13","text":"Typically, the more resources a person feels they have in handling the situation, the more positive their stress response."},{"id":"s14","text":"This positive stress response is called a challenge state."},{"id":"s15","text":"But should the person feel there are too many demands placed on them, the more likely they are to experience a negative stress response – known as a threat state."},{"id":"s16","text":"Research shows that the challenge states lead to good performance, while threat states lead to poorer performance."},{"id":"s17","text":"So, in Emma Raducanu’s case, a much larger audience, higher expectations and facing a more skilful opponent, may all have led her to feel there were greater demands being placed on her at Wimbledon – but she didn’t have the resources to tackle them."},{"id":"s18","text":"This led to her experiencing a threat response."}]},{"label":"D","sentences":[{"id":"s19","text":"Our challenge and threat responses essentially influence how our body responds to stressful situations, as both affect the production of adrenaline and cortisol – also known as ‘stress hormones’."},{"id":"s20","text":"During a challenge state, adrenaline increases the amount of blood pumped from the heart and expands the blood vessels, which allows more energy to be delivered to the muscles and brain."},{"id":"s21","text":"This"},{"id":"s22","text":"increase of blood and decrease of pressure in the blood vessels has been consistently related to superior sport performance in everything from cricket batting, to golf putting and football penalty taking."},{"id":"s23","text":"But during a threat state, cortisol inhibits the positive effect of adrenaline, resulting in tighter blood vessels, higher blood pressure, slower psychological responses, and a faster heart rate."},{"id":"s24","text":"In short,"},{"id":"s25","text":"a threat state makes people more anxious – they make worse decisions and perform more poorly."},{"id":"s26","text":"In tennis players, cortisol has been associated with more unsuccessful serves and greater anxiety."}]},{"label":"E","sentences":[{"id":"s27","text":"That said, anxiety is also a common experience for athletes when they’re under pressure."},{"id":"s28","text":"Anxiety can increase heart rate and perspiration, cause heart palpitations, muscle tremors and shortness of breath, as well as headaches, nausea, stomach pain, weakness and a desire to escape in more extreme cases."},{"id":"s29","text":"Anxiety can also reduce concentration and self-control and cause overthinking."},{"id":"s30","text":"The intensity with which a person experiences anxiety depends on the demands and resources they have."},{"id":"s31","text":"Anxiety may also manifest itself in the form of excitement or nervousness depending on the stress response."},{"id":"s32","text":"Negative stress responses can be damaging to both physical and mental health – and repeated episodes of anxiety coupled with negative responses can increase risk of heart disease and depression."}]},{"label":"F","sentences":[{"id":"s33","text":"But there are many ways athletes can ensure they respond positively under pressure."},{"id":"s34","text":"Positive stress responses can be promoted through the language that they and others – such as coaches or parents — use."},{"id":"s35","text":"Psychologists can also help athletes change how they see their physiological responses – such as helping them see a higher heart rate as excitement, rather than nerves."},{"id":"s36","text":"Developing psychological skills, such as visualisation, can also help decrease physiological responses to threat."},{"id":"s37","text":"Visualisation may involve the athlete recreating a mental picture of a time when they performed well, or picturing themselves doing well in the future."},{"id":"s38","text":"This can help create a feeling of control over the stressful event."},{"id":"s39","text":"Recreating competitive pressure during training can also help athletes learn how to deal with stress."},{"id":"s40","text":"An example of this might be scoring athletes against their peers to create a sense of competition."},{"id":"s41","text":"This would increase the demands which players experience compared to a normal training session, while still allowing them to practise coping with stress."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–18","instructionsHtml":"Reading Passage 2 has six paragraphs, A – F .<br/>Which paragraph contains the following information?<br/>Write the correct letter, A – F , in boxes 14 – 18 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Information","letters":["A","B","C","D","E","F"],"items":[{"q":14,"text":"reference to two chemical compounds which impact on performance"},{"q":15,"text":"examples of strategies for minimising the effects of stress"},{"q":16,"text":"how a sportsperson accounted for their own experience of stress"},{"q":17,"text":"study results indicating links between stress responses and performance"},{"q":18,"text":"mention of people who can influence how athletes perceive their stress responses"}]},{"type":"rich_completion","title":"Questions 19–22","instructionsHtml":"Complete the sentences below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 19 – 22 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"19\tPerformance stress involves many demands on the athlete, for example, coping with the possible risk of {{Q19}} .","isHeading":false},{"text":"20\tCortisol can cause tennis players to produce fewer good {{Q20}} .","isHeading":false},{"text":"21\tPsychologists can help athletes to view their physiological responses as the effect of a positive feeling such as {{Q21}} . {{Q22}} is an example of a psychological technique which can reduce an athlete’s stress responses.","isHeading":false}]},{"type":"mcq_multi","title":"Questions 23–24","instructionsHtml":"Choose <strong>TWO letters</strong>, A – E .<br/>Write the correct letters in boxes 23 and 24 on your answer sheet.","qNums":[23,24],"selectCount":2,"stem":"Which TWO facts about Emma Raducanu’s withdrawal from the Wimbledon tournament are mentioned in the text?","opts":[{"k":"A","t":"the stage at which she dropped out of the tournament"},{"k":"B","t":"symptoms of her performance stress at the tournament"},{"k":"C","t":"measures which she had taken to manage her stress levels"},{"k":"D","t":"aspects of the Wimbledon tournament which increased her stress levels"},{"k":"E","t":"reactions to her social media posts about her experience at Wimbledon"}]},{"type":"mcq_multi","title":"Questions 25–26","instructionsHtml":"Choose <strong>TWO letters</strong>, A – E .<br/>Write the correct letters in boxes 25 and 26 on your answer sheet.","qNums":[25,26],"selectCount":2,"stem":"Which TWO facts about anxiety are mentioned in Paragraph E of the text?","opts":[{"k":"A","t":"the factors which determine how severe it may be"},{"k":"B","t":"how long it takes for its effects to become apparent"},{"k":"C","t":"which of its symptoms is most frequently encountered"},{"k":"D","t":"the types of athletes who are most likely to suffer from it"},{"k":"E","t":"the harm that can result if athletes experience it too often"}]}],"answerKey":{"14":{"ans":["D"],"sents":["s19"],"note":"Đoạn D nhắc tới hai hợp chất hóa học là adrenaline và cortisol ảnh hưởng hiệu suất."},"15":{"ans":["F"],"sents":["s33","s36","s39"],"note":"Đoạn F đưa ra các ví dụ chiến lược giảm căng thẳng như hình dung (visualisation) và mô phỏng áp lực."},"16":{"ans":["A"],"sents":["s4"],"note":"Đoạn A kể Emma Raducanu tự lý giải trải nghiệm của mình do sự tích tụ hứng khởi."},"17":{"ans":["C"],"sents":["s16"],"note":"Đoạn C dẫn kết quả nghiên cứu nối liền trạng thái thách thức/đe dọa với hiệu suất thi đấu."},"18":{"ans":["F"],"sents":["s34","s35"],"note":"Đoạn F nhắc đến huấn luyện viên, phụ huynh và nhà tâm lý học có thể tác động nhận thức của VĐV."},"19":{"ans":["injury"],"sents":["s9"],"note":"Yêu cầu áp lực gồm cả lo ngại nguy cơ tiềm ẩn như chấn thương (injury)."},"20":{"ans":["serves"],"sents":["s26"],"note":"Ở tay vợt tennis, cortisol gắn với nhiều cú giao bóng (serves) không thành công hơn."},"21":{"ans":["excitement"],"sents":["s35"],"note":"Nhà tâm lý giúp VĐV xem nhịp tim tăng như cảm giác phấn khích (excitement) thay vì lo âu."},"22":{"ans":["visualisation"],"sents":["s36"],"note":"Hình dung (visualisation) là kỹ thuật tâm lý giúp giảm phản ứng sinh lý với mối đe dọa."},"23":{"ans":["B"],"sents":["s4"],"note":"Bài đề cập triệu chứng căng thẳng của Emma là khó kiểm soát hơi thở và nhịp tim."},"24":{"ans":["D"],"sents":["s17"],"note":"Bài nêu các yếu tố ở Wimbledon làm tăng áp lực: khán giả đông, kỳ vọng cao, đối thủ giỏi hơn."},"25":{"ans":["A"],"sents":["s30"],"note":"Đoạn E nêu mức độ lo âu phụ thuộc vào sự cân bằng giữa đòi hỏi và nguồn lực."},"26":{"ans":["E"],"sents":["s32"],"note":"Đoạn E chỉ rõ lo âu lặp lại làm tăng nguy cơ bệnh tim và trầm cảm."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_01_p09","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

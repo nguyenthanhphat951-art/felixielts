@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeconds":1200,"topPill":"File 02 · Practice 15 · Q27–40","kicker":"02. Travel, Tourism & Exploration (Du lịch & Thám hiểm) · Practice 15 · Questions 27–40 · Đáp án chờ cập nhật","title":"How to clean a beach","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Oil spills such as the disaster in the Gulf of Mexico serve to remind us of the potential dangers of various commercial activities for our fragile oceanic environments"}]},{"label":"","sentences":[{"id":"s2","text":"After the oil tanker Prestige spilt her cargo just off north-west Spain in November 2002, the beautiful beaches of the Galician coastline were covered by a metre-deep mixture of oil and seawater."},{"id":"s3","text":"The Prestige was only one incident in a long series of accidents involving oil tankers."},{"id":"s4","text":"But while each new incident, including that of the Prestige, brings environmental destruction and financial loss, it also improves our understanding of how to deal with oil spills."},{"id":"s5","text":"This knowledge is hard-won, as people have often learned from mistakes made in dealing with oil spills."},{"id":"s6","text":"Aggressive clean-ups have sometimes caused more damage than the oil."},{"id":"s7","text":"But such difficulties apart, a rough consensus on how to deal with the issues involved in clearing up oil spills has begun to emerge."}]},{"label":"","sentences":[{"id":"s8","text":"Oil is much less damaging at sea than on shore, so the best option is to skim the spilled oil off the surface of the water using specially equipped ships."},{"id":"s9","text":"A series of wooden booms floating on the surface of the water can also be used to protect the coastline."},{"id":"s10","text":"But the sea around the Prestige was too rough for the former, and much of the coast too exposed for booms to work, so there was little that could be done except watch the oil wash up onto the beaches."}]},{"label":"","sentences":[{"id":"s11","text":"When oil arrives onshore, the question becomes how best to save affected plants and animals, while minimizing damage to the surrounding ecosystem, without running up a huge bill."},{"id":"s12","text":"In large spills, leaving nature to do the job is a bad idea."},{"id":"s13","text":"Even the oiliest shore will return to normal, but without human intervention this can take many years."},{"id":"s14","text":"In the case of the Prestige, both the volume of oil spilt and the wildlife, fishing and tourist value of the Galician coast demanded action by specialists."}]},{"label":"","sentences":[{"id":"s15","text":"To decide what to do, specialists combined their own professional experience with local knowledge in an assessment process known as ‘net environmental benefit analysis’."},{"id":"s16","text":"Mate is a thief."},{"id":"s17","text":"Factors taken into account include possible environmental destruction, such as damage to an oiled beach which is home to a breeding colony of seals or seabirds."},{"id":"s18","text":"Less immediate socio-economic repercussions also come into play: local people may rely on shellfish beds, for example, or an affected beach could be a tourist destination."},{"id":"s19","text":"And such practical realities as the cost incurred by a particular clean-up option and how easy it will be to implement are also assessed."}]},{"label":"","sentences":[{"id":"s20","text":"Every intensive clean-up option has its drawbacks."},{"id":"s21","text":"When oil from the Exxon Valdez polluted the Alaskan shoreline in 1989, hot water applied under high pressure was used to scrub the beaches."},{"id":"s22","text":"But the parts of the shoreline that got this treatment recovered more slowly than those that did not."},{"id":"s23","text":"In Spain, this technique has so far been used only on man-made structures such as harbour walls."}]},{"label":"","sentences":[{"id":"s24","text":"Other methods have been even more aggressive than this."},{"id":"s25","text":"When the Torrey Canyon ran aground off the south coast of England in March 1967, oiled beaches were treated with 10,000 tonnes of chemical sprays."},{"id":"s26","text":"These turned out to be more toxic than the oil: many seashore invertebrates died, and the nutrients in the dispersants caused an explosion of seaweed growth."}]},{"label":"","sentences":[{"id":"s27","text":"In Galicia, local people wanted heavy machinery to come in and remove large quantities of oil quickly."},{"id":"s28","text":"But this has its own environmental cost."},{"id":"s29","text":"There were no tracks to the worst-affected beaches and it was feared that building them would harm the surrounding landscape."},{"id":"s30","text":"Mate is a thief."},{"id":"s31","text":"But in one of the areas affected, oil on the surface of the beaches was likely to be washed into the pipe that supplied water to a large fish farm."},{"id":"s32","text":"In the end, the desire to safeguard the farm tipped the balance in favour of building tracks for bulldozers and earthmovers, which scooped up the oil from the beach."},{"id":"s33","text":"Such equipment was not used in all areas affected by the Prestige spill, however."},{"id":"s34","text":"Salt-marshes and estuaries are such delicate terrain that almost any activity does more damage than the oil."}]},{"label":"","sentences":[{"id":"s35","text":"After the Amoco Cadiz disaster in 1978, when nearly a quarter of a million tonnes of oil were spilt off the coast of north-western France, heavy equipment was sent in to some polluted salt-marshes, where it scraped up the top half-metre of sediment."},{"id":"s36","text":"Twelve years later, these areas had still not recovered, whereas the oiled marshes that went uncleaned seemed in good shape."}]},{"label":"","sentences":[{"id":"s37","text":"After a short period of time, the Prestige spill moved from the emergency phase—high profile, high pressure—to a long-term painstaking project."},{"id":"s38","text":"Cleaning the beaches, for example, was a huge task."},{"id":"s39","text":"Mate is a thief."},{"id":"s40","text":"At Carnota, one of the most heavily affected areas of Galicia, dozens of volunteers and soldiers worked their way along six kilometres of sand on hands and knees, scraping up the small lumps of solidified oil."},{"id":"s41","text":"At other beaches nearby, people sifted the sand and combed seaside plants by hand to remove the oil and stop it becoming buried."}]},{"label":"","sentences":[{"id":"s42","text":"Once workers there had done all they could, stubborn patches still remained on rocks and in crevices."},{"id":"s43","text":"A possibility was to move oily rocks down the beach into the surf since this accelerates the natural cleaning process, as can ‘flushing’—i.e. pumping seawater over the shore and sifting the oil out of the run-off."},{"id":"s44","text":"But as the coastline became cleaner, the clean-up started to cost more for progressively less reward and more environmental damage."},{"id":"s45","text":"The Galicians were then faced with perhaps their most difficult decision: when to stop."},{"id":"s46","text":"As with most such operations, this decision is usually taken by local politicians rather than by environmentalists."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"ynng","title":"Questions 27–31","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":27,"text":"In the case of the Prestige, financial loss was avoided."},{"q":28,"text":"The ideal solution to oil spills at sea is to stop the oil from reaching the shore."},{"q":29,"text":"Wooden booms have to be put in place immediately in order to be effective."},{"q":30,"text":"More action could have been taken to prevent oil from the Prestige reaching the Galician shoreline."},{"q":31,"text":"In environmental incidents, it is considered more important to protect wild animals than plants."}]},{"type":"rich_completion","title":"Questions 32–36","instructionsHtml":"Complete the summary below.<br/>Write <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Net environmental benefit analysis","isHeading":true},{"text":"In this process, decisions about environmental incidents are made by specialists, drawing on both their expertise and {{Q32}} The factors that are considered include destruction of the environment, more long-term {{Q33}} aspects such as the effect on tourism, and a practical matter that may be linked to the {{Q34}} of various clean-up methods.","isHeading":false},{"text":"Several types of intensive clean-up methods have been used in different parts of the world. These include the use of high-pressure {{Q35}} in Alaska and of {{Q36}} in England, as well as the employment of heavy machinery in France.","isHeading":false}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct answer.","items":[{"q":37,"text":"Heavy machinery was used in one part of Galicia Ato improve the appearance of the landscape.","opts":[{"k":"B","t":"to purify domestic water supplies."},{"k":"C","t":"to allow access to agricultural areas."},{"k":"D","t":"to protect the local farming industry."}]},{"q":38,"text":"The main lesson learned from the Amoco Cadiz disaster was that in environmentally sensitive areas A attempts to clean up oil may prevent effective recovery.","opts":[{"k":"B","t":"more than twenty years is needed for the land to recover."},{"k":"C","t":"thorough treatment is needed if areas are to recover."},{"k":"D","t":"every trace of sediment must be removed for a full recovery."}]},{"q":39,"text":"The writer says that at Camota and similar beaches nearby A some areas have been completely cleared of oil traces.","opts":[{"k":"B","t":"sea water can be used to remove patches of oil on the rocks."},{"k":"C","t":"the large pieces of rock have to be cleaned using machinery."},{"k":"D","t":"only highly skilled people can help in the cleaning operation."}]},{"q":40,"text":"Which of the following best summarizes the views put forward by the writer in this passage?","opts":[{"k":"A","t":"It would be preferable to prevent oil spills from happening in the first place."},{"k":"B","t":"There is no single or complete solution to the problem of oil spills."},{"k":"C","t":"The main factor preventing the effective clearing of oil spills is lack of funding."},{"k":"D","t":"Environmental considerations should be a low priority when coping with oil spills."}]}]}],"answerKey":{"27":{"ans":["NO"],"sents":["s4"],"note":"Vụ tràn dầu Prestige gây ra cả thiệt hại môi trường lẫn tổn thất tài chính."},"28":{"ans":["YES"],"sents":["s8","s9"],"note":"Dầu ít gây hại hơn khi ở ngoài biển nên cách tốt nhất là chặn không cho dạt vào bờ."},"29":{"ans":["NOT GIVEN"],"sents":["s9","s10"],"note":"Bài không đề cập phao gỗ phải được đặt ngay lập tức mới có hiệu quả."},"30":{"ans":["NO"],"sents":["s10"],"note":"Biển động mạnh và bờ biển quá thoáng nên hầu như không thể làm gì khác."},"31":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài nhắc cả thực vật lẫn động vật mà không xếp hạng ưu tiên bên nào hơn."},"32":{"ans":["local knowledge"],"sents":["s15"],"note":"Chuyên gia kết hợp kinh nghiệm chuyên môn với kiến thức địa phương (local knowledge)."},"33":{"ans":["socio-economic"],"sents":["s18"],"note":"Các yếu tố ít trước mắt hơn thuộc khía cạnh kinh tế - xã hội (socio-economic) như du lịch."},"34":{"ans":["cost"],"sents":["s19"],"note":"Thực tế cần cân nhắc còn có chi phí (cost) của từng phương án dọn dẹp."},"35":{"ans":["hot water"],"sents":["s21"],"note":"Tại Alaska, người ta dùng nước nóng (hot water) áp suất cao để cọ rửa bãi biển."},"36":{"ans":["chemical sprays"],"sents":["s25"],"note":"Tại Anh, 10.000 tấn hóa chất dạng phun (chemical sprays) đã được dùng."},"37":{"ans":["D"],"sents":["s31","s32"],"note":"Máy móc hạng nặng được dùng ở Galicia để bảo vệ một trang trại nuôi cá địa phương."},"38":{"ans":["A"],"sents":["s35","s36"],"note":"Ở vùng nhạy cảm, nỗ lực dọn dẹp có thể cản trở quá trình tự phục hồi tự nhiên."},"39":{"ans":["B"],"sents":["s43"],"note":"Bơm nước biển qua bờ đá giúp đẩy nhanh việc rửa sạch các mảng dầu bám."},"40":{"ans":["B"],"sents":["s7","s20","s44","s45"],"note":"Tác giả cho thấy không có một giải pháp duy nhất hay hoàn hảo nào cho sự cố tràn dầu."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":false,"timerSeconds":1200,"topPill":"File 02 · Practice 15 · Q27–40","kicker":"02. Travel, Tourism & Exploration (Du lịch & Thám hiểm) · Practice 15 · Questions 27–40","title":"How to clean a beach","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Oil spills such as the disaster in the Gulf of Mexico serve to remind us of the potential dangers of various commercial activities for our fragile oceanic environments"}]},{"label":"","sentences":[{"id":"s2","text":"After the oil tanker Prestige spilt her cargo just off north-west Spain in November 2002, the beautiful beaches of the Galician coastline were covered by a metre-deep mixture of oil and seawater."},{"id":"s3","text":"The Prestige was only one incident in a long series of accidents involving oil tankers."},{"id":"s4","text":"But while each new incident, including that of the Prestige, brings environmental destruction and financial loss, it also improves our understanding of how to deal with oil spills."},{"id":"s5","text":"This knowledge is hard-won, as people have often learned from mistakes made in dealing with oil spills."},{"id":"s6","text":"Aggressive clean-ups have sometimes caused more damage than the oil."},{"id":"s7","text":"But such difficulties apart, a rough consensus on how to deal with the issues involved in clearing up oil spills has begun to emerge."}]},{"label":"","sentences":[{"id":"s8","text":"Oil is much less damaging at sea than on shore, so the best option is to skim the spilled oil off the surface of the water using specially equipped ships."},{"id":"s9","text":"A series of wooden booms floating on the surface of the water can also be used to protect the coastline."},{"id":"s10","text":"But the sea around the Prestige was too rough for the former, and much of the coast too exposed for booms to work, so there was little that could be done except watch the oil wash up onto the beaches."}]},{"label":"","sentences":[{"id":"s11","text":"When oil arrives onshore, the question becomes how best to save affected plants and animals, while minimizing damage to the surrounding ecosystem, without running up a huge bill."},{"id":"s12","text":"In large spills, leaving nature to do the job is a bad idea."},{"id":"s13","text":"Even the oiliest shore will return to normal, but without human intervention this can take many years."},{"id":"s14","text":"In the case of the Prestige, both the volume of oil spilt and the wildlife, fishing and tourist value of the Galician coast demanded action by specialists."}]},{"label":"","sentences":[{"id":"s15","text":"To decide what to do, specialists combined their own professional experience with local knowledge in an assessment process known as ‘net environmental benefit analysis’."},{"id":"s16","text":"Mate is a thief."},{"id":"s17","text":"Factors taken into account include possible environmental destruction, such as damage to an oiled beach which is home to a breeding colony of seals or seabirds."},{"id":"s18","text":"Less immediate socio-economic repercussions also come into play: local people may rely on shellfish beds, for example, or an affected beach could be a tourist destination."},{"id":"s19","text":"And such practical realities as the cost incurred by a particular clean-up option and how easy it will be to implement are also assessed."}]},{"label":"","sentences":[{"id":"s20","text":"Every intensive clean-up option has its drawbacks."},{"id":"s21","text":"When oil from the Exxon Valdez polluted the Alaskan shoreline in 1989, hot water applied under high pressure was used to scrub the beaches."},{"id":"s22","text":"But the parts of the shoreline that got this treatment recovered more slowly than those that did not."},{"id":"s23","text":"In Spain, this technique has so far been used only on man-made structures such as harbour walls."}]},{"label":"","sentences":[{"id":"s24","text":"Other methods have been even more aggressive than this."},{"id":"s25","text":"When the Torrey Canyon ran aground off the south coast of England in March 1967, oiled beaches were treated with 10,000 tonnes of chemical sprays."},{"id":"s26","text":"These turned out to be more toxic than the oil: many seashore invertebrates died, and the nutrients in the dispersants caused an explosion of seaweed growth."}]},{"label":"","sentences":[{"id":"s27","text":"In Galicia, local people wanted heavy machinery to come in and remove large quantities of oil quickly."},{"id":"s28","text":"But this has its own environmental cost."},{"id":"s29","text":"There were no tracks to the worst-affected beaches and it was feared that building them would harm the surrounding landscape."},{"id":"s30","text":"Mate is a thief."},{"id":"s31","text":"But in one of the areas affected, oil on the surface of the beaches was likely to be washed into the pipe that supplied water to a large fish farm."},{"id":"s32","text":"In the end, the desire to safeguard the farm tipped the balance in favour of building tracks for bulldozers and earthmovers, which scooped up the oil from the beach."},{"id":"s33","text":"Such equipment was not used in all areas affected by the Prestige spill, however."},{"id":"s34","text":"Salt-marshes and estuaries are such delicate terrain that almost any activity does more damage than the oil."}]},{"label":"","sentences":[{"id":"s35","text":"After the Amoco Cadiz disaster in 1978, when nearly a quarter of a million tonnes of oil were spilt off the coast of north-western France, heavy equipment was sent in to some polluted salt-marshes, where it scraped up the top half-metre of sediment."},{"id":"s36","text":"Twelve years later, these areas had still not recovered, whereas the oiled marshes that went uncleaned seemed in good shape."}]},{"label":"","sentences":[{"id":"s37","text":"After a short period of time, the Prestige spill moved from the emergency phase—high profile, high pressure—to a long-term painstaking project."},{"id":"s38","text":"Cleaning the beaches, for example, was a huge task."},{"id":"s39","text":"Mate is a thief."},{"id":"s40","text":"At Carnota, one of the most heavily affected areas of Galicia, dozens of volunteers and soldiers worked their way along six kilometres of sand on hands and knees, scraping up the small lumps of solidified oil."},{"id":"s41","text":"At other beaches nearby, people sifted the sand and combed seaside plants by hand to remove the oil and stop it becoming buried."}]},{"label":"","sentences":[{"id":"s42","text":"Once workers there had done all they could, stubborn patches still remained on rocks and in crevices."},{"id":"s43","text":"A possibility was to move oily rocks down the beach into the surf since this accelerates the natural cleaning process, as can ‘flushing’—i.e. pumping seawater over the shore and sifting the oil out of the run-off."},{"id":"s44","text":"But as the coastline became cleaner, the clean-up started to cost more for progressively less reward and more environmental damage."},{"id":"s45","text":"The Galicians were then faced with perhaps their most difficult decision: when to stop."},{"id":"s46","text":"As with most such operations, this decision is usually taken by local politicians rather than by environmentalists."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"ynng","title":"Questions 27–31","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":27,"text":"In the case of the Prestige, financial loss was avoided."},{"q":28,"text":"The ideal solution to oil spills at sea is to stop the oil from reaching the shore."},{"q":29,"text":"Wooden booms have to be put in place immediately in order to be effective."},{"q":30,"text":"More action could have been taken to prevent oil from the Prestige reaching the Galician shoreline."},{"q":31,"text":"In environmental incidents, it is considered more important to protect wild animals than plants."}]},{"type":"rich_completion","title":"Questions 32–36","instructionsHtml":"Complete the summary below.<br/>Write <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Net environmental benefit analysis","isHeading":true},{"text":"In this process, decisions about environmental incidents are made by specialists, drawing on both their expertise and {{Q32}} The factors that are considered include destruction of the environment, more long-term {{Q33}} aspects such as the effect on tourism, and a practical matter that may be linked to the {{Q34}} of various clean-up methods.","isHeading":false},{"text":"Several types of intensive clean-up methods have been used in different parts of the world. These include the use of high-pressure {{Q35}} in Alaska and of {{Q36}} in England, as well as the employment of heavy machinery in France.","isHeading":false}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct answer.","items":[{"q":37,"text":"Heavy machinery was used in one part of Galicia","opts":[{"k":"A","t":"to improve the appearance of the landscape."},{"k":"B","t":"to purify domestic water supplies."},{"k":"C","t":"to allow access to agricultural areas."},{"k":"D","t":"to protect the local farming industry."}]},{"q":38,"text":"The main lesson learned from the Amoco Cadiz disaster was that in environmentally sensitive areas","opts":[{"k":"A","t":"attempts to clean up oil may prevent effective recovery."},{"k":"B","t":"more than twenty years is needed for the land to recover."},{"k":"C","t":"thorough treatment is needed if areas are to recover."},{"k":"D","t":"every trace of sediment must be removed for a full recovery."}]},{"q":39,"text":"The writer says that at Camota and similar beaches nearby","opts":[{"k":"A","t":"some areas have been completely cleared of oil traces."},{"k":"B","t":"sea water can be used to remove patches of oil on the rocks."},{"k":"C","t":"the large pieces of rock have to be cleaned using machinery."},{"k":"D","t":"only highly skilled people can help in the cleaning operation."}]},{"q":40,"text":"Which of the following best summarizes the views put forward by the writer in this passage?","opts":[{"k":"A","t":"It would be preferable to prevent oil spills from happening in the first place."},{"k":"B","t":"There is no single or complete solution to the problem of oil spills."},{"k":"C","t":"The main factor preventing the effective clearing of oil spills is lack of funding."},{"k":"D","t":"Environmental considerations should be a low priority when coping with oil spills."}]}]}],"answerKey":{"27":{"ans":["NO"],"sents":["s4"],"note":"Vụ tràn dầu Prestige gây ra cả thiệt hại môi trường lẫn tổn thất tài chính."},"28":{"ans":["YES"],"sents":["s8","s9"],"note":"Dầu ít gây hại hơn khi ở ngoài biển nên cách tốt nhất là chặn không cho dạt vào bờ."},"29":{"ans":["NOT GIVEN"],"sents":["s9","s10"],"note":"Bài không đề cập phao gỗ phải được đặt ngay lập tức mới có hiệu quả."},"30":{"ans":["NO"],"sents":["s10"],"note":"Biển động mạnh và bờ biển quá thoáng nên hầu như không thể làm gì khác."},"31":{"ans":["NOT GIVEN"],"sents":["s11"],"note":"Bài nhắc cả thực vật lẫn động vật mà không xếp hạng ưu tiên bên nào hơn."},"32":{"ans":["local knowledge"],"sents":["s15"],"note":"Chuyên gia kết hợp kinh nghiệm chuyên môn với kiến thức địa phương (local knowledge)."},"33":{"ans":["socio-economic"],"sents":["s18"],"note":"Các yếu tố ít trước mắt hơn thuộc khía cạnh kinh tế - xã hội (socio-economic) như du lịch."},"34":{"ans":["cost"],"sents":["s19"],"note":"Thực tế cần cân nhắc còn có chi phí (cost) của từng phương án dọn dẹp."},"35":{"ans":["hot water"],"sents":["s21"],"note":"Tại Alaska, người ta dùng nước nóng (hot water) áp suất cao để cọ rửa bãi biển."},"36":{"ans":["chemical sprays"],"sents":["s25"],"note":"Tại Anh, 10.000 tấn hóa chất dạng phun (chemical sprays) đã được dùng."},"37":{"ans":["D"],"sents":["s31","s32"],"note":"Máy móc hạng nặng được dùng ở Galicia để bảo vệ một trang trại nuôi cá địa phương."},"38":{"ans":["A"],"sents":["s35","s36"],"note":"Ở vùng nhạy cảm, nỗ lực dọn dẹp có thể cản trở quá trình tự phục hồi tự nhiên."},"39":{"ans":["B"],"sents":["s43"],"note":"Bơm nước biển qua bờ đá giúp đẩy nhanh việc rửa sạch các mảng dầu bám."},"40":{"ans":["B"],"sents":["s7","s20","s44","s45"],"note":"Tác giả cho thấy không có một giải pháp duy nhất hay hoàn hảo nào cho sự cố tràn dầu."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_02_p15","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

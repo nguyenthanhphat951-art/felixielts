@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeconds":1200,"topPill":"File 13 · Practice 2 · Q1–13","kicker":"13. Transport, Bridges & Infrastructure (Giao thông, Cầu đường & Hạ tầng) · Practice 2 · Questions 1–13 · Đáp án chờ cập nhật","title":"Answers Underground","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Burying greenhouse gases to slow global warming"}]},{"label":"","sentences":[{"id":"s2","text":"A."}]},{"label":"","sentences":[{"id":"s3","text":"One way to slow global warming is to take the greenhouse gases that cause it and bury them."},{"id":"s4","text":"That is the idea behind projects now under way to capture emissions from power plants and factories and force them underground or deep into the ocean."},{"id":"s5","text":"There, proponents argue, they could be trapped for thousands of years."}]},{"label":"","sentences":[{"id":"s6","text":"B."}]},{"label":"","sentences":[{"id":"s7","text":"This concept, known as carbon sequestration, is already being used by oil companies to improve the efficiency of oil wells, and now engineers have begun exploring ways to capture carbon dioxide emissions from power plants to reduce their impact on the environment."},{"id":"s8","text":"At a recent conference, delegates from fourteen industrialised and developing countries agreed to engage in cooperative research into capturing and storing carbon dioxide."}]},{"label":"","sentences":[{"id":"s9","text":"C."}]},{"label":"","sentences":[{"id":"s10","text":"The goal is to stabilise emissions of greenhouse gases that trap heat in the atmosphere."},{"id":"s11","text":"Over the past century, airborne carbon dioxide concentrations have risen by nearly a third, according to Scott Klara, sequestration manager at the US National Energy Technology Laboratory."},{"id":"s12","text":"Unless emissions are slashed by two thirds worldwide, the Intergovernmental Panel on Climate Change predicts that concentrations will rise to double the levels of the early 1700s, before the Industrial Revolution."},{"id":"s13","text":"These increased levels of carbon-based compounds in the atmosphere are believed to be the cause of rising temperatures and sea levels around the world."},{"id":"s14","text":"Ignoring the problem is therefore not an option."}]},{"label":"","sentences":[{"id":"s15","text":"D."}]},{"label":"","sentences":[{"id":"s16","text":"Limiting emissions, however, is not an easy undertaking since increased energy consumption is a key to economic growth."},{"id":"s17","text":"Two thirds of the world's power-generating capacity, expected to come into use by 2030, has not been constructed yet, according to the International Energy Agency."},{"id":"s18","text":"The developing world will be particularly important."},{"id":"s19","text":"China and India alone are expected to account for two thirds of the global increase in coal usage over the next fifteen years."}]},{"label":"","sentences":[{"id":"s20","text":"E."}]},{"label":"","sentences":[{"id":"s21","text":"Solutions are being sought."},{"id":"s22","text":"Work is being undertaken with alternatives to fossil fuels such as wind and solar energy, but it will be a long time before these alternative sources play a major role in fulfilling the world's energy needs."},{"id":"s23","text":"Geophysicist Klaus Lackner points out that around 85% of the world's energy is derived from fossil fuels, the cheapest and most plentiful energy source available, and the developing world in particular is unlikely to give them up."},{"id":"s24","text":"That is why many scientists support sequestration."}]},{"label":"","sentences":[{"id":"s25","text":"F."}]},{"label":"","sentences":[{"id":"s26","text":"However, several problems must be resolved before sequestration plays a key role in a low-carbon future."},{"id":"s27","text":"One is the cost of capturing carbon dioxide."},{"id":"s28","text":"A second is storing the gas safely once it's been captured."},{"id":"s29","text":"Today, it costs about US$50 to extract and store a tonne of carbon dioxide from a power plant, which raises the cost of producing electricity by 30–80%."},{"id":"s30","text":"Lackner argues that it is too expensive to adapt existing plants to capture carbon dioxide."},{"id":"s31","text":"Instead, he recommends that carbon-capturing capacity be built into future plants."},{"id":"s32","text":"Economic incentives are needed to encourage companies to identify low-cost carbon-sequestration solutions."},{"id":"s33","text":"A government-supported program in the US has enabled some factories to partially capture carbon emissions, which they then sell for various uses, including carbonating soft drinks."},{"id":"s34","text":"However, there are no power plants ready for full carbon capture."}]},{"label":"","sentences":[{"id":"s35","text":"G."}]},{"label":"","sentences":[{"id":"s36","text":"Once the carbon has been captured it must be stored."},{"id":"s37","text":"Natural carbon sinks, such as forests and wetlands, can remove some carbon dioxide from the atmosphere, but not nearly enough."},{"id":"s38","text":"Carbon dioxide could be pumped to the bottom of the ocean, where the pressure would keep it pinned to the seabed in liquid form for decades, but that has serious long-term environmental risks."},{"id":"s39","text":"David Hawkins, from the Natural Resources Defense Council in Washington, warns that the carbon dioxide could radically alter the chemical balance in the ocean, with potentially harmful consequences for marine life."},{"id":"s40","text":"Others worry that the carbon dioxide could escape back into the atmosphere."}]},{"label":"","sentences":[{"id":"s41","text":"H–I."}]},{"label":"","sentences":[{"id":"s42","text":"A few promising attempts at underground carbon sequestration are currently under way."},{"id":"s43","text":"In western Canada, an oil company is pumping liquefied carbon dioxide into oil wells to force more oil to the surface and boost recovery by 10–15%."},{"id":"s44","text":"The company gets the carbon dioxide via a pipeline from North Dakota in the US, where the gas is captured from a synthetic-fuel plant."},{"id":"s45","text":"In another instance in the North Sea, a Norwegian energy firm is injecting carbon dioxide waste from its natural-gas operations into a saline aquifer 1,000 metres beneath the ocean floor."}]},{"label":"","sentences":[{"id":"s46","text":"Clearly, storing large amounts of gas underground raises environmental fears."},{"id":"s47","text":"Environmentalists argue that more research is needed on potential storage sites, such as oil and gas reservoirs and coal seams unsuitable for mining, to ensure that they offer long-term solutions."},{"id":"s48","text":"The World Wide Fund for Nature Australia has argued that the primary risk of underground storage is that dangerously large volumes of carbon dioxide might escape and people become asphyxiated."}]},{"label":"","sentences":[{"id":"s49","text":"Little progress in slashing global greenhouse gases can be achieved without involving developing countries, but for now carbon sequestration is not their priority because of the increased costs this would add to energy production."},{"id":"s50","text":"Hawkins argues that, to encourage developing nations to use sequestration, developed nations will have to provide assistance."},{"id":"s51","text":"He suggests a multilateral initiative in which developed nations, perhaps by purchasing carbon credits from poorer countries, finance the difference between the cost of a regular coal-fired power plant and one that captures carbon emissions."},{"id":"s52","text":"That is, the rich – who will remain the world's biggest polluters for years to come – would buy the right to emit carbon from the poor, who would use the proceeds to build better plants."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"matching_matrix","title":"Questions 1–6","instructionsHtml":"Look at the following issues (Questions 1–6) and the list of people and organisations below.<br/>Match each issue with the correct person or organisation, A–F.<br/>Write the correct letter, A–F, in boxes 1–6 on your answer sheet.<br/><strong>NB</strong>: You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F"],"items":[{"q":1,"text":"The cost implications of fitting plants with the necessary equipment."},{"q":2,"text":"The effects sequestration could have on sea creatures."},{"q":3,"text":"The reasons why products such as oil and gas continue to be popular energy sources."},{"q":4,"text":"The need for industrialised countries to give aid to less wealthy countries."},{"q":5,"text":"The significant increase in carbon dioxide concentrations in the air over the last 100 years."},{"q":6,"text":"The potential for sequestration to harm human life."}]},{"type":"matching_matrix","title":"Questions 7–9","instructionsHtml":"Reading Passage 1 has ten paragraphs, A–J.<br/>Which paragraph contains the following information?","colHeader":"Information","letters":["A","B","C","D","E","F","G","H","I","J"],"items":[{"q":7,"text":"Examples of sequestration already in use in several parts of the world"},{"q":8,"text":"An example of putting carbon dioxide emissions to use in the food and beverage industry"},{"q":9,"text":"Current examples of the environmental harm attributed to carbon dioxide in the air"}]},{"type":"tfng","title":"Questions 10–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>Write <strong>TRUE</strong>, <strong>FALSE</strong> or <strong>NOT GIVEN</strong> in boxes 10–13 on your answer sheet.","items":[{"q":10,"text":"Both developing and developed nations have decided to investigate carbon dioxide sequestration."},{"q":11,"text":"A growing economy will use more power."},{"q":12,"text":"Capturing carbon dioxide has become financially attractive."},{"q":13,"text":"More forests need to be planted to improve the atmosphere."}]}],"answerKey":{"1":{"ans":["D"],"sents":["s30"],"note":"Klaus Lackner cho rằng việc cải tạo các nhà máy hiện có để thu giữ CO2 quá tốn kém."},"2":{"ans":["E"],"sents":["s39"],"note":"David Hawkins cảnh báo CO2 có thể làm thay đổi cân bằng hóa học đại dương và gây hại cho sinh vật biển."},"3":{"ans":["D"],"sents":["s23"],"note":"Klaus Lackner chỉ ra nhiên liệu hóa thạch rẻ và dồi dào nhất nên vẫn chiếm khoảng 85% năng lượng thế giới."},"4":{"ans":["E"],"sents":["s50"],"note":"David Hawkins lập luận các nước phát triển cần hỗ trợ tài chính để khuyến khích nước đang phát triển áp dụng công nghệ này."},"5":{"ans":["A"],"sents":["s11"],"note":"Theo Scott Klara, nồng độ CO2 trong không khí đã tăng gần một phần ba trong thế kỷ qua."},"6":{"ans":["F"],"sents":["s48"],"note":"WWF Australia nêu rủi ro lớn là khí CO2 có thể thoát ra khiến con người bị ngạt thở."},"7":{"ans":["H"],"sents":["s42","s43","s44","s45"],"note":"Đoạn H nêu các ví dụ thực tế ở tây Canada, North Dakota (Mỹ) và Biển Bắc."},"8":{"ans":["F"],"sents":["s33"],"note":"Đoạn F nêu ví dụ bán khí CO2 thu giữ được để tạo ga cho nước ngọt."},"9":{"ans":["C"],"sents":["s13"],"note":"Đoạn C đề cập nhiệt độ và mực nước biển dâng do nồng độ hợp chất carbon trong khí quyển tăng."},"10":{"ans":["TRUE"],"sents":["s8"],"note":"Đại diện từ 14 nước công nghiệp hóa và đang phát triển đã đồng ý hợp tác nghiên cứu thu giữ và lưu trữ CO2."},"11":{"ans":["TRUE"],"sents":["s16"],"note":"Đoạn D khẳng định tiêu thụ năng lượng tăng là yếu tố then chốt cho tăng trưởng kinh tế."},"12":{"ans":["FALSE"],"sents":["s29","s30"],"note":"Chi phí thu giữ làm giá điện tăng 30–80% và bị đánh giá là quá đắt, không hấp dẫn về tài chính."},"13":{"ans":["NOT GIVEN"],"sents":["s37"],"note":"Bài chỉ nói rừng hấp thụ được một phần CO2 chưa đủ, không đề cập việc cần trồng thêm rừng."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":false,"timerSeconds":1200,"topPill":"File 13 · Practice 2 · Q1–13","kicker":"13. Transport, Bridges & Infrastructure (Giao thông, Cầu đường & Hạ tầng) · Practice 2 · Questions 1–13","title":"Answers Underground","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Burying greenhouse gases to slow global warming"}]},{"label":"A","sentences":[{"id":"s3","text":"One way to slow global warming is to take the greenhouse gases that cause it and bury them."},{"id":"s4","text":"That is the idea behind projects now under way to capture emissions from power plants and factories and force them underground or deep into the ocean."},{"id":"s5","text":"There, proponents argue, they could be trapped for thousands of years."}]},{"label":"B","sentences":[{"id":"s7","text":"This concept, known as carbon sequestration, is already being used by oil companies to improve the efficiency of oil wells, and now engineers have begun exploring ways to capture carbon dioxide emissions from power plants to reduce their impact on the environment."},{"id":"s8","text":"At a recent conference, delegates from fourteen industrialised and developing countries agreed to engage in cooperative research into capturing and storing carbon dioxide."}]},{"label":"C","sentences":[{"id":"s10","text":"The goal is to stabilise emissions of greenhouse gases that trap heat in the atmosphere."},{"id":"s11","text":"Over the past century, airborne carbon dioxide concentrations have risen by nearly a third, according to Scott Klara, sequestration manager at the US National Energy Technology Laboratory."},{"id":"s12","text":"Unless emissions are slashed by two thirds worldwide, the Intergovernmental Panel on Climate Change predicts that concentrations will rise to double the levels of the early 1700s, before the Industrial Revolution."},{"id":"s13","text":"These increased levels of carbon-based compounds in the atmosphere are believed to be the cause of rising temperatures and sea levels around the world."},{"id":"s14","text":"Ignoring the problem is therefore not an option."}]},{"label":"D","sentences":[{"id":"s16","text":"Limiting emissions, however, is not an easy undertaking since increased energy consumption is a key to economic growth."},{"id":"s17","text":"Two thirds of the world's power-generating capacity, expected to come into use by 2030, has not been constructed yet, according to the International Energy Agency."},{"id":"s18","text":"The developing world will be particularly important."},{"id":"s19","text":"China and India alone are expected to account for two thirds of the global increase in coal usage over the next fifteen years."}]},{"label":"E","sentences":[{"id":"s21","text":"Solutions are being sought."},{"id":"s22","text":"Work is being undertaken with alternatives to fossil fuels such as wind and solar energy, but it will be a long time before these alternative sources play a major role in fulfilling the world's energy needs."},{"id":"s23","text":"Geophysicist Klaus Lackner points out that around 85% of the world's energy is derived from fossil fuels, the cheapest and most plentiful energy source available, and the developing world in particular is unlikely to give them up."},{"id":"s24","text":"That is why many scientists support sequestration."}]},{"label":"F","sentences":[{"id":"s26","text":"However, several problems must be resolved before sequestration plays a key role in a low-carbon future."},{"id":"s27","text":"One is the cost of capturing carbon dioxide."},{"id":"s28","text":"A second is storing the gas safely once it's been captured."},{"id":"s29","text":"Today, it costs about US$50 to extract and store a tonne of carbon dioxide from a power plant, which raises the cost of producing electricity by 30–80%."},{"id":"s30","text":"Lackner argues that it is too expensive to adapt existing plants to capture carbon dioxide."},{"id":"s31","text":"Instead, he recommends that carbon-capturing capacity be built into future plants."},{"id":"s32","text":"Economic incentives are needed to encourage companies to identify low-cost carbon-sequestration solutions."},{"id":"s33","text":"A government-supported program in the US has enabled some factories to partially capture carbon emissions, which they then sell for various uses, including carbonating soft drinks."},{"id":"s34","text":"However, there are no power plants ready for full carbon capture."}]},{"label":"G","sentences":[{"id":"s36","text":"Once the carbon has been captured it must be stored."},{"id":"s37","text":"Natural carbon sinks, such as forests and wetlands, can remove some carbon dioxide from the atmosphere, but not nearly enough."},{"id":"s38","text":"Carbon dioxide could be pumped to the bottom of the ocean, where the pressure would keep it pinned to the seabed in liquid form for decades, but that has serious long-term environmental risks."},{"id":"s39","text":"David Hawkins, from the Natural Resources Defense Council in Washington, warns that the carbon dioxide could radically alter the chemical balance in the ocean, with potentially harmful consequences for marine life."},{"id":"s40","text":"Others worry that the carbon dioxide could escape back into the atmosphere."}]},{"label":"H–I","sentences":[{"id":"s42","text":"A few promising attempts at underground carbon sequestration are currently under way."},{"id":"s43","text":"In western Canada, an oil company is pumping liquefied carbon dioxide into oil wells to force more oil to the surface and boost recovery by 10–15%."},{"id":"s44","text":"The company gets the carbon dioxide via a pipeline from North Dakota in the US, where the gas is captured from a synthetic-fuel plant."},{"id":"s45","text":"In another instance in the North Sea, a Norwegian energy firm is injecting carbon dioxide waste from its natural-gas operations into a saline aquifer 1,000 metres beneath the ocean floor."}]},{"label":"","sentences":[{"id":"s46","text":"Clearly, storing large amounts of gas underground raises environmental fears."},{"id":"s47","text":"Environmentalists argue that more research is needed on potential storage sites, such as oil and gas reservoirs and coal seams unsuitable for mining, to ensure that they offer long-term solutions."},{"id":"s48","text":"The World Wide Fund for Nature Australia has argued that the primary risk of underground storage is that dangerously large volumes of carbon dioxide might escape and people become asphyxiated."}]},{"label":"","sentences":[{"id":"s49","text":"Little progress in slashing global greenhouse gases can be achieved without involving developing countries, but for now carbon sequestration is not their priority because of the increased costs this would add to energy production."},{"id":"s50","text":"Hawkins argues that, to encourage developing nations to use sequestration, developed nations will have to provide assistance."},{"id":"s51","text":"He suggests a multilateral initiative in which developed nations, perhaps by purchasing carbon credits from poorer countries, finance the difference between the cost of a regular coal-fired power plant and one that captures carbon emissions."},{"id":"s52","text":"That is, the rich – who will remain the world's biggest polluters for years to come – would buy the right to emit carbon from the poor, who would use the proceeds to build better plants."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"matching_matrix","title":"Questions 1–6","instructionsHtml":"Look at the following issues (Questions 1–6) and the list of people and organisations below.<br/>Match each issue with the correct person or organisation, A–F.<br/>Write the correct letter, A–F, in boxes 1–6 on your answer sheet.<br/><strong>NB</strong>: You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F"],"items":[{"q":1,"text":"The cost implications of fitting plants with the necessary equipment."},{"q":2,"text":"The effects sequestration could have on sea creatures."},{"q":3,"text":"The reasons why products such as oil and gas continue to be popular energy sources."},{"q":4,"text":"The need for industrialised countries to give aid to less wealthy countries."},{"q":5,"text":"The significant increase in carbon dioxide concentrations in the air over the last 100 years."},{"q":6,"text":"The potential for sequestration to harm human life."}],"boxTitle":"List of People and Organisations","boxItems":[{"k":"A","t":"Scott Klara"},{"k":"B","t":"Intergovernmental Panel on Climate Change"},{"k":"C","t":"International Energy Agency"},{"k":"D","t":"Klaus Lackner"},{"k":"E","t":"David Hawkins"},{"k":"F","t":"World Wide Fund for Nature Australia"}]},{"type":"matching_matrix","title":"Questions 7–9","instructionsHtml":"Reading Passage 1 has ten paragraphs, A–J.<br/>Which paragraph contains the following information?","colHeader":"Information","letters":["A","B","C","D","E","F","G","H","I","J"],"items":[{"q":7,"text":"Examples of sequestration already in use in several parts of the world"},{"q":8,"text":"An example of putting carbon dioxide emissions to use in the food and beverage industry"},{"q":9,"text":"Current examples of the environmental harm attributed to carbon dioxide in the air"}]},{"type":"tfng","title":"Questions 10–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>Write <strong>TRUE</strong>, <strong>FALSE</strong> or <strong>NOT GIVEN</strong> in boxes 10–13 on your answer sheet.","items":[{"q":10,"text":"Both developing and developed nations have decided to investigate carbon dioxide sequestration."},{"q":11,"text":"A growing economy will use more power."},{"q":12,"text":"Capturing carbon dioxide has become financially attractive."},{"q":13,"text":"More forests need to be planted to improve the atmosphere."}]}],"answerKey":{"1":{"ans":["D"],"sents":["s30"],"note":"Klaus Lackner cho rằng việc cải tạo các nhà máy hiện có để thu giữ CO2 quá tốn kém."},"2":{"ans":["E"],"sents":["s39"],"note":"David Hawkins cảnh báo CO2 có thể làm thay đổi cân bằng hóa học đại dương và gây hại cho sinh vật biển."},"3":{"ans":["D"],"sents":["s23"],"note":"Klaus Lackner chỉ ra nhiên liệu hóa thạch rẻ và dồi dào nhất nên vẫn chiếm khoảng 85% năng lượng thế giới."},"4":{"ans":["E"],"sents":["s50"],"note":"David Hawkins lập luận các nước phát triển cần hỗ trợ tài chính để khuyến khích nước đang phát triển áp dụng công nghệ này."},"5":{"ans":["A"],"sents":["s11"],"note":"Theo Scott Klara, nồng độ CO2 trong không khí đã tăng gần một phần ba trong thế kỷ qua."},"6":{"ans":["F"],"sents":["s48"],"note":"WWF Australia nêu rủi ro lớn là khí CO2 có thể thoát ra khiến con người bị ngạt thở."},"7":{"ans":["H"],"sents":["s42","s43","s44","s45"],"note":"Đoạn H nêu các ví dụ thực tế ở tây Canada, North Dakota (Mỹ) và Biển Bắc."},"8":{"ans":["F"],"sents":["s33"],"note":"Đoạn F nêu ví dụ bán khí CO2 thu giữ được để tạo ga cho nước ngọt."},"9":{"ans":["C"],"sents":["s13"],"note":"Đoạn C đề cập nhiệt độ và mực nước biển dâng do nồng độ hợp chất carbon trong khí quyển tăng."},"10":{"ans":["TRUE"],"sents":["s8"],"note":"Đại diện từ 14 nước công nghiệp hóa và đang phát triển đã đồng ý hợp tác nghiên cứu thu giữ và lưu trữ CO2."},"11":{"ans":["TRUE"],"sents":["s16"],"note":"Đoạn D khẳng định tiêu thụ năng lượng tăng là yếu tố then chốt cho tăng trưởng kinh tế."},"12":{"ans":["FALSE"],"sents":["s29","s30"],"note":"Chi phí thu giữ làm giá điện tăng 30–80% và bị đánh giá là quá đắt, không hấp dẫn về tài chính."},"13":{"ans":["NOT GIVEN"],"sents":["s37"],"note":"Bài chỉ nói rừng hấp thụ được một phần CO2 chưa đủ, không đề cập việc cần trồng thêm rừng."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_13_p02","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

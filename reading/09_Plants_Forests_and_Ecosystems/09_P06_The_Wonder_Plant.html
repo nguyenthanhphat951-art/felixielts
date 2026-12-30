@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeconds":1200,"topPill":"File 09 · Practice 6 · Q1–13","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 6 · Questions 1–13 · Đáp án chờ cập nhật","title":"The Wonder Plant","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"Every year, during the rainy season, the mountain gorillas of central Africa migrate to the lower slopes of the Virunga Mountains to graze on bamboo."},{"id":"s2","text":"For the 650 or so that remain in the wild, it is a vital food source."},{"id":"s3","text":"Without it, says Ian Redmond, chairman of the Ape Alliance, their chances of survival would be reduced significantly."}]},{"label":"","sentences":[{"id":"s4","text":"Gorillas aren’t the only locals keen on bamboo."},{"id":"s5","text":"For the people who live close to the Virungas, it’s a valuable and versatile raw material."},{"id":"s6","text":"But in the past 100 years or so, resources have come under increasing pressure as populations have exploded and large areas of bamboo forest have been cleared to make way for commercial plantations."},{"id":"s7","text":"Sadly, this isn’t an isolated story."},{"id":"s8","text":"All over the world, the ranges of many bamboo species appear to be shrinking, endangering the people and animals that depend upon them."}]},{"label":"B","sentences":[{"id":"s9","text":"Despite bamboo’s importance, we know surprisingly little about it."},{"id":"s10","text":"A recent report published by the UN Environment Programme (UNEP) and the International Network for Bamboo and Rattan (INBAR) has revealed just how profound our ignorance of global bamboo resources is, particularly in relation to conservation."}]},{"label":"","sentences":[{"id":"s11","text":"There are almost 1,600 recognised species of bamboo, but the report concentrated on the 1,200 or so woody varieties distinguished by the strong stems, or “culms”, that most people associate with this versatile plant."},{"id":"s12","text":"Of these, only 38 priority species identified for their commercial value have been the subject of any real scientific research to date."}]},{"label":"","sentences":[{"id":"s13","text":"This problem isn’t confined to bamboo."},{"id":"s14","text":"Compared to the work carried out on animals, the science of assessing the conservation status of plants is still in its infancy."},{"id":"s15","text":"“People have only started looking at this during the past 10–15 years, and only now are they understanding how to go about it systematically,” says Dr Valerie Kapos, one of the report’s authors."}]},{"label":"C","sentences":[{"id":"s16","text":"Bamboo tends to grow in “stands” (or groups) made up of individual plants that grow from roots known as rhizomes."},{"id":"s17","text":"It is the world’s fastest-growing woody plant and some species grow over a meter in one day."},{"id":"s18","text":"But the plant’s ecological role extends beyond providing food for wildlife."},{"id":"s19","text":"Its rhizome systems, which lie in the top layers of the soil, are crucial in preventing soil erosion."},{"id":"s20","text":"And there is growing evidence that bamboo plays an important part in determining forest structure and dynamics."}]},{"label":"","sentences":[{"id":"s21","text":"“Bamboo’s pattern of mass flowering and mass death leaves behind large areas of dry biomass that attract wildfire,” says Kapos."},{"id":"s22","text":"“When these burn, they create patches of open ground far bigger than would be left by a fallen tree."},{"id":"s23","text":"Patchiness helps to preserve diversity because certain plant species do better during the early stages of regeneration when there are gaps in the canopy.”"}]},{"label":"D","sentences":[{"id":"s24","text":"However, bamboo’s most immediate significance lies in its economic value."},{"id":"s25","text":"Many countries, particularly in Asia, are involved in the trade of bamboo products."},{"id":"s26","text":"Modern processing techniques mean it can be used in a variety of ways, for example as flooring and laminates."},{"id":"s27","text":"Traditionally it is used in construction, but one of the fastest growing bamboo products is paper — 25 per cent of paper produced in India is made from bamboo fibre."}]},{"label":"","sentences":[{"id":"s28","text":"Of course, bamboo’s main function has always been in domestic applications, and as a locally traded product it is worth about US$4.5 billion annually."},{"id":"s29","text":"Bamboo is often the only readily available raw material for people in many developing countries, says Chris Stapleton, a research associate at the UK’s Royal Botanic Gardens."},{"id":"s30","text":"“Bamboo can be harvested from forest areas or grown quickly elsewhere, and then converted simply without expensive machinery or facilities,” he says."},{"id":"s31","text":"“In this way, it contributes substantially to poverty alleviation.”"}]},{"label":"E","sentences":[{"id":"s32","text":"Keen horticulturists will spot an apparent contradiction in the worrying picture painted by the UNEP–INBAR report."},{"id":"s33","text":"Those in the West who’ve followed the recent vogue for cultivating exotic species in their gardens will point out that, if it isn’t kept in check, bamboo can cause real problems."},{"id":"s34","text":"“In a lot of places, the people who live with bamboo don’t perceive it as being under threat in any way,” says Kapos."},{"id":"s35","text":"“In fact, a lot of bamboo species are very invasive if they’ve been introduced."},{"id":"s36","text":"So why are so many species endangered?”"}]},{"label":"","sentences":[{"id":"s37","text":"There are two separate issues here, says Ray Townsend, arboretum manager at the Royal Botanic Gardens."},{"id":"s38","text":"“Some plants are threatened because they can’t survive in the habitat — they aren’t strong enough or there aren’t enough of them, perhaps."},{"id":"s39","text":"But bamboo can take care of itself — it’s strong enough to survive if left alone."},{"id":"s40","text":"What is under threat is its habitat."},{"id":"s41","text":"When the forest goes, it’s converted into something else: then there isn’t anywhere for forest plants such as bamboo to grow.”"}]},{"label":"F","sentences":[{"id":"s42","text":"Around the world, bamboo species are routinely protected as part of forest ecosystems in national parks and reserves, but there is next to nothing that protects bamboo in the wild for its own sake."},{"id":"s43","text":"The UNEP–INBAR report will help conservationists to establish effective measures aimed at protecting valuable wild bamboo species."}]},{"label":"","sentences":[{"id":"s44","text":"Townsend, too, sees the UNEP–INBAR report as an important step forward in promoting the cause of bamboo conservation."},{"id":"s45","text":"“Until now, bamboo has been perceived as a second-class plant."},{"id":"s46","text":"When you talk about places like the Amazon, everyone always thinks about hardwoods."},{"id":"s47","text":"Of course, these are significant but there’s a tendency to overlook the plants they are associated with, which are often bamboo species.”"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"matching_matrix","title":"Questions 1–7","instructionsHtml":"Reading Passage 1 has six sections, A–F.<br/>Which section contains the following information?<br/>Write the correct letter, A–F, in boxes 1–7 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Information","letters":["A","B","C","D","E","F"],"items":[{"q":1,"text":"an assessment of current levels of knowledge about bamboo"},{"q":2,"text":"a comparison between bamboo and more fragile plants"},{"q":3,"text":"details of the commercial significance of bamboo"},{"q":4,"text":"a human development that is threatening the availability of bamboo"},{"q":5,"text":"a description of the limited extent of existing research on bamboo"},{"q":6,"text":"examples of the uses to which bamboo is put"},{"q":7,"text":"an explanation of how bamboo may contribute to the survival of a range of plants"}]},{"type":"matching_matrix","title":"Questions 8–11","instructionsHtml":"Look at the following statements (Questions 8–11) and the list of people below.<br/>Match each statement with the correct person, A–D.<br/>Write the correct letter, A–D, in boxes 8–11 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":8,"text":"Some people do not regard bamboo as an endangered plant species."},{"q":9,"text":"A scarcity of bamboo places certain wildlife under threat."},{"q":10,"text":"Research methods investigating endangered plants have yet to be fully developed."},{"q":11,"text":"The greatest danger to bamboo is disturbance of the places it grows in."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"Ian Redmond"},{"k":"B","t":"Valerie Kapos"},{"k":"C","t":"Chris Stapleton"},{"k":"D","t":"Ray Townsend"}]},{"type":"short_answer","title":"Questions 12–13","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 12–13 on your answer sheet.","placeholder":"Type answer...","items":[{"q":12,"text":"What ecological problem do the roots of bamboo help to control?"},{"q":13,"text":"Which bamboo product is undergoing market expansion?"}]}],"answerKey":{"1":{"ans":["B"],"sents":["s9","s10"],"note":"Mục B đánh giá mức độ hiểu biết hiện tại rất ít ỏi về tre (profound our ignorance)."},"2":{"ans":["E"],"sents":["s38","s39"],"note":"Mục E so sánh tre khỏe mạnh với những loài cây yếu ớt hơn khó tự sống sót."},"3":{"ans":["D"],"sents":["s24","s28"],"note":"Mục D trình bày chi tiết giá trị kinh tế/thương mại của tre (khoảng 4,5 tỷ USD/năm)."},"4":{"ans":["A"],"sents":["s6"],"note":"Mục A nêu dân số bùng nổ và đồn điền thương mại làm thu hẹp diện tích rừng tre."},"5":{"ans":["B"],"sents":["s12"],"note":"Mục B nêu mới chỉ 38 loài ưu tiên được nghiên cứu khoa học thực sự."},"6":{"ans":["D"],"sents":["s26","s27"],"note":"Mục D kể các công dụng của tre như làm sàn, tấm ép, xây dựng và giấy."},"7":{"ans":["C"],"sents":["s22","s23"],"note":"Mục C giải thích khoảng trống tán rừng do tre cháy tạo ra giúp bảo tồn đa dạng các loài cây khác."},"8":{"ans":["B"],"sents":["s34"],"note":"Valerie Kapos (B) nói nhiều người sống cùng tre không coi nó đang bị đe dọa."},"9":{"ans":["A"],"sents":["s2","s3"],"note":"Ian Redmond (A) nhấn mạnh thiếu tre sẽ đe dọa nghiêm trọng khả năng sống sót của khỉ đột núi."},"10":{"ans":["B"],"sents":["s14","s15"],"note":"Valerie Kapos (B) cho biết khoa học đánh giá bảo tồn thực vật vẫn còn sơ khai."},"11":{"ans":["D"],"sents":["s40","s41"],"note":"Ray Townsend (D) khẳng định mối đe dọa lớn nhất là môi trường sống của tre bị chuyển đổi."},"12":{"ans":["soil erosion"],"sents":["s19"],"note":"Hệ rễ thân ngầm của tre rất quan trọng trong việc ngăn xói mòn đất (soil erosion)."},"13":{"ans":["paper"],"sents":["s27"],"note":"Một trong những sản phẩm từ tre tăng trưởng nhanh nhất là giấy (paper)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":false,"timerSeconds":1200,"topPill":"File 09 · Practice 6 · Q1–13","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 6 · Questions 1–13","title":"The Wonder Plant","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"Every year, during the rainy season, the mountain gorillas of central Africa migrate to the lower slopes of the Virunga Mountains to graze on bamboo."},{"id":"s2","text":"For the 650 or so that remain in the wild, it is a vital food source."},{"id":"s3","text":"Without it, says Ian Redmond, chairman of the Ape Alliance, their chances of survival would be reduced significantly."}]},{"label":"","sentences":[{"id":"s4","text":"Gorillas aren’t the only locals keen on bamboo."},{"id":"s5","text":"For the people who live close to the Virungas, it’s a valuable and versatile raw material."},{"id":"s6","text":"But in the past 100 years or so, resources have come under increasing pressure as populations have exploded and large areas of bamboo forest have been cleared to make way for commercial plantations."},{"id":"s7","text":"Sadly, this isn’t an isolated story."},{"id":"s8","text":"All over the world, the ranges of many bamboo species appear to be shrinking, endangering the people and animals that depend upon them."}]},{"label":"B","sentences":[{"id":"s9","text":"Despite bamboo’s importance, we know surprisingly little about it."},{"id":"s10","text":"A recent report published by the UN Environment Programme (UNEP) and the International Network for Bamboo and Rattan (INBAR) has revealed just how profound our ignorance of global bamboo resources is, particularly in relation to conservation."}]},{"label":"","sentences":[{"id":"s11","text":"There are almost 1,600 recognised species of bamboo, but the report concentrated on the 1,200 or so woody varieties distinguished by the strong stems, or “culms”, that most people associate with this versatile plant."},{"id":"s12","text":"Of these, only 38 priority species identified for their commercial value have been the subject of any real scientific research to date."}]},{"label":"","sentences":[{"id":"s13","text":"This problem isn’t confined to bamboo."},{"id":"s14","text":"Compared to the work carried out on animals, the science of assessing the conservation status of plants is still in its infancy."},{"id":"s15","text":"“People have only started looking at this during the past 10–15 years, and only now are they understanding how to go about it systematically,” says Dr Valerie Kapos, one of the report’s authors."}]},{"label":"C","sentences":[{"id":"s16","text":"Bamboo tends to grow in “stands” (or groups) made up of individual plants that grow from roots known as rhizomes."},{"id":"s17","text":"It is the world’s fastest-growing woody plant and some species grow over a meter in one day."},{"id":"s18","text":"But the plant’s ecological role extends beyond providing food for wildlife."},{"id":"s19","text":"Its rhizome systems, which lie in the top layers of the soil, are crucial in preventing soil erosion."},{"id":"s20","text":"And there is growing evidence that bamboo plays an important part in determining forest structure and dynamics."}]},{"label":"","sentences":[{"id":"s21","text":"“Bamboo’s pattern of mass flowering and mass death leaves behind large areas of dry biomass that attract wildfire,” says Kapos."},{"id":"s22","text":"“When these burn, they create patches of open ground far bigger than would be left by a fallen tree."},{"id":"s23","text":"Patchiness helps to preserve diversity because certain plant species do better during the early stages of regeneration when there are gaps in the canopy.”"}]},{"label":"D","sentences":[{"id":"s24","text":"However, bamboo’s most immediate significance lies in its economic value."},{"id":"s25","text":"Many countries, particularly in Asia, are involved in the trade of bamboo products."},{"id":"s26","text":"Modern processing techniques mean it can be used in a variety of ways, for example as flooring and laminates."},{"id":"s27","text":"Traditionally it is used in construction, but one of the fastest growing bamboo products is paper — 25 per cent of paper produced in India is made from bamboo fibre."}]},{"label":"","sentences":[{"id":"s28","text":"Of course, bamboo’s main function has always been in domestic applications, and as a locally traded product it is worth about US$4.5 billion annually."},{"id":"s29","text":"Bamboo is often the only readily available raw material for people in many developing countries, says Chris Stapleton, a research associate at the UK’s Royal Botanic Gardens."},{"id":"s30","text":"“Bamboo can be harvested from forest areas or grown quickly elsewhere, and then converted simply without expensive machinery or facilities,” he says."},{"id":"s31","text":"“In this way, it contributes substantially to poverty alleviation.”"}]},{"label":"E","sentences":[{"id":"s32","text":"Keen horticulturists will spot an apparent contradiction in the worrying picture painted by the UNEP–INBAR report."},{"id":"s33","text":"Those in the West who’ve followed the recent vogue for cultivating exotic species in their gardens will point out that, if it isn’t kept in check, bamboo can cause real problems."},{"id":"s34","text":"“In a lot of places, the people who live with bamboo don’t perceive it as being under threat in any way,” says Kapos."},{"id":"s35","text":"“In fact, a lot of bamboo species are very invasive if they’ve been introduced."},{"id":"s36","text":"So why are so many species endangered?”"}]},{"label":"","sentences":[{"id":"s37","text":"There are two separate issues here, says Ray Townsend, arboretum manager at the Royal Botanic Gardens."},{"id":"s38","text":"“Some plants are threatened because they can’t survive in the habitat — they aren’t strong enough or there aren’t enough of them, perhaps."},{"id":"s39","text":"But bamboo can take care of itself — it’s strong enough to survive if left alone."},{"id":"s40","text":"What is under threat is its habitat."},{"id":"s41","text":"When the forest goes, it’s converted into something else: then there isn’t anywhere for forest plants such as bamboo to grow.”"}]},{"label":"F","sentences":[{"id":"s42","text":"Around the world, bamboo species are routinely protected as part of forest ecosystems in national parks and reserves, but there is next to nothing that protects bamboo in the wild for its own sake."},{"id":"s43","text":"The UNEP–INBAR report will help conservationists to establish effective measures aimed at protecting valuable wild bamboo species."}]},{"label":"","sentences":[{"id":"s44","text":"Townsend, too, sees the UNEP–INBAR report as an important step forward in promoting the cause of bamboo conservation."},{"id":"s45","text":"“Until now, bamboo has been perceived as a second-class plant."},{"id":"s46","text":"When you talk about places like the Amazon, everyone always thinks about hardwoods."},{"id":"s47","text":"Of course, these are significant but there’s a tendency to overlook the plants they are associated with, which are often bamboo species.”"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"matching_matrix","title":"Questions 1–7","instructionsHtml":"Reading Passage 1 has six sections, A–F.<br/>Which section contains the following information?<br/>Write the correct letter, A–F, in boxes 1–7 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Information","letters":["A","B","C","D","E","F"],"items":[{"q":1,"text":"an assessment of current levels of knowledge about bamboo"},{"q":2,"text":"a comparison between bamboo and more fragile plants"},{"q":3,"text":"details of the commercial significance of bamboo"},{"q":4,"text":"a human development that is threatening the availability of bamboo"},{"q":5,"text":"a description of the limited extent of existing research on bamboo"},{"q":6,"text":"examples of the uses to which bamboo is put"},{"q":7,"text":"an explanation of how bamboo may contribute to the survival of a range of plants"}]},{"type":"matching_matrix","title":"Questions 8–11","instructionsHtml":"Look at the following statements (Questions 8–11) and the list of people below.<br/>Match each statement with the correct person, A–D.<br/>Write the correct letter, A–D, in boxes 8–11 on your answer sheet.<br/><strong>NB</strong> You may use any letter more than once.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":8,"text":"Some people do not regard bamboo as an endangered plant species."},{"q":9,"text":"A scarcity of bamboo places certain wildlife under threat."},{"q":10,"text":"Research methods investigating endangered plants have yet to be fully developed."},{"q":11,"text":"The greatest danger to bamboo is disturbance of the places it grows in."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"Ian Redmond"},{"k":"B","t":"Valerie Kapos"},{"k":"C","t":"Chris Stapleton"},{"k":"D","t":"Ray Townsend"}]},{"type":"short_answer","title":"Questions 12–13","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 12–13 on your answer sheet.","placeholder":"Type answer...","items":[{"q":12,"text":"What ecological problem do the roots of bamboo help to control?"},{"q":13,"text":"Which bamboo product is undergoing market expansion?"}]}],"answerKey":{"1":{"ans":["B"],"sents":["s9","s10"],"note":"Mục B đánh giá mức độ hiểu biết hiện tại rất ít ỏi về tre (profound our ignorance)."},"2":{"ans":["E"],"sents":["s38","s39"],"note":"Mục E so sánh tre khỏe mạnh với những loài cây yếu ớt hơn khó tự sống sót."},"3":{"ans":["D"],"sents":["s24","s28"],"note":"Mục D trình bày chi tiết giá trị kinh tế/thương mại của tre (khoảng 4,5 tỷ USD/năm)."},"4":{"ans":["A"],"sents":["s6"],"note":"Mục A nêu dân số bùng nổ và đồn điền thương mại làm thu hẹp diện tích rừng tre."},"5":{"ans":["B"],"sents":["s12"],"note":"Mục B nêu mới chỉ 38 loài ưu tiên được nghiên cứu khoa học thực sự."},"6":{"ans":["D"],"sents":["s26","s27"],"note":"Mục D kể các công dụng của tre như làm sàn, tấm ép, xây dựng và giấy."},"7":{"ans":["C"],"sents":["s22","s23"],"note":"Mục C giải thích khoảng trống tán rừng do tre cháy tạo ra giúp bảo tồn đa dạng các loài cây khác."},"8":{"ans":["B"],"sents":["s34"],"note":"Valerie Kapos (B) nói nhiều người sống cùng tre không coi nó đang bị đe dọa."},"9":{"ans":["A"],"sents":["s2","s3"],"note":"Ian Redmond (A) nhấn mạnh thiếu tre sẽ đe dọa nghiêm trọng khả năng sống sót của khỉ đột núi."},"10":{"ans":["B"],"sents":["s14","s15"],"note":"Valerie Kapos (B) cho biết khoa học đánh giá bảo tồn thực vật vẫn còn sơ khai."},"11":{"ans":["D"],"sents":["s40","s41"],"note":"Ray Townsend (D) khẳng định mối đe dọa lớn nhất là môi trường sống của tre bị chuyển đổi."},"12":{"ans":["soil erosion"],"sents":["s19"],"note":"Hệ rễ thân ngầm của tre rất quan trọng trong việc ngăn xói mòn đất (soil erosion)."},"13":{"ans":["paper"],"sents":["s27"],"note":"Một trong những sản phẩm từ tre tăng trưởng nhanh nhất là giấy (paper)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p06","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

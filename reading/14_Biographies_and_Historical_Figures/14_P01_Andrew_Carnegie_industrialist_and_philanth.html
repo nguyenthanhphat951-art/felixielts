@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeconds":1200,"topPill":"File 14 · Practice 1 · Q1–13","kicker":"14. Biographies & Historical Figures (Tiểu sử & Nhân vật lịch sử) · Practice 1 · Questions 1–13 · Đáp án chờ cập nhật","title":"Andrew Carnegie: industrialist and  philanthropist","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Scottish-born American industrialist and philanthropist Andrew Carnegie, who was the leader of the American steel industry from 1873 to 1901, donated large sums of his fortune to educational, cultural, and scientific institutions."},{"id":"s2","text":"He was born in 1835 in Scotland, the son of William Carnegie, a weaver, and Margaret Morrison Carnegie."},{"id":"s3","text":"With the invention of weaving machines, William Carnegie’s job disappeared, and eventually the family was forced into poverty."},{"id":"s4","text":"In 1848 the family left Scotland and settled in Pittsburgh, Pennsylvania, in the USA."},{"id":"s5","text":"William found a job in a cotton factory, but he soon quit to return to his home handloom, making linens and trying to sell them door-to-door."},{"id":"s6","text":"Andrew Carnegie also worked in the cotton factory, but after his father died in 1855, his strong desire to help take care of the family pushed him to educate himself."},{"id":"s7","text":"He became an avid reader, a theatregoer, and a lover of music."},{"id":"s8","text":"Andrew Carnegie became a messenger boy in a telegraph office and later became a telegraph operator."},{"id":"s9","text":"Thomas A."},{"id":"s10","text":"Scott, superintendent of the western division of the Pennsylvania Railroad, made the eighteen-year-old his secretary."},{"id":"s11","text":"Carnegie was soon earning enough to buy a house for his mother."},{"id":"s12","text":"During the Civil War in the United States (1861-65), he helped organize the military telegraph system, but soon returned to Pittsburgh to take Scott’s old job with the railroad."},{"id":"s13","text":"Between 1865 and 1870 Carnegie made money through investments in several small iron mills and factories."},{"id":"s14","text":"He also traveled throughout England, selling the bonds of small United States railroads and bridge companies."},{"id":"s15","text":"Carnegie began to see that steel was eventually going to replace iron for the manufacture of rails, structural shapes, pipe, and wire."},{"id":"s16","text":"In 1873 he organized a steel rail company and continued building by cutting prices, driving out competitors, shaking off weak partners, and putting earnings back into the company."},{"id":"s17","text":"He never went public (sold shares of his company in order to raise money)."},{"id":"s18","text":"Instead he obtained capital from profit, and when necessary from banks, and he kept on growing, making heavy steel alone."},{"id":"s19","text":"In the 1880s Carnegie’s purchases included a majority stake in the H. C."},{"id":"s20","text":"Frick Company in Pennsylvania that had vast coal interests, and also the Homestead mills business."},{"id":"s21","text":"Frick became his partner and eventually chairman of the Carnegie Company."},{"id":"s22","text":"Carnegie had moved to New York City in 1867 to be close to the marketing centers for steel products, while Frick stayed in Pennsylvania as the general manager."},{"id":"s23","text":"They made a good team."}]},{"label":"","sentences":[{"id":"s24","text":"Behind the scenes, Carnegie planned new projects and the improvement of existing plants; Frick was the working director who watched over the mass-production programs that helped keep prices down."},{"id":"s25","text":"Carnegie spent his leisure time traveling."},{"id":"s26","text":"He also wrote several books, including Triumphant Democracy (1886), which pointed out what he thought were the advantages of life in the United States over the unequal societies of Britain and other European countries."},{"id":"s27","text":"To Carnegie, access to education was the key to America’s political stability and industrial accomplishments."},{"id":"s28","text":"In 1889 he published an article, ‘Wealth’, stating his belief that the rich had a duty to use their money to improve the welfare of the community."},{"id":"s29","text":"Carnegie remained a bachelor until his mother died in 1886."},{"id":"s30","text":"A year later he married Louise Whitfield and they had one child together."},{"id":"s31","text":"The couple began to spend six months each year in Scotland, though Carnegie kept an eye on business developments and problems."},{"id":"s32","text":"Carnegie’s absence from the United States was a factor in the Homestead mills strike of 1892."},{"id":"s33","text":"After acquiring Homestead, Carnegie had invested in new plants and equipment, increased production, and automated many of the mill’s operations, cutting down the number of workers that were needed."},{"id":"s34","text":"Carnegie believed that workers had a right to join unions and to bargain with management through their unions."},{"id":"s35","text":"He also recognized the right to strike, as long as the action was conducted peacefully."},{"id":"s36","text":"He viewed strikes as trials of strength, with peaceful discussion resolving the conflict."},{"id":"s37","text":"In contract talks during 1892, Frick wanted to lower the minimum wage because of the need for fewer workers."},{"id":"s38","text":"The union representing his workers would not accept this and organized a strike."},{"id":"s39","text":"Following a violent confrontation that resulted in the death of eight workers, soldiers were sent in to restore order and Carnegie was criticized for his lack of action."},{"id":"s40","text":"In the 1890s Carnegie also began to meet with tougher competition from newer, bigger companies who were interested in controlled prices and sharing the market."},{"id":"s41","text":"Companies that he had sold to for years threatened to cut down their purchases unless he agreed to cooperate."},{"id":"s42","text":"These threats made him decide to fight back."},{"id":"s43","text":"He refused to enter into any agreements with other companies."},{"id":"s44","text":"Moreover, he decided to invade their territories by making similar products and by expanding his sales activities into the west of the country."},{"id":"s45","text":"Eventually, though, he decided to sell his company to the newly formed U.S. Steel Corporation in 1901 for almost $500 million."},{"id":"s46","text":"Carnegie’s personal share was $225 million."},{"id":"s47","text":"In retirement, Carnegie began to set up trust funds ‘for the improvement of mankind’."},{"id":"s48","text":"He built some three thousand public libraries all over the English-speaking world and funded galleries, museums and concert halls in the US."},{"id":"s49","text":"He also built a group of technical schools,"},{"id":"s50","text":"a research institute, and a foundation providing pensions for university professors."},{"id":"s51","text":"When Carnegie died in 1919, the continuation of his broad interests was put under the general charge of the Carnegie Corporation, with a donation of $125 million."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–7","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1-7 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Carnegie’s Life 1835-1855 ● found employment in the same workplace as his {{Q1}} ● educated himself through books, theatrical performances and {{Q2}} 1855-1865 ● worked in a telegraph office ● became {{Q3}} to Thomas A. Scott at Pennsylvania Railroad 1865-1870 ● made investments in the US and England ● realised that changing engineering needs would require a greater demand for {{Q4}} 1873 ● managed a rail manufacturing business by: – reducing {{Q5}} – restructuring – reinvesting profit and sometimes borrowing money from {{Q6}} 1880s ● Frick and Carnegie became partners ● Carnegie’s responsibilities: arranging future {{Q7}} and innovations for factories ● Frick’s responsibilities: production","isHeading":false}]},{"type":"tfng","title":"Questions 8–13","instructionsHtml":"Do the following statements agree with the information given in Reading","items":[{"q":8,"text":"Carnegie believed that the USA offered more opportunities than European countries did."},{"q":9,"text":"A smaller workforce was required at the Homestead factory after Carnegie took control."},{"q":10,"text":"Carnegie prevented his workers from joining unions."},{"q":11,"text":"Carnegie blamed Frick for the violent workers’ strike in 1892."},{"q":12,"text":"In the 1890s Carnegie negotiated with his competitors."},{"q":13,"text":"Carnegie’s provision of funds for libraries was limited to those in the United States."}]}],"answerKey":{"1":{"ans":["father"],"sents":["s5","s6"],"note":"Andrew Carnegie làm việc tại cùng nhà máy bông với cha (father) mình."},"2":{"ans":["music"],"sents":["s7"],"note":"Ông tự học và trở thành người yêu sách, kịch và âm nhạc (music)."},"3":{"ans":["secretary"],"sents":["s9","s10"],"note":"Thomas A. Scott bổ nhiệm Carnegie làm thư ký (secretary) riêng."},"4":{"ans":["steel"],"sents":["s15"],"note":"Carnegie nhận ra thép (steel) sẽ thay thế sắt trong sản xuất đường ray và kết cấu."},"5":{"ans":["prices"],"sents":["s16"],"note":"Ông phát triển công ty thép bằng cách cắt giảm giá bán (prices)."},"6":{"ans":["banks"],"sents":["s18"],"note":"Khi cần thêm vốn, ông vay tiền từ các ngân hàng (banks) thay vì bán cổ phiếu."},"7":{"ans":["projects"],"sents":["s24"],"note":"Ở hậu trường, Carnegie lên kế hoạch cho các dự án (projects) mới và cải tiến nhà máy."},"8":{"ans":["TRUE"],"sents":["s26"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): TRUE."},"9":{"ans":["TRUE"],"sents":["s6"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): TRUE."},"10":{"ans":["FALSE"],"sents":["s34"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): FALSE."},"11":{"ans":["NOT GIVEN"],"sents":["s32"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): NOT GIVEN."},"12":{"ans":["FALSE"],"sents":["s40"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): FALSE."},"13":{"ans":["FALSE"],"sents":["s32"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): FALSE."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":false,"timerSeconds":1200,"topPill":"File 14 · Practice 1 · Q1–13","kicker":"14. Biographies & Historical Figures (Tiểu sử & Nhân vật lịch sử) · Practice 1 · Questions 1–13","title":"Andrew Carnegie: industrialist and  philanthropist","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Scottish-born American industrialist and philanthropist Andrew Carnegie, who was the leader of the American steel industry from 1873 to 1901, donated large sums of his fortune to educational, cultural, and scientific institutions."},{"id":"s2","text":"He was born in 1835 in Scotland, the son of William Carnegie, a weaver, and Margaret Morrison Carnegie."},{"id":"s3","text":"With the invention of weaving machines, William Carnegie’s job disappeared, and eventually the family was forced into poverty."},{"id":"s4","text":"In 1848 the family left Scotland and settled in Pittsburgh, Pennsylvania, in the USA."},{"id":"s5","text":"William found a job in a cotton factory, but he soon quit to return to his home handloom, making linens and trying to sell them door-to-door."},{"id":"s6","text":"Andrew Carnegie also worked in the cotton factory, but after his father died in 1855, his strong desire to help take care of the family pushed him to educate himself."},{"id":"s7","text":"He became an avid reader, a theatregoer, and a lover of music."},{"id":"s8","text":"Andrew Carnegie became a messenger boy in a telegraph office and later became a telegraph operator."},{"id":"s9","text":"Thomas A."},{"id":"s10","text":"Scott, superintendent of the western division of the Pennsylvania Railroad, made the eighteen-year-old his secretary."},{"id":"s11","text":"Carnegie was soon earning enough to buy a house for his mother."},{"id":"s12","text":"During the Civil War in the United States (1861-65), he helped organize the military telegraph system, but soon returned to Pittsburgh to take Scott’s old job with the railroad."},{"id":"s13","text":"Between 1865 and 1870 Carnegie made money through investments in several small iron mills and factories."},{"id":"s14","text":"He also traveled throughout England, selling the bonds of small United States railroads and bridge companies."},{"id":"s15","text":"Carnegie began to see that steel was eventually going to replace iron for the manufacture of rails, structural shapes, pipe, and wire."},{"id":"s16","text":"In 1873 he organized a steel rail company and continued building by cutting prices, driving out competitors, shaking off weak partners, and putting earnings back into the company."},{"id":"s17","text":"He never went public (sold shares of his company in order to raise money)."},{"id":"s18","text":"Instead he obtained capital from profit, and when necessary from banks, and he kept on growing, making heavy steel alone."},{"id":"s19","text":"In the 1880s Carnegie’s purchases included a majority stake in the H. C."},{"id":"s20","text":"Frick Company in Pennsylvania that had vast coal interests, and also the Homestead mills business."},{"id":"s21","text":"Frick became his partner and eventually chairman of the Carnegie Company."},{"id":"s22","text":"Carnegie had moved to New York City in 1867 to be close to the marketing centers for steel products, while Frick stayed in Pennsylvania as the general manager."},{"id":"s23","text":"They made a good team."}]},{"label":"","sentences":[{"id":"s24","text":"Behind the scenes, Carnegie planned new projects and the improvement of existing plants; Frick was the working director who watched over the mass-production programs that helped keep prices down."},{"id":"s25","text":"Carnegie spent his leisure time traveling."},{"id":"s26","text":"He also wrote several books, including Triumphant Democracy (1886), which pointed out what he thought were the advantages of life in the United States over the unequal societies of Britain and other European countries."},{"id":"s27","text":"To Carnegie, access to education was the key to America’s political stability and industrial accomplishments."},{"id":"s28","text":"In 1889 he published an article, ‘Wealth’, stating his belief that the rich had a duty to use their money to improve the welfare of the community."},{"id":"s29","text":"Carnegie remained a bachelor until his mother died in 1886."},{"id":"s30","text":"A year later he married Louise Whitfield and they had one child together."},{"id":"s31","text":"The couple began to spend six months each year in Scotland, though Carnegie kept an eye on business developments and problems."},{"id":"s32","text":"Carnegie’s absence from the United States was a factor in the Homestead mills strike of 1892."},{"id":"s33","text":"After acquiring Homestead, Carnegie had invested in new plants and equipment, increased production, and automated many of the mill’s operations, cutting down the number of workers that were needed."},{"id":"s34","text":"Carnegie believed that workers had a right to join unions and to bargain with management through their unions."},{"id":"s35","text":"He also recognized the right to strike, as long as the action was conducted peacefully."},{"id":"s36","text":"He viewed strikes as trials of strength, with peaceful discussion resolving the conflict."},{"id":"s37","text":"In contract talks during 1892, Frick wanted to lower the minimum wage because of the need for fewer workers."},{"id":"s38","text":"The union representing his workers would not accept this and organized a strike."},{"id":"s39","text":"Following a violent confrontation that resulted in the death of eight workers, soldiers were sent in to restore order and Carnegie was criticized for his lack of action."},{"id":"s40","text":"In the 1890s Carnegie also began to meet with tougher competition from newer, bigger companies who were interested in controlled prices and sharing the market."},{"id":"s41","text":"Companies that he had sold to for years threatened to cut down their purchases unless he agreed to cooperate."},{"id":"s42","text":"These threats made him decide to fight back."},{"id":"s43","text":"He refused to enter into any agreements with other companies."},{"id":"s44","text":"Moreover, he decided to invade their territories by making similar products and by expanding his sales activities into the west of the country."},{"id":"s45","text":"Eventually, though, he decided to sell his company to the newly formed U.S. Steel Corporation in 1901 for almost $500 million."},{"id":"s46","text":"Carnegie’s personal share was $225 million."},{"id":"s47","text":"In retirement, Carnegie began to set up trust funds ‘for the improvement of mankind’."},{"id":"s48","text":"He built some three thousand public libraries all over the English-speaking world and funded galleries, museums and concert halls in the US."},{"id":"s49","text":"He also built a group of technical schools,"},{"id":"s50","text":"a research institute, and a foundation providing pensions for university professors."},{"id":"s51","text":"When Carnegie died in 1919, the continuation of his broad interests was put under the general charge of the Carnegie Corporation, with a donation of $125 million."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"rich_completion","title":"Questions 1–7","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 1-7 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Carnegie’s Life 1835-1855","isHeading":true},{"text":"• found employment in the same workplace as his {{Q1}}","isHeading":false},{"text":"• educated himself through books, theatrical performances and {{Q2}} 1855-1865","isHeading":false},{"text":"• worked in a telegraph office","isHeading":false},{"text":"• became {{Q3}} to Thomas A. Scott at Pennsylvania Railroad 1865-1870","isHeading":false},{"text":"• made investments in the US and England","isHeading":false},{"text":"• realised that changing engineering needs would require a greater demand for {{Q4}} 1873","isHeading":false},{"text":"• managed a rail manufacturing business by: – reducing {{Q5}} – restructuring – reinvesting profit and sometimes borrowing money from {{Q6}} 1880s","isHeading":false},{"text":"• Frick and Carnegie became partners","isHeading":false},{"text":"• Carnegie’s responsibilities: arranging future {{Q7}} and innovations for factories","isHeading":false},{"text":"• Frick’s responsibilities: production","isHeading":false}]},{"type":"tfng","title":"Questions 8–13","instructionsHtml":"Do the following statements agree with the information given in Reading","items":[{"q":8,"text":"Carnegie believed that the USA offered more opportunities than European countries did."},{"q":9,"text":"A smaller workforce was required at the Homestead factory after Carnegie took control."},{"q":10,"text":"Carnegie prevented his workers from joining unions."},{"q":11,"text":"Carnegie blamed Frick for the violent workers’ strike in 1892."},{"q":12,"text":"In the 1890s Carnegie negotiated with his competitors."},{"q":13,"text":"Carnegie’s provision of funds for libraries was limited to those in the United States."}]}],"answerKey":{"1":{"ans":["father"],"sents":["s5","s6"],"note":"Andrew Carnegie làm việc tại cùng nhà máy bông với cha (father) mình."},"2":{"ans":["music"],"sents":["s7"],"note":"Ông tự học và trở thành người yêu sách, kịch và âm nhạc (music)."},"3":{"ans":["secretary"],"sents":["s9","s10"],"note":"Thomas A. Scott bổ nhiệm Carnegie làm thư ký (secretary) riêng."},"4":{"ans":["steel"],"sents":["s15"],"note":"Carnegie nhận ra thép (steel) sẽ thay thế sắt trong sản xuất đường ray và kết cấu."},"5":{"ans":["prices"],"sents":["s16"],"note":"Ông phát triển công ty thép bằng cách cắt giảm giá bán (prices)."},"6":{"ans":["banks"],"sents":["s18"],"note":"Khi cần thêm vốn, ông vay tiền từ các ngân hàng (banks) thay vì bán cổ phiếu."},"7":{"ans":["projects"],"sents":["s24"],"note":"Ở hậu trường, Carnegie lên kế hoạch cho các dự án (projects) mới và cải tiến nhà máy."},"8":{"ans":["TRUE"],"sents":["s26"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): TRUE."},"9":{"ans":["TRUE"],"sents":["s6"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): TRUE."},"10":{"ans":["FALSE"],"sents":["s34"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): FALSE."},"11":{"ans":["NOT GIVEN"],"sents":["s32"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): NOT GIVEN."},"12":{"ans":["FALSE"],"sents":["s40"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): FALSE."},"13":{"ans":["FALSE"],"sents":["s32"],"note":"Đáp án chuẩn (VOL 9 TEST 2 KEY.docx): FALSE."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_14_p01","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

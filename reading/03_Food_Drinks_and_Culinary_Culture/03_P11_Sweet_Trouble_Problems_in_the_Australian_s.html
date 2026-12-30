@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeconds":1200,"topPill":"File 03 · Practice 11 · Q1–19","kicker":"03. Food, Drinks & Culinary Culture (Ẩm thực & Đồ uống) · Practice 11 · Questions 1–19 · Đáp án chờ cập nhật","title":"Sweet Trouble - Problems in the Australian sugar industry","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Australian town of Mossman in the state of Queensland sits in a tropical landscape between the rainforest and the Great Barrier Reef."},{"id":"s2","text":"Eco-tourism is important there; more than 80% of Douglas Shire, of which Mossman is the administrative centre, is protected by World Heritage listing."}]},{"label":"","sentences":[{"id":"s3","text":"But for most of the town’s history, forest and reef have been largely irrelevant: since the sugar mill was built in 1894, the town has relied on sugarcane."},{"id":"s4","text":"Now Mossman is holding its breath."},{"id":"s5","text":"For two years the mill used by all the farms has been close to bankruptcy."},{"id":"s6","text":"It is at the centre of the economic shocks that have shaken Australia’s sugar industry, and for lifetime farmers and a long list of cane industry workers a way of life will disappear if the mill closes."}]},{"label":"","sentences":[{"id":"s7","text":"Mossman has roughly 160 growers, who now produce less than one million of the nation’s annual cane harvest of 30–40 million tonnes."},{"id":"s8","text":"But it is a microcosm of the industry."},{"id":"s9","text":"All across Australia, the cane-growing business is being squeezed between the pincers of economics and the environment."}]},{"label":"","sentences":[{"id":"s10","text":"The ten-year average return to sugar growers throughout the 1990s was about $350 a tonne."},{"id":"s11","text":"In early 2004, sugar prices plummeted, resulting in a 25-year-low average price for Australian sugar of about $232 a tonne."},{"id":"s12","text":"Although figures vary widely across farms and regions, that was about what it cost to grow a tonne of sugar in Australia."}]},{"label":"","sentences":[{"id":"s13","text":"To forestall social and economic disaster, the Government offered more than $400 million to encourage growers to leave the industry."},{"id":"s14","text":"By the end of the year, 21 farmers had taken up the offer to leave, but another 1,000 are thought to be seriously considering it, allowing those remaining to buy the vacated land and improve their economies of scale."}]},{"label":"","sentences":[{"id":"s15","text":"Fourth-generation Mossman grower Bill Phillips-Turner is one who plans to fight on."},{"id":"s16","text":"“The consequences of losing the mill would be catastrophic,” Bill says."},{"id":"s17","text":"“Sugar has a big economic multiplier effect: for every dollar generated from sugar, an additional $7 is generated in the wider community."},{"id":"s18","text":"Because of limited options around here, most people now employed by the industry would have to leave the area to find work.”"}]},{"label":"","sentences":[{"id":"s19","text":"The farmer-shareholders have so far saved the mill by accepting substantial cuts to cane payments, but this has come at a big cost to everyone."},{"id":"s20","text":"As chairman of the board of the mill, Bill has presided over some tough and unpopular decisions; the hardest was slashing the mill workforce."},{"id":"s21","text":"Assets were sold and maintenance costs cut."},{"id":"s22","text":"The board has also worked hard to find new ways of doing business."},{"id":"s23","text":"Ethanol production, where sugar is used to produce fuel, has potential, and co-generation, using cane waste to generate electric power, is another possibility."},{"id":"s24","text":"However, the most radical but preferred alternative is to create a future for the mill as a food factory, turning out quality sugar-based foods."}]},{"label":"","sentences":[{"id":"s25","text":"In addition to the economic struggle, there is the environmental one."},{"id":"s26","text":"The sugar industry has the reputation of being environmentally damaging, but it has some surprising supporters."},{"id":"s27","text":"Douglas Shire mayor, Mike Berwick, is a well-known environmentalist, and might be expected to be anti-cane."},{"id":"s28","text":"“There’s no question of the past damage it’s done to the reef through chemical and nutrient run-off,” he says."},{"id":"s29","text":"“But there’s a formula for sustainable cane production and Mossman has nearly reached it.”"}]},{"label":"","sentences":[{"id":"s30","text":"Another surprise endorsement for cane comes from the Queensland Environmental Protection Agency’s sugar liaison officer, Karen Benn."},{"id":"s31","text":"“I’m less worried about the effect of cane on the environment than I am about other agriculture,” she says."},{"id":"s32","text":"“There are good growers everywhere, but at Mossman they seem to have taken up the challenges faster.”"},{"id":"s33","text":"For example, sediment run-off, previously one of the main environmental problems caused by cane growing, is now nothing like it once was, according to Dr Brian Roberts, co-ordinator of the Douglas Shire Water Quality Improvement Program."},{"id":"s34","text":"“North Queensland used to hold the record for soil loss,” he says."},{"id":"s35","text":"“Now… cane country is accumulating soil.”"}]},{"label":"","sentences":[{"id":"s36","text":"However, these improvements have been achieved at a great cost to growers."},{"id":"s37","text":"Now in his 60s, Tom Watters has spent a lifetime on the same farm."},{"id":"s38","text":"Fourteen years ago, he was alerted to the effect his cane could be having on Mackay Creek, the narrow waterway that receives all his run-off, and so Tom planted a 5,000-tree buffer along the edge of the creek, built up the edges of the creek with rocks to prevent erosion, and began exploring farming methods that cause minimal soil disturbance."},{"id":"s39","text":"However, none of these costly initiatives has helped him get better cane prices."}]},{"label":"","sentences":[{"id":"s40","text":"Another cane grower, Doug Crees, comments that: “Economically, it [cane growing] doesn’t make much sense."},{"id":"s41","text":"But there’s more to life than money.”"},{"id":"s42","text":"It’s this addiction to the way of life that keeps many cane farmers growing an under-performing crop."},{"id":"s43","text":"“It’s a good lifestyle,” Doug says."},{"id":"s44","text":"“I spend eight months working on the farm and four months looking after our kids while my wife works in town."},{"id":"s45","text":"I’ve been looking at alternative crops, like forestry and cocoa, and it turns out that working away from the farm is the best diversification we could do."},{"id":"s46","text":"However, I still don’t want to do that.”"}]},{"label":"","sentences":[{"id":"s47","text":"It is difficult to see how anyone can deal satisfactorily with the passing of a way of life."},{"id":"s48","text":"Cane farmers have been part of eastern Queensland for more than a century, but despite the efforts they have put into fighting the good environmental fight, there is no guarantee that the new way of life evolving there will include cane."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19],"questionGroups":[{"type":"matching_matrix","title":"Questions 1–4","instructionsHtml":"Look at the following statements (Questions 1–4) and the list of people below.<br/>Match each statement with the correct person, A–F.<br/>Write the correct letter A–F in boxes 1–4 on your answer sheet.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F"],"items":[{"q":1,"text":"Mossman cane farming practices are close to an environmentally friendly model."},{"q":2,"text":"Financial return is not the only important factor for cane growers."},{"q":3,"text":"Cane sugar may not harm the environment as much as other crops do."},{"q":4,"text":"The local population would decline if the sugar-processing plant closed."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"Bill Phillips-Turner"},{"k":"B","t":"Mike Berwick"},{"k":"C","t":"Karen Benn"},{"k":"D","t":"Brian Roberts"},{"k":"E","t":"Tom Watters"},{"k":"F","t":"Doug Crees"}]},{"type":"mcq","title":"Questions 5–8","instructionsHtml":"Choose the correct letter, A, B, C or D.<br/>Write the correct letter in boxes 5–8 on your answer sheet.","items":[{"q":5,"text":"In the first paragraph, the writer says that the town is \"holding its breath\" because","opts":[{"k":"A","t":"it has environmental problems."},{"k":"B","t":"its tourism business is threatened."},{"k":"C","t":"most of its people have left the town."},{"k":"D","t":"a key processing plant may shut down."}]},{"q":6,"text":"According to the writer, cane growers who refuse the government offer are expected to","opts":[{"k":"A","t":"expand their farms."},{"k":"B","t":"sell their land at a low price."},{"k":"C","t":"find jobs in other industries."},{"k":"D","t":"seek financial help from banks."}]},{"q":7,"text":"Which of the following did Bill Phillips-Turner find most difficult to do?","opts":[{"k":"A","t":"sell mill property"},{"k":"B","t":"reduce spending on upkeep"},{"k":"C","t":"lower mill workers’ wages"},{"k":"D","t":"cut the number of mill staff"}]},{"q":8,"text":"Cane grower Doug Crees says that he","opts":[{"k":"A","t":"would prefer to grow cocoa."},{"k":"B","t":"wants to remain on his farm."},{"k":"C","t":"wants his family to live together."},{"k":"D","t":"will look for part-time work in town."}]}]},{"type":"tfng","title":"Questions 9–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 9–13 on your answer sheet, write:","items":[{"q":9,"text":"In 2004, the cost of producing sugar in Australia was similar to the selling price."},{"q":10,"text":"Farmers who accepted the Government offer have mostly moved to the city."},{"q":11,"text":"Fuel production is regarded as the most desirable alternative business for the sugar mill."},{"q":12,"text":"Tom Watters reduced his use of pesticides."},{"q":13,"text":"Environmentally friendly farming practices have been profitable for Tom Watters."}]},{"type":"tfng","title":"Questions 14–19","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 2?<br/>In boxes 14–19 on your answer sheet, write:","items":[{"q":14,"text":"In 2003, the average temperature for June to August in parts of Europe was almost 4 °C higher than usual."},{"q":15,"text":"According to Phil Jones, the impact people have on the planet was one reason for 2003's record summer."},{"q":16,"text":"Temperatures are recorded twice daily in major cities."},{"q":17,"text":"Professor Phil Jones believes that the exceptional summer temperatures are within normal variation."},{"q":18,"text":"Before 2003, global warming generally caused milder winter months, not warmer summers."},{"q":19,"text":"New ski resorts are being built at higher altitudes in some countries."}]}],"answerKey":{"1":{"ans":["B"],"sents":["s27","s29"],"note":"Mike Berwick nhận định Mossman gần đạt mô hình trồng mía bền vững."},"2":{"ans":["F"],"sents":["s40","s41"],"note":"Doug Crees nói cuộc sống còn nhiều điều quan trọng hơn tiền bạc."},"3":{"ans":["C"],"sents":["s30","s31"],"note":"Karen Benn ít lo về tác động môi trường của mía hơn nông nghiệp khác."},"4":{"ans":["A"],"sents":["s15","s18"],"note":"Bill Phillips-Turner nói phần lớn người lao động sẽ phải rời khu vực tìm việc."},"5":{"ans":["D"],"sents":["s4","s5"],"note":"Nhà máy đường duy nhất phục vụ các nông trại sắp phá sản (D)."},"6":{"ans":["A"],"sents":["s14"],"note":"Người ở lại có thể mua đất trống để mở rộng quy mô nông trại (A)."},"7":{"ans":["D"],"sents":["s20"],"note":"Quyết định khó khăn nhất là cắt giảm nhân sự nhà máy (D)."},"8":{"ans":["B"],"sents":["s45","s46"],"note":"Dù biết làm việc ngoài nông trại là đa dạng hóa tốt nhất, ông vẫn không muốn rời đi (B)."},"9":{"ans":["TRUE"],"sents":["s11","s12"],"note":"Giá bán khoảng 232 AUD/tấn xấp xỉ chi phí sản xuất."},"10":{"ans":["NOT GIVEN"],"sents":["s14"],"note":"Bài không nói những người rời ngành có chuyển lên thành phố hay không."},"11":{"ans":["FALSE"],"sents":["s24"],"note":"Phương án được ưa chuộng nhất là nhà máy thực phẩm từ đường, không phải nhiên liệu."},"12":{"ans":["NOT GIVEN"],"sents":["s38"],"note":"Bài không đề cập việc Tom Watters giảm dùng thuốc trừ sâu."},"13":{"ans":["FALSE"],"sents":["s39"],"note":"Không sáng kiến tốn kém nào giúp ông bán được giá mía cao hơn."},"14":{"ans":["TRUE"],"sents":["s1"],"note":"Câu hỏi 14–19 trích từ bài The 2003 Heatwave: nhiệt độ trung bình mùa hè 2003 cao hơn gần 4°C (3,78°C)."},"15":{"ans":["TRUE"],"sents":["s1"],"note":"Bài The 2003 Heatwave: Phil Jones cho rằng nóng lên toàn cầu do con người gây ra là một nguyên nhân."},"16":{"ans":["NOT GIVEN"],"sents":["s1"],"note":"Bài The 2003 Heatwave không nêu việc đo nhiệt độ hai lần mỗi ngày ở các thành phố lớn."},"17":{"ans":["FALSE"],"sents":["s1"],"note":"Bài The 2003 Heatwave: Jones nói mức tăng này vượt xa biến thiên tự nhiên thông thường."},"18":{"ans":["TRUE"],"sents":["s1"],"note":"Bài The 2003 Heatwave: trước 2003 nóng lên toàn cầu chủ yếu làm mùa đông dịu hơn chứ không phải mùa hè nóng hơn."},"19":{"ans":["NOT GIVEN"],"sents":["s1"],"note":"Bài The 2003 Heatwave không nói đến việc xây khu trượt tuyết mới ở độ cao lớn hơn."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":false,"timerSeconds":1200,"topPill":"File 03 · Practice 11 · Q1–19","kicker":"03. Food, Drinks & Culinary Culture (Ẩm thực & Đồ uống) · Practice 11 · Questions 1–19","title":"Sweet Trouble - Problems in the Australian sugar industry","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Australian town of Mossman in the state of Queensland sits in a tropical landscape between the rainforest and the Great Barrier Reef."},{"id":"s2","text":"Eco-tourism is important there; more than 80% of Douglas Shire, of which Mossman is the administrative centre, is protected by World Heritage listing."}]},{"label":"","sentences":[{"id":"s3","text":"But for most of the town’s history, forest and reef have been largely irrelevant: since the sugar mill was built in 1894, the town has relied on sugarcane."},{"id":"s4","text":"Now Mossman is holding its breath."},{"id":"s5","text":"For two years the mill used by all the farms has been close to bankruptcy."},{"id":"s6","text":"It is at the centre of the economic shocks that have shaken Australia’s sugar industry, and for lifetime farmers and a long list of cane industry workers a way of life will disappear if the mill closes."}]},{"label":"","sentences":[{"id":"s7","text":"Mossman has roughly 160 growers, who now produce less than one million of the nation’s annual cane harvest of 30–40 million tonnes."},{"id":"s8","text":"But it is a microcosm of the industry."},{"id":"s9","text":"All across Australia, the cane-growing business is being squeezed between the pincers of economics and the environment."}]},{"label":"","sentences":[{"id":"s10","text":"The ten-year average return to sugar growers throughout the 1990s was about $350 a tonne."},{"id":"s11","text":"In early 2004, sugar prices plummeted, resulting in a 25-year-low average price for Australian sugar of about $232 a tonne."},{"id":"s12","text":"Although figures vary widely across farms and regions, that was about what it cost to grow a tonne of sugar in Australia."}]},{"label":"","sentences":[{"id":"s13","text":"To forestall social and economic disaster, the Government offered more than $400 million to encourage growers to leave the industry."},{"id":"s14","text":"By the end of the year, 21 farmers had taken up the offer to leave, but another 1,000 are thought to be seriously considering it, allowing those remaining to buy the vacated land and improve their economies of scale."}]},{"label":"","sentences":[{"id":"s15","text":"Fourth-generation Mossman grower Bill Phillips-Turner is one who plans to fight on."},{"id":"s16","text":"“The consequences of losing the mill would be catastrophic,” Bill says."},{"id":"s17","text":"“Sugar has a big economic multiplier effect: for every dollar generated from sugar, an additional $7 is generated in the wider community."},{"id":"s18","text":"Because of limited options around here, most people now employed by the industry would have to leave the area to find work.”"}]},{"label":"","sentences":[{"id":"s19","text":"The farmer-shareholders have so far saved the mill by accepting substantial cuts to cane payments, but this has come at a big cost to everyone."},{"id":"s20","text":"As chairman of the board of the mill, Bill has presided over some tough and unpopular decisions; the hardest was slashing the mill workforce."},{"id":"s21","text":"Assets were sold and maintenance costs cut."},{"id":"s22","text":"The board has also worked hard to find new ways of doing business."},{"id":"s23","text":"Ethanol production, where sugar is used to produce fuel, has potential, and co-generation, using cane waste to generate electric power, is another possibility."},{"id":"s24","text":"However, the most radical but preferred alternative is to create a future for the mill as a food factory, turning out quality sugar-based foods."}]},{"label":"","sentences":[{"id":"s25","text":"In addition to the economic struggle, there is the environmental one."},{"id":"s26","text":"The sugar industry has the reputation of being environmentally damaging, but it has some surprising supporters."},{"id":"s27","text":"Douglas Shire mayor, Mike Berwick, is a well-known environmentalist, and might be expected to be anti-cane."},{"id":"s28","text":"“There’s no question of the past damage it’s done to the reef through chemical and nutrient run-off,” he says."},{"id":"s29","text":"“But there’s a formula for sustainable cane production and Mossman has nearly reached it.”"}]},{"label":"","sentences":[{"id":"s30","text":"Another surprise endorsement for cane comes from the Queensland Environmental Protection Agency’s sugar liaison officer, Karen Benn."},{"id":"s31","text":"“I’m less worried about the effect of cane on the environment than I am about other agriculture,” she says."},{"id":"s32","text":"“There are good growers everywhere, but at Mossman they seem to have taken up the challenges faster.”"},{"id":"s33","text":"For example, sediment run-off, previously one of the main environmental problems caused by cane growing, is now nothing like it once was, according to Dr Brian Roberts, co-ordinator of the Douglas Shire Water Quality Improvement Program."},{"id":"s34","text":"“North Queensland used to hold the record for soil loss,” he says."},{"id":"s35","text":"“Now… cane country is accumulating soil.”"}]},{"label":"","sentences":[{"id":"s36","text":"However, these improvements have been achieved at a great cost to growers."},{"id":"s37","text":"Now in his 60s, Tom Watters has spent a lifetime on the same farm."},{"id":"s38","text":"Fourteen years ago, he was alerted to the effect his cane could be having on Mackay Creek, the narrow waterway that receives all his run-off, and so Tom planted a 5,000-tree buffer along the edge of the creek, built up the edges of the creek with rocks to prevent erosion, and began exploring farming methods that cause minimal soil disturbance."},{"id":"s39","text":"However, none of these costly initiatives has helped him get better cane prices."}]},{"label":"","sentences":[{"id":"s40","text":"Another cane grower, Doug Crees, comments that: “Economically, it [cane growing] doesn’t make much sense."},{"id":"s41","text":"But there’s more to life than money.”"},{"id":"s42","text":"It’s this addiction to the way of life that keeps many cane farmers growing an under-performing crop."},{"id":"s43","text":"“It’s a good lifestyle,” Doug says."},{"id":"s44","text":"“I spend eight months working on the farm and four months looking after our kids while my wife works in town."},{"id":"s45","text":"I’ve been looking at alternative crops, like forestry and cocoa, and it turns out that working away from the farm is the best diversification we could do."},{"id":"s46","text":"However, I still don’t want to do that.”"}]},{"label":"","sentences":[{"id":"s47","text":"It is difficult to see how anyone can deal satisfactorily with the passing of a way of life."},{"id":"s48","text":"Cane farmers have been part of eastern Queensland for more than a century, but despite the efforts they have put into fighting the good environmental fight, there is no guarantee that the new way of life evolving there will include cane."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19],"questionGroups":[{"type":"matching_matrix","title":"Questions 1–4","instructionsHtml":"Look at the following statements (Questions 1–4) and the list of people below.<br/>Match each statement with the correct person, A–F.<br/>Write the correct letter A–F in boxes 1–4 on your answer sheet.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F"],"items":[{"q":1,"text":"Mossman cane farming practices are close to an environmentally friendly model."},{"q":2,"text":"Financial return is not the only important factor for cane growers."},{"q":3,"text":"Cane sugar may not harm the environment as much as other crops do."},{"q":4,"text":"The local population would decline if the sugar-processing plant closed."}],"boxTitle":"List of People","boxItems":[{"k":"A","t":"Bill Phillips-Turner"},{"k":"B","t":"Mike Berwick"},{"k":"C","t":"Karen Benn"},{"k":"D","t":"Brian Roberts"},{"k":"E","t":"Tom Watters"},{"k":"F","t":"Doug Crees"}]},{"type":"mcq","title":"Questions 5–8","instructionsHtml":"Choose the correct letter, A, B, C or D.<br/>Write the correct letter in boxes 5–8 on your answer sheet.","items":[{"q":5,"text":"In the first paragraph, the writer says that the town is \"holding its breath\" because","opts":[{"k":"A","t":"it has environmental problems."},{"k":"B","t":"its tourism business is threatened."},{"k":"C","t":"most of its people have left the town."},{"k":"D","t":"a key processing plant may shut down."}]},{"q":6,"text":"According to the writer, cane growers who refuse the government offer are expected to","opts":[{"k":"A","t":"expand their farms."},{"k":"B","t":"sell their land at a low price."},{"k":"C","t":"find jobs in other industries."},{"k":"D","t":"seek financial help from banks."}]},{"q":7,"text":"Which of the following did Bill Phillips-Turner find most difficult to do?","opts":[{"k":"A","t":"sell mill property"},{"k":"B","t":"reduce spending on upkeep"},{"k":"C","t":"lower mill workers’ wages"},{"k":"D","t":"cut the number of mill staff"}]},{"q":8,"text":"Cane grower Doug Crees says that he","opts":[{"k":"A","t":"would prefer to grow cocoa."},{"k":"B","t":"wants to remain on his farm."},{"k":"C","t":"wants his family to live together."},{"k":"D","t":"will look for part-time work in town."}]}]},{"type":"tfng","title":"Questions 9–13","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 9–13 on your answer sheet, write:","items":[{"q":9,"text":"In 2004, the cost of producing sugar in Australia was similar to the selling price."},{"q":10,"text":"Farmers who accepted the Government offer have mostly moved to the city."},{"q":11,"text":"Fuel production is regarded as the most desirable alternative business for the sugar mill."},{"q":12,"text":"Tom Watters reduced his use of pesticides."},{"q":13,"text":"Environmentally friendly farming practices have been profitable for Tom Watters."}]},{"type":"tfng","title":"Questions 14–19","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 2?<br/>In boxes 14–19 on your answer sheet, write:","items":[{"q":14,"text":"In 2003, the average temperature for June to August in parts of Europe was almost 4 °C higher than usual."},{"q":15,"text":"According to Phil Jones, the impact people have on the planet was one reason for 2003's record summer."},{"q":16,"text":"Temperatures are recorded twice daily in major cities."},{"q":17,"text":"Professor Phil Jones believes that the exceptional summer temperatures are within normal variation."},{"q":18,"text":"Before 2003, global warming generally caused milder winter months, not warmer summers."},{"q":19,"text":"New ski resorts are being built at higher altitudes in some countries."}]}],"answerKey":{"1":{"ans":["B"],"sents":["s27","s29"],"note":"Mike Berwick nhận định Mossman gần đạt mô hình trồng mía bền vững."},"2":{"ans":["F"],"sents":["s40","s41"],"note":"Doug Crees nói cuộc sống còn nhiều điều quan trọng hơn tiền bạc."},"3":{"ans":["C"],"sents":["s30","s31"],"note":"Karen Benn ít lo về tác động môi trường của mía hơn nông nghiệp khác."},"4":{"ans":["A"],"sents":["s15","s18"],"note":"Bill Phillips-Turner nói phần lớn người lao động sẽ phải rời khu vực tìm việc."},"5":{"ans":["D"],"sents":["s4","s5"],"note":"Nhà máy đường duy nhất phục vụ các nông trại sắp phá sản (D)."},"6":{"ans":["A"],"sents":["s14"],"note":"Người ở lại có thể mua đất trống để mở rộng quy mô nông trại (A)."},"7":{"ans":["D"],"sents":["s20"],"note":"Quyết định khó khăn nhất là cắt giảm nhân sự nhà máy (D)."},"8":{"ans":["B"],"sents":["s45","s46"],"note":"Dù biết làm việc ngoài nông trại là đa dạng hóa tốt nhất, ông vẫn không muốn rời đi (B)."},"9":{"ans":["TRUE"],"sents":["s11","s12"],"note":"Giá bán khoảng 232 AUD/tấn xấp xỉ chi phí sản xuất."},"10":{"ans":["NOT GIVEN"],"sents":["s14"],"note":"Bài không nói những người rời ngành có chuyển lên thành phố hay không."},"11":{"ans":["FALSE"],"sents":["s24"],"note":"Phương án được ưa chuộng nhất là nhà máy thực phẩm từ đường, không phải nhiên liệu."},"12":{"ans":["NOT GIVEN"],"sents":["s38"],"note":"Bài không đề cập việc Tom Watters giảm dùng thuốc trừ sâu."},"13":{"ans":["FALSE"],"sents":["s39"],"note":"Không sáng kiến tốn kém nào giúp ông bán được giá mía cao hơn."},"14":{"ans":["TRUE"],"sents":["s1"],"note":"Câu hỏi 14–19 trích từ bài The 2003 Heatwave: nhiệt độ trung bình mùa hè 2003 cao hơn gần 4°C (3,78°C)."},"15":{"ans":["TRUE"],"sents":["s1"],"note":"Bài The 2003 Heatwave: Phil Jones cho rằng nóng lên toàn cầu do con người gây ra là một nguyên nhân."},"16":{"ans":["NOT GIVEN"],"sents":["s1"],"note":"Bài The 2003 Heatwave không nêu việc đo nhiệt độ hai lần mỗi ngày ở các thành phố lớn."},"17":{"ans":["FALSE"],"sents":["s1"],"note":"Bài The 2003 Heatwave: Jones nói mức tăng này vượt xa biến thiên tự nhiên thông thường."},"18":{"ans":["TRUE"],"sents":["s1"],"note":"Bài The 2003 Heatwave: trước 2003 nóng lên toàn cầu chủ yếu làm mùa đông dịu hơn chứ không phải mùa hè nóng hơn."},"19":{"ans":["NOT GIVEN"],"sents":["s1"],"note":"Bài The 2003 Heatwave không nói đến việc xây khu trượt tuyết mới ở độ cao lớn hơn."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_03_p11","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

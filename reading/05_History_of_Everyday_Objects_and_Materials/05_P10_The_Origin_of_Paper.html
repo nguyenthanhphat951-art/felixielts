@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeconds":1200,"topPill":"File 05 · Practice 10 · Q1–13","kicker":"05. History of Everyday Objects & Materials (Lịch sử đồ vật & Vật liệu quen thuộc) · Practice 10 · Questions 1–13 · Đáp án chờ cập nhật","title":"The Origin of Paper","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The word paper derives from the Greek term for the ancient Egyptian writing material called papyrus."},{"id":"s2","text":"In about 2400 BC, the Egyptians discovered how to make a writing surface out of papyrus, a type of reed that grows along waterways in southern Europe and North Africa."},{"id":"s3","text":"The Egyptians cut the plant into strips which they softened in water."},{"id":"s4","text":"Papyrus was cross-woven into a mat and then pounded into a hard thin sheet."}]},{"label":"","sentences":[{"id":"s5","text":"As the papyrus plant requires subtropical conditions to grow, papyrus was not much used in Europe at that time; instead, the main material used for writing was parchment."},{"id":"s6","text":"This was made from animal skin and was extremely expensive."},{"id":"s7","text":"In fact, it has been estimated that a single book written on parchment required the skins of 300 sheep."},{"id":"s8","text":"The skins had to be specifically prepared by drying them and they were then stretched on a special frame."},{"id":"s9","text":"It is not known when parchment was first introduced, but it was the main writing material in Europe for hundreds of years."}]},{"label":"","sentences":[{"id":"s10","text":"Paper, which is made from pulp, rags, and fibers of plants, seems to have been invented in China and is considered to be one of the Four Great Inventions of Ancient China."},{"id":"s11","text":"In 105 AD, under the Han Dynasty emperor Ho-Ti, a government official in China named Ts’ai Lun was the first to start a papermaking industry."},{"id":"s12","text":"Ts’ai Lun seems to have made his paper by mixing finely chopped mulberry bark and hemp rags with water, mashing the mixture flat with a stone mortar, and then pressing out the water and letting it dry in the sun."},{"id":"s13","text":"He may have based his idea on bark cloth, which was very common in China and also made from mulberry."}]},{"label":"","sentences":[{"id":"s14","text":"Previously, during the Shang (1600–1050 BC) and Zhou (1050–256 BC) dynasties of Ancient China, documents were ordinarily written on bone or bamboo (on tablets or on bamboo strips sewn and rolled together into scrolls), making them very heavy and awkward to transport."},{"id":"s15","text":"The light material of silk was sometimes used, but was normally too expensive to consider."},{"id":"s16","text":"When it was first invented, paper was used for purposes of wrapping or padding protection for delicate bronze mirrors."},{"id":"s17","text":"Although paper used for writing became popular by the 3rd century AD, it continued to be used for wrapping and other purposes."}]},{"label":"","sentences":[{"id":"s18","text":"During the Tang Dynasty (618–907 AD) paper was folded and sewn into square bags to preserve the flavor of tea."},{"id":"s19","text":"During the same period, according to a written account, tea was served from baskets with multi-colored paper cups and paper napkins of different sizes and shapes."},{"id":"s20","text":"During the Chinese Song Dynasty (960–1279 AD) not only did the government produce the world’s first known printed paper money, or banknote, but paper money bestowed as gifts was wrapped in special paper envelopes."}]},{"label":"","sentences":[{"id":"s21","text":"Paper spread slowly outside of China; other Asian cultures, even after seeing paper, could not make it themselves."},{"id":"s22","text":"Instruction in the manufacturing process was required, and the Chinese were reluctant to share their secrets."},{"id":"s23","text":"It made its true push westward in 751 AD when the Tang Dynasty was at war with the Islamic world."},{"id":"s24","text":"During a battle on the banks of the Tarus River, a Chinese caravan was captured which happened to include several papermakers."},{"id":"s25","text":"They were taken away to Samarkand, which was a good place to make paper because it had an abundant supply of hemp and flax."}]},{"label":"","sentences":[{"id":"s26","text":"Samarkanders changed the technology of manufacturing paper."},{"id":"s27","text":"They began to prepare it in stone mills and Samarkand became an important papermaking center."},{"id":"s28","text":"The rudimentary and laborious process of papermaking was refined and bulk manufacturing of paper began in Iran, where they invented a method to make a thicker sheet of paper, which helped transform papermaking from an art into an important business."}]},{"label":"","sentences":[{"id":"s29","text":"Gradually papermakers made their way further west through the Arab world – to Baghdad, Damascus and Cairo."},{"id":"s30","text":"Finally, when the Moors from North Africa invaded Spain and Portugal they brought the technology with them and so it was that papermaking entered Europe in the 12th century."}]},{"label":"","sentences":[{"id":"s31","text":"In Europe, the preferred medium for the artists and literati of the time was still the smooth and lustrous parchment."},{"id":"s32","text":"The notion of paper being used as a practical everyday item did not occur until the 15th century when Johannes Gutenberg perfected movable type printing, which included the use of metal molds and alloys, a special press, and oil-based inks, allowing the mass production of printed books."},{"id":"s33","text":"The birth of the modern paper and printing industry is commonly marked from this date."}]},{"label":"","sentences":[{"id":"s34","text":"Printing technology rapidly developed and created an ever-increasing demand for paper."},{"id":"s35","text":"The early European papers were made from recycled cotton and linen – and a huge trade quickly developed around the trading of old rags."},{"id":"s36","text":"It is said that the disease known as the “Black Death” entered England from Europe on these old rags."},{"id":"s37","text":"Yet soon this source became insufficient and some curious attempts were made to find new materials."},{"id":"s38","text":"Experiments with fibers such as straw, cabbage, wasp nests and finally wood, resulted in inexpensive – and replaceable – materials for papermaking."},{"id":"s39","text":"Today, the long soft fibers of softwoods such as spruce have become the most suitable source of pulp for the mass production of paper."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–7 on your answer sheet, write:","items":[{"q":1,"text":"In Ancient China, writing was occasionally done on silk."},{"q":2,"text":"Coloured paper was invented during the Tang Dynasty."},{"q":3,"text":"Papermakers from Samarkand were captured by the Chinese."},{"q":4,"text":"Papermaking as a large-scale industry originated in Iran."},{"q":5,"text":"Papermaking skills were brought to Europe via North Africa."},{"q":6,"text":"When Gutenberg invented movable type, paper materials were very expensive."},{"q":7,"text":"The end of the trade in rags was brought about by the difficulty of transporting them."}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the table below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 8–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The development of paper","isHeading":true},{"text":"Place | Date of introduction | Materials used | Method of production","isHeading":true},{"text":"Egypt | about 2400 BC | a plant called papyrus | {{Q8}} of the plant were softened in water, woven and pounded","isHeading":false},{"text":"Europe | unknown | parchment made from the skin of animals such as {{Q9}} | skin was dried and {{Q10}}","isHeading":false},{"text":"China | 105 AD | {{Q11}} of a mulberry tree and hemp rags | ingredients were mixed with water, pressed and put outside in the sun","isHeading":false},{"text":"{{Q12}} | 751 AD | flax and hemp | mills made of {{Q13}} were used","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s15"],"note":"Ở Trung Quốc cổ đại, lụa đôi khi (sometimes) được dùng để viết."},"2":{"ans":["NOT GIVEN"],"sents":["s19"],"note":"Bài có nhắc cốc giấy nhiều màu thời Đường nhưng không nói giấy màu được phát minh vào thời đó."},"3":{"ans":["FALSE"],"sents":["s24","s25"],"note":"Đoàn thợ làm giấy Trung Quốc bị bắt và đưa tới Samarkand, không phải ngược lại."},"4":{"ans":["TRUE"],"sents":["s28"],"note":"Sản xuất giấy quy mô lớn (bulk manufacturing) bắt đầu ở Iran."},"5":{"ans":["TRUE"],"sents":["s30"],"note":"Người Moor từ Bắc Phi mang công nghệ làm giấy vào Tây Ban Nha và Bồ Đào Nha (châu Âu)."},"6":{"ans":["NOT GIVEN"],"sents":["s32"],"note":"Bài không nói vật liệu làm giấy rất đắt khi Gutenberg phát minh in ấn bằng chữ rời."},"7":{"ans":["FALSE"],"sents":["s37"],"note":"Nguồn vải vụn trở nên không đủ đáp ứng nhu cầu, không phải vì khó vận chuyển."},"8":{"ans":["strips"],"sents":["s3"],"note":"Người Ai Cập cắt cây papyrus thành các dải (strips) rồi ngâm nước."},"9":{"ans":["sheep"],"sents":["s7"],"note":"Giấy da (parchment) làm từ da động vật như cừu (sheep)."},"10":{"ans":["stretched"],"sents":["s8"],"note":"Da được phơi khô và kéo căng (stretched) trên khung đặc biệt."},"11":{"ans":["bark"],"sents":["s12"],"note":"Thái Luân trộn vỏ cây dâu tằm (mulberry bark) và vải gai dầu."},"12":{"ans":["Samarkand"],"sents":["s25"],"note":"Năm 751 SCN, thợ làm giấy bị đưa tới Samarkand nơi có nhiều lanh và gai dầu."},"13":{"ans":["stone"],"sents":["s27"],"note":"Người Samarkand chuẩn bị giấy bằng các cối xay bằng đá (stone mills)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":false,"timerSeconds":1200,"topPill":"File 05 · Practice 10 · Q1–13","kicker":"05. History of Everyday Objects & Materials (Lịch sử đồ vật & Vật liệu quen thuộc) · Practice 10 · Questions 1–13","title":"The Origin of Paper","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The word paper derives from the Greek term for the ancient Egyptian writing material called papyrus."},{"id":"s2","text":"In about 2400 BC, the Egyptians discovered how to make a writing surface out of papyrus, a type of reed that grows along waterways in southern Europe and North Africa."},{"id":"s3","text":"The Egyptians cut the plant into strips which they softened in water."},{"id":"s4","text":"Papyrus was cross-woven into a mat and then pounded into a hard thin sheet."}]},{"label":"","sentences":[{"id":"s5","text":"As the papyrus plant requires subtropical conditions to grow, papyrus was not much used in Europe at that time; instead, the main material used for writing was parchment."},{"id":"s6","text":"This was made from animal skin and was extremely expensive."},{"id":"s7","text":"In fact, it has been estimated that a single book written on parchment required the skins of 300 sheep."},{"id":"s8","text":"The skins had to be specifically prepared by drying them and they were then stretched on a special frame."},{"id":"s9","text":"It is not known when parchment was first introduced, but it was the main writing material in Europe for hundreds of years."}]},{"label":"","sentences":[{"id":"s10","text":"Paper, which is made from pulp, rags, and fibers of plants, seems to have been invented in China and is considered to be one of the Four Great Inventions of Ancient China."},{"id":"s11","text":"In 105 AD, under the Han Dynasty emperor Ho-Ti, a government official in China named Ts’ai Lun was the first to start a papermaking industry."},{"id":"s12","text":"Ts’ai Lun seems to have made his paper by mixing finely chopped mulberry bark and hemp rags with water, mashing the mixture flat with a stone mortar, and then pressing out the water and letting it dry in the sun."},{"id":"s13","text":"He may have based his idea on bark cloth, which was very common in China and also made from mulberry."}]},{"label":"","sentences":[{"id":"s14","text":"Previously, during the Shang (1600–1050 BC) and Zhou (1050–256 BC) dynasties of Ancient China, documents were ordinarily written on bone or bamboo (on tablets or on bamboo strips sewn and rolled together into scrolls), making them very heavy and awkward to transport."},{"id":"s15","text":"The light material of silk was sometimes used, but was normally too expensive to consider."},{"id":"s16","text":"When it was first invented, paper was used for purposes of wrapping or padding protection for delicate bronze mirrors."},{"id":"s17","text":"Although paper used for writing became popular by the 3rd century AD, it continued to be used for wrapping and other purposes."}]},{"label":"","sentences":[{"id":"s18","text":"During the Tang Dynasty (618–907 AD) paper was folded and sewn into square bags to preserve the flavor of tea."},{"id":"s19","text":"During the same period, according to a written account, tea was served from baskets with multi-colored paper cups and paper napkins of different sizes and shapes."},{"id":"s20","text":"During the Chinese Song Dynasty (960–1279 AD) not only did the government produce the world’s first known printed paper money, or banknote, but paper money bestowed as gifts was wrapped in special paper envelopes."}]},{"label":"","sentences":[{"id":"s21","text":"Paper spread slowly outside of China; other Asian cultures, even after seeing paper, could not make it themselves."},{"id":"s22","text":"Instruction in the manufacturing process was required, and the Chinese were reluctant to share their secrets."},{"id":"s23","text":"It made its true push westward in 751 AD when the Tang Dynasty was at war with the Islamic world."},{"id":"s24","text":"During a battle on the banks of the Tarus River, a Chinese caravan was captured which happened to include several papermakers."},{"id":"s25","text":"They were taken away to Samarkand, which was a good place to make paper because it had an abundant supply of hemp and flax."}]},{"label":"","sentences":[{"id":"s26","text":"Samarkanders changed the technology of manufacturing paper."},{"id":"s27","text":"They began to prepare it in stone mills and Samarkand became an important papermaking center."},{"id":"s28","text":"The rudimentary and laborious process of papermaking was refined and bulk manufacturing of paper began in Iran, where they invented a method to make a thicker sheet of paper, which helped transform papermaking from an art into an important business."}]},{"label":"","sentences":[{"id":"s29","text":"Gradually papermakers made their way further west through the Arab world – to Baghdad, Damascus and Cairo."},{"id":"s30","text":"Finally, when the Moors from North Africa invaded Spain and Portugal they brought the technology with them and so it was that papermaking entered Europe in the 12th century."}]},{"label":"","sentences":[{"id":"s31","text":"In Europe, the preferred medium for the artists and literati of the time was still the smooth and lustrous parchment."},{"id":"s32","text":"The notion of paper being used as a practical everyday item did not occur until the 15th century when Johannes Gutenberg perfected movable type printing, which included the use of metal molds and alloys, a special press, and oil-based inks, allowing the mass production of printed books."},{"id":"s33","text":"The birth of the modern paper and printing industry is commonly marked from this date."}]},{"label":"","sentences":[{"id":"s34","text":"Printing technology rapidly developed and created an ever-increasing demand for paper."},{"id":"s35","text":"The early European papers were made from recycled cotton and linen – and a huge trade quickly developed around the trading of old rags."},{"id":"s36","text":"It is said that the disease known as the “Black Death” entered England from Europe on these old rags."},{"id":"s37","text":"Yet soon this source became insufficient and some curious attempts were made to find new materials."},{"id":"s38","text":"Experiments with fibers such as straw, cabbage, wasp nests and finally wood, resulted in inexpensive – and replaceable – materials for papermaking."},{"id":"s39","text":"Today, the long soft fibers of softwoods such as spruce have become the most suitable source of pulp for the mass production of paper."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–7 on your answer sheet, write:","items":[{"q":1,"text":"In Ancient China, writing was occasionally done on silk."},{"q":2,"text":"Coloured paper was invented during the Tang Dynasty."},{"q":3,"text":"Papermakers from Samarkand were captured by the Chinese."},{"q":4,"text":"Papermaking as a large-scale industry originated in Iran."},{"q":5,"text":"Papermaking skills were brought to Europe via North Africa."},{"q":6,"text":"When Gutenberg invented movable type, paper materials were very expensive."},{"q":7,"text":"The end of the trade in rags was brought about by the difficulty of transporting them."}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the table below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 8–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The development of paper","isHeading":true},{"text":"Place | Date of introduction | Materials used | Method of production","isHeading":true},{"text":"Egypt | about 2400 BC | a plant called papyrus | {{Q8}} of the plant were softened in water, woven and pounded","isHeading":false},{"text":"Europe | unknown | parchment made from the skin of animals such as {{Q9}} | skin was dried and {{Q10}}","isHeading":false},{"text":"China | 105 AD | {{Q11}} of a mulberry tree and hemp rags | ingredients were mixed with water, pressed and put outside in the sun","isHeading":false},{"text":"{{Q12}} | 751 AD | flax and hemp | mills made of {{Q13}} were used","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s15"],"note":"Ở Trung Quốc cổ đại, lụa đôi khi (sometimes) được dùng để viết."},"2":{"ans":["NOT GIVEN"],"sents":["s19"],"note":"Bài có nhắc cốc giấy nhiều màu thời Đường nhưng không nói giấy màu được phát minh vào thời đó."},"3":{"ans":["FALSE"],"sents":["s24","s25"],"note":"Đoàn thợ làm giấy Trung Quốc bị bắt và đưa tới Samarkand, không phải ngược lại."},"4":{"ans":["TRUE"],"sents":["s28"],"note":"Sản xuất giấy quy mô lớn (bulk manufacturing) bắt đầu ở Iran."},"5":{"ans":["TRUE"],"sents":["s30"],"note":"Người Moor từ Bắc Phi mang công nghệ làm giấy vào Tây Ban Nha và Bồ Đào Nha (châu Âu)."},"6":{"ans":["NOT GIVEN"],"sents":["s32"],"note":"Bài không nói vật liệu làm giấy rất đắt khi Gutenberg phát minh in ấn bằng chữ rời."},"7":{"ans":["FALSE"],"sents":["s37"],"note":"Nguồn vải vụn trở nên không đủ đáp ứng nhu cầu, không phải vì khó vận chuyển."},"8":{"ans":["strips"],"sents":["s3"],"note":"Người Ai Cập cắt cây papyrus thành các dải (strips) rồi ngâm nước."},"9":{"ans":["sheep"],"sents":["s7"],"note":"Giấy da (parchment) làm từ da động vật như cừu (sheep)."},"10":{"ans":["stretched"],"sents":["s8"],"note":"Da được phơi khô và kéo căng (stretched) trên khung đặc biệt."},"11":{"ans":["bark"],"sents":["s12"],"note":"Thái Luân trộn vỏ cây dâu tằm (mulberry bark) và vải gai dầu."},"12":{"ans":["Samarkand"],"sents":["s25"],"note":"Năm 751 SCN, thợ làm giấy bị đưa tới Samarkand nơi có nhiều lanh và gai dầu."},"13":{"ans":["stone"],"sents":["s27"],"note":"Người Samarkand chuẩn bị giấy bằng các cối xay bằng đá (stone mills)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p10","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

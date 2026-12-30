@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeconds":1200,"topPill":"File 09 · Practice 17 · Q14–26","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 17 · Questions 14–26 · Đáp án chờ cập nhật","title":"The global importance of wetlands","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"Wetlands are areas where water covers the soil, or is present either at or near the surface of the soil, for all or part of the year."},{"id":"s2","text":"These are complex ecosystems, rich in unique plant and animal life."},{"id":"s3","text":"But according to the World Wide Fund for Nature (WWFN) , half of the world’s wetlands have disappeared since 1990 – converted or destroyed for commercial development, drainage schemes and the extraction of minerals and peat*."},{"id":"s4","text":"Many of those that remain have been damaged by agricultural pesticides and fertilizers, industrial pollutants, and construction works."}]},{"label":"","sentences":[{"id":"s5","text":"* peat: a brown deposit formed by the partial decomposition of vegetation in wet acidic conditions, often cut out and dried for use as fuel"}]},{"label":"B","sentences":[{"id":"s6","text":"Throughout history, humans have gathered around wetlands, and their fertile ecosystems have played an important part in human development."},{"id":"s7","text":"Consequently, they are of considerable religious, historical and archaeological value to many communities around the world."},{"id":"s8","text":"‘Wetlands directly support the livelihoods and well-being of millions of people,’ says Dr Matthew McCartney, principal researcher and hydrologist at the International Water Management Institute (IWMI)."},{"id":"s9","text":"‘In many developing countries, large numbers of people are dependent on wetland agriculture for their livelihoods.’"}]},{"label":"C","sentences":[{"id":"s10","text":"They also serve a crucial environmental purpose."},{"id":"s11","text":"‘Wetlands are one of the key tools in mitigating climate change across the planet,’ says Pieter van Eijk, head of Climate Adaptation at Wetlands International (WI), pointing to their use as buffers that protect coastal areas from sea-level rise and extreme weather events such as hurricanes and flooding."},{"id":"s12","text":"Wetland coastal forests provide food and water, as well as shelter from storms, and WI and other agencies are working to restore those forests which have been lost."},{"id":"s13","text":"‘It can be as simple as planting a few trees per hectare to create shade and substantially change a microclimate,’ he says."},{"id":"s14","text":"‘Implementing climate change projects isn’t so much about money.’"}]},{"label":"D","sentences":[{"id":"s15","text":"The world’s wetlands are, unfortunately, rich sources for in-demand commodities, such as palm oil and pulpwood."},{"id":"s16","text":"Peatlands – wetlands with a waterlogged organic soil layer – are particularly targeted."},{"id":"s17","text":"When peatlands are drained for cultivation, they become net carbon emitters instead of active carbon stores, and, according to Marcel Silvius, head of Climate-smart Land-use at WI, this practice causes six per cent of all global carbon emissions."},{"id":"s18","text":"The clearance of peatlands for planting also increases the risk"},{"id":"s19","text":"of forest fires, which release huge amounts of CO ₂ ."},{"id":"s20","text":"‘We’re seeing huge peatland forests with extremely high biodiversity value being lost for a few decades of oil palm revenues,’ says Silvius."}]},{"label":"E","sentences":[{"id":"s21","text":"The damage starts when logging companies arrive to clear the trees."},{"id":"s22","text":"They dig ditches to enter the peat swamps by boat and then float the logs out the same way."},{"id":"s23","text":"These are then used to drain water out of the peatlands to allow for the planting of corn, oil palms or pulpwood trees."},{"id":"s24","text":"Once the water has drained away, bacteria and fungi then break down the carbon in the peat and turn it into CO ₂ and methane."},{"id":"s25","text":"Meanwhile, the remainder of the solid matter in the peat starts to move downwards, in a process known as subsidence."},{"id":"s26","text":"Peat comprises 90 per cent water, so this is one of the most alarming consequences of peatland clearances."},{"id":"s27","text":"‘In the tropics, peat subsides at about four centimetres a year, so within half a century, very large landscapes on Sumatra and Borneo will become flooded as the peat drops below water level,’ says Silvius."},{"id":"s28","text":"‘It’s a huge catastrophe that’s in preparation."},{"id":"s29","text":"Some provinces will lose 40 per cent of their landmass.’"}]},{"label":"F","sentences":[{"id":"s30","text":"And while these industries affect wetlands in ways that can easily be documented, Dr Dave Tickner of the WWFN believes that more subtle impacts can be even more devastating."},{"id":"s31","text":"‘Sediment run - off and fertilizers can be pretty invisible,’ says Tickner."},{"id":"s32","text":"‘Over-extraction of water is equally invisible."},{"id":"s33","text":"You do get shock stories about rivers running red, or even catching fire, but there’s seldom one big impact that really hurts a wetland.’"},{"id":"s34","text":"Tickner does not blame anyone for deliberate damage, however."},{"id":"s35","text":"‘I’ve worked on wetland issues for 20 years and have never met anybody who wanted to damage a wetland,’ he says."},{"id":"s36","text":"‘It isn’t something that people generally set out to do."},{"id":"s37","text":"Quite often, the effects simply come from people trying to make a living.’"}]},{"label":"G","sentences":[{"id":"s38","text":"Silvius also acknowledges the importance of income generation."},{"id":"s39","text":"‘It’s not that we just want to restore the biodiversity of wetlands – which we do – but we recognise there’s a need to provide an income for local people.’"},{"id":"s40","text":"This approach is supported by IWMI."},{"id":"s41","text":"‘ The idea is that people in a developing country will only protect wetlands if they value and profit from them,’ says McCartney."},{"id":"s42","text":"‘For sustainability, it’s essential that local people are involved in wetland planning and decision making and have clear rights to use wetlands.’"}]},{"label":"H","sentences":[{"id":"s43","text":"The fortunes of wetlands would be improved, Silvius suggests, if more governments recognized their long-term value."},{"id":"s44","text":"‘Different governments have different attitudes,’ he says, and goes on to explain that some countries place a high priority on restoring wetlands, while others still deny the issue."}]},{"label":"","sentences":[{"id":"s45","text":"McCartney is cautiously optimistic, however."},{"id":"s46","text":"‘Awareness of the importance of wetlands is growing,’ he says."},{"id":"s47","text":"‘It’s true that wetland degradation still continues at a rapid pace, but my impression is that things are slowly changing.’"}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–17","instructionsHtml":"Reading Passage 2 has eight paragraphs, A – H .<br/>Which paragraph contains the following information?<br/>Write the correct letter, A – H , in boxes 14 – 17 on your answer sheet.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H"],"items":[{"q":14,"text":"reference to the need to ensure that inhabitants of wetland regions continue to benefit from them"},{"q":15,"text":"the proportion of wetlands which have already been lost"},{"q":16,"text":"reference to the idea that people are beginning to appreciate the value of wetlands"},{"q":17,"text":"mention of the cultural significance of wetlands"}]},{"type":"rich_completion","title":"Questions 18–22","instructionsHtml":"Complete the sentences below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 18 – 22 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"18\tPeatlands which have been drained begin to release {{Q18}} instead of storing it.","isHeading":false},{"text":"19\tOnce peatland areas have been cleared, {{Q19}} are more likely to occur.","isHeading":false},{"text":"20\tClearing peatland forests to make way for oil palm plantations destroys the {{Q20}} of the local environment.","isHeading":false},{"text":"21\tWater is drained out of peatlands through the {{Q21}} which are created by logging companies.","isHeading":false},{"text":"22\tDraining peatlands leads to {{Q22}} : a serious problem which can eventually result in coastal flooding and land loss.","isHeading":false}]},{"type":"matching_matrix","title":"Questions 23–26","instructionsHtml":"Look at the following statements (Questions 23 – 26) and the list of experts below.<br/>Match each statement with the correct expert, A – D .<br/>Write the correct letter, A – D , in boxes 23 – 26 on your answer sheet.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":23,"text":"Communities living in wetland regions must be included in discussions about the future of these areas."},{"q":24,"text":"Official policies towards wetlands vary from one nation to the next."},{"q":25,"text":"People cause harm to wetlands without having any intention to do so."},{"q":26,"text":"Initiatives to reserve environmental damage need to be complex."}],"boxTitle":"List of Experts","boxItems":[{"k":"A","t":"Matthew McCartney"},{"k":"B","t":"Pieter van Eijk"},{"k":"C","t":"Marcel Silvius"},{"k":"D","t":"Dave Tickner"}]}],"answerKey":{"14":{"ans":["G"],"sents":["s39","s41"],"note":"Đoạn G nhấn mạnh cần tạo thu nhập và lợi ích cho người dân địa phương để họ bảo vệ đất ngập nước."},"15":{"ans":["A"],"sents":["s3"],"note":"Đoạn A cho biết một nửa (half) đất ngập nước thế giới đã biến mất từ năm 1990."},"16":{"ans":["H"],"sents":["s46"],"note":"Đoạn H nêu nhận thức về tầm quan trọng của đất ngập nước đang tăng lên."},"17":{"ans":["B"],"sents":["s7"],"note":"Đoạn B đề cập giá trị tôn giáo, lịch sử và khảo cổ (văn hóa) của đất ngập nước."},"18":{"ans":["carbon"],"sents":["s17"],"note":"Đất than bùn bị rút nước trở thành nguồn phát thải carbon thay vì lưu trữ."},"19":{"ans":["fires"],"sents":["s18","s19"],"note":"Phá rừng đất than bùn làm tăng nguy cơ cháy rừng (forest fires)."},"20":{"ans":["biodiversity"],"sents":["s20"],"note":"Rừng than bùn có giá trị đa dạng sinh học (biodiversity) cực cao đang bị mất đi."},"21":{"ans":["ditches"],"sents":["s22","s23"],"note":"Nước được tháo ra qua các con mương (ditches) do công ty khai thác gỗ đào."},"22":{"ans":["subsidence"],"sents":["s25"],"note":"Rút nước gây ra hiện tượng sụt lún (subsidence), dẫn đến ngập lụt và mất đất."},"23":{"ans":["A"],"sents":["s42"],"note":"Matthew McCartney (A) nói người dân địa phương phải được tham gia lập kế hoạch và ra quyết định."},"24":{"ans":["C"],"sents":["s43","s44"],"note":"Marcel Silvius (C) nhận xét các chính phủ khác nhau có thái độ khác nhau đối với đất ngập nước."},"25":{"ans":["D"],"sents":["s34","s36","s37"],"note":"Dave Tickner (D) nói người dân không cố ý phá hoại mà chỉ đang cố gắng mưu sinh."},"26":{"ans":["B"],"sents":["s13","s14"],"note":"Pieter van Eijk (B) là chuyên gia còn lại duy nhất nói về các dự án phục hồi (câu gốc tiếng Anh là 'need not be complex')."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":false,"timerSeconds":1200,"topPill":"File 09 · Practice 17 · Q14–26","kicker":"09. Plants, Forests & Ecosystems (Thực vật, Rừng & Hệ sinh thái) · Practice 17 · Questions 14–26","title":"The global importance of wetlands","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"Wetlands are areas where water covers the soil, or is present either at or near the surface of the soil, for all or part of the year."},{"id":"s2","text":"These are complex ecosystems, rich in unique plant and animal life."},{"id":"s3","text":"But according to the World Wide Fund for Nature (WWFN) , half of the world’s wetlands have disappeared since 1990 – converted or destroyed for commercial development, drainage schemes and the extraction of minerals and peat*."},{"id":"s4","text":"Many of those that remain have been damaged by agricultural pesticides and fertilizers, industrial pollutants, and construction works."}]},{"label":"","sentences":[{"id":"s5","text":"* peat: a brown deposit formed by the partial decomposition of vegetation in wet acidic conditions, often cut out and dried for use as fuel"}]},{"label":"B","sentences":[{"id":"s6","text":"Throughout history, humans have gathered around wetlands, and their fertile ecosystems have played an important part in human development."},{"id":"s7","text":"Consequently, they are of considerable religious, historical and archaeological value to many communities around the world."},{"id":"s8","text":"‘Wetlands directly support the livelihoods and well-being of millions of people,’ says Dr Matthew McCartney, principal researcher and hydrologist at the International Water Management Institute (IWMI)."},{"id":"s9","text":"‘In many developing countries, large numbers of people are dependent on wetland agriculture for their livelihoods.’"}]},{"label":"C","sentences":[{"id":"s10","text":"They also serve a crucial environmental purpose."},{"id":"s11","text":"‘Wetlands are one of the key tools in mitigating climate change across the planet,’ says Pieter van Eijk, head of Climate Adaptation at Wetlands International (WI), pointing to their use as buffers that protect coastal areas from sea-level rise and extreme weather events such as hurricanes and flooding."},{"id":"s12","text":"Wetland coastal forests provide food and water, as well as shelter from storms, and WI and other agencies are working to restore those forests which have been lost."},{"id":"s13","text":"‘It can be as simple as planting a few trees per hectare to create shade and substantially change a microclimate,’ he says."},{"id":"s14","text":"‘Implementing climate change projects isn’t so much about money.’"}]},{"label":"D","sentences":[{"id":"s15","text":"The world’s wetlands are, unfortunately, rich sources for in-demand commodities, such as palm oil and pulpwood."},{"id":"s16","text":"Peatlands – wetlands with a waterlogged organic soil layer – are particularly targeted."},{"id":"s17","text":"When peatlands are drained for cultivation, they become net carbon emitters instead of active carbon stores, and, according to Marcel Silvius, head of Climate-smart Land-use at WI, this practice causes six per cent of all global carbon emissions."},{"id":"s18","text":"The clearance of peatlands for planting also increases the risk"},{"id":"s19","text":"of forest fires, which release huge amounts of CO ₂ ."},{"id":"s20","text":"‘We’re seeing huge peatland forests with extremely high biodiversity value being lost for a few decades of oil palm revenues,’ says Silvius."}]},{"label":"E","sentences":[{"id":"s21","text":"The damage starts when logging companies arrive to clear the trees."},{"id":"s22","text":"They dig ditches to enter the peat swamps by boat and then float the logs out the same way."},{"id":"s23","text":"These are then used to drain water out of the peatlands to allow for the planting of corn, oil palms or pulpwood trees."},{"id":"s24","text":"Once the water has drained away, bacteria and fungi then break down the carbon in the peat and turn it into CO ₂ and methane."},{"id":"s25","text":"Meanwhile, the remainder of the solid matter in the peat starts to move downwards, in a process known as subsidence."},{"id":"s26","text":"Peat comprises 90 per cent water, so this is one of the most alarming consequences of peatland clearances."},{"id":"s27","text":"‘In the tropics, peat subsides at about four centimetres a year, so within half a century, very large landscapes on Sumatra and Borneo will become flooded as the peat drops below water level,’ says Silvius."},{"id":"s28","text":"‘It’s a huge catastrophe that’s in preparation."},{"id":"s29","text":"Some provinces will lose 40 per cent of their landmass.’"}]},{"label":"F","sentences":[{"id":"s30","text":"And while these industries affect wetlands in ways that can easily be documented, Dr Dave Tickner of the WWFN believes that more subtle impacts can be even more devastating."},{"id":"s31","text":"‘Sediment run - off and fertilizers can be pretty invisible,’ says Tickner."},{"id":"s32","text":"‘Over-extraction of water is equally invisible."},{"id":"s33","text":"You do get shock stories about rivers running red, or even catching fire, but there’s seldom one big impact that really hurts a wetland.’"},{"id":"s34","text":"Tickner does not blame anyone for deliberate damage, however."},{"id":"s35","text":"‘I’ve worked on wetland issues for 20 years and have never met anybody who wanted to damage a wetland,’ he says."},{"id":"s36","text":"‘It isn’t something that people generally set out to do."},{"id":"s37","text":"Quite often, the effects simply come from people trying to make a living.’"}]},{"label":"G","sentences":[{"id":"s38","text":"Silvius also acknowledges the importance of income generation."},{"id":"s39","text":"‘It’s not that we just want to restore the biodiversity of wetlands – which we do – but we recognise there’s a need to provide an income for local people.’"},{"id":"s40","text":"This approach is supported by IWMI."},{"id":"s41","text":"‘ The idea is that people in a developing country will only protect wetlands if they value and profit from them,’ says McCartney."},{"id":"s42","text":"‘For sustainability, it’s essential that local people are involved in wetland planning and decision making and have clear rights to use wetlands.’"}]},{"label":"H","sentences":[{"id":"s43","text":"The fortunes of wetlands would be improved, Silvius suggests, if more governments recognized their long-term value."},{"id":"s44","text":"‘Different governments have different attitudes,’ he says, and goes on to explain that some countries place a high priority on restoring wetlands, while others still deny the issue."}]},{"label":"","sentences":[{"id":"s45","text":"McCartney is cautiously optimistic, however."},{"id":"s46","text":"‘Awareness of the importance of wetlands is growing,’ he says."},{"id":"s47","text":"‘It’s true that wetland degradation still continues at a rapid pace, but my impression is that things are slowly changing.’"}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–17","instructionsHtml":"Reading Passage 2 has eight paragraphs, A – H .<br/>Which paragraph contains the following information?<br/>Write the correct letter, A – H , in boxes 14 – 17 on your answer sheet.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H"],"items":[{"q":14,"text":"reference to the need to ensure that inhabitants of wetland regions continue to benefit from them"},{"q":15,"text":"the proportion of wetlands which have already been lost"},{"q":16,"text":"reference to the idea that people are beginning to appreciate the value of wetlands"},{"q":17,"text":"mention of the cultural significance of wetlands"}]},{"type":"rich_completion","title":"Questions 18–22","instructionsHtml":"Complete the sentences below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 18 – 22 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"18\tPeatlands which have been drained begin to release {{Q18}} instead of storing it.","isHeading":false},{"text":"19\tOnce peatland areas have been cleared, {{Q19}} are more likely to occur.","isHeading":false},{"text":"20\tClearing peatland forests to make way for oil palm plantations destroys the {{Q20}} of the local environment.","isHeading":false},{"text":"21\tWater is drained out of peatlands through the {{Q21}} which are created by logging companies.","isHeading":false},{"text":"22\tDraining peatlands leads to {{Q22}} : a serious problem which can eventually result in coastal flooding and land loss.","isHeading":false}]},{"type":"matching_matrix","title":"Questions 23–26","instructionsHtml":"Look at the following statements (Questions 23 – 26) and the list of experts below.<br/>Match each statement with the correct expert, A – D .<br/>Write the correct letter, A – D , in boxes 23 – 26 on your answer sheet.","colHeader":"Statement / Item","letters":["A","B","C","D"],"items":[{"q":23,"text":"Communities living in wetland regions must be included in discussions about the future of these areas."},{"q":24,"text":"Official policies towards wetlands vary from one nation to the next."},{"q":25,"text":"People cause harm to wetlands without having any intention to do so."},{"q":26,"text":"Initiatives to reserve environmental damage need to be complex."}],"boxTitle":"List of Experts","boxItems":[{"k":"A","t":"Matthew McCartney"},{"k":"B","t":"Pieter van Eijk"},{"k":"C","t":"Marcel Silvius"},{"k":"D","t":"Dave Tickner"}]}],"answerKey":{"14":{"ans":["G"],"sents":["s39","s41"],"note":"Đoạn G nhấn mạnh cần tạo thu nhập và lợi ích cho người dân địa phương để họ bảo vệ đất ngập nước."},"15":{"ans":["A"],"sents":["s3"],"note":"Đoạn A cho biết một nửa (half) đất ngập nước thế giới đã biến mất từ năm 1990."},"16":{"ans":["H"],"sents":["s46"],"note":"Đoạn H nêu nhận thức về tầm quan trọng của đất ngập nước đang tăng lên."},"17":{"ans":["B"],"sents":["s7"],"note":"Đoạn B đề cập giá trị tôn giáo, lịch sử và khảo cổ (văn hóa) của đất ngập nước."},"18":{"ans":["carbon"],"sents":["s17"],"note":"Đất than bùn bị rút nước trở thành nguồn phát thải carbon thay vì lưu trữ."},"19":{"ans":["fires"],"sents":["s18","s19"],"note":"Phá rừng đất than bùn làm tăng nguy cơ cháy rừng (forest fires)."},"20":{"ans":["biodiversity"],"sents":["s20"],"note":"Rừng than bùn có giá trị đa dạng sinh học (biodiversity) cực cao đang bị mất đi."},"21":{"ans":["ditches"],"sents":["s22","s23"],"note":"Nước được tháo ra qua các con mương (ditches) do công ty khai thác gỗ đào."},"22":{"ans":["subsidence"],"sents":["s25"],"note":"Rút nước gây ra hiện tượng sụt lún (subsidence), dẫn đến ngập lụt và mất đất."},"23":{"ans":["A"],"sents":["s42"],"note":"Matthew McCartney (A) nói người dân địa phương phải được tham gia lập kế hoạch và ra quyết định."},"24":{"ans":["C"],"sents":["s43","s44"],"note":"Marcel Silvius (C) nhận xét các chính phủ khác nhau có thái độ khác nhau đối với đất ngập nước."},"25":{"ans":["D"],"sents":["s34","s36","s37"],"note":"Dave Tickner (D) nói người dân không cố ý phá hoại mà chỉ đang cố gắng mưu sinh."},"26":{"ans":["B"],"sents":["s13","s14"],"note":"Pieter van Eijk (B) là chuyên gia còn lại duy nhất nói về các dự án phục hồi (câu gốc tiếng Anh là 'need not be complex')."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_09_p17","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

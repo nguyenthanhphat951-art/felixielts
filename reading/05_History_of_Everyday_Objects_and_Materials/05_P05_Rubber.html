@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeconds":1200,"topPill":"File 05 · Practice 5 · Q1–13","kicker":"05. History of Everyday Objects & Materials (Lịch sử đồ vật & Vật liệu quen thuộc) · Practice 5 · Questions 1–13 · Đáp án chờ cập nhật","title":"Rubber","note":"","paragraphs":[{"label":"T","sentences":[{"id":"s1","text":"and W Musgrove discuss the origins and early uses of rubber"}]},{"label":"","sentences":[{"id":"s2","text":"The plants that produce rubber are spread right across the globe, and grow in many different habitats."},{"id":"s3","text":"One might think it likely, therefore, that humankind has known about rubber for thousands of years."},{"id":"s4","text":"Yet, unlike other crops of economic importance, rubber led a relatively anonymous life until the last 150 years or so."},{"id":"s5","text":"The Indians of South America appear to be the first people to have understood the properties of rubber, and the Aztecs of what is now Mexico were the first to be recorded using the substance; a wall painting dating back to the sixth century depicts a scene of a tributary offering of crude rubber."},{"id":"s6","text":"With the arrival of Columbus in the Americas and the resulting Spanish influx, further evidence starts to appear concerning the Native American use of rubber."},{"id":"s7","text":"Antonio de Herrera y Tordesillas describes a ritual game played with a rubber ball at the court of the Aztec Emperor Montezuma II, and the Mayan and Toltec people are known to have taken part in similar activities."},{"id":"s8","text":"Rubber was also used to make raincoats, shoes, jars, torches and musical instruments, all of which must have been made from the indigenous Castilla elastica, as the Para plant now favoured for rubber cultivation does not grow in the Mexican region."},{"id":"s9","text":"The first description of latex (liquid rubber) extraction is made by Juan de Torquemada, who noted that if a receptacle was not at hand the Native Americans would place the latex on their bodies to allow it to solidify."},{"id":"s10","text":"However, no real interest in rubber was shown by any European until Charles de la Condamine, a French mathematician, published an account of his journey to South America in 1735."},{"id":"s11","text":"The journey was undertaken on behalf of the Paris Academy of Sciences to measure an arc of the meridian line on the equator, but the journey home was to turn out to be more significant than the true purpose of the trip."},{"id":"s12","text":"Condamine explored Brazil and Peru and discovered how the local people used one single piece of coagulated latex to make boots."},{"id":"s13","text":"The boots were impervious to water and, when smoked, looked like real leather."},{"id":"s14","text":"In 1747 the first description of the rubber tree and latex tapping was made by a military engineer and amateur botanist, François Fresneau, who was posted to French Guiana."},{"id":"s15","text":"The publications of Condamine and Fresneau created considerable excitement among French scientists, and an attempt was made to discover a solvent that could turn the crude rubber into a substance for commercial exploitation."},{"id":"s16","text":"In 1818 a British medical student named James Syme first used rubber to make waterproof cloth."},{"id":"s17","text":"Another early use of the substance was as an eraser of pencil marks, hence the name 'rubber."},{"id":"s18","text":"This was complemented by balloons, rubber bands, braces, boots for the army and other ideas that met with varying degrees of success."},{"id":"s19","text":"In 1820 Thomas Hancock, an English manufacturer of rubber goods such as driving belts, industrial rollers and rubber hoses, invented a machine he called the 'piokle', which chewed up waste strips for re-use."},{"id":"s20","text":"It was discovered that the masticated rubber was more malleable, while maintaining much of its elasticity."},{"id":"s21","text":"In Scotland at the same time Charles Mackintosh had discovered a way of using rubber as waterproofing material, by a process he patented in 1823."},{"id":"s22","text":"Hancock and Mackintosh joined forces in 1834, and three years later Hancock invented a machine for spreading rubber onto material."},{"id":"s23","text":"Despite their beneficial qualities, such as waterproofing, rubber goods were still not particularly popular as they had some major flaws, including the fact that they dissolved malodorously."},{"id":"s24","text":"They also became pliant when warm and rigid when cold."},{"id":"s25","text":"Then in 1839 the American Charles Goodyear discovered that it was possible to stabilise rubber by mixing it with sulphur while exposing it to heat - a process he called vulcanisation - and the full versatility of this extraordinary substance became apparent."}]},{"label":"","sentences":[{"id":"s26","text":"Rubber goods could now be manufactured which had all the beneficial qualities of the material, such as durability, elasticity and variability, but which were not sticky, soluble or governed by the vagaries of the weather."},{"id":"s27","text":"The economic potential of rubber was now clearly evident."},{"id":"s28","text":"It played an important role in the Industrial Revolution, being employed in the steam engines found in factories, mills, mines and railways."},{"id":"s29","text":"It made a triumphant entrance as a new and innovative material at the Great Exhibition of 1851, where shoes, airbeds, furniture and clothing made out of newly improved rubber were proudly displayed."},{"id":"s30","text":"One of the most important rubber inventions was made in 1888, when an Irishman called John Boyd Dunlop produced the first pneumatic tyre."},{"id":"s31","text":"Solid rubber tyres had been used for the previous 18 years, but Dunlop's new design, which he updated in 1890, immediately became popular."},{"id":"s32","text":"In 1895 Dunlop's tyres were first used in motor cars, and with the mass production of cars just over the horizon the rubber industry had never looked healthier."},{"id":"s33","text":"The import levels of rubber over the nineteenth century bear witness to its irrepressible rise."},{"id":"s34","text":"In 1830 Britain had imported just 211 kg of crude rubber."},{"id":"s35","text":"This had risen to 10,000kg in 1857, and by 1874 levels were just under six times as much again."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Rubber plants grow only in certain regions of the world."},{"q":2,"text":"Rubber was extracted in Mexico as early as the sixth century"},{"q":3,"text":"Rubber from the Castilla elastica plant is of poorer quality than that from the Para plant."},{"q":4,"text":"A French mathematician inspired real interest in rubber amongst Europeans."},{"q":5,"text":"The process of vulcanisation was discovered by accident."},{"q":6,"text":"Imports of crude rubber into Britain fell during the nineteenth century."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN THREE WORDS from the passage for each answer. The Commercial Development of Rubber Early European travellers gave accounts of various rubber objects in use in Central and South America, and these accounts created interest in the commercial exploitation of rubber. In 1818, {{Q7}} was produced using rubber, and in 1820 a machine was invented for recycling {{Q8}}of rubber. Over the next few years, other attempts were made to improve rubber, but some problems remained. For example, rubber products smelt bad when they were dissolved, and could turn either soft or {{Q9}} depending on the temperature. However, in 1839 a new process to {{Q10}} the substance greatly increased its potential. For example, rubber was used in the creation of the {{Q11}} industry during the Industrial Revolution. Then in 1888 the {{Q12}} was developed, and a few years later the 13 of the motor car began.","isHeading":false},{"text":"Question 13: {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): FALSE."},"2":{"ans":["TRUE"],"sents":["s5"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): TRUE."},"3":{"ans":["NOT GIVEN"],"sents":["s8"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): NOT GIVEN."},"4":{"ans":["TRUE"],"sents":["s10"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): TRUE."},"5":{"ans":["NOT GIVEN"],"sents":["s25"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): NOT GIVEN."},"6":{"ans":["FALSE"],"sents":["s5"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): FALSE."},"7":{"ans":["waterproof cloth"],"sents":["s16"],"note":"Năm 1818, James Syme lần đầu dùng cao su để làm vải chống thấm (waterproof cloth)."},"8":{"ans":["waste strips"],"sents":["s19"],"note":"Năm 1820, Thomas Hancock phát minh máy nghiền các dải cao su thừa (waste strips) để tái sử dụng."},"9":{"ans":["rigid"],"sents":["s24"],"note":"Sản phẩm cao su trở nên mềm khi nóng và cứng (rigid) khi lạnh."},"10":{"ans":["stabilise"],"sents":["s25"],"note":"Năm 1839, Charles Goodyear tìm ra cách ổn định (stabilise) cao su bằng lưu huỳnh và nhiệt."},"11":{"ans":["steam engines"],"sents":["s28"],"note":"Cao su được dùng trong động cơ hơi nước (steam engines) ở nhà máy, xưởng, mỏ và đường sắt."},"12":{"ans":["pneumatic tyre"],"sents":["s30"],"note":"Năm 1888, John Boyd Dunlop sản xuất lốp hơi (pneumatic tyre) đầu tiên."},"13":{"ans":["mass production"],"sents":["s32"],"note":"Vài năm sau, quá trình sản xuất hàng loạt (mass production) ô tô bắt đầu."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":false,"timerSeconds":1200,"topPill":"File 05 · Practice 5 · Q1–13","kicker":"05. History of Everyday Objects & Materials (Lịch sử đồ vật & Vật liệu quen thuộc) · Practice 5 · Questions 1–13","title":"Rubber","note":"","paragraphs":[{"label":"T","sentences":[{"id":"s1","text":"and W Musgrove discuss the origins and early uses of rubber"}]},{"label":"","sentences":[{"id":"s2","text":"The plants that produce rubber are spread right across the globe, and grow in many different habitats."},{"id":"s3","text":"One might think it likely, therefore, that humankind has known about rubber for thousands of years."},{"id":"s4","text":"Yet, unlike other crops of economic importance, rubber led a relatively anonymous life until the last 150 years or so."},{"id":"s5","text":"The Indians of South America appear to be the first people to have understood the properties of rubber, and the Aztecs of what is now Mexico were the first to be recorded using the substance; a wall painting dating back to the sixth century depicts a scene of a tributary offering of crude rubber."},{"id":"s6","text":"With the arrival of Columbus in the Americas and the resulting Spanish influx, further evidence starts to appear concerning the Native American use of rubber."},{"id":"s7","text":"Antonio de Herrera y Tordesillas describes a ritual game played with a rubber ball at the court of the Aztec Emperor Montezuma II, and the Mayan and Toltec people are known to have taken part in similar activities."},{"id":"s8","text":"Rubber was also used to make raincoats, shoes, jars, torches and musical instruments, all of which must have been made from the indigenous Castilla elastica, as the Para plant now favoured for rubber cultivation does not grow in the Mexican region."},{"id":"s9","text":"The first description of latex (liquid rubber) extraction is made by Juan de Torquemada, who noted that if a receptacle was not at hand the Native Americans would place the latex on their bodies to allow it to solidify."},{"id":"s10","text":"However, no real interest in rubber was shown by any European until Charles de la Condamine, a French mathematician, published an account of his journey to South America in 1735."},{"id":"s11","text":"The journey was undertaken on behalf of the Paris Academy of Sciences to measure an arc of the meridian line on the equator, but the journey home was to turn out to be more significant than the true purpose of the trip."},{"id":"s12","text":"Condamine explored Brazil and Peru and discovered how the local people used one single piece of coagulated latex to make boots."},{"id":"s13","text":"The boots were impervious to water and, when smoked, looked like real leather."},{"id":"s14","text":"In 1747 the first description of the rubber tree and latex tapping was made by a military engineer and amateur botanist, François Fresneau, who was posted to French Guiana."},{"id":"s15","text":"The publications of Condamine and Fresneau created considerable excitement among French scientists, and an attempt was made to discover a solvent that could turn the crude rubber into a substance for commercial exploitation."},{"id":"s16","text":"In 1818 a British medical student named James Syme first used rubber to make waterproof cloth."},{"id":"s17","text":"Another early use of the substance was as an eraser of pencil marks, hence the name 'rubber."},{"id":"s18","text":"This was complemented by balloons, rubber bands, braces, boots for the army and other ideas that met with varying degrees of success."},{"id":"s19","text":"In 1820 Thomas Hancock, an English manufacturer of rubber goods such as driving belts, industrial rollers and rubber hoses, invented a machine he called the 'piokle', which chewed up waste strips for re-use."},{"id":"s20","text":"It was discovered that the masticated rubber was more malleable, while maintaining much of its elasticity."},{"id":"s21","text":"In Scotland at the same time Charles Mackintosh had discovered a way of using rubber as waterproofing material, by a process he patented in 1823."},{"id":"s22","text":"Hancock and Mackintosh joined forces in 1834, and three years later Hancock invented a machine for spreading rubber onto material."},{"id":"s23","text":"Despite their beneficial qualities, such as waterproofing, rubber goods were still not particularly popular as they had some major flaws, including the fact that they dissolved malodorously."},{"id":"s24","text":"They also became pliant when warm and rigid when cold."},{"id":"s25","text":"Then in 1839 the American Charles Goodyear discovered that it was possible to stabilise rubber by mixing it with sulphur while exposing it to heat - a process he called vulcanisation - and the full versatility of this extraordinary substance became apparent."}]},{"label":"","sentences":[{"id":"s26","text":"Rubber goods could now be manufactured which had all the beneficial qualities of the material, such as durability, elasticity and variability, but which were not sticky, soluble or governed by the vagaries of the weather."},{"id":"s27","text":"The economic potential of rubber was now clearly evident."},{"id":"s28","text":"It played an important role in the Industrial Revolution, being employed in the steam engines found in factories, mills, mines and railways."},{"id":"s29","text":"It made a triumphant entrance as a new and innovative material at the Great Exhibition of 1851, where shoes, airbeds, furniture and clothing made out of newly improved rubber were proudly displayed."},{"id":"s30","text":"One of the most important rubber inventions was made in 1888, when an Irishman called John Boyd Dunlop produced the first pneumatic tyre."},{"id":"s31","text":"Solid rubber tyres had been used for the previous 18 years, but Dunlop's new design, which he updated in 1890, immediately became popular."},{"id":"s32","text":"In 1895 Dunlop's tyres were first used in motor cars, and with the mass production of cars just over the horizon the rubber industry had never looked healthier."},{"id":"s33","text":"The import levels of rubber over the nineteenth century bear witness to its irrepressible rise."},{"id":"s34","text":"In 1830 Britain had imported just 211 kg of crude rubber."},{"id":"s35","text":"This had risen to 10,000kg in 1857, and by 1874 levels were just under six times as much again."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"Rubber plants grow only in certain regions of the world."},{"q":2,"text":"Rubber was extracted in Mexico as early as the sixth century"},{"q":3,"text":"Rubber from the Castilla elastica plant is of poorer quality than that from the Para plant."},{"q":4,"text":"A French mathematician inspired real interest in rubber amongst Europeans."},{"q":5,"text":"The process of vulcanisation was discovered by accident."},{"q":6,"text":"Imports of crude rubber into Britain fell during the nineteenth century."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the summary below.","placeholder":"Type answer...","lines":[{"text":"Write NO MORE THAN THREE WORDS from the passage for each answer. The Commercial Development of Rubber Early European travellers gave accounts of various rubber objects in use in Central and South America, and these accounts created interest in the commercial exploitation of rubber. In 1818, {{Q7}} was produced using rubber, and in 1820 a machine was invented for recycling {{Q8}}of rubber. Over the next few years, other attempts were made to improve rubber, but some problems remained. For example, rubber products smelt bad when they were dissolved, and could turn either soft or {{Q9}} depending on the temperature. However, in 1839 a new process to {{Q10}} the substance greatly increased its potential. For example, rubber was used in the creation of the {{Q11}} industry during the Industrial Revolution. Then in 1888 the {{Q12}} was developed, and a few years later the 13 of the motor car began.","isHeading":false},{"text":"Question 13: {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): FALSE."},"2":{"ans":["TRUE"],"sents":["s5"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): TRUE."},"3":{"ans":["NOT GIVEN"],"sents":["s8"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): NOT GIVEN."},"4":{"ans":["TRUE"],"sents":["s10"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): TRUE."},"5":{"ans":["NOT GIVEN"],"sents":["s25"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): NOT GIVEN."},"6":{"ans":["FALSE"],"sents":["s5"],"note":"Đáp án chuẩn (VOL 7 TEST 4 KEY.docx): FALSE."},"7":{"ans":["waterproof cloth"],"sents":["s16"],"note":"Năm 1818, James Syme lần đầu dùng cao su để làm vải chống thấm (waterproof cloth)."},"8":{"ans":["waste strips"],"sents":["s19"],"note":"Năm 1820, Thomas Hancock phát minh máy nghiền các dải cao su thừa (waste strips) để tái sử dụng."},"9":{"ans":["rigid"],"sents":["s24"],"note":"Sản phẩm cao su trở nên mềm khi nóng và cứng (rigid) khi lạnh."},"10":{"ans":["stabilise"],"sents":["s25"],"note":"Năm 1839, Charles Goodyear tìm ra cách ổn định (stabilise) cao su bằng lưu huỳnh và nhiệt."},"11":{"ans":["steam engines"],"sents":["s28"],"note":"Cao su được dùng trong động cơ hơi nước (steam engines) ở nhà máy, xưởng, mỏ và đường sắt."},"12":{"ans":["pneumatic tyre"],"sents":["s30"],"note":"Năm 1888, John Boyd Dunlop sản xuất lốp hơi (pneumatic tyre) đầu tiên."},"13":{"ans":["mass production"],"sents":["s32"],"note":"Vài năm sau, quá trình sản xuất hàng loạt (mass production) ô tô bắt đầu."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_05_p05","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

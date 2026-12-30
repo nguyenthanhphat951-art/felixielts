@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeconds":1200,"topPill":"File 07 · Practice 6 · Q1–13","kicker":"07. Birds, Insects & Reptiles (Chim, Côn trùng & Bò sát) · Practice 6 · Questions 1–13 · Đáp án chờ cập nhật","title":"The Tuatara of New Zealand","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Tuatara are lizard-like reptiles, found only in New Zealand."},{"id":"s2","text":"They are representative of ancient life forms."}]},{"label":"","sentences":[{"id":"s3","text":"Tuatara are the only living representatives of an ancient lineage of reptiles called Sphenodontia, which is over 250 million years old."},{"id":"s4","text":"Because tuatara still look like fossils of reptiles that lived during the age of dinosaurs, they are often called living fossils."},{"id":"s5","text":"Now just two species of tuatara survive, and only in New Zealand."},{"id":"s6","text":"One is the Brothers Island tuatara which, until recent re-introductions to sanctuaries (safe places for wildlife), only survived on North Brother Island."},{"id":"s7","text":"The other species is the common tuatara, which survives on many other offshore islands."},{"id":"s8","text":"Although the tuatara species appear similar, they have genetic differences."},{"id":"s9","text":"Tuatara bones have been found in many parts of New Zealand."},{"id":"s10","text":"Where dated, they are usually a few hundred to 5,000 years old."},{"id":"s11","text":"It is not known whether these bones are from the two living species or other species that are now extinct."}]},{"label":"","sentences":[{"id":"s12","text":"Many anatomical features distinguish tuatara from other living reptiles – for example, they have a defining pattern of openings in the skull and a unique type of haemoglobin in the blood, and males have no external reproductive organ."},{"id":"s13","text":"Adults are between 30 and 75 centimetres long, and weigh between 250 and 1,200 grams."},{"id":"s14","text":"Males are larger than females, and have more developed spines in the crest along the neck, back and tail."}]},{"label":"","sentences":[{"id":"s15","text":"The male tuatara courts the female by approaching her with a proud walk."},{"id":"s16","text":"Tuatara mate in late summer, and the female usually lays 6–10 eggs the following spring, in a shallow nest at ground level."},{"id":"s17","text":"She may guard the nest for a few nights, then return to her burrow underground."},{"id":"s18","text":"The eggs incubate for about a year, so hatchlings emerge about the time that eggs are being laid the following season."},{"id":"s19","text":"Evidence indicates the gender of tuatara hatchlings is determined by both genetic and environmental factors."},{"id":"s20","text":"It is said that it is more likely for warmer eggs to produce male tuatara, and cooler eggs to produce females."},{"id":"s21","text":"The hatchlings receive no parental care and need to find their own food."}]},{"label":"","sentences":[{"id":"s22","text":"Tuatara live for a relatively long time, reaching reproductive maturity at about 15 years, and may breed for many decades."},{"id":"s23","text":"Their maximum lifespan is not known for certain, but many tuatara have reached 80 years still looking vigorous and healthy."},{"id":"s24","text":"Tuatara live in underground burrows and are more active at night, but will come out during the day to bask in the sun."},{"id":"s25","text":"Both sexes are territorial, and males aggressively defend their territory by posing and fighting if necessary."},{"id":"s26","text":"Teeth are their main weapons, and a bite can cause serious injury."},{"id":"s27","text":"Tuatara are carnivorous, eating invertebrates, lizards and the baby seabirds with which they often share burrows."}]},{"label":"","sentences":[{"id":"s28","text":"Tuatara were once widespread and abundant on the New Zealand mainland, but when Polynesian settlers arrived in New Zealand, in about 1250–1300 AD, they brought with them Pacific rats which killed tuatara."},{"id":"s29","text":"By the time of European settlement, in the 1840s, tuatara were almost extinct on the New Zealand mainland."},{"id":"s30","text":"Some islands provided temporary havens, but soon these too began to be invaded by rats and other mammalian predators."}]},{"label":"","sentences":[{"id":"s31","text":"Gradually tuatara became restricted to 32 nearshore islands."},{"id":"s32","text":"Many of these islands were tiny, some as small as only one hectare."},{"id":"s33","text":"A few, such as the Poor Knights Islands off the Northland coast, or Stephens Island in Cook Strait, were never invaded by rats, and had few of the other mammals that threaten native animals."},{"id":"s34","text":"The common tuatara lives on islands off the north-eastern coast of New Zealand, and on some islands in Cook Strait."},{"id":"s35","text":"The Brothers Island tuatara survived only on the tiny, 4-hectare North Brother Island, in Cook Strait."},{"id":"s36","text":"However, two new populations of the Brothers Island tuatara have been created on Titi Island in the Marlborough Sounds, and on Somes Island in Wellington Harbour."}]},{"label":"","sentences":[{"id":"s37","text":"Tuatara can live in remarkably dense populations."},{"id":"s38","text":"Most tuatara islands have 50–100 tuatara per hectare – so an island of only 10 hectares may have a population of hundreds."},{"id":"s39","text":"Larger islands with many seabirds and invertebrates, which tuatara eat, may have greater densities."},{"id":"s40","text":"The largest population is on Stephens Island, where there are estimated to be as many as 2,500 per hectare in some places, and a total of at least 30,000."},{"id":"s41","text":"The total number of tuatara on all the islands is estimated to be between 50,000 and 100,000."}]},{"label":"","sentences":[{"id":"s42","text":"Legal protection was granted to tuatara and the islands they occupied in 1895, but the reptiles continued to decline."},{"id":"s43","text":"Since then, active conservation management has reversed the decline, and new populations have become established on predator-free islands."},{"id":"s44","text":"In the mid-1980s the New Zealand Wildlife Service and its successor, the Department of Conservation, developed ways to eradicate rats from islands."},{"id":"s45","text":"Rats have now gone from almost all of the tuatara islands, making them safe for many threatened native species."},{"id":"s46","text":"In addition, the collection by conservationists of eggs for incubation in captivity, breeding in captivity, and moving tuatara to rat-free islands, have increased the number of islands that are inhabited by tuatara to 37."},{"id":"s47","text":"Many new tuatara populations are planned for islands and mainland reserves that have been freed of predators."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"The two living species of tuatara look alike."},{"q":2,"text":"Many of the tuatara bones that have been found are millions of years old."},{"q":3,"text":"The tails of male tuatara are a different colour from the tails of female tuatara."},{"q":4,"text":"The female tuatara lays eggs in a burrow."},{"q":5,"text":"There are higher numbers of female hatchlings than males."},{"q":6,"text":"Once they have hatched, young tuatara have to look after themselves."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD AND/OR A NUMBER</strong> from the passage for each answer.<br/>Write your answers in boxes 7–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The Tuatara","isHeading":true},{"text":"Lifespan","isHeading":true},{"text":"maximum lifespan unknown","isHeading":true},{"text":"many live to at least {{Q7}} years old","isHeading":false},{"text":"Behaviour","isHeading":true},{"text":"attack other creatures with their {{Q8}}","isHeading":false},{"text":"eat young {{Q9}} that live in the same burrows, invertebrates and reptiles","isHeading":false},{"text":"Population","isHeading":true},{"text":"abundant until rats were introduced by {{Q10}} people","isHeading":false},{"text":"by the 1840s, hardly any tuatara found on the {{Q11}}","isHeading":false},{"text":"islands off the north-eastern coast and in Cook Strait now home to the {{Q12}} tuatara","isHeading":false},{"text":"Brothers Island tuatara found on North Brother Island","isHeading":true},{"text":"density of tuatara on Stephens Island is up to {{Q13}} tuatara for every hectare","isHeading":false},{"text":"Protection of the species","isHeading":true},{"text":"tuatara population dropped until rats eradicated from islands","isHeading":true},{"text":"eggs were gathered by the Department of Conservation","isHeading":true}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s8"],"note":"Hai loài tuatara trông giống nhau (appear similar) dù có khác biệt về gen."},"2":{"ans":["FALSE"],"sents":["s10"],"note":"Xương tuatara tìm thấy thường chỉ từ vài trăm đến 5.000 năm tuổi, không phải hàng triệu năm."},"3":{"ans":["NOT GIVEN"],"sents":["s14"],"note":"Bài chỉ nói gai trên mào cổ, lưng, đuôi của con đực phát triển hơn, không nhắc màu đuôi."},"4":{"ans":["FALSE"],"sents":["s16","s17"],"note":"Con cái đẻ trứng trong tổ nông trên mặt đất rồi mới quay về hang ngầm."},"5":{"ans":["NOT GIVEN"],"sents":["s19","s20"],"note":"Bài chỉ nói nhiệt độ ảnh hưởng giới tính, không nói số lượng con cái nở ra nhiều hơn con đực."},"6":{"ans":["TRUE"],"sents":["s21"],"note":"Tuatara non không được bố mẹ chăm sóc và phải tự tìm thức ăn."},"7":{"ans":["80"],"sents":["s23"],"note":"Nhiều cá thể tuatara sống tới ít nhất 80 năm vẫn khỏe mạnh."},"8":{"ans":["teeth"],"sents":["s26"],"note":"Răng (teeth) là vũ khí chính của chúng."},"9":{"ans":["seabirds"],"sents":["s27"],"note":"Chúng ăn chim biển non (baby seabirds) thường sống chung hang."},"10":{"ans":["Polynesian"],"sents":["s28"],"note":"Người định cư Polynesia mang theo chuột Thái Bình Dương giết hại tuatara."},"11":{"ans":["mainland"],"sents":["s29"],"note":"Vào thập niên 1840, tuatara gần như tuyệt chủng trên đất liền (mainland) New Zealand."},"12":{"ans":["common"],"sents":["s34"],"note":"Loài tuatara thông thường (common tuatara) sống ở các đảo đông bắc và eo biển Cook."},"13":{"ans":["2,500"],"sents":["s40"],"note":"Mật độ trên đảo Stephens ước tính tới 2.500 cá thể/ha."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":false,"timerSeconds":1200,"topPill":"File 07 · Practice 6 · Q1–13","kicker":"07. Birds, Insects & Reptiles (Chim, Côn trùng & Bò sát) · Practice 6 · Questions 1–13","title":"The Tuatara of New Zealand","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Tuatara are lizard-like reptiles, found only in New Zealand."},{"id":"s2","text":"They are representative of ancient life forms."}]},{"label":"","sentences":[{"id":"s3","text":"Tuatara are the only living representatives of an ancient lineage of reptiles called Sphenodontia, which is over 250 million years old."},{"id":"s4","text":"Because tuatara still look like fossils of reptiles that lived during the age of dinosaurs, they are often called living fossils."},{"id":"s5","text":"Now just two species of tuatara survive, and only in New Zealand."},{"id":"s6","text":"One is the Brothers Island tuatara which, until recent re-introductions to sanctuaries (safe places for wildlife), only survived on North Brother Island."},{"id":"s7","text":"The other species is the common tuatara, which survives on many other offshore islands."},{"id":"s8","text":"Although the tuatara species appear similar, they have genetic differences."},{"id":"s9","text":"Tuatara bones have been found in many parts of New Zealand."},{"id":"s10","text":"Where dated, they are usually a few hundred to 5,000 years old."},{"id":"s11","text":"It is not known whether these bones are from the two living species or other species that are now extinct."}]},{"label":"","sentences":[{"id":"s12","text":"Many anatomical features distinguish tuatara from other living reptiles – for example, they have a defining pattern of openings in the skull and a unique type of haemoglobin in the blood, and males have no external reproductive organ."},{"id":"s13","text":"Adults are between 30 and 75 centimetres long, and weigh between 250 and 1,200 grams."},{"id":"s14","text":"Males are larger than females, and have more developed spines in the crest along the neck, back and tail."}]},{"label":"","sentences":[{"id":"s15","text":"The male tuatara courts the female by approaching her with a proud walk."},{"id":"s16","text":"Tuatara mate in late summer, and the female usually lays 6–10 eggs the following spring, in a shallow nest at ground level."},{"id":"s17","text":"She may guard the nest for a few nights, then return to her burrow underground."},{"id":"s18","text":"The eggs incubate for about a year, so hatchlings emerge about the time that eggs are being laid the following season."},{"id":"s19","text":"Evidence indicates the gender of tuatara hatchlings is determined by both genetic and environmental factors."},{"id":"s20","text":"It is said that it is more likely for warmer eggs to produce male tuatara, and cooler eggs to produce females."},{"id":"s21","text":"The hatchlings receive no parental care and need to find their own food."}]},{"label":"","sentences":[{"id":"s22","text":"Tuatara live for a relatively long time, reaching reproductive maturity at about 15 years, and may breed for many decades."},{"id":"s23","text":"Their maximum lifespan is not known for certain, but many tuatara have reached 80 years still looking vigorous and healthy."},{"id":"s24","text":"Tuatara live in underground burrows and are more active at night, but will come out during the day to bask in the sun."},{"id":"s25","text":"Both sexes are territorial, and males aggressively defend their territory by posing and fighting if necessary."},{"id":"s26","text":"Teeth are their main weapons, and a bite can cause serious injury."},{"id":"s27","text":"Tuatara are carnivorous, eating invertebrates, lizards and the baby seabirds with which they often share burrows."}]},{"label":"","sentences":[{"id":"s28","text":"Tuatara were once widespread and abundant on the New Zealand mainland, but when Polynesian settlers arrived in New Zealand, in about 1250–1300 AD, they brought with them Pacific rats which killed tuatara."},{"id":"s29","text":"By the time of European settlement, in the 1840s, tuatara were almost extinct on the New Zealand mainland."},{"id":"s30","text":"Some islands provided temporary havens, but soon these too began to be invaded by rats and other mammalian predators."}]},{"label":"","sentences":[{"id":"s31","text":"Gradually tuatara became restricted to 32 nearshore islands."},{"id":"s32","text":"Many of these islands were tiny, some as small as only one hectare."},{"id":"s33","text":"A few, such as the Poor Knights Islands off the Northland coast, or Stephens Island in Cook Strait, were never invaded by rats, and had few of the other mammals that threaten native animals."},{"id":"s34","text":"The common tuatara lives on islands off the north-eastern coast of New Zealand, and on some islands in Cook Strait."},{"id":"s35","text":"The Brothers Island tuatara survived only on the tiny, 4-hectare North Brother Island, in Cook Strait."},{"id":"s36","text":"However, two new populations of the Brothers Island tuatara have been created on Titi Island in the Marlborough Sounds, and on Somes Island in Wellington Harbour."}]},{"label":"","sentences":[{"id":"s37","text":"Tuatara can live in remarkably dense populations."},{"id":"s38","text":"Most tuatara islands have 50–100 tuatara per hectare – so an island of only 10 hectares may have a population of hundreds."},{"id":"s39","text":"Larger islands with many seabirds and invertebrates, which tuatara eat, may have greater densities."},{"id":"s40","text":"The largest population is on Stephens Island, where there are estimated to be as many as 2,500 per hectare in some places, and a total of at least 30,000."},{"id":"s41","text":"The total number of tuatara on all the islands is estimated to be between 50,000 and 100,000."}]},{"label":"","sentences":[{"id":"s42","text":"Legal protection was granted to tuatara and the islands they occupied in 1895, but the reptiles continued to decline."},{"id":"s43","text":"Since then, active conservation management has reversed the decline, and new populations have become established on predator-free islands."},{"id":"s44","text":"In the mid-1980s the New Zealand Wildlife Service and its successor, the Department of Conservation, developed ways to eradicate rats from islands."},{"id":"s45","text":"Rats have now gone from almost all of the tuatara islands, making them safe for many threatened native species."},{"id":"s46","text":"In addition, the collection by conservationists of eggs for incubation in captivity, breeding in captivity, and moving tuatara to rat-free islands, have increased the number of islands that are inhabited by tuatara to 37."},{"id":"s47","text":"Many new tuatara populations are planned for islands and mainland reserves that have been freed of predators."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"The two living species of tuatara look alike."},{"q":2,"text":"Many of the tuatara bones that have been found are millions of years old."},{"q":3,"text":"The tails of male tuatara are a different colour from the tails of female tuatara."},{"q":4,"text":"The female tuatara lays eggs in a burrow."},{"q":5,"text":"There are higher numbers of female hatchlings than males."},{"q":6,"text":"Once they have hatched, young tuatara have to look after themselves."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD AND/OR A NUMBER</strong> from the passage for each answer.<br/>Write your answers in boxes 7–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The Tuatara","isHeading":true},{"text":"Lifespan","isHeading":true},{"text":"maximum lifespan unknown","isHeading":true},{"text":"many live to at least {{Q7}} years old","isHeading":false},{"text":"Behaviour","isHeading":true},{"text":"attack other creatures with their {{Q8}}","isHeading":false},{"text":"eat young {{Q9}} that live in the same burrows, invertebrates and reptiles","isHeading":false},{"text":"Population","isHeading":true},{"text":"abundant until rats were introduced by {{Q10}} people","isHeading":false},{"text":"by the 1840s, hardly any tuatara found on the {{Q11}}","isHeading":false},{"text":"islands off the north-eastern coast and in Cook Strait now home to the {{Q12}} tuatara","isHeading":false},{"text":"Brothers Island tuatara found on North Brother Island","isHeading":true},{"text":"density of tuatara on Stephens Island is up to {{Q13}} tuatara for every hectare","isHeading":false},{"text":"Protection of the species","isHeading":true},{"text":"tuatara population dropped until rats eradicated from islands","isHeading":true},{"text":"eggs were gathered by the Department of Conservation","isHeading":true}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s8"],"note":"Hai loài tuatara trông giống nhau (appear similar) dù có khác biệt về gen."},"2":{"ans":["FALSE"],"sents":["s10"],"note":"Xương tuatara tìm thấy thường chỉ từ vài trăm đến 5.000 năm tuổi, không phải hàng triệu năm."},"3":{"ans":["NOT GIVEN"],"sents":["s14"],"note":"Bài chỉ nói gai trên mào cổ, lưng, đuôi của con đực phát triển hơn, không nhắc màu đuôi."},"4":{"ans":["FALSE"],"sents":["s16","s17"],"note":"Con cái đẻ trứng trong tổ nông trên mặt đất rồi mới quay về hang ngầm."},"5":{"ans":["NOT GIVEN"],"sents":["s19","s20"],"note":"Bài chỉ nói nhiệt độ ảnh hưởng giới tính, không nói số lượng con cái nở ra nhiều hơn con đực."},"6":{"ans":["TRUE"],"sents":["s21"],"note":"Tuatara non không được bố mẹ chăm sóc và phải tự tìm thức ăn."},"7":{"ans":["80"],"sents":["s23"],"note":"Nhiều cá thể tuatara sống tới ít nhất 80 năm vẫn khỏe mạnh."},"8":{"ans":["teeth"],"sents":["s26"],"note":"Răng (teeth) là vũ khí chính của chúng."},"9":{"ans":["seabirds"],"sents":["s27"],"note":"Chúng ăn chim biển non (baby seabirds) thường sống chung hang."},"10":{"ans":["Polynesian"],"sents":["s28"],"note":"Người định cư Polynesia mang theo chuột Thái Bình Dương giết hại tuatara."},"11":{"ans":["mainland"],"sents":["s29"],"note":"Vào thập niên 1840, tuatara gần như tuyệt chủng trên đất liền (mainland) New Zealand."},"12":{"ans":["common"],"sents":["s34"],"note":"Loài tuatara thông thường (common tuatara) sống ở các đảo đông bắc và eo biển Cook."},"13":{"ans":["2,500"],"sents":["s40"],"note":"Mật độ trên đảo Stephens ước tính tới 2.500 cá thể/ha."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p06","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

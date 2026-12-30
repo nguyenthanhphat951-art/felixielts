@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeconds":1200,"topPill":"File 25 · Practice 2 · Q1–13","kicker":"25. Engineering, Physics & Scientific Innovation (Kỹ thuật, Vật lý & Phát minh khoa học) · Practice 2 · Questions 1–13 · Đáp án chờ cập nhật","title":"Ahead of its time","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"A chance discovery in New Zealand has challenged the country's recorded history"}]},{"label":"","sentences":[{"id":"s2","text":"One October afternoon, a young New Zealander, Sam Tobin, called his dogs and went for a walk down to the nearby Ruamahanga River."},{"id":"s3","text":"Having been very high for days, the river had at last fallen, and Tobin was eager to see what changes the floods had brought."},{"id":"s4","text":"The family farm borders the river and a four-metre-high flood bank testifies to its natural tendency to flood."}]},{"label":"","sentences":[{"id":"s5","text":"Tobin stepped out onto a broad shoulder of river sand, where he noticed what he initially took to be a whitish rock, lit by the sun."},{"id":"s6","text":"Then, getting closer, he realised it was a bone."},{"id":"s7","text":"Such a thing was not uncommon in these parts - he had often come across bone fragments, or even whole skeletons, of cows and sheep."},{"id":"s8","text":"But as he scraped aside the stones he realised it was a human bone, something quite new in his experience."},{"id":"s9","text":"As he picked it up, he saw it was a skull, discoloured with age."}]},{"label":"","sentences":[{"id":"s10","text":"Tobin replaced the skull and hurried home to tell his mother what the river had delivered to their doorstep."},{"id":"s11","text":"It would prove to be a spectacular find, setting in motion an investigation by some of the country's most respected specialists, and ultimately challenging our most firmly held assertions about the human settlement of New Zealand."}]},{"label":"","sentences":[{"id":"s12","text":"The police were immediately called, but despite a thorough search could find nothing that might shed light on the identity of the Ruamahanga skull, or the circumstances of its sudden appearance."},{"id":"s13","text":"The skull was then taken north to be examined by forensic pathologist Dr Ferris, at Auckland Hospital."},{"id":"s14","text":"Despite being hampered by its damaged and incomplete condition - the jawbone and lower left portion of the cranium were missing - Dr Ferris determined that the skull was that of a female."},{"id":"s15","text":"He then consulted with a colleague, Dr Koelmeyer, who believed that the deterioration of the bone placed the time of death 'before living memory' and, most significantly as it would turn out, the skull appeared to be European in origin."}]},{"label":"","sentences":[{"id":"s16","text":"Wellington-based forensic anthropologist Dr Watt also examined the skull, and suggested it belonged to a 40-45 year-old."},{"id":"s17","text":"He believed that it could be the remains of an old farm burial, but was not certain, and proposed the use of radiocarbon dating to make sure it wasn't a recent death."},{"id":"s18","text":"As a result, the Institute of Geological and Nuclear Sciences (GNS) in Lower Hutt was contacted, and provided with a sample of bone that had originated in the top of the skull."},{"id":"s19","text":"In a little over three weeks the seemingly astonishing results from the GNS laboratory came back."},{"id":"s20","text":"Cutting through the bewildering complexity of the scientific analysis was a single line reading: conventional radiocarbon age approximately 296 years."},{"id":"s21","text":"This was staggering, for the skull was about 200 years older than Dr Koelmeyer had believed."}]},{"label":"","sentences":[{"id":"s22","text":"Of course, a skull of this age wasn't particularly unusual in New Zealand."},{"id":"s23","text":"The Maori people have been living in the country for at least 800 years and scientists frequently come across human remains of considerable age."},{"id":"s24","text":"The fascinating question, however, was how a skull of this race, let alone this gender, had reached these remote islands in the South Pacific at such a time, long before the arrival of the explorer Captain Cook in 1769, and perhaps even before the very first European landfall - the fleeting visit of the Dutch explorer Tasman in 1642 - neither of whom had women among their crews."}]},{"label":"","sentences":[{"id":"s25","text":"The first known European women in the Pacific came with a doomed colonising venture which sailed from Peru in 1595 under the command of Spanish captain Mendana."},{"id":"s26","text":"However, it is unlikely the Ruamahanga skull originated from this expedition because no evidence of Mendana's ships has ever been found in New Zealand, while a team of archaeologists working in the Solomon Islands in 1970 did discover the remains of European vessels dating from the 16th century."}]},{"label":"","sentences":[{"id":"s27","text":"Two centuries were to pass before the first recorded European females arrived in New Zealand, both having escaped from prison in Australia."},{"id":"s28","text":"Kathleen Hagerty and Charlotte Edgar are known to have reached the country in 1806."},{"id":"s29","text":"How then do we account for the Ruamahanga skull, which appears to be about 100 years older than that?"},{"id":"s30","text":"It is impossible to say with certainty, but the most likely explanation is that a Spanish or Portuguese trading-hip was washed onto these wild shores as a result of a shipwreck and a woman got ashore."},{"id":"s31","text":"Implausible, perhaps, but the Ruamahanga skull, today resting in the Wellington Museum, could be the kind of concrete evidence that demands such a drastic re-evaluation of history."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–4","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"The Ruamahanga River often floods."},{"q":2,"text":"When Tobin first found the object in the river, he mistook it for something else."},{"q":3,"text":"Tobin could not decide what part of the body the bone came from."},{"q":4,"text":"Tobin's mother was surprised that the skull caused debate among specialists."}]},{"type":"rich_completion","title":"Questions 5–9","instructionsHtml":"Complete the flow-chart below.<br/>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"The events after the river flooded","isHeading":true},{"text":"Tobin found a human skull.","isHeading":false},{"text":"The {{Q5}} were initially involved in trying to explain the presence of the skull.","isHeading":false},{"text":"Dr Ferris believed the skull belonged to a female.","isHeading":false},{"text":"Dr Koelmeyer suggested it was a {{Q6}} skull.","isHeading":false},{"text":"Dr Watt recommended {{Q7}} to establish the skull's age.","isHeading":false},{"text":"A bone {{Q8}} was sent to the GNS.","isHeading":false},{"text":"The age of the skull was about {{Q9}} years.","isHeading":false}]},{"type":"rich_completion","title":"Questions 10–13","instructionsHtml":"Complete the notes below.<br/>Write <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Problem of the skull's origins","isHeading":true},{"text":"Old bones common in NZ - Maori living there for 800 years - Ruamahanga skull surprising because of its","isHeading":false},{"text":"- Age","isHeading":true},{"text":"- {{Q10}}","isHeading":false},{"text":"- Gender","isHeading":true},{"text":"Mendana expedition","isHeading":true},{"text":"Possible source of skull","isHeading":true},{"text":"But probably did not visit NZ","isHeading":true},{"text":"Evidence of this expedition found elsewhere by {{Q11}}","isHeading":false},{"text":"New Zealand","isHeading":true},{"text":"First European explorer arrived in 1642","isHeading":true},{"text":"Hagerty and Edgar arrived in 1806 from {{Q12}} where they had been imprisoned","isHeading":false},{"text":"Possible solution","isHeading":true},{"text":"Ruamahanga skull may have reached NZ in 17th century after a {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s4"],"note":"Đoạn 2 nêu bờ đê cao 4 mét chứng tỏ sông có xu hướng lũ lụt tự nhiên."},"2":{"ans":["TRUE"],"sents":["s5","s6"],"note":"Ban đầu Tobin tưởng vật đó là một hòn đá màu trắng rồi mới nhận ra là xương."},"3":{"ans":["FALSE"],"sents":["s9"],"note":"Khi nhặt lên, Tobin thấy ngay đó là một hộp sọ."},"4":{"ans":["NOT GIVEN"],"sents":["s10","s11"],"note":"Bài không đề cập việc mẹ Tobin có ngạc nhiên trước cuộc tranh luận của các chuyên gia hay không."},"5":{"ans":["police"],"sents":["s12"],"note":"Cảnh sát được gọi ngay lập tức nhưng không tìm ra thông tin gì."},"6":{"ans":["European"],"sents":["s15"],"note":"Bác sĩ Koelmeyer nhận định hộp sọ có nguồn gốc châu Âu."},"7":{"ans":["radiocarbon dating"],"sents":["s17"],"note":"Bác sĩ Watt đề xuất dùng phương pháp định tuổi bằng carbon phóng xạ."},"8":{"ans":["sample"],"sents":["s18"],"note":"Một mẫu xương từ đỉnh hộp sọ đã được gửi tới GNS."},"9":{"ans":["296"],"sents":["s20"],"note":"Kết quả phân tích cho thấy hộp sọ có niên đại khoảng 296 năm."},"10":{"ans":["race"],"sents":["s24"],"note":"Hộp sọ gây ngạc nhiên vì niên đại, chủng tộc (race) và giới tính của nó."},"11":{"ans":["archaeologists"],"sents":["s26"],"note":"Một nhóm nhà khảo cổ học tìm thấy dấu tích tàu châu Âu ở quần đảo Solomon năm 1970."},"12":{"ans":["Australia"],"sents":["s27"],"note":"Hai người phụ nữ trốn khỏi nhà tù ở Australia và đến New Zealand năm 1806."},"13":{"ans":["shipwreck"],"sents":["s30"],"note":"Giả thuyết hợp lý nhất là một con tàu gặp nạn đắm tàu và một phụ nữ dạt vào bờ."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":false,"timerSeconds":1200,"topPill":"File 25 · Practice 2 · Q1–13","kicker":"25. Engineering, Physics & Scientific Innovation (Kỹ thuật, Vật lý & Phát minh khoa học) · Practice 2 · Questions 1–13","title":"Ahead of its time","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"A chance discovery in New Zealand has challenged the country's recorded history"}]},{"label":"","sentences":[{"id":"s2","text":"One October afternoon, a young New Zealander, Sam Tobin, called his dogs and went for a walk down to the nearby Ruamahanga River."},{"id":"s3","text":"Having been very high for days, the river had at last fallen, and Tobin was eager to see what changes the floods had brought."},{"id":"s4","text":"The family farm borders the river and a four-metre-high flood bank testifies to its natural tendency to flood."}]},{"label":"","sentences":[{"id":"s5","text":"Tobin stepped out onto a broad shoulder of river sand, where he noticed what he initially took to be a whitish rock, lit by the sun."},{"id":"s6","text":"Then, getting closer, he realised it was a bone."},{"id":"s7","text":"Such a thing was not uncommon in these parts - he had often come across bone fragments, or even whole skeletons, of cows and sheep."},{"id":"s8","text":"But as he scraped aside the stones he realised it was a human bone, something quite new in his experience."},{"id":"s9","text":"As he picked it up, he saw it was a skull, discoloured with age."}]},{"label":"","sentences":[{"id":"s10","text":"Tobin replaced the skull and hurried home to tell his mother what the river had delivered to their doorstep."},{"id":"s11","text":"It would prove to be a spectacular find, setting in motion an investigation by some of the country's most respected specialists, and ultimately challenging our most firmly held assertions about the human settlement of New Zealand."}]},{"label":"","sentences":[{"id":"s12","text":"The police were immediately called, but despite a thorough search could find nothing that might shed light on the identity of the Ruamahanga skull, or the circumstances of its sudden appearance."},{"id":"s13","text":"The skull was then taken north to be examined by forensic pathologist Dr Ferris, at Auckland Hospital."},{"id":"s14","text":"Despite being hampered by its damaged and incomplete condition - the jawbone and lower left portion of the cranium were missing - Dr Ferris determined that the skull was that of a female."},{"id":"s15","text":"He then consulted with a colleague, Dr Koelmeyer, who believed that the deterioration of the bone placed the time of death 'before living memory' and, most significantly as it would turn out, the skull appeared to be European in origin."}]},{"label":"","sentences":[{"id":"s16","text":"Wellington-based forensic anthropologist Dr Watt also examined the skull, and suggested it belonged to a 40-45 year-old."},{"id":"s17","text":"He believed that it could be the remains of an old farm burial, but was not certain, and proposed the use of radiocarbon dating to make sure it wasn't a recent death."},{"id":"s18","text":"As a result, the Institute of Geological and Nuclear Sciences (GNS) in Lower Hutt was contacted, and provided with a sample of bone that had originated in the top of the skull."},{"id":"s19","text":"In a little over three weeks the seemingly astonishing results from the GNS laboratory came back."},{"id":"s20","text":"Cutting through the bewildering complexity of the scientific analysis was a single line reading: conventional radiocarbon age approximately 296 years."},{"id":"s21","text":"This was staggering, for the skull was about 200 years older than Dr Koelmeyer had believed."}]},{"label":"","sentences":[{"id":"s22","text":"Of course, a skull of this age wasn't particularly unusual in New Zealand."},{"id":"s23","text":"The Maori people have been living in the country for at least 800 years and scientists frequently come across human remains of considerable age."},{"id":"s24","text":"The fascinating question, however, was how a skull of this race, let alone this gender, had reached these remote islands in the South Pacific at such a time, long before the arrival of the explorer Captain Cook in 1769, and perhaps even before the very first European landfall - the fleeting visit of the Dutch explorer Tasman in 1642 - neither of whom had women among their crews."}]},{"label":"","sentences":[{"id":"s25","text":"The first known European women in the Pacific came with a doomed colonising venture which sailed from Peru in 1595 under the command of Spanish captain Mendana."},{"id":"s26","text":"However, it is unlikely the Ruamahanga skull originated from this expedition because no evidence of Mendana's ships has ever been found in New Zealand, while a team of archaeologists working in the Solomon Islands in 1970 did discover the remains of European vessels dating from the 16th century."}]},{"label":"","sentences":[{"id":"s27","text":"Two centuries were to pass before the first recorded European females arrived in New Zealand, both having escaped from prison in Australia."},{"id":"s28","text":"Kathleen Hagerty and Charlotte Edgar are known to have reached the country in 1806."},{"id":"s29","text":"How then do we account for the Ruamahanga skull, which appears to be about 100 years older than that?"},{"id":"s30","text":"It is impossible to say with certainty, but the most likely explanation is that a Spanish or Portuguese trading-hip was washed onto these wild shores as a result of a shipwreck and a woman got ashore."},{"id":"s31","text":"Implausible, perhaps, but the Ruamahanga skull, today resting in the Wellington Museum, could be the kind of concrete evidence that demands such a drastic re-evaluation of history."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–4","instructionsHtml":"Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.","items":[{"q":1,"text":"The Ruamahanga River often floods."},{"q":2,"text":"When Tobin first found the object in the river, he mistook it for something else."},{"q":3,"text":"Tobin could not decide what part of the body the bone came from."},{"q":4,"text":"Tobin's mother was surprised that the skull caused debate among specialists."}]},{"type":"rich_completion","title":"Questions 5–9","instructionsHtml":"Complete the flow-chart below.<br/>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"The events after the river flooded","isHeading":true},{"text":"Tobin found a human skull.","isHeading":false},{"text":"The {{Q5}} were initially involved in trying to explain the presence of the skull.","isHeading":false},{"text":"Dr Ferris believed the skull belonged to a female.","isHeading":false},{"text":"Dr Koelmeyer suggested it was a {{Q6}} skull.","isHeading":false},{"text":"Dr Watt recommended {{Q7}} to establish the skull's age.","isHeading":false},{"text":"A bone {{Q8}} was sent to the GNS.","isHeading":false},{"text":"The age of the skull was about {{Q9}} years.","isHeading":false}]},{"type":"rich_completion","title":"Questions 10–13","instructionsHtml":"Complete the notes below.<br/>Write <strong>ONE WORD ONLY</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Problem of the skull's origins","isHeading":true},{"text":"Old bones common in NZ - Maori living there for 800 years - Ruamahanga skull surprising because of its","isHeading":false},{"text":"- Age","isHeading":true},{"text":"- {{Q10}}","isHeading":false},{"text":"- Gender","isHeading":true},{"text":"Mendana expedition","isHeading":true},{"text":"Possible source of skull","isHeading":true},{"text":"But probably did not visit NZ","isHeading":true},{"text":"Evidence of this expedition found elsewhere by {{Q11}}","isHeading":false},{"text":"New Zealand","isHeading":true},{"text":"First European explorer arrived in 1642","isHeading":true},{"text":"Hagerty and Edgar arrived in 1806 from {{Q12}} where they had been imprisoned","isHeading":false},{"text":"Possible solution","isHeading":true},{"text":"Ruamahanga skull may have reached NZ in 17th century after a {{Q13}}","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s4"],"note":"Đoạn 2 nêu bờ đê cao 4 mét chứng tỏ sông có xu hướng lũ lụt tự nhiên."},"2":{"ans":["TRUE"],"sents":["s5","s6"],"note":"Ban đầu Tobin tưởng vật đó là một hòn đá màu trắng rồi mới nhận ra là xương."},"3":{"ans":["FALSE"],"sents":["s9"],"note":"Khi nhặt lên, Tobin thấy ngay đó là một hộp sọ."},"4":{"ans":["NOT GIVEN"],"sents":["s10","s11"],"note":"Bài không đề cập việc mẹ Tobin có ngạc nhiên trước cuộc tranh luận của các chuyên gia hay không."},"5":{"ans":["police"],"sents":["s12"],"note":"Cảnh sát được gọi ngay lập tức nhưng không tìm ra thông tin gì."},"6":{"ans":["European"],"sents":["s15"],"note":"Bác sĩ Koelmeyer nhận định hộp sọ có nguồn gốc châu Âu."},"7":{"ans":["radiocarbon dating"],"sents":["s17"],"note":"Bác sĩ Watt đề xuất dùng phương pháp định tuổi bằng carbon phóng xạ."},"8":{"ans":["sample"],"sents":["s18"],"note":"Một mẫu xương từ đỉnh hộp sọ đã được gửi tới GNS."},"9":{"ans":["296"],"sents":["s20"],"note":"Kết quả phân tích cho thấy hộp sọ có niên đại khoảng 296 năm."},"10":{"ans":["race"],"sents":["s24"],"note":"Hộp sọ gây ngạc nhiên vì niên đại, chủng tộc (race) và giới tính của nó."},"11":{"ans":["archaeologists"],"sents":["s26"],"note":"Một nhóm nhà khảo cổ học tìm thấy dấu tích tàu châu Âu ở quần đảo Solomon năm 1970."},"12":{"ans":["Australia"],"sents":["s27"],"note":"Hai người phụ nữ trốn khỏi nhà tù ở Australia và đến New Zealand năm 1806."},"13":{"ans":["shipwreck"],"sents":["s30"],"note":"Giả thuyết hợp lý nhất là một con tàu gặp nạn đắm tàu và một phụ nữ dạt vào bờ."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_25_p02","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

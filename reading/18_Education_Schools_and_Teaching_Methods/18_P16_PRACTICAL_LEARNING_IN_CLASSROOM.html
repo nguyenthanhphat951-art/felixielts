@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeconds":1200,"topPill":"File 18 · Practice 16 · Q27–40","kicker":"18. Education, Schools & Teaching Methods (Giáo dục, Trường học & Giảng dạy) · Practice 16 · Questions 27–40 · Đáp án chờ cập nhật","title":"PRACTICAL LEARNING IN CLASSROOM","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"A teacher describes a case study involving middle school students and traditional earthen architecture"}]},{"label":"A","sentences":[{"id":"s2","text":"The way we think about architecture in schools has come along way."},{"id":"s3","text":"Once, studying architecture in the art class meant learning to appreciate great buildings art-history style, through slide presentations."},{"id":"s4","text":"In recent years, though, the American Institute of Architects has fostered the idea that the process of architectural design, not just the appreciation of architecture, is a beneficial aspect of the art curriculum (Sadler, 1989)."}]},{"label":"B","sentences":[{"id":"s5","text":"The value of architectural design is that it is the concrete training ground for a broadly applicable creative process."},{"id":"s6","text":"Architectural training can help people design structures to meet needs."},{"id":"s7","text":"It can help farmers design crop rotations to meet needs."},{"id":"s8","text":"Furthermore, it provides hands-on experiences that reinforce learning in various other subjects, from math to social studies."}]},{"label":"C","sentences":[{"id":"s9","text":"In the ongoing dialogue about architecture in the middle school art curriculum, many believe students should actually build the structures they design in their courses."},{"id":"s10","text":"Although the technology and expertise required of modern architecture can prohibit students from actually realizing their designs, traditional architectural materials and methods remain quite accessible to the art classroom."},{"id":"s11","text":"Traditional architectural materials, such as earth, clay and straw, are cheap, easy to work with and readily available."},{"id":"s12","text":"Further, when students participate in the construction or preservation of a traditional earthen structure in their local community, they engage in a form of experiential learning and they are motivated to invest in the project."},{"id":"s13","text":"This is evident in a case study of an adobe* conservation project with middle school students in the town of Zuni, New Mexico, in the Southwestern United States."}]},{"label":"D","sentences":[{"id":"s14","text":"Traditional architecture reaches back to preindustrial America, when local resources and cultures produced structures in styles unique to each region."},{"id":"s15","text":"In New Mexico, examples of hand-built earthen structures still abound."},{"id":"s16","text":"The region has seen some decline in traditional architecture as industrialization has brought new building codes and materials; however, the traditional, non-industrial home, either preserved from earlier generations or newly built, remains in use."},{"id":"s17","text":"Traditional building materials and the land that supplies them are so accessible that handcrafting a house still remains feasible."}]},{"label":"E","sentences":[{"id":"s18","text":"Thus, with no technical expertise and little cost, middle school students can participate in the construction or preservation of a traditional earthen structure."},{"id":"s19","text":"During the project, a student will get to know the materials, understand the chemistry, solve problems, work with classmates, and exercise muscles."},{"id":"s20","text":"The student can apply knowledge of design principles and the creative process while participating in a cooperative effort."},{"id":"s21","text":"But most significantly, this type of project-based activity motivates students to invest intellectually and emotionally in the outcome."}]},{"label":"F","sentences":[{"id":"s22","text":"The town of Zuni, where I taught art, was surrounded by adobe construction, new and old."},{"id":"s23","text":"Behind our main high school building there was a one-room adobe structure which was once used for teaching."},{"id":"s24","text":"Now it served as a place where old furniture could be kept."},{"id":"s25","text":"I sent my class home with the oral history assignment to ask their family, friends and neighbors questions to find out about that building."},{"id":"s26","text":"From their research we compiled a sketchy history: it began as a kindergarten classroom; it later became an art classroom; now it was full of broken desks."}]},{"label":"G","sentences":[{"id":"s27","text":"The building's design kept it relatively warm in the winter, even without heating, due to its broad south face, and it stayed cool in the summer due to its spacious, ventilated attic and massive earthen walls."},{"id":"s28","text":"Because of this, my students agreed it was worth preserving and were enthusiastic about helping."},{"id":"s29","text":"Preservationist Shalie Gasper arrived in the fall to help with an assessment of the building's needs."},{"id":"s30","text":"She recommended replacing the stucco** that encased the original adobe walls with a traditional mud plaster."},{"id":"s31","text":"She showed us where to find local supplies of sand and clay soil for the plaster mix."},{"id":"s32","text":"We began work on the stucco removal in late fall."},{"id":"s33","text":"The next spring the students were ready to replaster."},{"id":"s34","text":"To teach the traditional skills, Gasper and other local specialists joined us."},{"id":"s35","text":"They gave my class three full mornings of intensive workshops on history and preservation as well as mud-plastering technique, and the building got a new coat of traditional mud plaster."}]},{"label":"H","sentences":[{"id":"s36","text":"Small design-and-build projects such as this can be seen through to the finish when working with earth in the art curriculum."},{"id":"s37","text":"A simple landscape feature such as a wall, entryway, or arch can draw students into important aspects of design that involve the structure's interaction with people, the surrounding landscape, and natural elements."},{"id":"s38","text":"The same project may provide an opportunity to focus on the chemistry of soil or the structural dynamics of construction."},{"id":"s39","text":"Design goals might guide students to involve traditional forms, consider formal aspects, or integrate math skills of measuring and estimating."}]},{"label":"I","sentences":[{"id":"s40","text":"During our traditional architecture unit, the students realized that something old and almost forgotten is valuable and worth preserving."},{"id":"s41","text":"Many others in the community and around the country share this renewal of interest in traditional earthen technologies."},{"id":"s42","text":"It is the connection to a cultural heritage that interests some; the quality of living within massive, natural walls that attracts others; or for others, the sustainability of the process and the minimal energy spent in construction."},{"id":"s43","text":"The value of adobe in general is becoming more and more known, but little has been said about its value in the art curriculum until now."},{"id":"s44","text":"This experiment in adobe conservation with middle school students convinced me that traditional architecture deserves a place in the regular curriculum."}]},{"label":"","sentences":[{"id":"s45","text":"*adobe: a mixture of mud and straw that is made into bricks and used for building"}]},{"label":"","sentences":[{"id":"s46","text":"**stucco: fine plaster used for coating wall surfaces"}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–31","instructionsHtml":"Choose the correct answer.","items":[{"q":27,"text":"What education initiative does the American Institute of Architects currently promote?","opts":[{"k":"A","t":"multimedia presentation of information in classrooms"},{"k":"B","t":"the study of monumental buildings throughout history"},{"k":"C","t":"the practice of designing architectural structures"},{"k":"D","t":"processes to add more art classes in schools"}]},{"q":28,"text":"In the third paragraph, what problem with teaching architecture on art courses does the writer note?","opts":[{"k":"A","t":"Technology-based courses are unavailable."},{"k":"B","t":"Students cannot always construct their designs."},{"k":"C","t":"The curriculum is too traditional."},{"k":"D","t":"Students lack motivation."}]},{"q":29,"text":"What is the greatest benefit for students that the writer sees in a traditional architecture project?","opts":[{"k":"A","t":"personal connection to the end result"},{"k":"B","t":"participation in a cooperative project"},{"k":"C","t":"building of problem-solving skills"},{"k":"D","t":"conservation of a traditional building"}]},{"q":30,"text":"What is the purpose of the eighth paragraph?","opts":[{"k":"A","t":"to explain why it is important that projects be small"},{"k":"B","t":"to outline the multiple skills involved in one project"},{"k":"C","t":"to discuss strategies for connecting content areas"},{"k":"D","t":"to propose suggestions for traditional earth projects"}]},{"q":31,"text":"What does the writer say about traditional building and the general population?","opts":[{"k":"A","t":"Earthen architecture is becoming a profitable business."},{"k":"B","t":"Earthen architecture is less feasible in some areas of the country."},{"k":"C","t":"Interest in earthen architecture varies from region to region."},{"k":"D","t":"People are attracted to earthen architecture for different reasons."}]}]},{"type":"rich_completion","title":"Questions 32–36","instructionsHtml":"Complete the summary using the list of words, A-H, below.","placeholder":"Type answer...","lines":[{"text":"The Zuni earthen architecture project","isHeading":true},{"text":"The students in Zuni chose to renovate an old building which was being used for {{Q32}} They came to an agreement that the building was worthy of rehabilitation based on its functional {{Q33}} At the beginning of the project, students were given the task to discover the history of the building through interviews with local residents. Through the course of the project, they learned where to locate {{Q34}} for the project. They also worked closely with a number of {{Q35}} on each step of the project. During the project, students were also given {{Q36}} to build useful skills.","isHeading":false},{"text":"A experts B location C design D storage","isHeading":true}],"wordBankTitle":"Word Bank / Options","wordBank":["E — students F resources G training H businesses"]},{"type":"ynng","title":"Questions 37–40","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":37,"text":"The price of materials is one drawback to using traditional architecture."},{"q":38,"text":"Earthen structures can easily be built in all regions of the U.S"},{"q":39,"text":"Working with a traditional earthen structure can have physical benefits."},{"q":40,"text":"A traditional architecture curriculum is best suited to middle school level students."}]}],"answerKey":{"27":{"ans":["C"],"sents":["s4"],"note":"Viện Kiến trúc sư Mỹ thúc đẩy quá trình thiết kế kiến trúc trong chương trình mỹ thuật."},"28":{"ans":["B"],"sents":["s10"],"note":"Công nghệ và chuyên môn phức tạp của kiến trúc hiện đại cản trở học sinh hiện thực hóa thiết kế."},"29":{"ans":["A"],"sents":["s21"],"note":"Lợi ích lớn nhất là học sinh được thôi thúc đầu tư trí tuệ và cảm xúc vào thành quả."},"30":{"ans":["B"],"sents":["s37","s38","s39"],"note":"Đoạn 8 liệt kê nhiều kỹ năng trong một dự án như thiết kế, hóa học đất, kết cấu, đo lường toán học."},"31":{"ans":["D"],"sents":["s42"],"note":"Mỗi người bị thu hút bởi kiến trúc đất nện vì lý do khác nhau: di sản, chất lượng sống, hay bền vững."},"32":{"ans":["D"],"sents":["s24"],"note":"Tòa nhà gạch bùn cũ hiện được dùng làm nơi chứa/lưu trữ (storage) bàn ghế cũ."},"33":{"ans":["C"],"sents":["s27","s28"],"note":"Học sinh đồng ý bảo tồn nhờ thiết kế (design) ấm mùa đông, mát mùa hè hiệu quả của nó."},"34":{"ans":["F"],"sents":["s31"],"note":"Các em học cách tìm nguồn nguyên liệu/tài nguyên (resources = local supplies) cát và đất sét."},"35":{"ans":["A"],"sents":["s34"],"note":"Học sinh làm việc cùng Gasper và các chuyên gia (experts = specialists) địa phương."},"36":{"ans":["G"],"sents":["s35"],"note":"Các em được đào tạo/tập huấn (training = intensive workshops) ba buổi sáng về kỹ thuật trát bùn."},"37":{"ans":["NO"],"sents":["s11"],"note":"Vật liệu kiến trúc truyền thống như đất, sét, rơm rất rẻ và dễ tìm, không phải điểm bất lợi."},"38":{"ans":["NOT GIVEN"],"sents":["s15","s17"],"note":"Bài chỉ nói New Mexico và miền Tây Nam dễ xây nhà đất, không khẳng định mọi vùng ở Mỹ đều vậy."},"39":{"ans":["YES"],"sents":["s19"],"note":"Tham gia dự án giúp học sinh rèn luyện cơ bắp (exercise muscles)."},"40":{"ans":["NOT GIVEN"],"sents":["s44"],"note":"Tác giả chỉ nói kiến trúc truyền thống xứng đáng có trong chương trình học, không so sánh phù hợp nhất với cấp THCS."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":false,"timerSeconds":1200,"topPill":"File 18 · Practice 16 · Q27–40","kicker":"18. Education, Schools & Teaching Methods (Giáo dục, Trường học & Giảng dạy) · Practice 16 · Questions 27–40","title":"PRACTICAL LEARNING IN CLASSROOM","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"A teacher describes a case study involving middle school students and traditional earthen architecture"}]},{"label":"A","sentences":[{"id":"s2","text":"The way we think about architecture in schools has come along way."},{"id":"s3","text":"Once, studying architecture in the art class meant learning to appreciate great buildings art-history style, through slide presentations."},{"id":"s4","text":"In recent years, though, the American Institute of Architects has fostered the idea that the process of architectural design, not just the appreciation of architecture, is a beneficial aspect of the art curriculum (Sadler, 1989)."}]},{"label":"B","sentences":[{"id":"s5","text":"The value of architectural design is that it is the concrete training ground for a broadly applicable creative process."},{"id":"s6","text":"Architectural training can help people design structures to meet needs."},{"id":"s7","text":"It can help farmers design crop rotations to meet needs."},{"id":"s8","text":"Furthermore, it provides hands-on experiences that reinforce learning in various other subjects, from math to social studies."}]},{"label":"C","sentences":[{"id":"s9","text":"In the ongoing dialogue about architecture in the middle school art curriculum, many believe students should actually build the structures they design in their courses."},{"id":"s10","text":"Although the technology and expertise required of modern architecture can prohibit students from actually realizing their designs, traditional architectural materials and methods remain quite accessible to the art classroom."},{"id":"s11","text":"Traditional architectural materials, such as earth, clay and straw, are cheap, easy to work with and readily available."},{"id":"s12","text":"Further, when students participate in the construction or preservation of a traditional earthen structure in their local community, they engage in a form of experiential learning and they are motivated to invest in the project."},{"id":"s13","text":"This is evident in a case study of an adobe* conservation project with middle school students in the town of Zuni, New Mexico, in the Southwestern United States."}]},{"label":"D","sentences":[{"id":"s14","text":"Traditional architecture reaches back to preindustrial America, when local resources and cultures produced structures in styles unique to each region."},{"id":"s15","text":"In New Mexico, examples of hand-built earthen structures still abound."},{"id":"s16","text":"The region has seen some decline in traditional architecture as industrialization has brought new building codes and materials; however, the traditional, non-industrial home, either preserved from earlier generations or newly built, remains in use."},{"id":"s17","text":"Traditional building materials and the land that supplies them are so accessible that handcrafting a house still remains feasible."}]},{"label":"E","sentences":[{"id":"s18","text":"Thus, with no technical expertise and little cost, middle school students can participate in the construction or preservation of a traditional earthen structure."},{"id":"s19","text":"During the project, a student will get to know the materials, understand the chemistry, solve problems, work with classmates, and exercise muscles."},{"id":"s20","text":"The student can apply knowledge of design principles and the creative process while participating in a cooperative effort."},{"id":"s21","text":"But most significantly, this type of project-based activity motivates students to invest intellectually and emotionally in the outcome."}]},{"label":"F","sentences":[{"id":"s22","text":"The town of Zuni, where I taught art, was surrounded by adobe construction, new and old."},{"id":"s23","text":"Behind our main high school building there was a one-room adobe structure which was once used for teaching."},{"id":"s24","text":"Now it served as a place where old furniture could be kept."},{"id":"s25","text":"I sent my class home with the oral history assignment to ask their family, friends and neighbors questions to find out about that building."},{"id":"s26","text":"From their research we compiled a sketchy history: it began as a kindergarten classroom; it later became an art classroom; now it was full of broken desks."}]},{"label":"G","sentences":[{"id":"s27","text":"The building's design kept it relatively warm in the winter, even without heating, due to its broad south face, and it stayed cool in the summer due to its spacious, ventilated attic and massive earthen walls."},{"id":"s28","text":"Because of this, my students agreed it was worth preserving and were enthusiastic about helping."},{"id":"s29","text":"Preservationist Shalie Gasper arrived in the fall to help with an assessment of the building's needs."},{"id":"s30","text":"She recommended replacing the stucco** that encased the original adobe walls with a traditional mud plaster."},{"id":"s31","text":"She showed us where to find local supplies of sand and clay soil for the plaster mix."},{"id":"s32","text":"We began work on the stucco removal in late fall."},{"id":"s33","text":"The next spring the students were ready to replaster."},{"id":"s34","text":"To teach the traditional skills, Gasper and other local specialists joined us."},{"id":"s35","text":"They gave my class three full mornings of intensive workshops on history and preservation as well as mud-plastering technique, and the building got a new coat of traditional mud plaster."}]},{"label":"H","sentences":[{"id":"s36","text":"Small design-and-build projects such as this can be seen through to the finish when working with earth in the art curriculum."},{"id":"s37","text":"A simple landscape feature such as a wall, entryway, or arch can draw students into important aspects of design that involve the structure's interaction with people, the surrounding landscape, and natural elements."},{"id":"s38","text":"The same project may provide an opportunity to focus on the chemistry of soil or the structural dynamics of construction."},{"id":"s39","text":"Design goals might guide students to involve traditional forms, consider formal aspects, or integrate math skills of measuring and estimating."}]},{"label":"I","sentences":[{"id":"s40","text":"During our traditional architecture unit, the students realized that something old and almost forgotten is valuable and worth preserving."},{"id":"s41","text":"Many others in the community and around the country share this renewal of interest in traditional earthen technologies."},{"id":"s42","text":"It is the connection to a cultural heritage that interests some; the quality of living within massive, natural walls that attracts others; or for others, the sustainability of the process and the minimal energy spent in construction."},{"id":"s43","text":"The value of adobe in general is becoming more and more known, but little has been said about its value in the art curriculum until now."},{"id":"s44","text":"This experiment in adobe conservation with middle school students convinced me that traditional architecture deserves a place in the regular curriculum."}]},{"label":"","sentences":[{"id":"s45","text":"*adobe: a mixture of mud and straw that is made into bricks and used for building"}]},{"label":"","sentences":[{"id":"s46","text":"**stucco: fine plaster used for coating wall surfaces"}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–31","instructionsHtml":"Choose the correct answer.","items":[{"q":27,"text":"What education initiative does the American Institute of Architects currently promote?","opts":[{"k":"A","t":"multimedia presentation of information in classrooms"},{"k":"B","t":"the study of monumental buildings throughout history"},{"k":"C","t":"the practice of designing architectural structures"},{"k":"D","t":"processes to add more art classes in schools"}]},{"q":28,"text":"In the third paragraph, what problem with teaching architecture on art courses does the writer note?","opts":[{"k":"A","t":"Technology-based courses are unavailable."},{"k":"B","t":"Students cannot always construct their designs."},{"k":"C","t":"The curriculum is too traditional."},{"k":"D","t":"Students lack motivation."}]},{"q":29,"text":"What is the greatest benefit for students that the writer sees in a traditional architecture project?","opts":[{"k":"A","t":"personal connection to the end result"},{"k":"B","t":"participation in a cooperative project"},{"k":"C","t":"building of problem-solving skills"},{"k":"D","t":"conservation of a traditional building"}]},{"q":30,"text":"What is the purpose of the eighth paragraph?","opts":[{"k":"A","t":"to explain why it is important that projects be small"},{"k":"B","t":"to outline the multiple skills involved in one project"},{"k":"C","t":"to discuss strategies for connecting content areas"},{"k":"D","t":"to propose suggestions for traditional earth projects"}]},{"q":31,"text":"What does the writer say about traditional building and the general population?","opts":[{"k":"A","t":"Earthen architecture is becoming a profitable business."},{"k":"B","t":"Earthen architecture is less feasible in some areas of the country."},{"k":"C","t":"Interest in earthen architecture varies from region to region."},{"k":"D","t":"People are attracted to earthen architecture for different reasons."}]}]},{"type":"rich_completion","title":"Questions 32–36","instructionsHtml":"Complete the summary using the list of words, A-H, below.","placeholder":"Type answer...","lines":[{"text":"The Zuni earthen architecture project","isHeading":true},{"text":"The students in Zuni chose to renovate an old building which was being used for {{Q32}} They came to an agreement that the building was worthy of rehabilitation based on its functional {{Q33}} At the beginning of the project, students were given the task to discover the history of the building through interviews with local residents. Through the course of the project, they learned where to locate {{Q34}} for the project. They also worked closely with a number of {{Q35}} on each step of the project. During the project, students were also given {{Q36}} to build useful skills.","isHeading":false}],"wordBankTitle":"Word Bank / Options","wordBank":["A — experts","B — location","C — design","D — storage","E — students","F — resources","G — training","H — businesses"]},{"type":"ynng","title":"Questions 37–40","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":37,"text":"The price of materials is one drawback to using traditional architecture."},{"q":38,"text":"Earthen structures can easily be built in all regions of the U.S"},{"q":39,"text":"Working with a traditional earthen structure can have physical benefits."},{"q":40,"text":"A traditional architecture curriculum is best suited to middle school level students."}]}],"answerKey":{"27":{"ans":["C"],"sents":["s4"],"note":"Viện Kiến trúc sư Mỹ thúc đẩy quá trình thiết kế kiến trúc trong chương trình mỹ thuật."},"28":{"ans":["B"],"sents":["s10"],"note":"Công nghệ và chuyên môn phức tạp của kiến trúc hiện đại cản trở học sinh hiện thực hóa thiết kế."},"29":{"ans":["A"],"sents":["s21"],"note":"Lợi ích lớn nhất là học sinh được thôi thúc đầu tư trí tuệ và cảm xúc vào thành quả."},"30":{"ans":["B"],"sents":["s37","s38","s39"],"note":"Đoạn 8 liệt kê nhiều kỹ năng trong một dự án như thiết kế, hóa học đất, kết cấu, đo lường toán học."},"31":{"ans":["D"],"sents":["s42"],"note":"Mỗi người bị thu hút bởi kiến trúc đất nện vì lý do khác nhau: di sản, chất lượng sống, hay bền vững."},"32":{"ans":["D"],"sents":["s24"],"note":"Tòa nhà gạch bùn cũ hiện được dùng làm nơi chứa/lưu trữ (storage) bàn ghế cũ."},"33":{"ans":["C"],"sents":["s27","s28"],"note":"Học sinh đồng ý bảo tồn nhờ thiết kế (design) ấm mùa đông, mát mùa hè hiệu quả của nó."},"34":{"ans":["F"],"sents":["s31"],"note":"Các em học cách tìm nguồn nguyên liệu/tài nguyên (resources = local supplies) cát và đất sét."},"35":{"ans":["A"],"sents":["s34"],"note":"Học sinh làm việc cùng Gasper và các chuyên gia (experts = specialists) địa phương."},"36":{"ans":["G"],"sents":["s35"],"note":"Các em được đào tạo/tập huấn (training = intensive workshops) ba buổi sáng về kỹ thuật trát bùn."},"37":{"ans":["NO"],"sents":["s11"],"note":"Vật liệu kiến trúc truyền thống như đất, sét, rơm rất rẻ và dễ tìm, không phải điểm bất lợi."},"38":{"ans":["NOT GIVEN"],"sents":["s15","s17"],"note":"Bài chỉ nói New Mexico và miền Tây Nam dễ xây nhà đất, không khẳng định mọi vùng ở Mỹ đều vậy."},"39":{"ans":["YES"],"sents":["s19"],"note":"Tham gia dự án giúp học sinh rèn luyện cơ bắp (exercise muscles)."},"40":{"ans":["NOT GIVEN"],"sents":["s44"],"note":"Tác giả chỉ nói kiến trúc truyền thống xứng đáng có trong chương trình học, không so sánh phù hợp nhất với cấp THCS."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_18_p16","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

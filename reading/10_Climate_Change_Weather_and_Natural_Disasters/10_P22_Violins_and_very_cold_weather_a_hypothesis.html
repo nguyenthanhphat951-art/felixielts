@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeconds":1200,"topPill":"File 10 · Practice 22 · Q14–26","kicker":"10. Climate Change, Weather & Natural Disasters (Biến đổi khí hậu, Thời tiết & Thiên tai) · Practice 22 · Questions 14–26 · Đáp án chờ cập nhật","title":"Violins and very cold weather - a hypothesis","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Lloyd Burckle and Henri D."},{"id":"s2","text":"Grissino-Mayer suggest a link between the great Italian violin-makers and a mini ice-age 300 years ago"}]},{"label":"A","sentences":[{"id":"s3","text":"There is considerable controversy surrounding reasons why instruments made by the artisans of Cremona in Italy in the late 17th and early 18th centuries sound superior compared to modern instruments."},{"id":"s4","text":"The famous violin-making families of Amati, Stradivari, and Guarneri certainly included many highly accomplished craftsmen, and the popular belief is that the skills of these Cremonese artisans, combined with either a secret ingredient or undocumented process, gave their instruments the rich sound so highly admired by professional musicians."},{"id":"s5","text":"The nature of that secret ingredient has been the subject of conjecture for many years and is still fuelling discussion."},{"id":"s6","text":"Theories have included the development and use of a specially formulated varnish applied to the wood to protect it, drying the wood in ovens, the re-use of old wood taken from castles, and soaking the wood in water to get rid of supposedly harmful chemicals before seasoning."}]},{"label":"B","sentences":[{"id":"s7","text":"However, no basis has been found for these possible explanations."},{"id":"s8","text":"There is no documented evidence of wood being artificially dried by violin-makers, and this process was most likely unknown to these artisans."},{"id":"s9","text":"Nor can seasoning—the practice of leaving wood for the moisture to evaporate naturally—be invoked as a possible explanation, as considerable variability exists in the lengths of seasoning periods, even among individual makers."},{"id":"s10","text":"Instruments made by the most renowned of all violin-makers, Antonio Stradivari (1644–1737), have seasoning periods as short as seven years and as long as 31 years, for example."},{"id":"s11","text":"A secret varnish has yet to be demonstrated, despite considerable scientific analyses that include ultraviolet photography, electron microscopy, ion backscattering and x-ray investigations."},{"id":"s12","text":"Finally, some have suggested that Stradivari used wood taken from castles."},{"id":"s13","text":"This theory has been discounted because analyses on numerous instruments attributed to Stradivari demonstrated ages for the wood that were contemporary with his lifetime."}]},{"label":"C","sentences":[{"id":"s14","text":"Violin-makers have always known that the secret of a quality instrument lies in the selection of the wood."},{"id":"s15","text":"Maple wood (Acer spp.) is preferred for the back, ribs, and neck of the instrument while spruce (Picea spp.) is often used for the top."},{"id":"s16","text":"These woods have superior acoustical and mechanical properties, having the least loss of energy through internal friction compared to other woods."},{"id":"s17","text":"For example, spruce cells are light, physiologically simple, hollow, and rigid—ideal properties for enhanced acoustic quality."},{"id":"s18","text":"Only trees that have grown in thin, poor soils at higher elevations on north-facing slopes have the dense wood grain that helps instill a superior tone in violins."},{"id":"s19","text":"Long winters and cool summers produce wood that has the slow, even growth ideal for producing quality sounding boards."}]},{"label":"D","sentences":[{"id":"s20","text":"Stradivari and other eminent Italian violin-makers of the 17th and early 18th centuries had neighbouring workshops in Cremona and would most probably have used the nearby high forest slopes of the southern Italian Alps for their supplies of spruce wood."},{"id":"s21","text":"A probable location is the famous “Forest of the Violins” in the Parco Naturale Paneveggio in the eastern part of Trentino, long familiar to violin-makers for its “fir trees of resonance”."}]},{"label":"E","sentences":[{"id":"s22","text":"Wood with high density can, however, be found in trees growing in a variety of habitats and environmental settings in numerous higher-elevation locations throughout the world."},{"id":"s23","text":"Hence, an account of the Cremonese craftsmen’s superior sound quality based solely on wood properties is insufficient."},{"id":"s24","text":"Instead, could the superior sound quality be explained by a combination of wood properties, environmental characteristics, and macroclimatic conditions?"},{"id":"s25","text":"Could the wood used by the Cremonese makers have had particular physical characteristics that were perhaps time-specific?"},{"id":"s26","text":"These were questions that required more thorough research."}]},{"label":"F","sentences":[{"id":"s27","text":"The well-documented Maunder Minimum (1645–1715) was a period characterized by a scarcity of sunspots and a reduction in overall solar activity."},{"id":"s28","text":"It coincided with a sharp dip in temperatures and a period of extremely cold weather in western Europe."},{"id":"s29","text":"Analyses of high-elevation forest areas of the European Alps reveal a long period of reduced growth rates between approximately 1625 and 1720, identified by the narrow rings visible in the cross-sections of tree samples from that era."}]},{"label":"G","sentences":[{"id":"s30","text":"It seems likely that the narrow tree rings that identify the Maunder Minimum in Europe played a significant role in the enhanced sound quality of instruments produced by the Cremonese craftsmen."},{"id":"s31","text":"Narrow rings would not only strengthen the violin, but lend the wood a high degree of density—the property so important for acoustic resonance."},{"id":"s32","text":"It is surely significant that Stradivari’s working lifetime coincides exactly with this climatic period, and that to fashion the most prized and valued instruments of his “Golden Period” (1700–1720), he would have used the only wood available to him, i.e. from trees that grew during the Maunder Minimum."},{"id":"s33","text":"The onset of the Maunder Minimum at a time when the skills of the Cremonese violin-makers reached their peak perhaps made that crucial difference in the violin’s tone and brilliance."},{"id":"s34","text":"Furthermore, the conjunction of elevation, topography, soil properties and a deterioration in climate was temporally unique—climate conditions with temperatures such as those that occurred during the Maunder Minimum simply cannot and do not occur today in areas where the Cremonese makers obtained their wood."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"headings","title":"Questions 14–20","instructionsHtml":"Reading Passage 2 has seven paragraphs, A–G.<br/>Choose the correct heading for each paragraph from the list of headings below.<br/>Write the correct number, i–ix, in boxes 14–20 on your answer sheet.","headings":[{"k":"i","t":"Propositions that needed further investigation"},{"k":"ii","t":"The most valuable instrument ever made"},{"k":"iii","t":"An unrepeated mix of professional and environmental circumstances"},{"k":"iv","t":"A remarkable woodworking technique"},{"k":"v","t":"An ongoing debate"},{"k":"vi","t":"Choosing the materials for different parts of a violin"},{"k":"vii","t":"Disproving some hypotheses"},{"k":"viii","t":"A well-known source of suitable wood"},{"k":"ix","t":"Evidence of some exceptional environmental conditions"}],"example":"","items":[{"q":14,"label":"Paragraph A ________"},{"q":15,"label":"Paragraph B ________"},{"q":16,"label":"Paragraph C ________"},{"q":17,"label":"Paragraph D ________"},{"q":18,"label":"Paragraph E ________"},{"q":19,"label":"Paragraph F ________"},{"q":20,"label":"Paragraph G ________"}]},{"type":"rich_completion","title":"Questions 21–24","instructionsHtml":"Complete the summary below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 21–24 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The Cremonese violins: fine artistry—but what else?","isHeading":true},{"text":"There is no doubt that the superior quality of the late 17th- and early 18th-century Cremonese violins is due in large part to the {{Q21}} of the people who crafted them. But it has long been felt that other factors were involved.","isHeading":false},{"text":"There has been extensive research into whether the composition of the varnish that was put on the wood could account for the unique sound of the Cremonese violins. Some people have also put forward the idea that Stradivari made his instruments from wood which had already been used in old buildings such as {{Q22}} Scientific analysis has proved this not to be the case.","isHeading":false},{"text":"Other theories have focused on the violin-makers’ method of using {{Q23}} to dry their wood before use, or using water to remove dangerous {{Q24}} from the wood. A further suggestion concerns the amount of time taken for the process known as seasoning. However, craftsmen differed in the time they allowed for this.","isHeading":false}]},{"type":"mcq_multi","title":"Questions 25–26","instructionsHtml":"Choose <strong>TWO letters</strong>, A–E.<br/>Write the correct letters in boxes 25–26 on your answer sheet.","qNums":[25,26],"selectCount":2,"stem":"Which TWO of these factors are mentioned in the passage as possibly having a significant effect on the eventual quality of a violin?","opts":[{"k":"A","t":"the altitude at which a tree is grown"},{"k":"B","t":"the stage of a tree’s growth at which it is cut down"},{"k":"C","t":"the steepness of the mountains where a tree is grown"},{"k":"D","t":"the lack of rain during a tree’s growing period"},{"k":"E","t":"the nutritional composition of the earth in which a tree is grown"}]}],"answerKey":{"14":{"ans":["v"],"sents":["s3","s5"],"note":"Đoạn A nói về cuộc tranh cãi kéo dài ('considerable controversy... still fuelling discussion') quanh bí quyết làm đàn."},"15":{"ans":["vii"],"sents":["s7","s13"],"note":"Đoạn B bác bỏ hàng loạt giả thuyết như sấy lò, phơi khô, sơn vecni bí mật, gỗ lâu đài."},"16":{"ans":["vi"],"sents":["s14","s15"],"note":"Đoạn C trình bày việc chọn loại gỗ (phong và vân sam) cho từng bộ phận khác nhau của đàn."},"17":{"ans":["viii"],"sents":["s20","s21"],"note":"Đoạn D giới thiệu khu rừng nổi tiếng 'Forest of the Violins' cung cấp gỗ thích hợp."},"18":{"ans":["i"],"sents":["s24","s26"],"note":"Đoạn E đặt ra các giả thuyết kết hợp yếu tố khí hậu cần được nghiên cứu sâu hơn."},"19":{"ans":["ix"],"sents":["s27","s28","s29"],"note":"Đoạn F đưa bằng chứng về thời kỳ cực tiểu Maunder và vòng cây hẹp do khí hậu khắc nghiệt."},"20":{"ans":["iii"],"sents":["s33","s34"],"note":"Đoạn G kết luận sự kết hợp độc nhất vô nhị giữa tay nghề đỉnh cao và điều kiện khí hậu không thể lặp lại ngày nay."},"21":{"ans":["skills"],"sents":["s4"],"note":"Chất lượng đàn Cremona phần lớn nhờ kỹ năng ('skills') của các nghệ nhân."},"22":{"ans":["castles"],"sents":["s6","s12"],"note":"Có giả thuyết cho rằng Stradivari lấy gỗ cũ từ các lâu đài ('castles')."},"23":{"ans":["ovens"],"sents":["s6"],"note":"Giả thuyết khác nêu việc sấy gỗ trong lò ('ovens')."},"24":{"ans":["chemicals"],"sents":["s6"],"note":"Ngâm gỗ trong nước để loại bỏ hóa chất độc hại ('harmful chemicals')."},"25":{"ans":["A"],"sents":["s18"],"note":"Độ cao nơi cây mọc ('at higher elevations') ảnh hưởng tới thớ gỗ dày đặc."},"26":{"ans":["E"],"sents":["s18"],"note":"Thành phần dinh dưỡng đất ('thin, poor soils') cũng là yếu tố quyết định."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":false,"timerSeconds":1200,"topPill":"File 10 · Practice 22 · Q14–26","kicker":"10. Climate Change, Weather & Natural Disasters (Biến đổi khí hậu, Thời tiết & Thiên tai) · Practice 22 · Questions 14–26","title":"Violins and very cold weather - a hypothesis","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Lloyd Burckle and Henri D."},{"id":"s2","text":"Grissino-Mayer suggest a link between the great Italian violin-makers and a mini ice-age 300 years ago"}]},{"label":"A","sentences":[{"id":"s3","text":"There is considerable controversy surrounding reasons why instruments made by the artisans of Cremona in Italy in the late 17th and early 18th centuries sound superior compared to modern instruments."},{"id":"s4","text":"The famous violin-making families of Amati, Stradivari, and Guarneri certainly included many highly accomplished craftsmen, and the popular belief is that the skills of these Cremonese artisans, combined with either a secret ingredient or undocumented process, gave their instruments the rich sound so highly admired by professional musicians."},{"id":"s5","text":"The nature of that secret ingredient has been the subject of conjecture for many years and is still fuelling discussion."},{"id":"s6","text":"Theories have included the development and use of a specially formulated varnish applied to the wood to protect it, drying the wood in ovens, the re-use of old wood taken from castles, and soaking the wood in water to get rid of supposedly harmful chemicals before seasoning."}]},{"label":"B","sentences":[{"id":"s7","text":"However, no basis has been found for these possible explanations."},{"id":"s8","text":"There is no documented evidence of wood being artificially dried by violin-makers, and this process was most likely unknown to these artisans."},{"id":"s9","text":"Nor can seasoning—the practice of leaving wood for the moisture to evaporate naturally—be invoked as a possible explanation, as considerable variability exists in the lengths of seasoning periods, even among individual makers."},{"id":"s10","text":"Instruments made by the most renowned of all violin-makers, Antonio Stradivari (1644–1737), have seasoning periods as short as seven years and as long as 31 years, for example."},{"id":"s11","text":"A secret varnish has yet to be demonstrated, despite considerable scientific analyses that include ultraviolet photography, electron microscopy, ion backscattering and x-ray investigations."},{"id":"s12","text":"Finally, some have suggested that Stradivari used wood taken from castles."},{"id":"s13","text":"This theory has been discounted because analyses on numerous instruments attributed to Stradivari demonstrated ages for the wood that were contemporary with his lifetime."}]},{"label":"C","sentences":[{"id":"s14","text":"Violin-makers have always known that the secret of a quality instrument lies in the selection of the wood."},{"id":"s15","text":"Maple wood (Acer spp.) is preferred for the back, ribs, and neck of the instrument while spruce (Picea spp.) is often used for the top."},{"id":"s16","text":"These woods have superior acoustical and mechanical properties, having the least loss of energy through internal friction compared to other woods."},{"id":"s17","text":"For example, spruce cells are light, physiologically simple, hollow, and rigid—ideal properties for enhanced acoustic quality."},{"id":"s18","text":"Only trees that have grown in thin, poor soils at higher elevations on north-facing slopes have the dense wood grain that helps instill a superior tone in violins."},{"id":"s19","text":"Long winters and cool summers produce wood that has the slow, even growth ideal for producing quality sounding boards."}]},{"label":"D","sentences":[{"id":"s20","text":"Stradivari and other eminent Italian violin-makers of the 17th and early 18th centuries had neighbouring workshops in Cremona and would most probably have used the nearby high forest slopes of the southern Italian Alps for their supplies of spruce wood."},{"id":"s21","text":"A probable location is the famous “Forest of the Violins” in the Parco Naturale Paneveggio in the eastern part of Trentino, long familiar to violin-makers for its “fir trees of resonance”."}]},{"label":"E","sentences":[{"id":"s22","text":"Wood with high density can, however, be found in trees growing in a variety of habitats and environmental settings in numerous higher-elevation locations throughout the world."},{"id":"s23","text":"Hence, an account of the Cremonese craftsmen’s superior sound quality based solely on wood properties is insufficient."},{"id":"s24","text":"Instead, could the superior sound quality be explained by a combination of wood properties, environmental characteristics, and macroclimatic conditions?"},{"id":"s25","text":"Could the wood used by the Cremonese makers have had particular physical characteristics that were perhaps time-specific?"},{"id":"s26","text":"These were questions that required more thorough research."}]},{"label":"F","sentences":[{"id":"s27","text":"The well-documented Maunder Minimum (1645–1715) was a period characterized by a scarcity of sunspots and a reduction in overall solar activity."},{"id":"s28","text":"It coincided with a sharp dip in temperatures and a period of extremely cold weather in western Europe."},{"id":"s29","text":"Analyses of high-elevation forest areas of the European Alps reveal a long period of reduced growth rates between approximately 1625 and 1720, identified by the narrow rings visible in the cross-sections of tree samples from that era."}]},{"label":"G","sentences":[{"id":"s30","text":"It seems likely that the narrow tree rings that identify the Maunder Minimum in Europe played a significant role in the enhanced sound quality of instruments produced by the Cremonese craftsmen."},{"id":"s31","text":"Narrow rings would not only strengthen the violin, but lend the wood a high degree of density—the property so important for acoustic resonance."},{"id":"s32","text":"It is surely significant that Stradivari’s working lifetime coincides exactly with this climatic period, and that to fashion the most prized and valued instruments of his “Golden Period” (1700–1720), he would have used the only wood available to him, i.e. from trees that grew during the Maunder Minimum."},{"id":"s33","text":"The onset of the Maunder Minimum at a time when the skills of the Cremonese violin-makers reached their peak perhaps made that crucial difference in the violin’s tone and brilliance."},{"id":"s34","text":"Furthermore, the conjunction of elevation, topography, soil properties and a deterioration in climate was temporally unique—climate conditions with temperatures such as those that occurred during the Maunder Minimum simply cannot and do not occur today in areas where the Cremonese makers obtained their wood."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"headings","title":"Questions 14–20","instructionsHtml":"Reading Passage 2 has seven paragraphs, A–G.<br/>Choose the correct heading for each paragraph from the list of headings below.<br/>Write the correct number, i–ix, in boxes 14–20 on your answer sheet.","headings":[{"k":"i","t":"Propositions that needed further investigation"},{"k":"ii","t":"The most valuable instrument ever made"},{"k":"iii","t":"An unrepeated mix of professional and environmental circumstances"},{"k":"iv","t":"A remarkable woodworking technique"},{"k":"v","t":"An ongoing debate"},{"k":"vi","t":"Choosing the materials for different parts of a violin"},{"k":"vii","t":"Disproving some hypotheses"},{"k":"viii","t":"A well-known source of suitable wood"},{"k":"ix","t":"Evidence of some exceptional environmental conditions"}],"example":"","items":[{"q":14,"label":"Paragraph A ________"},{"q":15,"label":"Paragraph B ________"},{"q":16,"label":"Paragraph C ________"},{"q":17,"label":"Paragraph D ________"},{"q":18,"label":"Paragraph E ________"},{"q":19,"label":"Paragraph F ________"},{"q":20,"label":"Paragraph G ________"}]},{"type":"rich_completion","title":"Questions 21–24","instructionsHtml":"Complete the summary below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 21–24 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The Cremonese violins: fine artistry—but what else?","isHeading":true},{"text":"There is no doubt that the superior quality of the late 17th- and early 18th-century Cremonese violins is due in large part to the {{Q21}} of the people who crafted them. But it has long been felt that other factors were involved.","isHeading":false},{"text":"There has been extensive research into whether the composition of the varnish that was put on the wood could account for the unique sound of the Cremonese violins. Some people have also put forward the idea that Stradivari made his instruments from wood which had already been used in old buildings such as {{Q22}} Scientific analysis has proved this not to be the case.","isHeading":false},{"text":"Other theories have focused on the violin-makers’ method of using {{Q23}} to dry their wood before use, or using water to remove dangerous {{Q24}} from the wood. A further suggestion concerns the amount of time taken for the process known as seasoning. However, craftsmen differed in the time they allowed for this.","isHeading":false}]},{"type":"mcq_multi","title":"Questions 25–26","instructionsHtml":"Choose <strong>TWO letters</strong>, A–E.<br/>Write the correct letters in boxes 25–26 on your answer sheet.","qNums":[25,26],"selectCount":2,"stem":"Which TWO of these factors are mentioned in the passage as possibly having a significant effect on the eventual quality of a violin?","opts":[{"k":"A","t":"the altitude at which a tree is grown"},{"k":"B","t":"the stage of a tree’s growth at which it is cut down"},{"k":"C","t":"the steepness of the mountains where a tree is grown"},{"k":"D","t":"the lack of rain during a tree’s growing period"},{"k":"E","t":"the nutritional composition of the earth in which a tree is grown"}]}],"answerKey":{"14":{"ans":["v"],"sents":["s3","s5"],"note":"Đoạn A nói về cuộc tranh cãi kéo dài ('considerable controversy... still fuelling discussion') quanh bí quyết làm đàn."},"15":{"ans":["vii"],"sents":["s7","s13"],"note":"Đoạn B bác bỏ hàng loạt giả thuyết như sấy lò, phơi khô, sơn vecni bí mật, gỗ lâu đài."},"16":{"ans":["vi"],"sents":["s14","s15"],"note":"Đoạn C trình bày việc chọn loại gỗ (phong và vân sam) cho từng bộ phận khác nhau của đàn."},"17":{"ans":["viii"],"sents":["s20","s21"],"note":"Đoạn D giới thiệu khu rừng nổi tiếng 'Forest of the Violins' cung cấp gỗ thích hợp."},"18":{"ans":["i"],"sents":["s24","s26"],"note":"Đoạn E đặt ra các giả thuyết kết hợp yếu tố khí hậu cần được nghiên cứu sâu hơn."},"19":{"ans":["ix"],"sents":["s27","s28","s29"],"note":"Đoạn F đưa bằng chứng về thời kỳ cực tiểu Maunder và vòng cây hẹp do khí hậu khắc nghiệt."},"20":{"ans":["iii"],"sents":["s33","s34"],"note":"Đoạn G kết luận sự kết hợp độc nhất vô nhị giữa tay nghề đỉnh cao và điều kiện khí hậu không thể lặp lại ngày nay."},"21":{"ans":["skills"],"sents":["s4"],"note":"Chất lượng đàn Cremona phần lớn nhờ kỹ năng ('skills') của các nghệ nhân."},"22":{"ans":["castles"],"sents":["s6","s12"],"note":"Có giả thuyết cho rằng Stradivari lấy gỗ cũ từ các lâu đài ('castles')."},"23":{"ans":["ovens"],"sents":["s6"],"note":"Giả thuyết khác nêu việc sấy gỗ trong lò ('ovens')."},"24":{"ans":["chemicals"],"sents":["s6"],"note":"Ngâm gỗ trong nước để loại bỏ hóa chất độc hại ('harmful chemicals')."},"25":{"ans":["A"],"sents":["s18"],"note":"Độ cao nơi cây mọc ('at higher elevations') ảnh hưởng tới thớ gỗ dày đặc."},"26":{"ans":["E"],"sents":["s18"],"note":"Thành phần dinh dưỡng đất ('thin, poor soils') cũng là yếu tố quyết định."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_10_p22","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

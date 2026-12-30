@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeconds":1200,"topPill":"File 15 · Practice 7 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 7 · Questions 1–13 · Đáp án chờ cập nhật","title":"Fishbourne Roman Palace","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The largest Roman villa in Britain"}]},{"label":"","sentences":[{"id":"s2","text":"Fishbourne Roman Palace is in the village of Fishbourne in West Sussex, England."},{"id":"s3","text":"This large palace was built in the 1st century AD, around thirty years after the Roman conquest of Britain on the site of Roman army grain stores which had been established after the invasion, in the reign of the Roman Emperor Claudius in 43 AD."},{"id":"s4","text":"The rectangular palace was built around formal gardens, the northern half of which have been reconstructed."},{"id":"s5","text":"There were extensive alterations in the 2nd and 3rd centuries AD, with many of the original black and white mosaic floors being overlaid with more sophisticated coloured ones, including a perfectly preserved mosaic of a dolphin in the north wing."},{"id":"s6","text":"More alterations were in progress when the palace burnt down in around 270 AD, after which it was abandoned."}]},{"label":"","sentences":[{"id":"s7","text":"Local people had long believed that a Roman palace once existed in the area."},{"id":"s8","text":"However, it was not until 1960 that the archaeologist Barry Cunliffe, of Oxford University, first systematically excavated the site, after workmen had accidentally uncovered a wall while they were laying a water main."},{"id":"s9","text":"The Roman villa excavated by Cunliffe's team was so grand that it became known as Fishbourne Roman Palace, and a museum was erected to preserve some of the remains."},{"id":"s10","text":"This is administered by the Sussex Archaeological Society."}]},{"label":"","sentences":[{"id":"s11","text":"In its day, the completed palace would have comprised four large wings with colonnaded fronts."},{"id":"s12","text":"The north and east wings consisted of suites of private rooms built around courtyards, with a monumental entrance in the middle of the east wing."},{"id":"s13","text":"In the north-east corner there was an assembly hall."},{"id":"s14","text":"The west wing contained state rooms, a large ceremonial reception room, and a gallery."},{"id":"s15","text":"The south wing contained the owner's private apartments."},{"id":"s16","text":"The palace included as many as 50 mosaic floors, under-floor central heating and a bathhouse."},{"id":"s17","text":"In size, Fishbourne Palace would have been approximately equivalent to some of the great Roman palaces of Italy, and was by far the largest known Roman residence north of the European Alps, at about 500 feet (150m) square."},{"id":"s18","text":"A team of volunteers and professional archaeologists are involved in an ongoing archaeological excavation on the site of nearby, possibly military, buildings."}]},{"label":"","sentences":[{"id":"s19","text":"The first buildings to be erected on the site were constructed in the early part of the conquest in 43 AD."},{"id":"s20","text":"Later, two timber buildings were constructed, one with clay and mortar floors and plaster walls, which appears to have been a house of some comfort."},{"id":"s21","text":"These buildings were demolished in the 60s AD and replaced by a substantial stone house, which included colonnades, and a bath suite."},{"id":"s22","text":"It has been suggested that the palace itself, incorporating the previous house in its south-east corner, was constructed around 73-75 AD."},{"id":"s23","text":"However, Dr Miles Russell, of Bournemouth University, reinterpreted the ground plan and the collection of objects found and has suggested that, given the extremely close parallels with the imperial palace of Domitian in Rome, its construction may more plausibly date to after 92 AD."}]},{"label":"","sentences":[{"id":"s24","text":"With regard to who lived in Fishbourne Palace, there are a number of theories; for example, one proposed by Professor Cunliffe is that in its early phase, the palace was the residence of Tiberius Claudius Cogidubnus, a local chieftain who supported the Romans, and who may have been installed as king of a number of territories following the first stage of the conquest."},{"id":"s25","text":"Cogidubnus is known from a reference to his loyalty in Agricola, a work by the Roman writer Tacitus, and from an inscription commemorating a temple dedicated to the gods Neptune and Minerva found in the nearby city of Chichester."}]},{"label":"","sentences":[{"id":"s26","text":"Another theory is that it was built for Sallustius Lucullus, a Roman governor of Britain of the late 1st century, who may have been the son of the British prince Adminius."},{"id":"s27","text":"Two inscriptions recording the presence of Lucullus have been found in Chichester, and the redating by Miles Russell suggests that if the palace was designed for Lucullus, then it may have only been in use for a few years, as the Roman historian Suetonius records that Lucullus was executed by the Emperor Domitian in or shortly after 93 AD."}]},{"label":"","sentences":[{"id":"s28","text":"Additional theories suggest that either Verica, a British king of the Roman Empire in the years preceding the Claudian invasion, was owner of the palace, or Tiberius Claudius Catuarus, following the recent discovery of a gold ring belonging to him."},{"id":"s29","text":"The palace outlasted the original owner, whoever he was, and was extensively re-planned early in the 2nd century AD, and subdivided into a series of lesser apartments."},{"id":"s30","text":"Further redevelopment was begun in the late 3rd century AD, but these alterations were incomplete when the north wing was destroyed in a fire in around 270 AD."},{"id":"s31","text":"The damage was too great to repair, and the palace was abandoned and later dismantled."}]},{"label":"","sentences":[{"id":"s32","text":"A modern museum had been built by the Sussex Archaeological Society, incorporating most of the visible remains, including one wing of the palace."},{"id":"s33","text":"The gardens have been replanted using authentic plants from the Roman period."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"Fishbourne Palace was the first structure to be built on its site."},{"q":2,"text":"Fishbourne Palace was renovated more than once."},{"q":3,"text":"Fishbourne Palace was large in comparison with Roman palaces in Italy."},{"q":4,"text":"Research is continuing in the area close to Fishbourne Palace."},{"q":5,"text":"Researchers agree on the identity of the person for whom Fishbourne Palace was constructed."},{"q":6,"text":"Fishbourne Palace was burnt down by local people."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Fishbourne Palace","isHeading":true},{"text":"Construction","isHeading":true},{"text":"The first buildings on the site contained food for the {{Q7}}","isHeading":false},{"text":"The palace building surrounded {{Q8}}","isHeading":false},{"text":"In the 2nd and 3rd centuries colour was added to the {{Q9}} of the palace.","isHeading":false},{"text":"Discovery","isHeading":true},{"text":"The first part of the palace to be found was part of a {{Q10}}","isHeading":false},{"text":"Possible inhabitants","isHeading":true},{"text":"Cogidubnus – he is named in several writings","isHeading":true},{"text":"Sallustius Lucullus – he may have lived there until approximately {{Q11}}","isHeading":false},{"text":"Verica – a British king","isHeading":true},{"text":"Catuarus – his {{Q12}} was found there","isHeading":false},{"text":"Present Day","isHeading":true},{"text":"A\t{{Q13}} has been built on the site to help protect it.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s3","s19"],"note":"Cung điện được xây trên nền các kho chứa ngũ cốc trước đó của quân đội La Mã."},"2":{"ans":["TRUE"],"sents":["s5","s6"],"note":"Cung điện có nhiều đợt cải tạo vào thế kỷ 2–3 và cả đợt đang dở dang trước vụ cháy năm 270 SCN."},"3":{"ans":["FALSE"],"sents":["s17"],"note":"Quy mô của nó tương đương (equivalent) một số cung điện lớn ở Ý, không phải lớn vượt trội so với chúng."},"4":{"ans":["TRUE"],"sents":["s18"],"note":"Đội khảo cổ đang tiếp tục khai quật khu vực công trình lân cận."},"5":{"ans":["FALSE"],"sents":["s24"],"note":"Có nhiều giả thuyết khác nhau về chủ nhân của cung điện chứ không có sự thống nhất."},"6":{"ans":["NOT GIVEN"],"sents":["s6","s30"],"note":"Bài chỉ nói cung điện bị cháy khoảng năm 270 SCN, không nêu người dân địa phương đốt."},"7":{"ans":["Roman army"],"sents":["s3"],"note":"Các công trình đầu tiên là kho lương thực cho quân đội La Mã (Roman army)."},"8":{"ans":["formal gardens"],"sents":["s4"],"note":"Cung điện được xây bao quanh các khu vườn trang trọng (formal gardens)."},"9":{"ans":["mosaic floors"],"sents":["s5"],"note":"Sàn khảm (mosaic floors) đen trắng ban đầu được lát đè bằng loại nhiều màu sắc."},"10":{"ans":["wall"],"sents":["s8"],"note":"Công nhân tình cờ phát hiện một bức tường (wall) khi đặt ống nước."},"11":{"ans":["93 AD"],"sents":["s27"],"note":"Lucullus bị hoàng đế Domitian xử tử vào hoặc ngay sau năm 93 SCN (93 AD)."},"12":{"ans":["gold ring"],"sents":["s28"],"note":"Chiếc nhẫn vàng (gold ring) của Catuarus được phát hiện tại đây."},"13":{"ans":["museum"],"sents":["s9","s32"],"note":"Một bảo tàng (museum) hiện đại được xây dựng để bảo tồn di tích."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":false,"timerSeconds":1200,"topPill":"File 15 · Practice 7 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 7 · Questions 1–13","title":"Fishbourne Roman Palace","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The largest Roman villa in Britain"}]},{"label":"","sentences":[{"id":"s2","text":"Fishbourne Roman Palace is in the village of Fishbourne in West Sussex, England."},{"id":"s3","text":"This large palace was built in the 1st century AD, around thirty years after the Roman conquest of Britain on the site of Roman army grain stores which had been established after the invasion, in the reign of the Roman Emperor Claudius in 43 AD."},{"id":"s4","text":"The rectangular palace was built around formal gardens, the northern half of which have been reconstructed."},{"id":"s5","text":"There were extensive alterations in the 2nd and 3rd centuries AD, with many of the original black and white mosaic floors being overlaid with more sophisticated coloured ones, including a perfectly preserved mosaic of a dolphin in the north wing."},{"id":"s6","text":"More alterations were in progress when the palace burnt down in around 270 AD, after which it was abandoned."}]},{"label":"","sentences":[{"id":"s7","text":"Local people had long believed that a Roman palace once existed in the area."},{"id":"s8","text":"However, it was not until 1960 that the archaeologist Barry Cunliffe, of Oxford University, first systematically excavated the site, after workmen had accidentally uncovered a wall while they were laying a water main."},{"id":"s9","text":"The Roman villa excavated by Cunliffe's team was so grand that it became known as Fishbourne Roman Palace, and a museum was erected to preserve some of the remains."},{"id":"s10","text":"This is administered by the Sussex Archaeological Society."}]},{"label":"","sentences":[{"id":"s11","text":"In its day, the completed palace would have comprised four large wings with colonnaded fronts."},{"id":"s12","text":"The north and east wings consisted of suites of private rooms built around courtyards, with a monumental entrance in the middle of the east wing."},{"id":"s13","text":"In the north-east corner there was an assembly hall."},{"id":"s14","text":"The west wing contained state rooms, a large ceremonial reception room, and a gallery."},{"id":"s15","text":"The south wing contained the owner's private apartments."},{"id":"s16","text":"The palace included as many as 50 mosaic floors, under-floor central heating and a bathhouse."},{"id":"s17","text":"In size, Fishbourne Palace would have been approximately equivalent to some of the great Roman palaces of Italy, and was by far the largest known Roman residence north of the European Alps, at about 500 feet (150m) square."},{"id":"s18","text":"A team of volunteers and professional archaeologists are involved in an ongoing archaeological excavation on the site of nearby, possibly military, buildings."}]},{"label":"","sentences":[{"id":"s19","text":"The first buildings to be erected on the site were constructed in the early part of the conquest in 43 AD."},{"id":"s20","text":"Later, two timber buildings were constructed, one with clay and mortar floors and plaster walls, which appears to have been a house of some comfort."},{"id":"s21","text":"These buildings were demolished in the 60s AD and replaced by a substantial stone house, which included colonnades, and a bath suite."},{"id":"s22","text":"It has been suggested that the palace itself, incorporating the previous house in its south-east corner, was constructed around 73-75 AD."},{"id":"s23","text":"However, Dr Miles Russell, of Bournemouth University, reinterpreted the ground plan and the collection of objects found and has suggested that, given the extremely close parallels with the imperial palace of Domitian in Rome, its construction may more plausibly date to after 92 AD."}]},{"label":"","sentences":[{"id":"s24","text":"With regard to who lived in Fishbourne Palace, there are a number of theories; for example, one proposed by Professor Cunliffe is that in its early phase, the palace was the residence of Tiberius Claudius Cogidubnus, a local chieftain who supported the Romans, and who may have been installed as king of a number of territories following the first stage of the conquest."},{"id":"s25","text":"Cogidubnus is known from a reference to his loyalty in Agricola, a work by the Roman writer Tacitus, and from an inscription commemorating a temple dedicated to the gods Neptune and Minerva found in the nearby city of Chichester."}]},{"label":"","sentences":[{"id":"s26","text":"Another theory is that it was built for Sallustius Lucullus, a Roman governor of Britain of the late 1st century, who may have been the son of the British prince Adminius."},{"id":"s27","text":"Two inscriptions recording the presence of Lucullus have been found in Chichester, and the redating by Miles Russell suggests that if the palace was designed for Lucullus, then it may have only been in use for a few years, as the Roman historian Suetonius records that Lucullus was executed by the Emperor Domitian in or shortly after 93 AD."}]},{"label":"","sentences":[{"id":"s28","text":"Additional theories suggest that either Verica, a British king of the Roman Empire in the years preceding the Claudian invasion, was owner of the palace, or Tiberius Claudius Catuarus, following the recent discovery of a gold ring belonging to him."},{"id":"s29","text":"The palace outlasted the original owner, whoever he was, and was extensively re-planned early in the 2nd century AD, and subdivided into a series of lesser apartments."},{"id":"s30","text":"Further redevelopment was begun in the late 3rd century AD, but these alterations were incomplete when the north wing was destroyed in a fire in around 270 AD."},{"id":"s31","text":"The damage was too great to repair, and the palace was abandoned and later dismantled."}]},{"label":"","sentences":[{"id":"s32","text":"A modern museum had been built by the Sussex Archaeological Society, incorporating most of the visible remains, including one wing of the palace."},{"id":"s33","text":"The gardens have been replanted using authentic plants from the Roman period."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"Fishbourne Palace was the first structure to be built on its site."},{"q":2,"text":"Fishbourne Palace was renovated more than once."},{"q":3,"text":"Fishbourne Palace was large in comparison with Roman palaces in Italy."},{"q":4,"text":"Research is continuing in the area close to Fishbourne Palace."},{"q":5,"text":"Researchers agree on the identity of the person for whom Fishbourne Palace was constructed."},{"q":6,"text":"Fishbourne Palace was burnt down by local people."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> from the passage for each answer.","placeholder":"Type answer...","lines":[{"text":"Fishbourne Palace","isHeading":true},{"text":"Construction","isHeading":true},{"text":"The first buildings on the site contained food for the {{Q7}}","isHeading":false},{"text":"The palace building surrounded {{Q8}}","isHeading":false},{"text":"In the 2nd and 3rd centuries colour was added to the {{Q9}} of the palace.","isHeading":false},{"text":"Discovery","isHeading":true},{"text":"The first part of the palace to be found was part of a {{Q10}}","isHeading":false},{"text":"Possible inhabitants","isHeading":true},{"text":"Cogidubnus – he is named in several writings","isHeading":true},{"text":"Sallustius Lucullus – he may have lived there until approximately {{Q11}}","isHeading":false},{"text":"Verica – a British king","isHeading":true},{"text":"Catuarus – his {{Q12}} was found there","isHeading":false},{"text":"Present Day","isHeading":true},{"text":"A\t{{Q13}} has been built on the site to help protect it.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s3","s19"],"note":"Cung điện được xây trên nền các kho chứa ngũ cốc trước đó của quân đội La Mã."},"2":{"ans":["TRUE"],"sents":["s5","s6"],"note":"Cung điện có nhiều đợt cải tạo vào thế kỷ 2–3 và cả đợt đang dở dang trước vụ cháy năm 270 SCN."},"3":{"ans":["FALSE"],"sents":["s17"],"note":"Quy mô của nó tương đương (equivalent) một số cung điện lớn ở Ý, không phải lớn vượt trội so với chúng."},"4":{"ans":["TRUE"],"sents":["s18"],"note":"Đội khảo cổ đang tiếp tục khai quật khu vực công trình lân cận."},"5":{"ans":["FALSE"],"sents":["s24"],"note":"Có nhiều giả thuyết khác nhau về chủ nhân của cung điện chứ không có sự thống nhất."},"6":{"ans":["NOT GIVEN"],"sents":["s6","s30"],"note":"Bài chỉ nói cung điện bị cháy khoảng năm 270 SCN, không nêu người dân địa phương đốt."},"7":{"ans":["Roman army"],"sents":["s3"],"note":"Các công trình đầu tiên là kho lương thực cho quân đội La Mã (Roman army)."},"8":{"ans":["formal gardens"],"sents":["s4"],"note":"Cung điện được xây bao quanh các khu vườn trang trọng (formal gardens)."},"9":{"ans":["mosaic floors"],"sents":["s5"],"note":"Sàn khảm (mosaic floors) đen trắng ban đầu được lát đè bằng loại nhiều màu sắc."},"10":{"ans":["wall"],"sents":["s8"],"note":"Công nhân tình cờ phát hiện một bức tường (wall) khi đặt ống nước."},"11":{"ans":["93 AD"],"sents":["s27"],"note":"Lucullus bị hoàng đế Domitian xử tử vào hoặc ngay sau năm 93 SCN (93 AD)."},"12":{"ans":["gold ring"],"sents":["s28"],"note":"Chiếc nhẫn vàng (gold ring) của Catuarus được phát hiện tại đây."},"13":{"ans":["museum"],"sents":["s9","s32"],"note":"Một bảo tàng (museum) hiện đại được xây dựng để bảo tồn di tích."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p07","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

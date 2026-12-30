@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeconds":1200,"topPill":"File 07 · Practice 21 · Q27–40","kicker":"07. Birds, Insects & Reptiles (Chim, Côn trùng & Bò sát) · Practice 21 · Questions 27–40 · Đáp án chờ cập nhật","title":"Saving the Skink","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"What can be done to save the skink, one of New Zealand's most endangered lizards?"}]},{"label":"A","sentences":[{"id":"s2","text":"New Zealand's reptiles come in three forms: the tuatara, the geckos and the skinks."},{"id":"s3","text":"With their gleaming scales, long bodies and often surprisingly short limbs, skinks are instantly recognisable."},{"id":"s4","text":"There are more than 90 species, half of which still await formal description."},{"id":"s5","text":"Identification depends on where specimens are found, and such minutiae as the number of scales on their toes."},{"id":"s6","text":"Two of the largest species of skink – the grand and the Otago – are found only in Otago, in New Zealand's South Island."},{"id":"s7","text":"Skinks, being reptiles, need to regulate their temperature, and lie on sunny rocks to absorb heat."},{"id":"s8","text":"However, the grand and Otago are the only kinds that do not hibernate through winter; when snow can fall even in summer in Otago, there is no point in them lying dormant for extended periods."},{"id":"s9","text":"Like all other New Zealand reptiles except tuatara and the egg-laying Suter's skink, they give birth to tiny baby lizards."},{"id":"s10","text":"Today, the Otago and grand skinks are lucky to reach five years of age in the wild, although in zoos or research centres they can live beyond thirty."}]},{"label":"B","sentences":[{"id":"s11","text":"Unfortunately, extinction may loom for these reptiles."},{"id":"s12","text":"With any decline in New Zealand fauna, predation is always suspected, so the efforts of the Department of Conservation (DOC) have focused on controlling specific pests."},{"id":"s13","text":"An example was a six-year project to control the feral cats on the Otago Skink Reserve, launched in the 1990s."},{"id":"s14","text":"Despite the capture of hundreds of cats, skinks showed no signs of recovery; indeed, there were further declines."},{"id":"s15","text":"The trapping programme also revealed rats and hedgehogs to be predators."}]},{"label":"C","sentences":[{"id":"s16","text":"Parasite infections are also thought to be on the rise."},{"id":"s17","text":"Although no direct health implications have been detected the trend is a concern, as it may signal a subtle deterioration in the skinks' living environment."},{"id":"s18","text":"Infection with mites is suspected of inhibiting reproduction among captive animals."}]},{"label":"D","sentences":[{"id":"s19","text":"Another potential threat is habitat loss."},{"id":"s20","text":"Eight hundred years ago, Otago was covered in forest."},{"id":"s21","text":"However, extensive burning produced wide open tussock country."},{"id":"s22","text":"The skinks' response to this change isn't known, nor what their habitat was in the earlier environment, with its predominance of shrubs and trees."},{"id":"s23","text":"Furthermore, recent intensive farming has led to poor soil."},{"id":"s24","text":"Even if we had the answer to the eradication of predators, we haven't a clue to the habitat we should be recreating for the skinks, or if where they persist is best for conservation."}]},{"label":"E","sentences":[{"id":"s25","text":"It is also puzzling that grands and Otagos are disappearing more rapidly than other species in the same region."},{"id":"s26","text":"The explanation likely lies in their delayed sexual maturity."},{"id":"s27","text":"Taking five years before you can breed is a handicap, since there is little likelihood of surviving that long."},{"id":"s28","text":"If survivors have only two offspring annually, they do little to remedy the situation."},{"id":"s29","text":"The commoner skinks mature earlier and produce more offspring, thereby doing more to counter predator pressure."},{"id":"s30","text":"Not that there is room for complacency concerning these species."},{"id":"s31","text":"As more is learned about the size of skink populations, it becomes clear that even common species may be facing a doubtful future."}]},{"label":"F","sentences":[{"id":"s32","text":"So far, DOC's efforts to eliminate specific predators have not resulted in a recovery of skink numbers."},{"id":"s33","text":"The prediction that less than six years is all the Otagos and grands have left is supported by data from surveys conducted outside the protected area between 1984 and 2002."},{"id":"s34","text":"These show that more than 50 per cent of sub-populations of both skinks have died out over the past years."},{"id":"s35","text":"Populations in other regions are believed to be smaller, although access issues on some properties limit knowledge."},{"id":"s36","text":"No more than five years remain in which to turn things around – a close call considering it will be at least three before detectable response in the populations can be expected owing to their low breeding rate."}]},{"label":"G","sentences":[{"id":"s37","text":"DOC's recovery - programme team has recently embarked upon an experiment to extend nearly two kilometres of mammal - proof fencing around a population of Otagos and grands in the Macraes Flat reserve."},{"id":"s38","text":"Choosing a site was difficult, as with a limited budget and the high cost of the fencing it had to be small."},{"id":"s39","text":"It also had to include vacant space and resources for a growing population."},{"id":"s40","text":"An added complication was that grands and Otagos have subtly different environmental preferences, both of which need catering for."}]},{"label":"H","sentences":[{"id":"s41","text":"Because of the danger of imminent extinction, the team has also had to develop emergency captive-management techniques."},{"id":"s42","text":"Specially permitted breeders, who have had some success in breeding the Otago in captivity, are now developing techniques to breed grands."},{"id":"s43","text":"Captive management, however, is a last resort."},{"id":"s44","text":"The priority is to manage and protect skinks in the wild."}]},{"label":"I","sentences":[{"id":"s45","text":"Getting the public to understand the plight of these creatures is essential."},{"id":"s46","text":"Without public support, their chances are slim."},{"id":"s47","text":"Conservation is as much driven by public opinion as it is by political decisions."},{"id":"s48","text":"In New Zealand, the situation is more pressing than just about anywhere else on the planet because many of its native birds and lizards have simply not evolved to defend themselves against species introduced in the last few hundred years."},{"id":"s49","text":"In the once-isolated islands that form New Zealand, ecosystem collapse didn't happen 5000 years ago or even 500 years ago; it's happening now."},{"id":"s50","text":"J Fortunately, DOC no longer faces these problems alone."},{"id":"s51","text":"The challenge has been taken up by a group of conservationists representing business, science and agriculture."},{"id":"s52","text":"Central Otago Ecological Trust (COET) aims to establish a refuge for the reintroduction of native species."},{"id":"s53","text":"It has identified suitable habitat and, with the generous support of a local farmer with grazing land there, has begun the construction of a mammal-proof fence to protect a 24-hectare area."},{"id":"s54","text":"The recovery programme and COET provide hope that skinks might once again flourish."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–31","instructionsHtml":"Complete the summary using the list of words, A-K, below.","placeholder":"Type answer...","lines":[{"text":"A eggs B location C hooded eyes D the wild E body heat F winter sleep","isHeading":true},{"text":"G captivity H live young I digestive process J small legs K warmer areas Characteristics of New Zealand skinks There are three kinds of reptiles in New Zealand: the tuatara, the gecko and the skink. Skinks are easily distinguished from these other natives by their shiny scale and {{Q27}} In common with other reptiles, the grand and Otago species of skink have cold blood and therefore {{Q28}} must be externally controlled. They are unique in that they do not require a long {{Q29}} Many species are yet to be identified, and identification depends primarily on their {{Q30}} and extremely small physical differences. In {{Q31}}, skinks may potentially live for about 30 years.","isHeading":false}]},{"type":"ynng","title":"Questions 32–36","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":32,"text":"The DOC project to remove feral cats helped stop the decline in Otago skink numbers."},{"q":33,"text":"Parasite infections are having a serious effect on the physical condition of wild skinks."},{"q":34,"text":"The best possible habitat for the conservation of skinks is unknown."},{"q":35,"text":"It is possible that skinks used to have larger numbers of young than they do now."},{"q":36,"text":"The survival of the common species of skink may soon be at risk."}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct answer.","items":[{"q":37,"text":"According to the sixth paragraph, what is being said about the future of the grand and Otago skinks?","opts":[{"k":"A","t":"More data is necessary in order for DOC to target the right areas."},{"k":"B","t":"DOC is uncertain how long a new strategy will take to be effective."},{"k":"C","t":"There is a considerable risk that DOC will not succeed in saving them. DThe first step in DOC's strategy is to identify their main predator."}]},{"q":38,"text":"According to the writer, a problem with the DOC's fencing project was that A the fence needed to surround various kinds of habitat.","opts":[{"k":"B","t":"the fence was not the preferred choice of some conservationists."},{"k":"C","t":"the fence had to be constructed near a heavily populated urban area."},{"k":"D","t":"there was no way of knowing how many skinks were inside the fence."}]},{"q":39,"text":"The writer uses the phrase 'a last resort' in the eighth paragraph in order to A introduce a recent alternative approach to skink conservation.","opts":[{"k":"B","t":"question whether captive breeding has worked in the past."},{"k":"C","t":"imply that skinks are unlikely to reproduce outside their usual habitat."},{"k":"D","t":"express a preference for conserving skinks in their natural environment."}]},{"q":40,"text":"What is the writer doing in the final paragraph? A referring to obstacles in the way of skink conservation","opts":[{"k":"B","t":"appealing to landowners to donate land for conservation purposes"},{"k":"C","t":"describing a conservation scheme that is being set up on farmland"},{"k":"D","t":"showing how commercial profit can be made from ecological ventures"}]}]}],"answerKey":{"27":{"ans":["J"],"sents":["s3"],"note":"Skink dễ nhận ra nhờ vảy bóng và chi ngắn (short limbs = small legs)."},"28":{"ans":["E"],"sents":["s7"],"note":"Chúng là loài bò sát nên phải điều chỉnh thân nhiệt (body heat) bằng cách nằm sưởi nắng."},"29":{"ans":["F"],"sents":["s8"],"note":"Chúng là loài duy nhất không ngủ đông (hibernate = winter sleep)."},"30":{"ans":["B"],"sents":["s5"],"note":"Việc nhận dạng phụ thuộc vào nơi tìm thấy mẫu vật (location)."},"31":{"ans":["G"],"sents":["s10"],"note":"Trong môi trường nuôi nhốt (zoos/research centres = captivity), chúng sống hơn 30 năm."},"32":{"ans":["NO"],"sents":["s13"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): NO."},"33":{"ans":["NO"],"sents":["s10"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): NO."},"34":{"ans":["YES"],"sents":["s24"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): YES."},"35":{"ans":["NOT GIVEN"],"sents":["s2"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): NOT GIVEN."},"36":{"ans":["YES"],"sents":["s31"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): YES."},"37":{"ans":["C"],"sents":["s10"],"note":"Đáp án: C (There is a considerable risk that DOC will not succeed in saving them.)."},"38":{"ans":["A"],"sents":["s40"],"note":"Khó khăn là hai loài grand và Otago có sở thích môi trường khác nhau nên hàng rào cần bao quanh nhiều kiểu sinh cảnh."},"39":{"ans":["D"],"sents":["s43","s44"],"note":"Cụm 'a last resort' nhấn mạnh ưu tiên bảo tồn skink trong môi trường tự nhiên hơn là nuôi nhốt."},"40":{"ans":["C"],"sents":["s52","s53"],"note":"Đoạn cuối mô tả dự án bảo tồn của COET đang dựng hàng rào trên đất nông trại do nông dân hỗ trợ."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":false,"timerSeconds":1200,"topPill":"File 07 · Practice 21 · Q27–40","kicker":"07. Birds, Insects & Reptiles (Chim, Côn trùng & Bò sát) · Practice 21 · Questions 27–40","title":"Saving the Skink","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"What can be done to save the skink, one of New Zealand's most endangered lizards?"}]},{"label":"A","sentences":[{"id":"s2","text":"New Zealand's reptiles come in three forms: the tuatara, the geckos and the skinks."},{"id":"s3","text":"With their gleaming scales, long bodies and often surprisingly short limbs, skinks are instantly recognisable."},{"id":"s4","text":"There are more than 90 species, half of which still await formal description."},{"id":"s5","text":"Identification depends on where specimens are found, and such minutiae as the number of scales on their toes."},{"id":"s6","text":"Two of the largest species of skink – the grand and the Otago – are found only in Otago, in New Zealand's South Island."},{"id":"s7","text":"Skinks, being reptiles, need to regulate their temperature, and lie on sunny rocks to absorb heat."},{"id":"s8","text":"However, the grand and Otago are the only kinds that do not hibernate through winter; when snow can fall even in summer in Otago, there is no point in them lying dormant for extended periods."},{"id":"s9","text":"Like all other New Zealand reptiles except tuatara and the egg-laying Suter's skink, they give birth to tiny baby lizards."},{"id":"s10","text":"Today, the Otago and grand skinks are lucky to reach five years of age in the wild, although in zoos or research centres they can live beyond thirty."}]},{"label":"B","sentences":[{"id":"s11","text":"Unfortunately, extinction may loom for these reptiles."},{"id":"s12","text":"With any decline in New Zealand fauna, predation is always suspected, so the efforts of the Department of Conservation (DOC) have focused on controlling specific pests."},{"id":"s13","text":"An example was a six-year project to control the feral cats on the Otago Skink Reserve, launched in the 1990s."},{"id":"s14","text":"Despite the capture of hundreds of cats, skinks showed no signs of recovery; indeed, there were further declines."},{"id":"s15","text":"The trapping programme also revealed rats and hedgehogs to be predators."}]},{"label":"C","sentences":[{"id":"s16","text":"Parasite infections are also thought to be on the rise."},{"id":"s17","text":"Although no direct health implications have been detected the trend is a concern, as it may signal a subtle deterioration in the skinks' living environment."},{"id":"s18","text":"Infection with mites is suspected of inhibiting reproduction among captive animals."}]},{"label":"D","sentences":[{"id":"s19","text":"Another potential threat is habitat loss."},{"id":"s20","text":"Eight hundred years ago, Otago was covered in forest."},{"id":"s21","text":"However, extensive burning produced wide open tussock country."},{"id":"s22","text":"The skinks' response to this change isn't known, nor what their habitat was in the earlier environment, with its predominance of shrubs and trees."},{"id":"s23","text":"Furthermore, recent intensive farming has led to poor soil."},{"id":"s24","text":"Even if we had the answer to the eradication of predators, we haven't a clue to the habitat we should be recreating for the skinks, or if where they persist is best for conservation."}]},{"label":"E","sentences":[{"id":"s25","text":"It is also puzzling that grands and Otagos are disappearing more rapidly than other species in the same region."},{"id":"s26","text":"The explanation likely lies in their delayed sexual maturity."},{"id":"s27","text":"Taking five years before you can breed is a handicap, since there is little likelihood of surviving that long."},{"id":"s28","text":"If survivors have only two offspring annually, they do little to remedy the situation."},{"id":"s29","text":"The commoner skinks mature earlier and produce more offspring, thereby doing more to counter predator pressure."},{"id":"s30","text":"Not that there is room for complacency concerning these species."},{"id":"s31","text":"As more is learned about the size of skink populations, it becomes clear that even common species may be facing a doubtful future."}]},{"label":"F","sentences":[{"id":"s32","text":"So far, DOC's efforts to eliminate specific predators have not resulted in a recovery of skink numbers."},{"id":"s33","text":"The prediction that less than six years is all the Otagos and grands have left is supported by data from surveys conducted outside the protected area between 1984 and 2002."},{"id":"s34","text":"These show that more than 50 per cent of sub-populations of both skinks have died out over the past years."},{"id":"s35","text":"Populations in other regions are believed to be smaller, although access issues on some properties limit knowledge."},{"id":"s36","text":"No more than five years remain in which to turn things around – a close call considering it will be at least three before detectable response in the populations can be expected owing to their low breeding rate."}]},{"label":"G","sentences":[{"id":"s37","text":"DOC's recovery - programme team has recently embarked upon an experiment to extend nearly two kilometres of mammal - proof fencing around a population of Otagos and grands in the Macraes Flat reserve."},{"id":"s38","text":"Choosing a site was difficult, as with a limited budget and the high cost of the fencing it had to be small."},{"id":"s39","text":"It also had to include vacant space and resources for a growing population."},{"id":"s40","text":"An added complication was that grands and Otagos have subtly different environmental preferences, both of which need catering for."}]},{"label":"H","sentences":[{"id":"s41","text":"Because of the danger of imminent extinction, the team has also had to develop emergency captive-management techniques."},{"id":"s42","text":"Specially permitted breeders, who have had some success in breeding the Otago in captivity, are now developing techniques to breed grands."},{"id":"s43","text":"Captive management, however, is a last resort."},{"id":"s44","text":"The priority is to manage and protect skinks in the wild."}]},{"label":"I","sentences":[{"id":"s45","text":"Getting the public to understand the plight of these creatures is essential."},{"id":"s46","text":"Without public support, their chances are slim."},{"id":"s47","text":"Conservation is as much driven by public opinion as it is by political decisions."},{"id":"s48","text":"In New Zealand, the situation is more pressing than just about anywhere else on the planet because many of its native birds and lizards have simply not evolved to defend themselves against species introduced in the last few hundred years."},{"id":"s49","text":"In the once-isolated islands that form New Zealand, ecosystem collapse didn't happen 5000 years ago or even 500 years ago; it's happening now."},{"id":"s50","text":"J Fortunately, DOC no longer faces these problems alone."},{"id":"s51","text":"The challenge has been taken up by a group of conservationists representing business, science and agriculture."},{"id":"s52","text":"Central Otago Ecological Trust (COET) aims to establish a refuge for the reintroduction of native species."},{"id":"s53","text":"It has identified suitable habitat and, with the generous support of a local farmer with grazing land there, has begun the construction of a mammal-proof fence to protect a 24-hectare area."},{"id":"s54","text":"The recovery programme and COET provide hope that skinks might once again flourish."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–31","instructionsHtml":"Complete the summary using the list of words, A-K, below.","placeholder":"Type answer...","lines":[{"text":"A eggs B location C hooded eyes D the wild E body heat F winter sleep","isHeading":true},{"text":"G captivity H live young I digestive process J small legs K warmer areas Characteristics of New Zealand skinks There are three kinds of reptiles in New Zealand: the tuatara, the gecko and the skink. Skinks are easily distinguished from these other natives by their shiny scale and {{Q27}} In common with other reptiles, the grand and Otago species of skink have cold blood and therefore {{Q28}} must be externally controlled. They are unique in that they do not require a long {{Q29}} Many species are yet to be identified, and identification depends primarily on their {{Q30}} and extremely small physical differences. In {{Q31}}, skinks may potentially live for about 30 years.","isHeading":false}]},{"type":"ynng","title":"Questions 32–36","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":32,"text":"The DOC project to remove feral cats helped stop the decline in Otago skink numbers."},{"q":33,"text":"Parasite infections are having a serious effect on the physical condition of wild skinks."},{"q":34,"text":"The best possible habitat for the conservation of skinks is unknown."},{"q":35,"text":"It is possible that skinks used to have larger numbers of young than they do now."},{"q":36,"text":"The survival of the common species of skink may soon be at risk."}]},{"type":"mcq","title":"Questions 37–40","instructionsHtml":"Choose the correct answer.","items":[{"q":37,"text":"According to the sixth paragraph, what is being said about the future of the grand and Otago skinks?","opts":[{"k":"A","t":"More data is necessary in order for DOC to target the right areas."},{"k":"B","t":"DOC is uncertain how long a new strategy will take to be effective."},{"k":"C","t":"There is a considerable risk that DOC will not succeed in saving them."},{"k":"D","t":"The first step in DOC's strategy is to identify their main predator."}]},{"q":38,"text":"According to the writer, a problem with the DOC's fencing project was that","opts":[{"k":"A","t":"the fence needed to surround various kinds of habitat."},{"k":"B","t":"the fence was not the preferred choice of some conservationists."},{"k":"C","t":"the fence had to be constructed near a heavily populated urban area."},{"k":"D","t":"there was no way of knowing how many skinks were inside the fence."}]},{"q":39,"text":"The writer uses the phrase 'a last resort' in the eighth paragraph in order to","opts":[{"k":"A","t":"introduce a recent alternative approach to skink conservation."},{"k":"B","t":"question whether captive breeding has worked in the past."},{"k":"C","t":"imply that skinks are unlikely to reproduce outside their usual habitat."},{"k":"D","t":"express a preference for conserving skinks in their natural environment."}]},{"q":40,"text":"What is the writer doing in the final paragraph?","opts":[{"k":"A","t":"referring to obstacles in the way of skink conservation"},{"k":"B","t":"appealing to landowners to donate land for conservation purposes"},{"k":"C","t":"describing a conservation scheme that is being set up on farmland"},{"k":"D","t":"showing how commercial profit can be made from ecological ventures"}]}]}],"answerKey":{"27":{"ans":["J"],"sents":["s3"],"note":"Skink dễ nhận ra nhờ vảy bóng và chi ngắn (short limbs = small legs)."},"28":{"ans":["E"],"sents":["s7"],"note":"Chúng là loài bò sát nên phải điều chỉnh thân nhiệt (body heat) bằng cách nằm sưởi nắng."},"29":{"ans":["F"],"sents":["s8"],"note":"Chúng là loài duy nhất không ngủ đông (hibernate = winter sleep)."},"30":{"ans":["B"],"sents":["s5"],"note":"Việc nhận dạng phụ thuộc vào nơi tìm thấy mẫu vật (location)."},"31":{"ans":["G"],"sents":["s10"],"note":"Trong môi trường nuôi nhốt (zoos/research centres = captivity), chúng sống hơn 30 năm."},"32":{"ans":["NO"],"sents":["s13"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): NO."},"33":{"ans":["NO"],"sents":["s10"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): NO."},"34":{"ans":["YES"],"sents":["s24"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): YES."},"35":{"ans":["NOT GIVEN"],"sents":["s2"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): NOT GIVEN."},"36":{"ans":["YES"],"sents":["s31"],"note":"Đáp án chuẩn (VOL 7 TEST 5 KEY.docx): YES."},"37":{"ans":["C"],"sents":["s10"],"note":"Đáp án: C (There is a considerable risk that DOC will not succeed in saving them.)."},"38":{"ans":["A"],"sents":["s40"],"note":"Khó khăn là hai loài grand và Otago có sở thích môi trường khác nhau nên hàng rào cần bao quanh nhiều kiểu sinh cảnh."},"39":{"ans":["D"],"sents":["s43","s44"],"note":"Cụm 'a last resort' nhấn mạnh ưu tiên bảo tồn skink trong môi trường tự nhiên hơn là nuôi nhốt."},"40":{"ans":["C"],"sents":["s52","s53"],"note":"Đoạn cuối mô tả dự án bảo tồn của COET đang dựng hàng rào trên đất nông trại do nông dân hỗ trợ."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_07_p21","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

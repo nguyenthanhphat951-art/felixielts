@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeconds":1200,"topPill":"File 08 · Practice 39 · Q27–40","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 39 · Questions 27–40 · Đáp án chờ cập nhật","title":"Rights for apes","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Humans have rights, other animals don’t – no matter how human-like they are."},{"id":"s2","text":"Kate Douglas investigates the controversial campaign to get that changed"}]},{"label":"","sentences":[{"id":"s3","text":"A growing number of people across the world are attempting to persuade governments to grant great apes rudimentary ‘human rights’."},{"id":"s4","text":"They argue that great apes are enough like us to deserve special treatment over other animals."},{"id":"s5","text":"The campaign has gathered momentum over the past few years and is stirring up a good deal of controversy."},{"id":"s6","text":"Various religious groups and the human rights charity, Amnesty International, point out that we have a long way to go to secure rights for humans before we start thinking about animals."},{"id":"s7","text":"Other critics argue that the proposal is not radical enough and should be extended to other intelligent social animals such as elephants and dolphins, and potentially to all animals."}]},{"label":"","sentences":[{"id":"s8","text":"The Great Ape Project (GAP) is an international organisation that has been lobbying for legal rights for apes since 1993."},{"id":"s9","text":"The project has had some degree of success."},{"id":"s10","text":"New Zealand considered the possibility of extending human rights to great apes in 1999 as part of its new animal welfare bill."},{"id":"s11","text":"In the end, the bill did not go as far as granting apes individual legal rights, but did give them special status."},{"id":"s12","text":"Testing or teaching involving apes now requires government approval and must demonstrate that any likely benefits are not outweighed by harm to the individual animal."},{"id":"s13","text":"In effect that means no biomedical testing, only studies that increase our understanding of these species."},{"id":"s14","text":"The practice of using apes in biomedical research has also effectively ended in Europe now."},{"id":"s15","text":"So with all this legal protection in place, what’s the big deal about individual rights?"},{"id":"s16","text":"GAP campaigners say that these regulations don’t go far enough and they still allow people who own great apes to lawfully neglect their needs."},{"id":"s17","text":"Michele Stumpe, a lawyer based in the US, points out that without rights, animals are mere property and their owners have no obligation to consider their best interests."},{"id":"s18","text":"Legally, however, only ‘persons’ can have ‘rights’, which is why the law needs to be changed to recognise the ‘personhood’ of apes."}]},{"label":"","sentences":[{"id":"s19","text":"Stumpe says that one reason for the resistance is the use of terms like ‘rights’ and personhood’."},{"id":"s20","text":"It seems like a radical idea and that scares people, but when we talk about rights, it really just means protection in layman’s terms,’ she says."},{"id":"s21","text":"For the philosopher Peter Singer (Princeton University), the opposition runs deeper than just semantics."},{"id":"s22","text":"He says the great apes are ‘the victims of arbitrary discrimination’, or what he calls ‘speciesism’."},{"id":"s23","text":"He makes an argument on moral grounds for extending human rights to all beings that show intelligence and awareness – including some level of self-awareness – and have emotional and social needs."},{"id":"s24","text":"That means going beyond the boundaries of our own species – and therein lies the problem."},{"id":"s25","text":"‘It’s that gulf between humans and animals that people want to maintain,’ he says."},{"id":"s26","text":"Others take a similar view."},{"id":"s27","text":"It requires a radical shift in people’s ideas about themselves, according to Ian Redmond, chief consultant for the UN Great Apes Survival Project."},{"id":"s28","text":"Gary Francione, a leading animal-rights lawyer from Rutgers University in Newark, New Jersey, and a member of the original GAP group, calls it ‘spiritual superiority."},{"id":"s29","text":"‘We just think we’re special because we’re human.’"}]},{"label":"","sentences":[{"id":"s30","text":"Those less sympathetic to the animal rights agenda see things rather differently."},{"id":"s31","text":"Some argue that beyond the species barrier lies a slippery slope."},{"id":"s32","text":"‘Mice share around 90 per cent of human DNA: should they get 90 per cent of human rights?’ asks geneticist Steve Jones from University College, London."},{"id":"s33","text":"He is concerned that giving rights to great apes would be the beginning of the end of all research with animals."},{"id":"s34","text":"Singer accepts that there is a question about where you draw the line, but sees no reason for that to stop society from taking the first step."},{"id":"s35","text":"‘The strongest and clearest case is with great apes, but we’re open to arguments that it could be extended to other mammals,’ he says."}]},{"label":"","sentences":[{"id":"s36","text":"Some take it even further."},{"id":"s37","text":"Francione no longer supports the idea of extending rights to great apes on the basis that their minds are like ours."},{"id":"s38","text":"Instead, he argues that all sentient beings should have just one right: the right not to be treated as the property of humans."},{"id":"s39","text":"He believes his approach has the advantage of simplicity, because sentience – the ability to feel pain or distress – is an objective quality, and because it would bring an end to captive animals altogether."},{"id":"s40","text":"It would make it illegal to breed any animals, including agricultural animals and even pets."},{"id":"s41","text":"His ideas highlight a logical inconsistency at the heart of the GAP agenda: it seeks to give legal rights to animals but does not give them the right to be free."},{"id":"s42","text":"Francione’s approach is certainly several steps too far for many people."}]},{"label":"","sentences":[{"id":"s43","text":"It is not clear what GAP’s proposals mean for wild apes, and even some of the animals’ most outspoken defenders are not convinced that giving them human rights is the best way to protect them."},{"id":"s44","text":"Primatologist Frans de Waal, from the Yerkes Regional Primate Research Center in Atlanta, US, says ‘The concept of rights applies only to those capable of carrying responsibilities within our society.’"},{"id":"s45","text":"He believes the emphasis should be on the obligations humans have towards other animals, both for their care and for their conservation."}]},{"label":"","sentences":[{"id":"s46","text":"Redmond, on the other hand, suggests that applying GAP principles to wild populations might lead to increased penalties for killing apes or even give them land rights, though he admits the latter is unlikely."},{"id":"s47","text":"At the very least, an increased regard for the well-being of apes among people in western countries would lead to a decreased demand for animals being kidnapped from the wild and then exported to zoos, wildlife parks or private collectors."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–31","instructionsHtml":"Complete the summary using the list of words, A-J, below.","placeholder":"Type answer...","lines":[{"text":"Some people believe that the campaign to grant human rights to the great apes does not go far enough. They want it to include other {{Q27}} that are judged to demonstrate understanding. One country introduced {{Q28}} which went some way to protecting the apes. As a result, anyone who is interested in using apes for {{Q29}} must first obtain the official go-ahead from the state. They will have to prove that any advances gained do not come at the expense of the animal’s {{Q30}} .So researchers can now only work on projects that may lead to the acquisition of further {{Q31}} about the way apes function and interact.","isHeading":false}],"wordBankTitle":"Word Bank / Options","wordBank":["A — experience B. well-being C. knowledge D. regulations E. charities","F — research G. dolphins H. needs J. species"]},{"type":"mcq","title":"Questions 32–36","instructionsHtml":"Choose the correct answer.","items":[{"q":32,"text":"Why does Stumpe refer to ‘layman’s terms’? A to show that many people hold extreme views about animals.","opts":[{"k":"B","t":"to suggest that campaigners are reluctant to criticise the law."},{"k":"C","t":"to suggest that such inflated terminology is unnecessary."},{"k":"D","t":"to argue that most people are not interested in protecting animals."}]},{"q":33,"text":"According to Singer, what is the root of the problem?","opts":[{"k":"A","t":"Levels of intelligence and awareness differ between species."},{"k":"B","t":"People disagree on how intelligent animals like apes are."},{"k":"C","t":"Moral principles are not easy for everyone to understand."},{"k":"D","t":"Human beings want to see themselves as separate from animals."}]},{"q":34,"text":"If Francione’s current idea was implemented, A sentient animals could not be kept in cages.","opts":[{"k":"B","t":"any form of large-scale agriculture would cease to exist."},{"k":"C","t":"great apes would be granted all the same rights as humans."},{"k":"D","t":"people could no longer offer shelter to an animal."}]},{"q":35,"text":"What is the writer’s attitude to Francione’s theory?","opts":[{"k":"A","t":"She is suspicious of the reasoning behind it."},{"k":"B","t":"She is doubtful of its chances of being generally accepted."},{"k":"C","t":"She is reassured by the impartial way it is expressed."},{"k":"D","t":"She is pleased by its logical development."}]},{"q":36,"text":"How does de Waal change the perspective of the animal rights discussion?","opts":[{"k":"A","t":"He recommends focusing on the way people look after animals."},{"k":"B","t":"He would give rights only to those animals with a moral sense."},{"k":"C","t":"He says that society should learn to be responsible for all of humanity."},{"k":"D","t":"He thinks that conservation of endangered species should come first."}]}]},{"type":"ynng","title":"Questions 37–40","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":37,"text":"Particularly valuable animals in captivity are more likely to be protected by law."},{"q":38,"text":"de Waal highlights the need to give human rights to higher order animals."},{"q":39,"text":"If GAP beliefs were implemented in the wild, the survival rate of the larger apes would increase."},{"q":40,"text":"If people in Western countries, for example, learned to consider apes’ needs, fewer apes would be captured for sale."}]}],"answerKey":{"27":{"ans":["J"],"sents":["s7"],"note":"Nhiều người muốn mở rộng chiến dịch sang các loài ('species', J) thông minh khác."},"28":{"ans":["D"],"sents":["s10","s11","s16"],"note":"New Zealand ban hành các quy định ('regulations', D) bảo vệ phần nào loài vượn lớn."},"29":{"ans":["F"],"sents":["s12","s14"],"note":"Dùng vượn cho nghiên cứu ('research', F) phải được chính phủ phê duyệt."},"30":{"ans":["B"],"sents":["s12"],"note":"Phải chứng minh lợi ích không vượt quá thiệt hại đối với sức khỏe/phúc lợi ('well-being', B) của con vật."},"31":{"ans":["C"],"sents":["s13"],"note":"Chỉ chấp nhận các dự án làm tăng thêm hiểu biết/kiến thức ('knowledge', C) về loài."},"32":{"ans":["C"],"sents":["s19","s20"],"note":"Stumpe dùng 'layman's terms' để cho thấy thuật ngữ phô trương như 'quyền' hay 'tư cách pháp nhân' là không cần thiết (C)."},"33":{"ans":["D"],"sents":["s21"],"note":"Đáp án chuẩn (KEY TEST 1.docx): D."},"34":{"ans":["A"],"sents":["s38","s39"],"note":"Ý tưởng của Francione sẽ chấm dứt hoàn toàn việc nuôi nhốt động vật có tri giác (A)."},"35":{"ans":["B"],"sents":["s42"],"note":"Tác giả viết cách tiếp cận này 'quá xa vời với nhiều người', tỏ ý nghi ngờ khả năng được chấp nhận rộng rãi (B)."},"36":{"ans":["A"],"sents":["s10"],"note":"Đáp án chuẩn (KEY TEST 1.docx): A."},"37":{"ans":["NOT GIVEN"],"sents":["s1"],"note":"Đáp án chuẩn (KEY TEST 1.docx): NOT GIVEN."},"38":{"ans":["NO"],"sents":["s1"],"note":"Đáp án chuẩn (KEY TEST 1.docx): NO."},"39":{"ans":["NOT GIVEN"],"sents":["s43"],"note":"Đáp án chuẩn (KEY TEST 1.docx): NOT GIVEN."},"40":{"ans":["YES"],"sents":["s47"],"note":"Đáp án chuẩn (KEY TEST 1.docx): YES."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":false,"timerSeconds":1200,"topPill":"File 08 · Practice 39 · Q27–40","kicker":"08. Mammals, Wildlife & Conservation (Động vật có vú & Bảo tồn) · Practice 39 · Questions 27–40","title":"Rights for apes","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Humans have rights, other animals don’t – no matter how human-like they are."},{"id":"s2","text":"Kate Douglas investigates the controversial campaign to get that changed"}]},{"label":"","sentences":[{"id":"s3","text":"A growing number of people across the world are attempting to persuade governments to grant great apes rudimentary ‘human rights’."},{"id":"s4","text":"They argue that great apes are enough like us to deserve special treatment over other animals."},{"id":"s5","text":"The campaign has gathered momentum over the past few years and is stirring up a good deal of controversy."},{"id":"s6","text":"Various religious groups and the human rights charity, Amnesty International, point out that we have a long way to go to secure rights for humans before we start thinking about animals."},{"id":"s7","text":"Other critics argue that the proposal is not radical enough and should be extended to other intelligent social animals such as elephants and dolphins, and potentially to all animals."}]},{"label":"","sentences":[{"id":"s8","text":"The Great Ape Project (GAP) is an international organisation that has been lobbying for legal rights for apes since 1993."},{"id":"s9","text":"The project has had some degree of success."},{"id":"s10","text":"New Zealand considered the possibility of extending human rights to great apes in 1999 as part of its new animal welfare bill."},{"id":"s11","text":"In the end, the bill did not go as far as granting apes individual legal rights, but did give them special status."},{"id":"s12","text":"Testing or teaching involving apes now requires government approval and must demonstrate that any likely benefits are not outweighed by harm to the individual animal."},{"id":"s13","text":"In effect that means no biomedical testing, only studies that increase our understanding of these species."},{"id":"s14","text":"The practice of using apes in biomedical research has also effectively ended in Europe now."},{"id":"s15","text":"So with all this legal protection in place, what’s the big deal about individual rights?"},{"id":"s16","text":"GAP campaigners say that these regulations don’t go far enough and they still allow people who own great apes to lawfully neglect their needs."},{"id":"s17","text":"Michele Stumpe, a lawyer based in the US, points out that without rights, animals are mere property and their owners have no obligation to consider their best interests."},{"id":"s18","text":"Legally, however, only ‘persons’ can have ‘rights’, which is why the law needs to be changed to recognise the ‘personhood’ of apes."}]},{"label":"","sentences":[{"id":"s19","text":"Stumpe says that one reason for the resistance is the use of terms like ‘rights’ and personhood’."},{"id":"s20","text":"It seems like a radical idea and that scares people, but when we talk about rights, it really just means protection in layman’s terms,’ she says."},{"id":"s21","text":"For the philosopher Peter Singer (Princeton University), the opposition runs deeper than just semantics."},{"id":"s22","text":"He says the great apes are ‘the victims of arbitrary discrimination’, or what he calls ‘speciesism’."},{"id":"s23","text":"He makes an argument on moral grounds for extending human rights to all beings that show intelligence and awareness – including some level of self-awareness – and have emotional and social needs."},{"id":"s24","text":"That means going beyond the boundaries of our own species – and therein lies the problem."},{"id":"s25","text":"‘It’s that gulf between humans and animals that people want to maintain,’ he says."},{"id":"s26","text":"Others take a similar view."},{"id":"s27","text":"It requires a radical shift in people’s ideas about themselves, according to Ian Redmond, chief consultant for the UN Great Apes Survival Project."},{"id":"s28","text":"Gary Francione, a leading animal-rights lawyer from Rutgers University in Newark, New Jersey, and a member of the original GAP group, calls it ‘spiritual superiority."},{"id":"s29","text":"‘We just think we’re special because we’re human.’"}]},{"label":"","sentences":[{"id":"s30","text":"Those less sympathetic to the animal rights agenda see things rather differently."},{"id":"s31","text":"Some argue that beyond the species barrier lies a slippery slope."},{"id":"s32","text":"‘Mice share around 90 per cent of human DNA: should they get 90 per cent of human rights?’ asks geneticist Steve Jones from University College, London."},{"id":"s33","text":"He is concerned that giving rights to great apes would be the beginning of the end of all research with animals."},{"id":"s34","text":"Singer accepts that there is a question about where you draw the line, but sees no reason for that to stop society from taking the first step."},{"id":"s35","text":"‘The strongest and clearest case is with great apes, but we’re open to arguments that it could be extended to other mammals,’ he says."}]},{"label":"","sentences":[{"id":"s36","text":"Some take it even further."},{"id":"s37","text":"Francione no longer supports the idea of extending rights to great apes on the basis that their minds are like ours."},{"id":"s38","text":"Instead, he argues that all sentient beings should have just one right: the right not to be treated as the property of humans."},{"id":"s39","text":"He believes his approach has the advantage of simplicity, because sentience – the ability to feel pain or distress – is an objective quality, and because it would bring an end to captive animals altogether."},{"id":"s40","text":"It would make it illegal to breed any animals, including agricultural animals and even pets."},{"id":"s41","text":"His ideas highlight a logical inconsistency at the heart of the GAP agenda: it seeks to give legal rights to animals but does not give them the right to be free."},{"id":"s42","text":"Francione’s approach is certainly several steps too far for many people."}]},{"label":"","sentences":[{"id":"s43","text":"It is not clear what GAP’s proposals mean for wild apes, and even some of the animals’ most outspoken defenders are not convinced that giving them human rights is the best way to protect them."},{"id":"s44","text":"Primatologist Frans de Waal, from the Yerkes Regional Primate Research Center in Atlanta, US, says ‘The concept of rights applies only to those capable of carrying responsibilities within our society.’"},{"id":"s45","text":"He believes the emphasis should be on the obligations humans have towards other animals, both for their care and for their conservation."}]},{"label":"","sentences":[{"id":"s46","text":"Redmond, on the other hand, suggests that applying GAP principles to wild populations might lead to increased penalties for killing apes or even give them land rights, though he admits the latter is unlikely."},{"id":"s47","text":"At the very least, an increased regard for the well-being of apes among people in western countries would lead to a decreased demand for animals being kidnapped from the wild and then exported to zoos, wildlife parks or private collectors."}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"rich_completion","title":"Questions 27–31","instructionsHtml":"Complete the summary using the list of words, A-J, below.","placeholder":"Type answer...","lines":[{"text":"Some people believe that the campaign to grant human rights to the great apes does not go far enough. They want it to include other {{Q27}} that are judged to demonstrate understanding. One country introduced {{Q28}} which went some way to protecting the apes. As a result, anyone who is interested in using apes for {{Q29}} must first obtain the official go-ahead from the state. They will have to prove that any advances gained do not come at the expense of the animal’s {{Q30}} .So researchers can now only work on projects that may lead to the acquisition of further {{Q31}} about the way apes function and interact.","isHeading":false}],"wordBankTitle":"Word Bank / Options","wordBank":["A — experience","B — well-being","C — knowledge","D — regulations","E — charities","F — research","G — dolphins","H — needs","J — species"]},{"type":"mcq","title":"Questions 32–36","instructionsHtml":"Choose the correct answer.","items":[{"q":32,"text":"Why does Stumpe refer to ‘layman’s terms’?","opts":[{"k":"A","t":"to show that many people hold extreme views about animals."},{"k":"B","t":"to suggest that campaigners are reluctant to criticise the law."},{"k":"C","t":"to suggest that such inflated terminology is unnecessary."},{"k":"D","t":"to argue that most people are not interested in protecting animals."}]},{"q":33,"text":"According to Singer, what is the root of the problem?","opts":[{"k":"A","t":"Levels of intelligence and awareness differ between species."},{"k":"B","t":"People disagree on how intelligent animals like apes are."},{"k":"C","t":"Moral principles are not easy for everyone to understand."},{"k":"D","t":"Human beings want to see themselves as separate from animals."}]},{"q":34,"text":"If Francione’s current idea was implemented,","opts":[{"k":"A","t":"sentient animals could not be kept in cages."},{"k":"B","t":"any form of large-scale agriculture would cease to exist."},{"k":"C","t":"great apes would be granted all the same rights as humans."},{"k":"D","t":"people could no longer offer shelter to an animal."}]},{"q":35,"text":"What is the writer’s attitude to Francione’s theory?","opts":[{"k":"A","t":"She is suspicious of the reasoning behind it."},{"k":"B","t":"She is doubtful of its chances of being generally accepted."},{"k":"C","t":"She is reassured by the impartial way it is expressed."},{"k":"D","t":"She is pleased by its logical development."}]},{"q":36,"text":"How does de Waal change the perspective of the animal rights discussion?","opts":[{"k":"A","t":"He recommends focusing on the way people look after animals."},{"k":"B","t":"He would give rights only to those animals with a moral sense."},{"k":"C","t":"He says that society should learn to be responsible for all of humanity."},{"k":"D","t":"He thinks that conservation of endangered species should come first."}]}]},{"type":"ynng","title":"Questions 37–40","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":37,"text":"Particularly valuable animals in captivity are more likely to be protected by law."},{"q":38,"text":"de Waal highlights the need to give human rights to higher order animals."},{"q":39,"text":"If GAP beliefs were implemented in the wild, the survival rate of the larger apes would increase."},{"q":40,"text":"If people in Western countries, for example, learned to consider apes’ needs, fewer apes would be captured for sale."}]}],"answerKey":{"27":{"ans":["J"],"sents":["s7"],"note":"Nhiều người muốn mở rộng chiến dịch sang các loài ('species', J) thông minh khác."},"28":{"ans":["D"],"sents":["s10","s11","s16"],"note":"New Zealand ban hành các quy định ('regulations', D) bảo vệ phần nào loài vượn lớn."},"29":{"ans":["F"],"sents":["s12","s14"],"note":"Dùng vượn cho nghiên cứu ('research', F) phải được chính phủ phê duyệt."},"30":{"ans":["B"],"sents":["s12"],"note":"Phải chứng minh lợi ích không vượt quá thiệt hại đối với sức khỏe/phúc lợi ('well-being', B) của con vật."},"31":{"ans":["C"],"sents":["s13"],"note":"Chỉ chấp nhận các dự án làm tăng thêm hiểu biết/kiến thức ('knowledge', C) về loài."},"32":{"ans":["C"],"sents":["s19","s20"],"note":"Stumpe dùng 'layman's terms' để cho thấy thuật ngữ phô trương như 'quyền' hay 'tư cách pháp nhân' là không cần thiết (C)."},"33":{"ans":["D"],"sents":["s21"],"note":"Đáp án chuẩn (KEY TEST 1.docx): D."},"34":{"ans":["A"],"sents":["s38","s39"],"note":"Ý tưởng của Francione sẽ chấm dứt hoàn toàn việc nuôi nhốt động vật có tri giác (A)."},"35":{"ans":["B"],"sents":["s42"],"note":"Tác giả viết cách tiếp cận này 'quá xa vời với nhiều người', tỏ ý nghi ngờ khả năng được chấp nhận rộng rãi (B)."},"36":{"ans":["A"],"sents":["s10"],"note":"Đáp án chuẩn (KEY TEST 1.docx): A."},"37":{"ans":["NOT GIVEN"],"sents":["s1"],"note":"Đáp án chuẩn (KEY TEST 1.docx): NOT GIVEN."},"38":{"ans":["NO"],"sents":["s1"],"note":"Đáp án chuẩn (KEY TEST 1.docx): NO."},"39":{"ans":["NOT GIVEN"],"sents":["s43"],"note":"Đáp án chuẩn (KEY TEST 1.docx): NOT GIVEN."},"40":{"ans":["YES"],"sents":["s47"],"note":"Đáp án chuẩn (KEY TEST 1.docx): YES."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_08_p39","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

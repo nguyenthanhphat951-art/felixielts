@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeconds":1200,"topPill":"File 15 · Practice 25 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 25 · Questions 1–13 · Đáp án chờ cập nhật","title":"Traditional Maori Medicine","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Maori are the indigenous people of the islands of New Zealand."},{"id":"s2","text":"Their traditional medicine, which is believed to date back as far as the 13th century, was a system of healing that was passed down orally through the generations."},{"id":"s3","text":"It comprised diverse practices and placed an emphasis on the spiritual dimension of health."},{"id":"s4","text":"Its practice included remedies made from herbs, and physical therapies such as massage to relieve discomfort in the muscles and bones."}]},{"label":"","sentences":[{"id":"s5","text":"Maori systems for treating illness were well developed before Europeans arrived in New Zealand in the late 1700s: they had quite detailed knowledge of anatomy and recognition of the healing properties of various plants."},{"id":"s6","text":"When Europeans first visited New Zealand, the average age of death for Maori adults was around 30."},{"id":"s7","text":"However, apart from this, the people were fit and healthy, and troubled by few diseases."}]},{"label":"","sentences":[{"id":"s8","text":"Illness was often seen as spiritually based."},{"id":"s9","text":"Maori saw themselves as guardians of the earth, and the focus of their existence was to remain at one with the natural and supernatural world."},{"id":"s10","text":"Rather than a medical problem, sickness was often viewed as a symptom of disharmony with nature."}]},{"label":"","sentences":[{"id":"s11","text":"In Maori culture, illnesses were divided into diseases of the gods (mate atua) and physical diseases (mate tangata)."},{"id":"s12","text":"Diseases sent by the gods were often attributed to attacks by evil spirits, because the person had broken a religious rule."},{"id":"s13","text":"For instance, places where people had died, or places where their ancestors were buried were sacred."},{"id":"s14","text":"If someone took food from a river where someone had died, or took a stick from a tree that had held their ancestor’s bones and placed it on a cooking fire, it was believed that the gods could punish them for their disrespectful acts by making them sick."}]},{"label":"","sentences":[{"id":"s15","text":"More than 200 plants were used medicinally by Maori."},{"id":"s16","text":"The leaves of the flax plant were used to treat skin infections and food poisoning, and the hard part of the leaf was also used as a splint or brace for broken bones and injured backs."},{"id":"s17","text":"Flax fibres were used along with a sharpened stick to sew up bad cuts."},{"id":"s18","text":"The bark and leaves of the pepper tree were used to heal cuts, wounds and stomach pain."},{"id":"s19","text":"People who had toothache were instructed to chew the leaves of this same tree, and this was found to be of considerable benefit."},{"id":"s20","text":"The pepper tree was also used in vapour baths to treat people with painful joints."}]},{"label":"","sentences":[{"id":"s21","text":"Colonisation by Europeans in the 1800s had a significant effect on traditional Maori healing."},{"id":"s22","text":"Europeans brought many new diseases with them which Maori healers had limited ability to combat."},{"id":"s23","text":"Though Western medicine was also relatively ineffectual at the time, this failure still strongly affected Maori confidence in their healers."},{"id":"s24","text":"Some Western missionaries attributed the spread of disease to the fact the Maori did not believe in Christianity, and as Maori healers appeared powerless, many Maori accepted this explanation and turned to Christianity."},{"id":"s25","text":"Over time, the schools of higher learning which had trained healers started to close and the tradition of the Maori healer declined."}]},{"label":"","sentences":[{"id":"s26","text":"From the late 20th century, there was renewed Maori interest in their traditional medicine."},{"id":"s27","text":"This was due to several factors."},{"id":"s28","text":"There was a resurgence of all aspects of Maori culture in New Zealand."},{"id":"s29","text":"Furthermore, people started to be less trusting of Western medicine—statistics from the 1970s revealed that Maori health continued to be poorer than that of other New Zealanders."},{"id":"s30","text":"There were also problems with access to health care for Maori."},{"id":"s31","text":"Additionally, there was and still is a perceived lack of a spiritual dimension in Western health services."}]},{"label":"","sentences":[{"id":"s32","text":"Although Maori today largely accept Western concepts of health and illness, and use the mainstream health system, there is significant demand for traditional medicine."},{"id":"s33","text":"This is true for unusual illnesses, or those that fail to respond to standard medical treatment, but also for common ailments such as colds and influenza."}]},{"label":"","sentences":[{"id":"s34","text":"Today’s healers differ significantly from those of old times."},{"id":"s35","text":"Training is highly variable, usually informal, and often less tribally bound than the rigorous education of the traditional houses of higher learning."},{"id":"s36","text":"Many modern healers work in urban clinics, some alongside mainstream health professionals."},{"id":"s37","text":"They experiment, incorporating knowledge from Western and other medical systems."},{"id":"s38","text":"As a result, their modern-day work has no standard system of diagnosis or widespread agreement about treatments."},{"id":"s39","text":"Despite this, many healers are recognised as having knowledge and ability that has been passed down from their ancestors."},{"id":"s40","text":"The Maori language is also seen as important by many of those receiving treatment."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"Early Maori healers learned their skills through studying written texts."},{"q":2,"text":"The first Europeans in New Zealand were surprised by how long the Maori lived."},{"q":3,"text":"Diseases of the gods were believed to be more serious than physical diseases."},{"q":4,"text":"The leaves of the pepper tree were used to treat toothache."},{"q":5,"text":"Western religion was one reason why traditional Maori medicine became less popular."},{"q":6,"text":"Modern-day Maori healers often reach the same conclusion about the type of treatment which is best."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"A short history of Maori healing","isHeading":true},{"text":"Pre-European arrival","isHeading":true},{"text":"Maori were using plant-based remedies, as well as treatment including massage.","isHeading":false},{"text":"Diseases sent from the gods were thought to be caused by disobeying a spiritual {{Q7}}","isHeading":false},{"text":"Sickness could be attributed to eating food from a sacred {{Q8}} or burning sacred wood.","isHeading":false},{"text":"After European arrival – 1800s","isHeading":true},{"text":"The inability of Maori healers to cure new diseases meant the Maori people lost {{Q9}} in them.","isHeading":false},{"text":"Eventually the {{Q10}} for Maori healing began shutting down.","isHeading":false},{"text":"1970s","isHeading":true},{"text":"Published {{Q11}} showed that Maori were not as healthy as Europeans.","isHeading":false},{"text":"2000s","isHeading":true},{"text":"Maori healers can be seen working with Western doctors in {{Q12}} in cities.","isHeading":false},{"text":"Many patients appreciate the fact that the Maoris {{Q13}} in use by healers.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2"],"note":"Y học truyền thống Maori được truyền miệng (orally) qua các thế hệ."},"2":{"ans":["NOT GIVEN"],"sents":["s6"],"note":"Bài chỉ nêu tuổi thọ trung bình khoảng 30, không nói người châu Âu ngạc nhiên."},"3":{"ans":["NOT GIVEN"],"sents":["s11","s12"],"note":"Bài phân làm hai loại bệnh, không so sánh loại nào nghiêm trọng hơn."},"4":{"ans":["TRUE"],"sents":["s19"],"note":"Người đau răng được hướng dẫn nhai lá cây tiêu (pepper tree)."},"5":{"ans":["TRUE"],"sents":["s24","s25"],"note":"Nhiều người Maori chuyển sang Cơ đốc giáo khiến truyền thống thầy thuốc suy giảm."},"6":{"ans":["FALSE"],"sents":["s38"],"note":"Ngày nay không có hệ thống chẩn đoán chuẩn hay sự đồng thuận rộng rãi về cách điều trị."},"7":{"ans":["rule"],"sents":["s12"],"note":"Bệnh do thần linh gửi tới bị cho là hậu quả của việc phá vỡ quy tắc (rule) tôn giáo."},"8":{"ans":["river"],"sents":["s14"],"note":"Lấy thức ăn từ một dòng sông (river) nơi có người từng chết."},"9":{"ans":["confidence"],"sents":["s23"],"note":"Người Maori mất niềm tin (confidence) vào các thầy thuốc truyền thống."},"10":{"ans":["schools"],"sents":["s25"],"note":"Các trường học (schools) đào tạo thầy thuốc bắt đầu đóng cửa."},"11":{"ans":["statistics"],"sents":["s29"],"note":"Số liệu thống kê (statistics) thập niên 1970 cho thấy sức khỏe người Maori vẫn kém hơn."},"12":{"ans":["clinics"],"sents":["s36"],"note":"Nhiều thầy thuốc hiện đại làm việc ở các phòng khám (clinics) đô thị."},"13":{"ans":["language"],"sents":["s40"],"note":"Ngôn ngữ (language) Maori được nhiều bệnh nhân coi trọng."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":false,"timerSeconds":1200,"topPill":"File 15 · Practice 25 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 25 · Questions 1–13","title":"Traditional Maori Medicine","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"The Maori are the indigenous people of the islands of New Zealand."},{"id":"s2","text":"Their traditional medicine, which is believed to date back as far as the 13th century, was a system of healing that was passed down orally through the generations."},{"id":"s3","text":"It comprised diverse practices and placed an emphasis on the spiritual dimension of health."},{"id":"s4","text":"Its practice included remedies made from herbs, and physical therapies such as massage to relieve discomfort in the muscles and bones."}]},{"label":"","sentences":[{"id":"s5","text":"Maori systems for treating illness were well developed before Europeans arrived in New Zealand in the late 1700s: they had quite detailed knowledge of anatomy and recognition of the healing properties of various plants."},{"id":"s6","text":"When Europeans first visited New Zealand, the average age of death for Maori adults was around 30."},{"id":"s7","text":"However, apart from this, the people were fit and healthy, and troubled by few diseases."}]},{"label":"","sentences":[{"id":"s8","text":"Illness was often seen as spiritually based."},{"id":"s9","text":"Maori saw themselves as guardians of the earth, and the focus of their existence was to remain at one with the natural and supernatural world."},{"id":"s10","text":"Rather than a medical problem, sickness was often viewed as a symptom of disharmony with nature."}]},{"label":"","sentences":[{"id":"s11","text":"In Maori culture, illnesses were divided into diseases of the gods (mate atua) and physical diseases (mate tangata)."},{"id":"s12","text":"Diseases sent by the gods were often attributed to attacks by evil spirits, because the person had broken a religious rule."},{"id":"s13","text":"For instance, places where people had died, or places where their ancestors were buried were sacred."},{"id":"s14","text":"If someone took food from a river where someone had died, or took a stick from a tree that had held their ancestor’s bones and placed it on a cooking fire, it was believed that the gods could punish them for their disrespectful acts by making them sick."}]},{"label":"","sentences":[{"id":"s15","text":"More than 200 plants were used medicinally by Maori."},{"id":"s16","text":"The leaves of the flax plant were used to treat skin infections and food poisoning, and the hard part of the leaf was also used as a splint or brace for broken bones and injured backs."},{"id":"s17","text":"Flax fibres were used along with a sharpened stick to sew up bad cuts."},{"id":"s18","text":"The bark and leaves of the pepper tree were used to heal cuts, wounds and stomach pain."},{"id":"s19","text":"People who had toothache were instructed to chew the leaves of this same tree, and this was found to be of considerable benefit."},{"id":"s20","text":"The pepper tree was also used in vapour baths to treat people with painful joints."}]},{"label":"","sentences":[{"id":"s21","text":"Colonisation by Europeans in the 1800s had a significant effect on traditional Maori healing."},{"id":"s22","text":"Europeans brought many new diseases with them which Maori healers had limited ability to combat."},{"id":"s23","text":"Though Western medicine was also relatively ineffectual at the time, this failure still strongly affected Maori confidence in their healers."},{"id":"s24","text":"Some Western missionaries attributed the spread of disease to the fact the Maori did not believe in Christianity, and as Maori healers appeared powerless, many Maori accepted this explanation and turned to Christianity."},{"id":"s25","text":"Over time, the schools of higher learning which had trained healers started to close and the tradition of the Maori healer declined."}]},{"label":"","sentences":[{"id":"s26","text":"From the late 20th century, there was renewed Maori interest in their traditional medicine."},{"id":"s27","text":"This was due to several factors."},{"id":"s28","text":"There was a resurgence of all aspects of Maori culture in New Zealand."},{"id":"s29","text":"Furthermore, people started to be less trusting of Western medicine—statistics from the 1970s revealed that Maori health continued to be poorer than that of other New Zealanders."},{"id":"s30","text":"There were also problems with access to health care for Maori."},{"id":"s31","text":"Additionally, there was and still is a perceived lack of a spiritual dimension in Western health services."}]},{"label":"","sentences":[{"id":"s32","text":"Although Maori today largely accept Western concepts of health and illness, and use the mainstream health system, there is significant demand for traditional medicine."},{"id":"s33","text":"This is true for unusual illnesses, or those that fail to respond to standard medical treatment, but also for common ailments such as colds and influenza."}]},{"label":"","sentences":[{"id":"s34","text":"Today’s healers differ significantly from those of old times."},{"id":"s35","text":"Training is highly variable, usually informal, and often less tribally bound than the rigorous education of the traditional houses of higher learning."},{"id":"s36","text":"Many modern healers work in urban clinics, some alongside mainstream health professionals."},{"id":"s37","text":"They experiment, incorporating knowledge from Western and other medical systems."},{"id":"s38","text":"As a result, their modern-day work has no standard system of diagnosis or widespread agreement about treatments."},{"id":"s39","text":"Despite this, many healers are recognised as having knowledge and ability that has been passed down from their ancestors."},{"id":"s40","text":"The Maori language is also seen as important by many of those receiving treatment."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"Early Maori healers learned their skills through studying written texts."},{"q":2,"text":"The first Europeans in New Zealand were surprised by how long the Maori lived."},{"q":3,"text":"Diseases of the gods were believed to be more serious than physical diseases."},{"q":4,"text":"The leaves of the pepper tree were used to treat toothache."},{"q":5,"text":"Western religion was one reason why traditional Maori medicine became less popular."},{"q":6,"text":"Modern-day Maori healers often reach the same conclusion about the type of treatment which is best."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"A short history of Maori healing","isHeading":true},{"text":"Pre-European arrival","isHeading":true},{"text":"Maori were using plant-based remedies, as well as treatment including massage.","isHeading":false},{"text":"Diseases sent from the gods were thought to be caused by disobeying a spiritual {{Q7}}","isHeading":false},{"text":"Sickness could be attributed to eating food from a sacred {{Q8}} or burning sacred wood.","isHeading":false},{"text":"After European arrival – 1800s","isHeading":true},{"text":"The inability of Maori healers to cure new diseases meant the Maori people lost {{Q9}} in them.","isHeading":false},{"text":"Eventually the {{Q10}} for Maori healing began shutting down.","isHeading":false},{"text":"1970s","isHeading":true},{"text":"Published {{Q11}} showed that Maori were not as healthy as Europeans.","isHeading":false},{"text":"2000s","isHeading":true},{"text":"Maori healers can be seen working with Western doctors in {{Q12}} in cities.","isHeading":false},{"text":"Many patients appreciate the fact that the Maoris {{Q13}} in use by healers.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s2"],"note":"Y học truyền thống Maori được truyền miệng (orally) qua các thế hệ."},"2":{"ans":["NOT GIVEN"],"sents":["s6"],"note":"Bài chỉ nêu tuổi thọ trung bình khoảng 30, không nói người châu Âu ngạc nhiên."},"3":{"ans":["NOT GIVEN"],"sents":["s11","s12"],"note":"Bài phân làm hai loại bệnh, không so sánh loại nào nghiêm trọng hơn."},"4":{"ans":["TRUE"],"sents":["s19"],"note":"Người đau răng được hướng dẫn nhai lá cây tiêu (pepper tree)."},"5":{"ans":["TRUE"],"sents":["s24","s25"],"note":"Nhiều người Maori chuyển sang Cơ đốc giáo khiến truyền thống thầy thuốc suy giảm."},"6":{"ans":["FALSE"],"sents":["s38"],"note":"Ngày nay không có hệ thống chẩn đoán chuẩn hay sự đồng thuận rộng rãi về cách điều trị."},"7":{"ans":["rule"],"sents":["s12"],"note":"Bệnh do thần linh gửi tới bị cho là hậu quả của việc phá vỡ quy tắc (rule) tôn giáo."},"8":{"ans":["river"],"sents":["s14"],"note":"Lấy thức ăn từ một dòng sông (river) nơi có người từng chết."},"9":{"ans":["confidence"],"sents":["s23"],"note":"Người Maori mất niềm tin (confidence) vào các thầy thuốc truyền thống."},"10":{"ans":["schools"],"sents":["s25"],"note":"Các trường học (schools) đào tạo thầy thuốc bắt đầu đóng cửa."},"11":{"ans":["statistics"],"sents":["s29"],"note":"Số liệu thống kê (statistics) thập niên 1970 cho thấy sức khỏe người Maori vẫn kém hơn."},"12":{"ans":["clinics"],"sents":["s36"],"note":"Nhiều thầy thuốc hiện đại làm việc ở các phòng khám (clinics) đô thị."},"13":{"ans":["language"],"sents":["s40"],"note":"Ngôn ngữ (language) Maori được nhiều bệnh nhân coi trọng."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p25","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

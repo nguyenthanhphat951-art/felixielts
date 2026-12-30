@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeconds":1200,"topPill":"File 29 · Practice 1 · Q1–13","kicker":"29. Cognitive Bias, Persuasion & Decision-Making (Nhận thức, Thuyết phục & Ra quyết định) · Practice 1 · Questions 1–13 · Đáp án chờ cập nhật","title":"Sorry - Who Are You?","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Prosopagnosia is a medical condition that stops people from recognising people’s faces."},{"id":"s2","text":"But how common is it, and why does it happen?"}]},{"label":"","sentences":[{"id":"s3","text":"It was Jacob Hodes’ first day at college."},{"id":"s4","text":"He can still recall spending an enjoyable afternoon being shown around campus by a second-year student named Daniel Byrne, who happened to be from his home town."},{"id":"s5","text":"Jacob then spent the rest of the year ignoring him."},{"id":"s6","text":"“I never saw him again,” he says."},{"id":"s7","text":"“Well, I’m sure I walked past him plenty of times, but I just didn’t see him.”"},{"id":"s8","text":"This behaviour wasn’t intentional."},{"id":"s9","text":"Jacob just couldn’t recollect what his fellow student looked like."},{"id":"s10","text":"He had had the same trouble all his life."},{"id":"s11","text":"Friends and relatives would greet him and he would have no idea who they were."}]},{"label":"","sentences":[{"id":"s12","text":"It wasn’t until five years ago that it all made sense."},{"id":"s13","text":"That was when Hodes was diagnosed with prosopagnosia, a condition that means he is unable to recognise faces."},{"id":"s14","text":"According to researchers, he is far from alone."},{"id":"s15","text":"In fact, the condition is not that uncommon but until a few years ago only a few dozen cases had ever been described, and all of these had been caused by brain injury."},{"id":"s16","text":"Recently, though, researchers identified a second form of face blindness – developmental prosopagnosia, which is either present from birth or develops very early in life."}]},{"label":"","sentences":[{"id":"s17","text":"In May, a team from Harvard University in the US and University College London (UCL) announced the results of a web survey of 1,600 people, suggesting that up to 2 per cent of people have some degree of face blindness."},{"id":"s18","text":"Then in August, Martina Grüter and colleagues at the Institute for Human Genetics in Münster, Germany, similarly reported that 2.5 per cent of 700 secondary school pupils they had tested had trouble recognising faces."},{"id":"s19","text":"The results of the survey took everyone by surprise."}]},{"label":"","sentences":[{"id":"s20","text":"It seems that if you have never known what it is to recognise a face, you don’t necessarily know that you are supposed to be able to."},{"id":"s21","text":"Prosopagnosics almost always know that they have trouble recognising people, but they often don’t realise that other people have better recognition skills than they do, says Brad Duchaine, a researcher at UCL."}]},{"label":"","sentences":[{"id":"s22","text":"Despite these issues, the majority of developmental prosopagnosics possess strategies that allow them to get around their difficulty – for instance, by recognising hair, clothing or a person’s way of speaking."},{"id":"s23","text":"So, unless they see a familiar person out of context, with a new hairstyle or in different clothes, they can recognise people just fine."},{"id":"s24","text":"Even so, the discovery of developmental prosopagnosia has attracted attention from neuroscientists keen to discover what is different about the brain of face-blind people."},{"id":"s25","text":"This difference, they believe, could help solve the problem of how the brain deals with information in general: not just visual data."},{"id":"s26","text":"In other words, it may show whether the brain has specialised parts for specific tasks or is more of a general-purpose information processor."}]},{"label":"","sentences":[{"id":"s27","text":"One issue, however, that will present challenges for researchers is that no two prosopagnosics are the same."},{"id":"s28","text":"Some have problems only with faces, while others have trouble with ordinary everyday objects and, so it turns out, animals which would normally be familiar as well."},{"id":"s29","text":"Some prosopagnosics can train themselves to recognise specific faces; others can’t even recognise their own in a mirror."},{"id":"s30","text":"When some have been tested they could identify the emotion conveyed on another’s face, even though the face itself seemed unfamiliar, while for other subjects this was an impossibility."},{"id":"s31","text":"Some cannot recognise the faces of old friends or fellow students but have no trouble telling whether a particular face from such groups would be attractive to most people."},{"id":"s32","text":"Because of this diversity, working out the cause of prosopagnosia will not be easy."}]},{"label":"","sentences":[{"id":"s33","text":"In Martina Grüter’s study, the prosopagnosics who agreed to have their parents and relatives tested reported at least one with the condition."},{"id":"s34","text":"Having looked at 38 cases in seven families, the German team believe they have good evidence that a single gene could be responsible."},{"id":"s35","text":"Duchaine also has some evidence that face blindness could be inherited but thinks other factors might be more significant."},{"id":"s36","text":"He refers to studies of babies born with a condition which means the eye’s lens is not clear, and when it’s the left eye, being unable to see through this eye during the first two months of life is a major risk factor for prosopagnosia."}]},{"label":"","sentences":[{"id":"s37","text":"Whatever the cause, what most prosopagnosics want to know is whether they can do anything to improve their face recognition skills."},{"id":"s38","text":"Joseph DeGutis, a graduate student at the University of California, recently reported successfully training a severe developmental prosopagnosic to recognise faces during tests carried out in the laboratory."},{"id":"s39","text":"The subject also reported that recognising faces in everyday life became easier due to the training."},{"id":"s40","text":"Duchaine now plans to attempt to train sufferers to recognise the five people that they most need to know – maybe their immediate family, for example, and essential colleagues."},{"id":"s41","text":"Thomas Grüter, Martina Grüter’s husband, who also works on her team, however, is not convinced it will work."},{"id":"s42","text":"“I don’t know how you can have more training than you have already had,” he says."},{"id":"s43","text":"“Humans already spend all day looking at faces.”"},{"id":"s44","text":"He also points out that cheating is a possibility during tests and provides an example: “One person we studied said that when she was doing the face-recognition test, she memorised the distance between nose and upper lip."},{"id":"s45","text":"She wasn’t the only one."},{"id":"s46","text":"So you can perform well in the test and not do so well in real life.”"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–7 on your answer sheet, write:","items":[{"q":1,"text":"Before attending college Jacob was capable of recognising people he knew well."},{"q":2,"text":"Researchers believe that prosopagnosia may be a growing problem."},{"q":3,"text":"It is harder to identify developmental prosopagnosia in babies than in young children. A\tGerman study seems to support the Harvard and UCL research findings."},{"q":4,"text":"In general, prosopagnosics are aware that other people can recognise faces more easily than they can."},{"q":5,"text":"In most cases, prosopagnosics have developed ways to deal with their problem."},{"q":6,"text":"The study of prosopagnosia may help neuroscientists to treat different kinds of brain injury."},{"q":7,"text":"Statement 7"}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 8–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The challenges for prosopagnosia researchers","isHeading":true},{"text":"Differences in prosopagnosics","isHeading":true},{"text":"As well as being unable to recognise facial features, prosopagnosics may also have problems recognising","isHeading":false},{"text":"• commonly seen {{Q8}}","isHeading":false},{"text":"• {{Q9}} and objects.","isHeading":false},{"text":"Some prosopagnosics can recognise that people are regarded as attractive by others.","isHeading":false},{"text":"Causes of prosopagnosia","isHeading":true},{"text":"Prosopagnosia may be caused by:","isHeading":true},{"text":"• just one {{Q10}} according to Martina Grüter","isHeading":false},{"text":"• a defect in the {{Q11}} eye according to Brad Duchaine","isHeading":false},{"text":"Treatment for prosopagnosia","isHeading":true},{"text":"Joseph DeGutis’ patient proved he had been successfully trained to recognise faces inside the {{Q12}} and in the outside world.","isHeading":false},{"text":"Duchaine’s training may allow prosopagnosics to recognise faces belonging to family and workmates.","isHeading":false},{"text":"Thomas Grüter doubts that training will work and mentions that {{Q13}} by subjects can affect research results.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s10","s11"],"note":"Jacob gặp khó khăn nhận diện khuôn mặt bạn bè và người thân suốt cả đời."},"2":{"ans":["NOT GIVEN"],"sents":["s15","s16"],"note":"Bài đọc không nói chứng bệnh này đang trở thành vấn đề ngày càng gia tăng."},"3":{"ans":["NOT GIVEN"],"sents":["s17","s18"],"note":"Vế đầu (trẻ sơ sinh vs trẻ nhỏ) không được đề cập; lưu ý câu 4 gốc bị gộp vào câu 3 ('German study...') có đáp án TRUE."},"4":{"ans":["FALSE"],"sents":["s21"],"note":"Người mắc bệnh thường không nhận ra rằng người khác nhận diện khuôn mặt tốt hơn họ."},"5":{"ans":["TRUE"],"sents":["s22"],"note":"Đa số người mắc bệnh có chiến lược riêng (tóc, quần áo, giọng nói) để vượt qua khó khăn."},"6":{"ans":["FALSE"],"sents":["s25","s26"],"note":"Nghiên cứu nhằm hiểu cách não xử lý thông tin nói chung chứ không phải để chữa tổn thương não."},"7":{"ans":["NOT GIVEN"],"sents":["s1"],"note":"Placeholder 'Statement 7' do lỗi gộp câu 3 và 4 ở bản đề gốc."},"8":{"ans":["animals"],"sents":["s28"],"note":"Một số bệnh nhân còn gặp khó khăn khi nhận diện các loài động vật ('animals') quen thuộc."},"9":{"ans":["emotion","emotions"],"sents":["s30"],"note":"Một số người không thể nhận ra cảm xúc ('emotion') thể hiện trên khuôn mặt."},"10":{"ans":["gene"],"sents":["s34"],"note":"Nhóm nghiên cứu Đức cho rằng một gen ('gene') duy nhất có thể là nguyên nhân."},"11":{"ans":["left"],"sents":["s36"],"note":"Không nhìn rõ qua mắt trái ('left') trong hai tháng đầu đời là yếu tố nguy cơ lớn."},"12":{"ans":["laboratory"],"sents":["s38"],"note":"Bệnh nhân được huấn luyện thành công khi kiểm tra trong phòng thí nghiệm ('laboratory')."},"13":{"ans":["cheating"],"sents":["s44"],"note":"Thomas Grüter lưu ý việc gian lận ('cheating') trong bài kiểm tra có thể ảnh hưởng kết quả."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":false,"timerSeconds":1200,"topPill":"File 29 · Practice 1 · Q1–13","kicker":"29. Cognitive Bias, Persuasion & Decision-Making (Nhận thức, Thuyết phục & Ra quyết định) · Practice 1 · Questions 1–13","title":"Sorry - Who Are You?","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Prosopagnosia is a medical condition that stops people from recognising people’s faces."},{"id":"s2","text":"But how common is it, and why does it happen?"}]},{"label":"","sentences":[{"id":"s3","text":"It was Jacob Hodes’ first day at college."},{"id":"s4","text":"He can still recall spending an enjoyable afternoon being shown around campus by a second-year student named Daniel Byrne, who happened to be from his home town."},{"id":"s5","text":"Jacob then spent the rest of the year ignoring him."},{"id":"s6","text":"“I never saw him again,” he says."},{"id":"s7","text":"“Well, I’m sure I walked past him plenty of times, but I just didn’t see him.”"},{"id":"s8","text":"This behaviour wasn’t intentional."},{"id":"s9","text":"Jacob just couldn’t recollect what his fellow student looked like."},{"id":"s10","text":"He had had the same trouble all his life."},{"id":"s11","text":"Friends and relatives would greet him and he would have no idea who they were."}]},{"label":"","sentences":[{"id":"s12","text":"It wasn’t until five years ago that it all made sense."},{"id":"s13","text":"That was when Hodes was diagnosed with prosopagnosia, a condition that means he is unable to recognise faces."},{"id":"s14","text":"According to researchers, he is far from alone."},{"id":"s15","text":"In fact, the condition is not that uncommon but until a few years ago only a few dozen cases had ever been described, and all of these had been caused by brain injury."},{"id":"s16","text":"Recently, though, researchers identified a second form of face blindness – developmental prosopagnosia, which is either present from birth or develops very early in life."}]},{"label":"","sentences":[{"id":"s17","text":"In May, a team from Harvard University in the US and University College London (UCL) announced the results of a web survey of 1,600 people, suggesting that up to 2 per cent of people have some degree of face blindness."},{"id":"s18","text":"Then in August, Martina Grüter and colleagues at the Institute for Human Genetics in Münster, Germany, similarly reported that 2.5 per cent of 700 secondary school pupils they had tested had trouble recognising faces."},{"id":"s19","text":"The results of the survey took everyone by surprise."}]},{"label":"","sentences":[{"id":"s20","text":"It seems that if you have never known what it is to recognise a face, you don’t necessarily know that you are supposed to be able to."},{"id":"s21","text":"Prosopagnosics almost always know that they have trouble recognising people, but they often don’t realise that other people have better recognition skills than they do, says Brad Duchaine, a researcher at UCL."}]},{"label":"","sentences":[{"id":"s22","text":"Despite these issues, the majority of developmental prosopagnosics possess strategies that allow them to get around their difficulty – for instance, by recognising hair, clothing or a person’s way of speaking."},{"id":"s23","text":"So, unless they see a familiar person out of context, with a new hairstyle or in different clothes, they can recognise people just fine."},{"id":"s24","text":"Even so, the discovery of developmental prosopagnosia has attracted attention from neuroscientists keen to discover what is different about the brain of face-blind people."},{"id":"s25","text":"This difference, they believe, could help solve the problem of how the brain deals with information in general: not just visual data."},{"id":"s26","text":"In other words, it may show whether the brain has specialised parts for specific tasks or is more of a general-purpose information processor."}]},{"label":"","sentences":[{"id":"s27","text":"One issue, however, that will present challenges for researchers is that no two prosopagnosics are the same."},{"id":"s28","text":"Some have problems only with faces, while others have trouble with ordinary everyday objects and, so it turns out, animals which would normally be familiar as well."},{"id":"s29","text":"Some prosopagnosics can train themselves to recognise specific faces; others can’t even recognise their own in a mirror."},{"id":"s30","text":"When some have been tested they could identify the emotion conveyed on another’s face, even though the face itself seemed unfamiliar, while for other subjects this was an impossibility."},{"id":"s31","text":"Some cannot recognise the faces of old friends or fellow students but have no trouble telling whether a particular face from such groups would be attractive to most people."},{"id":"s32","text":"Because of this diversity, working out the cause of prosopagnosia will not be easy."}]},{"label":"","sentences":[{"id":"s33","text":"In Martina Grüter’s study, the prosopagnosics who agreed to have their parents and relatives tested reported at least one with the condition."},{"id":"s34","text":"Having looked at 38 cases in seven families, the German team believe they have good evidence that a single gene could be responsible."},{"id":"s35","text":"Duchaine also has some evidence that face blindness could be inherited but thinks other factors might be more significant."},{"id":"s36","text":"He refers to studies of babies born with a condition which means the eye’s lens is not clear, and when it’s the left eye, being unable to see through this eye during the first two months of life is a major risk factor for prosopagnosia."}]},{"label":"","sentences":[{"id":"s37","text":"Whatever the cause, what most prosopagnosics want to know is whether they can do anything to improve their face recognition skills."},{"id":"s38","text":"Joseph DeGutis, a graduate student at the University of California, recently reported successfully training a severe developmental prosopagnosic to recognise faces during tests carried out in the laboratory."},{"id":"s39","text":"The subject also reported that recognising faces in everyday life became easier due to the training."},{"id":"s40","text":"Duchaine now plans to attempt to train sufferers to recognise the five people that they most need to know – maybe their immediate family, for example, and essential colleagues."},{"id":"s41","text":"Thomas Grüter, Martina Grüter’s husband, who also works on her team, however, is not convinced it will work."},{"id":"s42","text":"“I don’t know how you can have more training than you have already had,” he says."},{"id":"s43","text":"“Humans already spend all day looking at faces.”"},{"id":"s44","text":"He also points out that cheating is a possibility during tests and provides an example: “One person we studied said that when she was doing the face-recognition test, she memorised the distance between nose and upper lip."},{"id":"s45","text":"She wasn’t the only one."},{"id":"s46","text":"So you can perform well in the test and not do so well in real life.”"}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–7 on your answer sheet, write:","items":[{"q":1,"text":"Before attending college Jacob was capable of recognising people he knew well."},{"q":2,"text":"Researchers believe that prosopagnosia may be a growing problem."},{"q":3,"text":"It is harder to identify developmental prosopagnosia in babies than in young children. A\tGerman study seems to support the Harvard and UCL research findings."},{"q":4,"text":"In general, prosopagnosics are aware that other people can recognise faces more easily than they can."},{"q":5,"text":"In most cases, prosopagnosics have developed ways to deal with their problem."},{"q":6,"text":"The study of prosopagnosia may help neuroscientists to treat different kinds of brain injury."},{"q":7,"text":"Statement 7"}]},{"type":"rich_completion","title":"Questions 8–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 8–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"The challenges for prosopagnosia researchers","isHeading":true},{"text":"Differences in prosopagnosics","isHeading":true},{"text":"As well as being unable to recognise facial features, prosopagnosics may also have problems recognising","isHeading":false},{"text":"• commonly seen {{Q8}}","isHeading":false},{"text":"• {{Q9}} and objects.","isHeading":false},{"text":"Some prosopagnosics can recognise that people are regarded as attractive by others.","isHeading":false},{"text":"Causes of prosopagnosia","isHeading":true},{"text":"Prosopagnosia may be caused by:","isHeading":true},{"text":"• just one {{Q10}} according to Martina Grüter","isHeading":false},{"text":"• a defect in the {{Q11}} eye according to Brad Duchaine","isHeading":false},{"text":"Treatment for prosopagnosia","isHeading":true},{"text":"Joseph DeGutis’ patient proved he had been successfully trained to recognise faces inside the {{Q12}} and in the outside world.","isHeading":false},{"text":"Duchaine’s training may allow prosopagnosics to recognise faces belonging to family and workmates.","isHeading":false},{"text":"Thomas Grüter doubts that training will work and mentions that {{Q13}} by subjects can affect research results.","isHeading":false}]}],"answerKey":{"1":{"ans":["FALSE"],"sents":["s10","s11"],"note":"Jacob gặp khó khăn nhận diện khuôn mặt bạn bè và người thân suốt cả đời."},"2":{"ans":["NOT GIVEN"],"sents":["s15","s16"],"note":"Bài đọc không nói chứng bệnh này đang trở thành vấn đề ngày càng gia tăng."},"3":{"ans":["NOT GIVEN"],"sents":["s17","s18"],"note":"Vế đầu (trẻ sơ sinh vs trẻ nhỏ) không được đề cập; lưu ý câu 4 gốc bị gộp vào câu 3 ('German study...') có đáp án TRUE."},"4":{"ans":["FALSE"],"sents":["s21"],"note":"Người mắc bệnh thường không nhận ra rằng người khác nhận diện khuôn mặt tốt hơn họ."},"5":{"ans":["TRUE"],"sents":["s22"],"note":"Đa số người mắc bệnh có chiến lược riêng (tóc, quần áo, giọng nói) để vượt qua khó khăn."},"6":{"ans":["FALSE"],"sents":["s25","s26"],"note":"Nghiên cứu nhằm hiểu cách não xử lý thông tin nói chung chứ không phải để chữa tổn thương não."},"7":{"ans":["NOT GIVEN"],"sents":["s1"],"note":"Placeholder 'Statement 7' do lỗi gộp câu 3 và 4 ở bản đề gốc."},"8":{"ans":["animals"],"sents":["s28"],"note":"Một số bệnh nhân còn gặp khó khăn khi nhận diện các loài động vật ('animals') quen thuộc."},"9":{"ans":["emotion","emotions"],"sents":["s30"],"note":"Một số người không thể nhận ra cảm xúc ('emotion') thể hiện trên khuôn mặt."},"10":{"ans":["gene"],"sents":["s34"],"note":"Nhóm nghiên cứu Đức cho rằng một gen ('gene') duy nhất có thể là nguyên nhân."},"11":{"ans":["left"],"sents":["s36"],"note":"Không nhìn rõ qua mắt trái ('left') trong hai tháng đầu đời là yếu tố nguy cơ lớn."},"12":{"ans":["laboratory"],"sents":["s38"],"note":"Bệnh nhân được huấn luyện thành công khi kiểm tra trong phòng thí nghiệm ('laboratory')."},"13":{"ans":["cheating"],"sents":["s44"],"note":"Thomas Grüter lưu ý việc gian lận ('cheating') trong bài kiểm tra có thể ảnh hưởng kết quả."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_29_p01","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

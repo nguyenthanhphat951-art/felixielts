@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeconds":1200,"topPill":"File 12 · Practice 10 · Q14–26","kicker":"12. Architecture, Buildings & Urban Planning (Kiến trúc, Công trình & Đô thị) · Practice 10 · Questions 14–26 · Đáp án chờ cập nhật","title":"Ideal Homes - New ideas and some old ones","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The traditional kampung houses of Malaysia do not need air-conditioning."},{"id":"s2","text":"Built on stilts and with steep roofs, they have year-round ventilation."},{"id":"s3","text":"The raised structure ensures a cooling breeze comes up through the floorboards, while the high roof acts as a chimney to release hot air."},{"id":"s4","text":"The airtight, concrete boxes of modern city construction, in contrast, are heat traps, says Muhammad Peter Davis of University Putra Malaysia."},{"id":"s5","text":"He has calculated that typical modern Malaysian houses are 5°C hotter than the air outside."},{"id":"s6","text":"The builders of kampung houses “had no knowledge of modern science or engineering but they came up with the perfect design,” says Davis."}]},{"label":"B","sentences":[{"id":"s7","text":"This story of ancient architectural sophistication and modern insanity is repeated around the world."},{"id":"s8","text":"In the name of modernism, people have thrown away architecture designed to cope with the environment in which they live, and adopted house designs originating from cold, northern environments, where the idea is to keep heat in."}]},{"label":"C","sentences":[{"id":"s9","text":"Once, the aim of architectural modernists was to build structures that kept nature out and to replace it with air-conditioning."},{"id":"s10","text":"Now they are learning that they cannot do that effectively."},{"id":"s11","text":"Slowly, they are seeing the benefit of working with nature, rather than against it."},{"id":"s12","text":"In California, they probably use more power for air-conditioning than anywhere else on Earth."},{"id":"s13","text":"According to Arthur Rosenfeld from the University of California, what California needs is white paint."},{"id":"s14","text":"If Los Angeles painted its roofs white, planted trees to shade buildings, and chose lighter-colored paving, it could reduce city temperatures by 3°C and cut the annual air-conditioning bill by US$170 million a year."}]},{"label":"D","sentences":[{"id":"s15","text":"Modern buildings are greedy in their use of energy."},{"id":"s16","text":"Much is made of the contribution of transportation to global warming, through its emissions of greenhouse gases."},{"id":"s17","text":"But, globally, transportation is responsible for just 22 per cent of carbon dioxide emissions."},{"id":"s18","text":"The building sector is responsible for 31 per cent, mostly the result of heating and air-conditioning systems."},{"id":"s19","text":"In developing countries, where demand for electricity for buildings is rising by 5 per cent a year, the biggest demand is for air-conditioning in modern buildings which are often designed to cope with every different climatic condition."}]},{"label":"E","sentences":[{"id":"s20","text":"Before air-conditioning, much of the Arab world kept cool through thoughtful building design."},{"id":"s21","text":"Many buildings were built according to the principles of the wind tower, a tall structure with vertical vents at the top that open in all directions to catch any passing breeze."},{"id":"s22","text":"Typically, these wind-tower buildings were made of local materials such as stone, mud brick, wood and palm-tree fronds."},{"id":"s23","text":"The buildings were inward-looking, which served the dual function of focusing attention on the courtyard, where family members spent time together, and protecting living areas from the rays of the sun."}]},{"label":"F","sentences":[{"id":"s24","text":"Throughout the Middle East today, wind towers are often little more than museum pieces."},{"id":"s25","text":"But there are exceptions."},{"id":"s26","text":"Jordan has won awards for the architecture of a village on the shores of the Red Sea, which is designed to conserve energy."},{"id":"s27","text":"Made of rough, local stone in a traditional style, it combines the ventilation system of the wind towers for summer coolness with up-to-date heating and floor insulation to protect against the desert cold in winter."}]},{"label":"G","sentences":[{"id":"s28","text":"Traditional building materials, like traditional building designs, are being rediscovered by those looking for low-energy solutions to the current construction needs."},{"id":"s29","text":"Clay is one such material."},{"id":"s30","text":"As the Dutch housing contractor R. van der Ley has argued in promoting a series of clay housing projects in developing countries, clay has many benefits over its industrialized version, brick."},{"id":"s31","text":"Clay blocks cost only half as much as ordinary bricks."},{"id":"s32","text":"Clay also generates work because people can find it, mould it, bake it and work it themselves."},{"id":"s33","text":"Two hundred clay bricks can be made with the fuel oil that makes just one ordinary brick."},{"id":"s34","text":"Moreover, clay is an excellent insulator against both cold and heat outside, and can easily be recycled."}]},{"label":"H","sentences":[{"id":"s35","text":"But although traditional methods and materials can be revived in appropriate settings, new green, low-energy technologies are needed, especially in urban environments."},{"id":"s36","text":"The thermal insulation of homes in cold countries is an example."},{"id":"s37","text":"In 1983, Sweden adopted a national standard, requiring the country’s homes to use no more than 60 kilowatt-hours per square metre over the year."},{"id":"s38","text":"To meet that standard, windows were double-glazed, and walls and roofs insulated."},{"id":"s39","text":"Every home became a fortress against the cold air outside."},{"id":"s40","text":"Unfortunately, the rest of Europe has not followed the lead."}]},{"label":"I","sentences":[{"id":"s41","text":"In the United States, Amory Lovins has promoted a range of low-energy technologies: “superwindows”, for example, which let in invisible light but can be “tuned” to either allow in, or reflect away, infrared solar radiation – the stuff that heats."},{"id":"s42","text":"Buildings with large expanses of window (and big energy bills) can be designed to achieve optimum temperatures."}]},{"label":"J","sentences":[{"id":"s43","text":"As well as more efficient use of energy, the world also needs new sources of renewable power."},{"id":"s44","text":"Solar energy is being tried out in the developing world, in villages often far from electricity grids."},{"id":"s45","text":"The world’s biggest solar power installation got underway in the Philippines in 2001, where a project commenced to install solar panels for 400,000 people in 150 villages."},{"id":"s46","text":"Such projects are demonstrating that countries, whether developing or developed, no longer need huge national grids to supply electricity."},{"id":"s47","text":"Every home can do its own thing with the help of a solar panel and a storage battery."}]},{"label":"","sentences":[{"id":"s48","text":"K"}]},{"label":"","sentences":[{"id":"s49","text":"Houses, of course, are more than machines for living in."},{"id":"s50","text":"They are social and psychological spaces, too."},{"id":"s51","text":"Future houses may not look exactly like kampungs or wind towers or any other traditional models."},{"id":"s52","text":"But to work for us and for our environment, they will have to suit us as well as these traditional forms did."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–18","instructionsHtml":"Reading Passage 2 has eleven paragraphs, A–K.<br/>Which paragraph contains the following information?","colHeader":"Information","letters":["A","B","C","D","E","F","G","H","I","J","K"],"items":[{"q":14,"text":"reasons why a particular construction material is advantageous"},{"q":15,"text":"an example of a construction design which benefits domestic interaction"},{"q":16,"text":"a description of a house that is ventilated from below"},{"q":17,"text":"an example of self-sufficient energy supply"},{"q":18,"text":"suggested methods of reducing temperatures in a city"}]},{"type":"matching_matrix","title":"Questions 19–22","instructionsHtml":"Look at the following people (Questions 19–22) and the list of ideas below.<br/>Match each person with the correct idea, A–G.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F","G"],"items":[{"q":19,"text":"Muhammad Peter Davis"},{"q":20,"text":"Arthur Rosenfeld"},{"q":21,"text":"R. van der Ley"},{"q":22,"text":"Amory Lovins"}]},{"type":"tfng","title":"Questions 23–26","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 2?<br/>Write:","items":[{"q":23,"text":"The air temperature in modern Malaysian houses is lower than the air temperature outside."},{"q":24,"text":"The construction industry is more to blame than transport for global warming."},{"q":25,"text":"The use of wind towers for cooling is widespread in the Middle East today."},{"q":26,"text":"The “superwindows” promoted by Amory Lovins can be installed at low cost."}]}],"answerKey":{"14":{"ans":["G"],"sents":["s29","s31","s34"],"note":"Đoạn G giải thích các ưu điểm của vật liệu đất sét."},"15":{"ans":["E"],"sents":["s23"],"note":"Đoạn E nhắc đến sân trong giúp các thành viên gia đình quây quần."},"16":{"ans":["A"],"sents":["s2","s3"],"note":"Đoạn A mô tả nhà sàn kampung đón gió mát từ bên dưới sàn."},"17":{"ans":["J"],"sents":["s46","s47"],"note":"Đoạn J nêu ví dụ dùng pin mặt trời và ắc quy tự cung điện năng."},"18":{"ans":["C"],"sents":["s14"],"note":"Đoạn C đề xuất sơn mái trắng, trồng cây và lát đường màu sáng để giảm nhiệt đô thị."},"19":{"ans":["D"],"sents":["s6"],"note":"Muhammad Peter Davis ca ngợi tri thức truyền thống vượt trội hơn thiết kế hiện đại."},"20":{"ans":["G"],"sents":["s13","s14"],"note":"Arthur Rosenfeld đề xuất giải pháp đơn giản giúp tiết kiệm chi phí điều hòa."},"21":{"ans":["A"],"sents":["s31","s32"],"note":"R. van der Ley chỉ ra vật liệu đất sét vừa rẻ vừa tạo việc làm địa phương."},"22":{"ans":["F"],"sents":["s41","s42"],"note":"Amory Lovins quảng bá công nghệ tiết kiệm năng lượng như siêu cửa sổ."},"23":{"ans":["FALSE"],"sents":["s5"],"note":"Nhà hiện đại Malaysia nóng hơn bên ngoài 5°C."},"24":{"ans":["TRUE"],"sents":["s17","s18"],"note":"Ngành xây dựng chiếm 31% phát thải CO2, cao hơn giao thông (22%)."},"25":{"ans":["FALSE"],"sents":["s24"],"note":"Ngày nay tháp gió ở Trung Đông hầu như chỉ còn là hiện vật bảo tàng."},"26":{"ans":["NOT GIVEN"],"sents":["s41","s42"],"note":"Bài đọc không nói chi phí lắp đặt siêu cửa sổ thấp."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":false,"timerSeconds":1200,"topPill":"File 12 · Practice 10 · Q14–26","kicker":"12. Architecture, Buildings & Urban Planning (Kiến trúc, Công trình & Đô thị) · Practice 10 · Questions 14–26","title":"Ideal Homes - New ideas and some old ones","note":"","paragraphs":[{"label":"A","sentences":[{"id":"s1","text":"The traditional kampung houses of Malaysia do not need air-conditioning."},{"id":"s2","text":"Built on stilts and with steep roofs, they have year-round ventilation."},{"id":"s3","text":"The raised structure ensures a cooling breeze comes up through the floorboards, while the high roof acts as a chimney to release hot air."},{"id":"s4","text":"The airtight, concrete boxes of modern city construction, in contrast, are heat traps, says Muhammad Peter Davis of University Putra Malaysia."},{"id":"s5","text":"He has calculated that typical modern Malaysian houses are 5°C hotter than the air outside."},{"id":"s6","text":"The builders of kampung houses “had no knowledge of modern science or engineering but they came up with the perfect design,” says Davis."}]},{"label":"B","sentences":[{"id":"s7","text":"This story of ancient architectural sophistication and modern insanity is repeated around the world."},{"id":"s8","text":"In the name of modernism, people have thrown away architecture designed to cope with the environment in which they live, and adopted house designs originating from cold, northern environments, where the idea is to keep heat in."}]},{"label":"C","sentences":[{"id":"s9","text":"Once, the aim of architectural modernists was to build structures that kept nature out and to replace it with air-conditioning."},{"id":"s10","text":"Now they are learning that they cannot do that effectively."},{"id":"s11","text":"Slowly, they are seeing the benefit of working with nature, rather than against it."},{"id":"s12","text":"In California, they probably use more power for air-conditioning than anywhere else on Earth."},{"id":"s13","text":"According to Arthur Rosenfeld from the University of California, what California needs is white paint."},{"id":"s14","text":"If Los Angeles painted its roofs white, planted trees to shade buildings, and chose lighter-colored paving, it could reduce city temperatures by 3°C and cut the annual air-conditioning bill by US$170 million a year."}]},{"label":"D","sentences":[{"id":"s15","text":"Modern buildings are greedy in their use of energy."},{"id":"s16","text":"Much is made of the contribution of transportation to global warming, through its emissions of greenhouse gases."},{"id":"s17","text":"But, globally, transportation is responsible for just 22 per cent of carbon dioxide emissions."},{"id":"s18","text":"The building sector is responsible for 31 per cent, mostly the result of heating and air-conditioning systems."},{"id":"s19","text":"In developing countries, where demand for electricity for buildings is rising by 5 per cent a year, the biggest demand is for air-conditioning in modern buildings which are often designed to cope with every different climatic condition."}]},{"label":"E","sentences":[{"id":"s20","text":"Before air-conditioning, much of the Arab world kept cool through thoughtful building design."},{"id":"s21","text":"Many buildings were built according to the principles of the wind tower, a tall structure with vertical vents at the top that open in all directions to catch any passing breeze."},{"id":"s22","text":"Typically, these wind-tower buildings were made of local materials such as stone, mud brick, wood and palm-tree fronds."},{"id":"s23","text":"The buildings were inward-looking, which served the dual function of focusing attention on the courtyard, where family members spent time together, and protecting living areas from the rays of the sun."}]},{"label":"F","sentences":[{"id":"s24","text":"Throughout the Middle East today, wind towers are often little more than museum pieces."},{"id":"s25","text":"But there are exceptions."},{"id":"s26","text":"Jordan has won awards for the architecture of a village on the shores of the Red Sea, which is designed to conserve energy."},{"id":"s27","text":"Made of rough, local stone in a traditional style, it combines the ventilation system of the wind towers for summer coolness with up-to-date heating and floor insulation to protect against the desert cold in winter."}]},{"label":"G","sentences":[{"id":"s28","text":"Traditional building materials, like traditional building designs, are being rediscovered by those looking for low-energy solutions to the current construction needs."},{"id":"s29","text":"Clay is one such material."},{"id":"s30","text":"As the Dutch housing contractor R. van der Ley has argued in promoting a series of clay housing projects in developing countries, clay has many benefits over its industrialized version, brick."},{"id":"s31","text":"Clay blocks cost only half as much as ordinary bricks."},{"id":"s32","text":"Clay also generates work because people can find it, mould it, bake it and work it themselves."},{"id":"s33","text":"Two hundred clay bricks can be made with the fuel oil that makes just one ordinary brick."},{"id":"s34","text":"Moreover, clay is an excellent insulator against both cold and heat outside, and can easily be recycled."}]},{"label":"H","sentences":[{"id":"s35","text":"But although traditional methods and materials can be revived in appropriate settings, new green, low-energy technologies are needed, especially in urban environments."},{"id":"s36","text":"The thermal insulation of homes in cold countries is an example."},{"id":"s37","text":"In 1983, Sweden adopted a national standard, requiring the country’s homes to use no more than 60 kilowatt-hours per square metre over the year."},{"id":"s38","text":"To meet that standard, windows were double-glazed, and walls and roofs insulated."},{"id":"s39","text":"Every home became a fortress against the cold air outside."},{"id":"s40","text":"Unfortunately, the rest of Europe has not followed the lead."}]},{"label":"I","sentences":[{"id":"s41","text":"In the United States, Amory Lovins has promoted a range of low-energy technologies: “superwindows”, for example, which let in invisible light but can be “tuned” to either allow in, or reflect away, infrared solar radiation – the stuff that heats."},{"id":"s42","text":"Buildings with large expanses of window (and big energy bills) can be designed to achieve optimum temperatures."}]},{"label":"J","sentences":[{"id":"s43","text":"As well as more efficient use of energy, the world also needs new sources of renewable power."},{"id":"s44","text":"Solar energy is being tried out in the developing world, in villages often far from electricity grids."},{"id":"s45","text":"The world’s biggest solar power installation got underway in the Philippines in 2001, where a project commenced to install solar panels for 400,000 people in 150 villages."},{"id":"s46","text":"Such projects are demonstrating that countries, whether developing or developed, no longer need huge national grids to supply electricity."},{"id":"s47","text":"Every home can do its own thing with the help of a solar panel and a storage battery."}]},{"label":"","sentences":[{"id":"s48","text":"K"}]},{"label":"","sentences":[{"id":"s49","text":"Houses, of course, are more than machines for living in."},{"id":"s50","text":"They are social and psychological spaces, too."},{"id":"s51","text":"Future houses may not look exactly like kampungs or wind towers or any other traditional models."},{"id":"s52","text":"But to work for us and for our environment, they will have to suit us as well as these traditional forms did."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–18","instructionsHtml":"Reading Passage 2 has eleven paragraphs, A–K.<br/>Which paragraph contains the following information?","colHeader":"Information","letters":["A","B","C","D","E","F","G","H","I","J","K"],"items":[{"q":14,"text":"reasons why a particular construction material is advantageous"},{"q":15,"text":"an example of a construction design which benefits domestic interaction"},{"q":16,"text":"a description of a house that is ventilated from below"},{"q":17,"text":"an example of self-sufficient energy supply"},{"q":18,"text":"suggested methods of reducing temperatures in a city"}]},{"type":"matching_matrix","title":"Questions 19–22","instructionsHtml":"Look at the following people (Questions 19–22) and the list of ideas below.<br/>Match each person with the correct idea, A–G.","colHeader":"Statement / Item","letters":["A","B","C","D","E","F","G"],"items":[{"q":19,"text":"Muhammad Peter Davis"},{"q":20,"text":"Arthur Rosenfeld"},{"q":21,"text":"R. van der Ley"},{"q":22,"text":"Amory Lovins"}],"boxTitle":"List of ideas","boxItems":[{"k":"A","t":"The choice of a certain construction material can have a socio-economic impact"},{"k":"B","t":"Throughout the world, people are rejecting traditional housing design in order to appear modern"},{"k":"C","t":"Houses should not only meet people’s physical needs but also their social and psychological needs"},{"k":"D","t":"Traditional knowledge can be superior to modern knowledge"},{"k":"E","t":"There is an innovation that can save costs on both air-conditioning and heating"},{"k":"F","t":"Solar energy can meet the energy needs of people living in villages in developing countries"},{"k":"G","t":"There is a very simple solution that can save on the cost of air-conditioning"}]},{"type":"tfng","title":"Questions 23–26","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 2?<br/>Write:","items":[{"q":23,"text":"The air temperature in modern Malaysian houses is lower than the air temperature outside."},{"q":24,"text":"The construction industry is more to blame than transport for global warming."},{"q":25,"text":"The use of wind towers for cooling is widespread in the Middle East today."},{"q":26,"text":"The “superwindows” promoted by Amory Lovins can be installed at low cost."}]}],"answerKey":{"14":{"ans":["G"],"sents":["s29","s31","s34"],"note":"Đoạn G giải thích các ưu điểm của vật liệu đất sét."},"15":{"ans":["E"],"sents":["s23"],"note":"Đoạn E nhắc đến sân trong giúp các thành viên gia đình quây quần."},"16":{"ans":["A"],"sents":["s2","s3"],"note":"Đoạn A mô tả nhà sàn kampung đón gió mát từ bên dưới sàn."},"17":{"ans":["J"],"sents":["s46","s47"],"note":"Đoạn J nêu ví dụ dùng pin mặt trời và ắc quy tự cung điện năng."},"18":{"ans":["C"],"sents":["s14"],"note":"Đoạn C đề xuất sơn mái trắng, trồng cây và lát đường màu sáng để giảm nhiệt đô thị."},"19":{"ans":["D"],"sents":["s6"],"note":"Muhammad Peter Davis ca ngợi tri thức truyền thống vượt trội hơn thiết kế hiện đại."},"20":{"ans":["G"],"sents":["s13","s14"],"note":"Arthur Rosenfeld đề xuất giải pháp đơn giản giúp tiết kiệm chi phí điều hòa."},"21":{"ans":["A"],"sents":["s31","s32"],"note":"R. van der Ley chỉ ra vật liệu đất sét vừa rẻ vừa tạo việc làm địa phương."},"22":{"ans":["F"],"sents":["s41","s42"],"note":"Amory Lovins quảng bá công nghệ tiết kiệm năng lượng như siêu cửa sổ."},"23":{"ans":["FALSE"],"sents":["s5"],"note":"Nhà hiện đại Malaysia nóng hơn bên ngoài 5°C."},"24":{"ans":["TRUE"],"sents":["s17","s18"],"note":"Ngành xây dựng chiếm 31% phát thải CO2, cao hơn giao thông (22%)."},"25":{"ans":["FALSE"],"sents":["s24"],"note":"Ngày nay tháp gió ở Trung Đông hầu như chỉ còn là hiện vật bảo tàng."},"26":{"ans":["NOT GIVEN"],"sents":["s41","s42"],"note":"Bài đọc không nói chi phí lắp đặt siêu cửa sổ thấp."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_12_p10","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

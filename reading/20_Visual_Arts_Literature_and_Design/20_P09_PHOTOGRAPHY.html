@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeconds":1200,"topPill":"File 20 · Practice 9 · Q14–26","kicker":"20. Visual Arts, Literature & Design (Mỹ thuật, Văn học & Thiết kế) · Practice 9 · Questions 14–26 · Đáp án chờ cập nhật","title":"PHOTOGRAPHY","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Photography emerged as part of a cluster of technical inventions and innovations around the middle of the nineteenth century."},{"id":"s2","text":"Halled as a great technological invention, it immediately became the subject of debates concerning its aesthetic status and soda uses"}]},{"label":"A","sentences":[{"id":"s3","text":"Central to the nineteenth-century debate about the nature of photography as a new technology was the question as to how far it could be considered as art."},{"id":"s4","text":"It was celebrated for its putative ability to produce accurate images of what was in front of the camera's lens: images which were seen as being mechanically produced and thus free of the selective discriminations of the human eye and hand."},{"id":"s5","text":"On precisely the same grounds, the medium was often regarded as falling outside the realm of art as its assumed power of accurate, dispassionate recording appeared to leave no room for the artist's compositional creativity."}]},{"label":"B","sentences":[{"id":"s6","text":"Debates concerning the status of photography as art continued to take place in periodicals throughout the nineteenth century."},{"id":"s7","text":"The French poet Baudelaire linked „the invasion of photography and the great industrial madness of today‟ and asserted that if photography is allowed to deputise for art in some of arts activities, it will not be long before it has supplanted or corrupted art altogether."},{"id":"s8","text":"In his view, photography‟s only function was to support intellectual enquiry."}]},{"label":"C","sentences":[{"id":"s9","text":"Baudelaire was not alone in this view."},{"id":"s10","text":"Absolute material accuracy was seen as the hallmark of photography, and the nineteenth-century desire to explore, record and catalogue human experience, both at home and overseas, encouraged people to emphasise photography as a method of naturalistic documentation, rather than any type of art form."}]},{"label":"D","sentences":[{"id":"s11","text":"Photographers responded to criticisms of this kind in two ways: either they accepted that photography was something different from art and sought to discover what the intrinsic properties of the medium were, or they pointed out that photography was more than a mechanical form of image-making, that it could be worked on and contrived so as to produce pictures which in some ways resembled paintings. „Pictorial‟ photography from the 1850s onwards sought to overcome the problems of photography by careful arrangement of all the elements of the composition and by reducing the signifiers of technological production within the photograph."},{"id":"s12","text":"For example, they ensured that the image was somewhat blurred: they made pictures of allegorical subjects, including religious scenes, and those who worked with the gum bichromate process scratched their prints in an effort to imitate something of the appearance of a canvas."}]},{"label":"E","sentences":[{"id":"s13","text":"In the other camp were those photographers who celebrated the qualities"}]},{"label":"","sentences":[{"id":"s14","text":"Of straight photo- graphy (with an emphasis upon direct documentary typical"}]},{"label":"","sentences":[{"id":"s15","text":"Of the Modern period in American photography)and did not want to treat the medium as a kind of monochrome painting."},{"id":"s16","text":"They were interested in photography's ability to provide apparently accuratem records of the visual world and tried to give their images the formal status and finish of paintings while concentrating their attention on its intrinsic quality."}]},{"label":"F","sentences":[{"id":"s17","text":"Photography in Britain and France was initially heralded for its technical recording abilities."},{"id":"s18","text":"With few exceptions, the emphasis was on picture-taking rather than picture- making-to echo a distinction made by Margaret Harker."},{"id":"s19","text":"She suggests that the development of the art of photography in the late 1850s can be partly accounted for through the increasing involvement of people trained as artists."},{"id":"s20","text":"They brought with them a concern for form and composition and, in particular, the use of light."},{"id":"s21","text":"Photography came to encroach very directly on genres of painting such as portraiture, not only taking over some of the work of painters, but also extending their work."},{"id":"s22","text":"For instance, while few could afford the time and cost of sitting for a painted portrait, the studio photographer could offer a similar service more cheaply."},{"id":"s23","text":"As such, portraiture became more democratically available."},{"id":"s24","text":"This did not prevent a continuing hierarchy: the painted portrait was still commissioned by the wealthy and the aristocracy."},{"id":"s25","text":"But it did allow a greater number of people the status of seeing themselves pictured."}]},{"label":"G","sentences":[{"id":"s26","text":"Furthermore, photography provoked artists to re-examine the nature and potential of paint as a particular medium."},{"id":"s27","text":"Photography appeared to be more successful than painting in capturing likenesses."},{"id":"s28","text":"It had a sense of instantaneousness that painting lacked."},{"id":"s29","text":"It has been suggested that photography encouraged Impressionist painters to experiment with manners of painting which could also capture a sense of the moment, and the passage of light."},{"id":"s30","text":"It is a truism that photography released painting from its responsibility for literal depiction, allowing it to become more experimental."},{"id":"s31","text":"However, the developing relationship between the two was considerably more symbiotic."}]},{"label":"H","sentences":[{"id":"s32","text":"Another respect in which photography may be said to have extended art was in its role as the re-presenter of art objects, It was no longer necessary to travel to Florence to see paintings of the Medics, or to Egypt to contemplate classical architecture or artefacts; you could visit an exhibition and view reproductions."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–17","instructionsHtml":"Reading Passage 2 has eight paragraphs, A-H.<br/>Which paragraph contains the following information?<br/>Write the correct letter, A- H, in boxes 14-17 on your answer sheet.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H"],"items":[{"q":14,"text":"fears voiced about the potential threat posed to art by photography"},{"q":15,"text":"the skills of artists being used in photography"},{"q":16,"text":"the attempts of photographers to imitate art"},{"q":17,"text":"the influence of photography on artists and painting"}]},{"type":"rich_completion","title":"Questions 18–22","instructionsHtml":"Complete the summary of paragraphs D and E below.<br/>Choose <strong>ONE WORD ONLY</strong> from paragraph D or E for each answer.<br/>Write your answers in boxes 18-22 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Photographers' responses to criticism","isHeading":true},{"text":"In response to the suggestion that photography could not be considered an art form photographer acted in two ways. Some of them rejected this criticism, certain that they could create pictures similar to{{Q18}}. did this by carefully setting up the different parts of the {{Q19}} before taking the photograph. Other things they did included causing the picture to be rather {{Q20}},and some who wanted to try to make the print look like a canvas even {{Q21}} their photographs. Others were anxious that their work should not be looked upon as some sort of {{Q22}}painting and were much more concerned with the fact that the camera seemed to be able to produce a more accurate representation of what they could see around them.","isHeading":false}]},{"type":"tfng","title":"Questions 23–26","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 2 ?<br/>In boxes 23-26 on your answer sheet, write","items":[{"q":23,"text":"In the 1850s, trained artists were reluctant to take up photography."},{"q":24,"text":"Many photographers felt the need to learn certain techniques from taking art courses."},{"q":25,"text":"Photography brought the demand for portrait painting to an end."},{"q":26,"text":"With the advent of photography. some painters no longer concerned themselves with accuracy."}]}],"answerKey":{"14":{"ans":["B"],"sents":["s7"],"note":"Đoạn B trích lời Baudelaire lo ngại nhiếp ảnh sẽ thay thế hoặc làm hư hại nghệ thuật."},"15":{"ans":["F"],"sents":["s19","s20"],"note":"Đoạn F nêu việc người được đào tạo nghệ thuật mang kiến thức bố cục và ánh sáng vào nhiếp ảnh."},"16":{"ans":["D"],"sents":["s11","s12"],"note":"Đoạn D mô tả nhiếp ảnh gia tìm cách làm ảnh giống tranh vẽ và bề mặt vải canvas."},"17":{"ans":["G"],"sents":["s26","s29","s30"],"note":"Đoạn G nói nhiếp ảnh thúc đẩy các họa sĩ Ấn tượng thử nghiệm và thay đổi cách nhìn về hội họa."},"18":{"ans":["paintings"],"sents":["s11"],"note":"Một số nhiếp ảnh gia tạo ra những bức ảnh trông giống tranh vẽ (paintings)."},"19":{"ans":["composition"],"sents":["s11"],"note":"Họ sắp xếp cẩn thận mọi yếu tố của bố cục (composition)."},"20":{"ans":["blurred"],"sents":["s12"],"note":"Họ cố tình làm hình ảnh hơi mờ (blurred)."},"21":{"ans":["scratched"],"sents":["s12"],"note":"Một số người còn làm xước (scratched) bản in để bắt chước bề mặt vải canvas."},"22":{"ans":["monochrome"],"sents":["s15"],"note":"Nhóm khác không muốn nhiếp ảnh bị coi như một dạng tranh đơn sắc (monochrome)."},"23":{"ans":["FALSE"],"sents":["s19"],"note":"Trái với bài đọc: cuối thập niên 1850 ngày càng nhiều người học nghệ thuật tham gia nhiếp ảnh."},"24":{"ans":["NOT GIVEN"],"sents":["s19"],"note":"Bài đọc không đề cập việc nhiếp ảnh gia cảm thấy cần đi học các khóa nghệ thuật."},"25":{"ans":["FALSE"],"sents":["s24"],"note":"Trái với bài đọc: giới giàu có và quý tộc vẫn tiếp tục đặt vẽ chân dung."},"26":{"ans":["TRUE"],"sents":["s30"],"note":"Nhiếp ảnh giải phóng hội họa khỏi nhiệm vụ mô tả chính xác thực tế, giúp họa sĩ thử nghiệm hơn."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":false,"timerSeconds":1200,"topPill":"File 20 · Practice 9 · Q14–26","kicker":"20. Visual Arts, Literature & Design (Mỹ thuật, Văn học & Thiết kế) · Practice 9 · Questions 14–26","title":"PHOTOGRAPHY","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Photography emerged as part of a cluster of technical inventions and innovations around the middle of the nineteenth century."},{"id":"s2","text":"Halled as a great technological invention, it immediately became the subject of debates concerning its aesthetic status and soda uses"}]},{"label":"A","sentences":[{"id":"s3","text":"Central to the nineteenth-century debate about the nature of photography as a new technology was the question as to how far it could be considered as art."},{"id":"s4","text":"It was celebrated for its putative ability to produce accurate images of what was in front of the camera's lens: images which were seen as being mechanically produced and thus free of the selective discriminations of the human eye and hand."},{"id":"s5","text":"On precisely the same grounds, the medium was often regarded as falling outside the realm of art as its assumed power of accurate, dispassionate recording appeared to leave no room for the artist's compositional creativity."}]},{"label":"B","sentences":[{"id":"s6","text":"Debates concerning the status of photography as art continued to take place in periodicals throughout the nineteenth century."},{"id":"s7","text":"The French poet Baudelaire linked „the invasion of photography and the great industrial madness of today‟ and asserted that if photography is allowed to deputise for art in some of arts activities, it will not be long before it has supplanted or corrupted art altogether."},{"id":"s8","text":"In his view, photography‟s only function was to support intellectual enquiry."}]},{"label":"C","sentences":[{"id":"s9","text":"Baudelaire was not alone in this view."},{"id":"s10","text":"Absolute material accuracy was seen as the hallmark of photography, and the nineteenth-century desire to explore, record and catalogue human experience, both at home and overseas, encouraged people to emphasise photography as a method of naturalistic documentation, rather than any type of art form."}]},{"label":"D","sentences":[{"id":"s11","text":"Photographers responded to criticisms of this kind in two ways: either they accepted that photography was something different from art and sought to discover what the intrinsic properties of the medium were, or they pointed out that photography was more than a mechanical form of image-making, that it could be worked on and contrived so as to produce pictures which in some ways resembled paintings. „Pictorial‟ photography from the 1850s onwards sought to overcome the problems of photography by careful arrangement of all the elements of the composition and by reducing the signifiers of technological production within the photograph."},{"id":"s12","text":"For example, they ensured that the image was somewhat blurred: they made pictures of allegorical subjects, including religious scenes, and those who worked with the gum bichromate process scratched their prints in an effort to imitate something of the appearance of a canvas."}]},{"label":"E","sentences":[{"id":"s13","text":"In the other camp were those photographers who celebrated the qualities"}]},{"label":"","sentences":[{"id":"s14","text":"Of straight photo- graphy (with an emphasis upon direct documentary typical"}]},{"label":"","sentences":[{"id":"s15","text":"Of the Modern period in American photography)and did not want to treat the medium as a kind of monochrome painting."},{"id":"s16","text":"They were interested in photography's ability to provide apparently accuratem records of the visual world and tried to give their images the formal status and finish of paintings while concentrating their attention on its intrinsic quality."}]},{"label":"F","sentences":[{"id":"s17","text":"Photography in Britain and France was initially heralded for its technical recording abilities."},{"id":"s18","text":"With few exceptions, the emphasis was on picture-taking rather than picture- making-to echo a distinction made by Margaret Harker."},{"id":"s19","text":"She suggests that the development of the art of photography in the late 1850s can be partly accounted for through the increasing involvement of people trained as artists."},{"id":"s20","text":"They brought with them a concern for form and composition and, in particular, the use of light."},{"id":"s21","text":"Photography came to encroach very directly on genres of painting such as portraiture, not only taking over some of the work of painters, but also extending their work."},{"id":"s22","text":"For instance, while few could afford the time and cost of sitting for a painted portrait, the studio photographer could offer a similar service more cheaply."},{"id":"s23","text":"As such, portraiture became more democratically available."},{"id":"s24","text":"This did not prevent a continuing hierarchy: the painted portrait was still commissioned by the wealthy and the aristocracy."},{"id":"s25","text":"But it did allow a greater number of people the status of seeing themselves pictured."}]},{"label":"G","sentences":[{"id":"s26","text":"Furthermore, photography provoked artists to re-examine the nature and potential of paint as a particular medium."},{"id":"s27","text":"Photography appeared to be more successful than painting in capturing likenesses."},{"id":"s28","text":"It had a sense of instantaneousness that painting lacked."},{"id":"s29","text":"It has been suggested that photography encouraged Impressionist painters to experiment with manners of painting which could also capture a sense of the moment, and the passage of light."},{"id":"s30","text":"It is a truism that photography released painting from its responsibility for literal depiction, allowing it to become more experimental."},{"id":"s31","text":"However, the developing relationship between the two was considerably more symbiotic."}]},{"label":"H","sentences":[{"id":"s32","text":"Another respect in which photography may be said to have extended art was in its role as the re-presenter of art objects, It was no longer necessary to travel to Florence to see paintings of the Medics, or to Egypt to contemplate classical architecture or artefacts; you could visit an exhibition and view reproductions."}]}],"questionNumbers":[14,15,16,17,18,19,20,21,22,23,24,25,26],"questionGroups":[{"type":"matching_matrix","title":"Questions 14–17","instructionsHtml":"Reading Passage 2 has eight paragraphs, A-H.<br/>Which paragraph contains the following information?<br/>Write the correct letter, A- H, in boxes 14-17 on your answer sheet.","colHeader":"Information","letters":["A","B","C","D","E","F","G","H"],"items":[{"q":14,"text":"fears voiced about the potential threat posed to art by photography"},{"q":15,"text":"the skills of artists being used in photography"},{"q":16,"text":"the attempts of photographers to imitate art"},{"q":17,"text":"the influence of photography on artists and painting"}]},{"type":"rich_completion","title":"Questions 18–22","instructionsHtml":"Complete the summary of paragraphs D and E below.<br/>Choose <strong>ONE WORD ONLY</strong> from paragraph D or E for each answer.<br/>Write your answers in boxes 18-22 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Photographers' responses to criticism","isHeading":true},{"text":"In response to the suggestion that photography could not be considered an art form photographer acted in two ways. Some of them rejected this criticism, certain that they could create pictures similar to{{Q18}}. did this by carefully setting up the different parts of the {{Q19}} before taking the photograph. Other things they did included causing the picture to be rather {{Q20}},and some who wanted to try to make the print look like a canvas even {{Q21}} their photographs. Others were anxious that their work should not be looked upon as some sort of {{Q22}}painting and were much more concerned with the fact that the camera seemed to be able to produce a more accurate representation of what they could see around them.","isHeading":false}]},{"type":"tfng","title":"Questions 23–26","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 2 ?<br/>In boxes 23-26 on your answer sheet, write","items":[{"q":23,"text":"In the 1850s, trained artists were reluctant to take up photography."},{"q":24,"text":"Many photographers felt the need to learn certain techniques from taking art courses."},{"q":25,"text":"Photography brought the demand for portrait painting to an end."},{"q":26,"text":"With the advent of photography. some painters no longer concerned themselves with accuracy."}]}],"answerKey":{"14":{"ans":["B"],"sents":["s7"],"note":"Đoạn B trích lời Baudelaire lo ngại nhiếp ảnh sẽ thay thế hoặc làm hư hại nghệ thuật."},"15":{"ans":["F"],"sents":["s19","s20"],"note":"Đoạn F nêu việc người được đào tạo nghệ thuật mang kiến thức bố cục và ánh sáng vào nhiếp ảnh."},"16":{"ans":["D"],"sents":["s11","s12"],"note":"Đoạn D mô tả nhiếp ảnh gia tìm cách làm ảnh giống tranh vẽ và bề mặt vải canvas."},"17":{"ans":["G"],"sents":["s26","s29","s30"],"note":"Đoạn G nói nhiếp ảnh thúc đẩy các họa sĩ Ấn tượng thử nghiệm và thay đổi cách nhìn về hội họa."},"18":{"ans":["paintings"],"sents":["s11"],"note":"Một số nhiếp ảnh gia tạo ra những bức ảnh trông giống tranh vẽ (paintings)."},"19":{"ans":["composition"],"sents":["s11"],"note":"Họ sắp xếp cẩn thận mọi yếu tố của bố cục (composition)."},"20":{"ans":["blurred"],"sents":["s12"],"note":"Họ cố tình làm hình ảnh hơi mờ (blurred)."},"21":{"ans":["scratched"],"sents":["s12"],"note":"Một số người còn làm xước (scratched) bản in để bắt chước bề mặt vải canvas."},"22":{"ans":["monochrome"],"sents":["s15"],"note":"Nhóm khác không muốn nhiếp ảnh bị coi như một dạng tranh đơn sắc (monochrome)."},"23":{"ans":["FALSE"],"sents":["s19"],"note":"Trái với bài đọc: cuối thập niên 1850 ngày càng nhiều người học nghệ thuật tham gia nhiếp ảnh."},"24":{"ans":["NOT GIVEN"],"sents":["s19"],"note":"Bài đọc không đề cập việc nhiếp ảnh gia cảm thấy cần đi học các khóa nghệ thuật."},"25":{"ans":["FALSE"],"sents":["s24"],"note":"Trái với bài đọc: giới giàu có và quý tộc vẫn tiếp tục đặt vẽ chân dung."},"26":{"ans":["TRUE"],"sents":["s30"],"note":"Nhiếp ảnh giải phóng hội họa khỏi nhiệm vụ mô tả chính xác thực tế, giúp họa sĩ thử nghiệm hơn."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_20_p09","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

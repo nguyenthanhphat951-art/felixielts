@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeconds":1200,"topPill":"File 15 · Practice 4 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 4 · Questions 1–13 · Đáp án chờ cập nhật","title":"Caral: an ancient South American city","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Huge earth and rock mounds rise out of the desert of the Supe Valley near the coast of Peru in South America."},{"id":"s2","text":"These immense mounds appear simply to be part of the geographical landscape in this arid region squeezed between the Pacific Ocean and the Andes mountains."},{"id":"s3","text":"But looks deceive."},{"id":"s4","text":"These are actually human-made pyramids."},{"id":"s5","text":"Strong evidence indicates they are the remains of a city known as Caral that flourished nearly 5,000 years ago."},{"id":"s6","text":"If true, it would be the oldest known urban center in the Americas and among the most ancient in the world."}]},{"label":"","sentences":[{"id":"s7","text":"Research undertaken by Peruvian archaeologist Ruth Shady suggests that the 150-acre complex of pyramids, plazas and residential buildings was a thriving metropolis when Egypt's great pyramids were still being built."},{"id":"s8","text":"Though discovered in 1905, for years Caral attracted little attention, largely because archaeologists believed the structures were fairly recent."},{"id":"s9","text":"But the monumental scale of the pyramids had long interested Shady, who began excavations at the site in 1996, about 22 kilometers from the coast and 190 kilometers north of Peru's capital city of Lima."}]},{"label":"","sentences":[{"id":"s10","text":"Shady and her crew searched for broken remains of the pots and containers that most such sites contain."},{"id":"s11","text":"Not finding any only made her more excited: it meant Caral could be what archaeologists term pre-ceramic, that is, existing before the advent in the area of pot-firing techniques."},{"id":"s12","text":"Shady's team undertook the task of excavating Piramide Mayor, the largest of the pyramids."},{"id":"s13","text":"After carefully clearing away many hundreds of years' worth of rubble and sand, they identified staircases, walls covered with remnants of colored plaster, and brickwork."},{"id":"s14","text":"In the foundations, they found the remains of grass-like reeds woven into bags."},{"id":"s15","text":"The original workers, she surmised, must have filled these bags with stones from a nearby quarry and laid them atop one another inside retaining walls, gradually giving rise to the pyramid's immense structure."},{"id":"s16","text":"Shady had samples of the reeds subjected to radiocarbon dating and found that the reeds were 4,600 years old."},{"id":"s17","text":"This evidence indicated that Caral was, in fact, more than 1,000 years older than what had previously been thought to be the oldest urban center in the Americas."}]},{"label":"","sentences":[{"id":"s18","text":"What amazed archaeologists was not just the age, but the complexity and scope of Caral."},{"id":"s19","text":"Piramide Mayor alone covers an area nearly the size of four football fields and is 18 meters tall."},{"id":"s20","text":"A nine-meter-wide staircase rises from a circular plaza at the foot of the pyramid, passing over three terraced levels until it reaches the top."},{"id":"s21","text":"Thousands of manual laborers would have been needed to build such a project, not counting the many architects, craftsmen, and managers."},{"id":"s22","text":"Shady's team found the remains of a large amphitheater, containing almost 70 musical instruments made of bird and deer bones."},{"id":"s23","text":"Clearly, music played an important role in Caral's society."},{"id":"s24","text":"Around the perimeter of Caral are a series of smaller mounds and various buildings."},{"id":"s25","text":"These indicate a hierarchy of living arrangements: large, well-kept rooms atop pyramids for the elite, ground-level quarters and shabbier outlying dwellings for workers."}]},{"label":"","sentences":[{"id":"s26","text":"But why had Caral been built in the first place?"},{"id":"s27","text":"Her excavations convinced Shady that Caral once served as a trade center for the region, which extends from the rainforests of the Amazon to the high forests of the Andes."},{"id":"s28","text":"Shady found evidence of a rich trading environment, including seeds of the cocoa bush and necklaces of shells, neither of which was native to the immediate Caral area."},{"id":"s29","text":"This environment gave rise to people who did not take part in the production of food, allowing them to become priests and planners, builders and designers."},{"id":"s30","text":"Thus occupational specialization, elemental to an urban society, emerged."}]},{"label":"","sentences":[{"id":"s31","text":"But what sustained such a trading center and drew travelers to it?"},{"id":"s32","text":"Was it food?"},{"id":"s33","text":"Shady and her team found the bones of small edible fish, which must have come from the Pacific coast to the west, in the excavations."},{"id":"s34","text":"But they also found evidence of squash, sweet potatoes and beans having been grown locally."},{"id":"s35","text":"Shady theorized that Caral's early farmers diverted the area's rivers into canals, which still cross the Supe Valley today, to irrigate their fields."},{"id":"s36","text":"But because she found no traces of maize, which can be traded or stored and used in times of crop failure, she concluded that Caral's trade leverage was not based on stockpiling food supplies."}]},{"label":"","sentences":[{"id":"s37","text":"It was evidence of another crop in the excavations that gave Shady the best clue to Caral's success."},{"id":"s38","text":"In nearly every excavated building, her team discovered evidence of cotton — seeds, fibers and textiles."},{"id":"s39","text":"Her theory fell into place when a large fishing net made of those fibers, unearthed in an unrelated dig on Peru's coast, turned out to be as old as Caral."},{"id":"s40","text":"“The farmers of Caral grew the cotton that the fishermen needed to make their nets,” Shady speculates."},{"id":"s41","text":"“And the fishermen gave them shellfish and dried fish in exchange for these nets.”"},{"id":"s42","text":"In essence, the people of Caral enabled fishermen to work with larger and more effective nets, which made the resources of the sea more readily available, and the fishermen probably used dried squash grown by the Caral people as flotation devices for their nets."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"Caral was built at the same time as the construction of the Egyptian pyramids."},{"q":2,"text":"The absence of pottery at the archaeological dig gave Shady a significant clue to the age of the site."},{"q":3,"text":"The stones used to build Piramide Mayor came from a location far away."},{"q":4,"text":"The huge and complicated structures of Piramide Mayor suggest that its construction required an organised team of builders."},{"q":5,"text":"Archaeological evidence shows that the residents of Caral were highly skilled musicians."},{"q":6,"text":"The remains of housing areas at Caral suggest that there were no class distinctions in residential areas."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Caral as a trading centre","isHeading":true},{"text":"Items discovered at Caral but not naturally occurring in the area","isHeading":true},{"text":"the {{Q7}} of a certain plant","isHeading":false},{"text":"{{Q8}} used to make jewellery","isHeading":false},{"text":"the remains of certain food such as {{Q9}}","isHeading":false},{"text":"Clues to farming around Caral","isHeading":true},{"text":"{{Q10}} still in existence today indicate water diverted from rivers","isHeading":false},{"text":"no evidence that {{Q11}} was grown","isHeading":false},{"text":"Evidence of relationship with fishing communities","isHeading":true},{"text":"the excavation findings and fishing nets found on the coast suggest Caral farmers traded {{Q12}}","isHeading":false},{"text":"dried squash may have been used to aid {{Q13}} of fishing nets","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s7"],"note":"Caral phát triển thịnh vượng cùng thời điểm các kim tự tháp Ai Cập đang được xây dựng."},"2":{"ans":["TRUE"],"sents":["s10","s11"],"note":"Không tìm thấy đồ gốm gợi ý Caral có thể thuộc thời kỳ tiền gốm (pre-ceramic)."},"3":{"ans":["FALSE"],"sents":["s15"],"note":"Đá xây kim tự tháp được lấy từ một mỏ đá gần đó (nearby quarry), không phải ở xa."},"4":{"ans":["TRUE"],"sents":["s18","s21"],"note":"Công trình đòi hỏi hàng nghìn lao động cùng nhiều kiến trúc sư, thợ thủ công và người quản lý."},"5":{"ans":["NOT GIVEN"],"sents":["s22","s23"],"note":"Bài chỉ nói âm nhạc đóng vai trò quan trọng, không đề cập trình độ kỹ năng âm nhạc của cư dân."},"6":{"ans":["FALSE"],"sents":["s25"],"note":"Cách bố trí nhà ở cho thấy rõ sự phân tầng xã hội giữa giới tinh hoa và công nhân."},"7":{"ans":["seeds"],"sents":["s28"],"note":"Hạt (seeds) của cây ca cao không có nguồn gốc bản địa tại Caral."},"8":{"ans":["shells"],"sents":["s28"],"note":"Vòng cổ làm từ vỏ sò/ốc (shells) cũng được đưa từ nơi khác tới."},"9":{"ans":["fish"],"sents":["s33"],"note":"Xương cá (fish) ăn được có nguồn gốc từ bờ biển Thái Bình Dương."},"10":{"ans":["canals"],"sents":["s35"],"note":"Hệ thống kênh đào (canals) dẫn nước sông vẫn còn băng qua thung lũng Supe ngày nay."},"11":{"ans":["maize"],"sents":["s36"],"note":"Không tìm thấy dấu vết của ngô (maize) tại Caral."},"12":{"ans":["cotton"],"sents":["s38","s40"],"note":"Nông dân Caral trồng bông (cotton) để trao đổi với ngư dân."},"13":{"ans":["flotation"],"sents":["s42"],"note":"Bầu khô có thể được dùng làm phao nổi (flotation devices) cho lưới đánh cá."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":false,"timerSeconds":1200,"topPill":"File 15 · Practice 4 · Q1–13","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 4 · Questions 1–13","title":"Caral: an ancient South American city","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Huge earth and rock mounds rise out of the desert of the Supe Valley near the coast of Peru in South America."},{"id":"s2","text":"These immense mounds appear simply to be part of the geographical landscape in this arid region squeezed between the Pacific Ocean and the Andes mountains."},{"id":"s3","text":"But looks deceive."},{"id":"s4","text":"These are actually human-made pyramids."},{"id":"s5","text":"Strong evidence indicates they are the remains of a city known as Caral that flourished nearly 5,000 years ago."},{"id":"s6","text":"If true, it would be the oldest known urban center in the Americas and among the most ancient in the world."}]},{"label":"","sentences":[{"id":"s7","text":"Research undertaken by Peruvian archaeologist Ruth Shady suggests that the 150-acre complex of pyramids, plazas and residential buildings was a thriving metropolis when Egypt's great pyramids were still being built."},{"id":"s8","text":"Though discovered in 1905, for years Caral attracted little attention, largely because archaeologists believed the structures were fairly recent."},{"id":"s9","text":"But the monumental scale of the pyramids had long interested Shady, who began excavations at the site in 1996, about 22 kilometers from the coast and 190 kilometers north of Peru's capital city of Lima."}]},{"label":"","sentences":[{"id":"s10","text":"Shady and her crew searched for broken remains of the pots and containers that most such sites contain."},{"id":"s11","text":"Not finding any only made her more excited: it meant Caral could be what archaeologists term pre-ceramic, that is, existing before the advent in the area of pot-firing techniques."},{"id":"s12","text":"Shady's team undertook the task of excavating Piramide Mayor, the largest of the pyramids."},{"id":"s13","text":"After carefully clearing away many hundreds of years' worth of rubble and sand, they identified staircases, walls covered with remnants of colored plaster, and brickwork."},{"id":"s14","text":"In the foundations, they found the remains of grass-like reeds woven into bags."},{"id":"s15","text":"The original workers, she surmised, must have filled these bags with stones from a nearby quarry and laid them atop one another inside retaining walls, gradually giving rise to the pyramid's immense structure."},{"id":"s16","text":"Shady had samples of the reeds subjected to radiocarbon dating and found that the reeds were 4,600 years old."},{"id":"s17","text":"This evidence indicated that Caral was, in fact, more than 1,000 years older than what had previously been thought to be the oldest urban center in the Americas."}]},{"label":"","sentences":[{"id":"s18","text":"What amazed archaeologists was not just the age, but the complexity and scope of Caral."},{"id":"s19","text":"Piramide Mayor alone covers an area nearly the size of four football fields and is 18 meters tall."},{"id":"s20","text":"A nine-meter-wide staircase rises from a circular plaza at the foot of the pyramid, passing over three terraced levels until it reaches the top."},{"id":"s21","text":"Thousands of manual laborers would have been needed to build such a project, not counting the many architects, craftsmen, and managers."},{"id":"s22","text":"Shady's team found the remains of a large amphitheater, containing almost 70 musical instruments made of bird and deer bones."},{"id":"s23","text":"Clearly, music played an important role in Caral's society."},{"id":"s24","text":"Around the perimeter of Caral are a series of smaller mounds and various buildings."},{"id":"s25","text":"These indicate a hierarchy of living arrangements: large, well-kept rooms atop pyramids for the elite, ground-level quarters and shabbier outlying dwellings for workers."}]},{"label":"","sentences":[{"id":"s26","text":"But why had Caral been built in the first place?"},{"id":"s27","text":"Her excavations convinced Shady that Caral once served as a trade center for the region, which extends from the rainforests of the Amazon to the high forests of the Andes."},{"id":"s28","text":"Shady found evidence of a rich trading environment, including seeds of the cocoa bush and necklaces of shells, neither of which was native to the immediate Caral area."},{"id":"s29","text":"This environment gave rise to people who did not take part in the production of food, allowing them to become priests and planners, builders and designers."},{"id":"s30","text":"Thus occupational specialization, elemental to an urban society, emerged."}]},{"label":"","sentences":[{"id":"s31","text":"But what sustained such a trading center and drew travelers to it?"},{"id":"s32","text":"Was it food?"},{"id":"s33","text":"Shady and her team found the bones of small edible fish, which must have come from the Pacific coast to the west, in the excavations."},{"id":"s34","text":"But they also found evidence of squash, sweet potatoes and beans having been grown locally."},{"id":"s35","text":"Shady theorized that Caral's early farmers diverted the area's rivers into canals, which still cross the Supe Valley today, to irrigate their fields."},{"id":"s36","text":"But because she found no traces of maize, which can be traded or stored and used in times of crop failure, she concluded that Caral's trade leverage was not based on stockpiling food supplies."}]},{"label":"","sentences":[{"id":"s37","text":"It was evidence of another crop in the excavations that gave Shady the best clue to Caral's success."},{"id":"s38","text":"In nearly every excavated building, her team discovered evidence of cotton — seeds, fibers and textiles."},{"id":"s39","text":"Her theory fell into place when a large fishing net made of those fibers, unearthed in an unrelated dig on Peru's coast, turned out to be as old as Caral."},{"id":"s40","text":"“The farmers of Caral grew the cotton that the fishermen needed to make their nets,” Shady speculates."},{"id":"s41","text":"“And the fishermen gave them shellfish and dried fish in exchange for these nets.”"},{"id":"s42","text":"In essence, the people of Caral enabled fishermen to work with larger and more effective nets, which made the resources of the sea more readily available, and the fishermen probably used dried squash grown by the Caral people as flotation devices for their nets."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–6","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–6 on your answer sheet, write:","items":[{"q":1,"text":"Caral was built at the same time as the construction of the Egyptian pyramids."},{"q":2,"text":"The absence of pottery at the archaeological dig gave Shady a significant clue to the age of the site."},{"q":3,"text":"The stones used to build Piramide Mayor came from a location far away."},{"q":4,"text":"The huge and complicated structures of Piramide Mayor suggest that its construction required an organised team of builders."},{"q":5,"text":"Archaeological evidence shows that the residents of Caral were highly skilled musicians."},{"q":6,"text":"The remains of housing areas at Caral suggest that there were no class distinctions in residential areas."}]},{"type":"rich_completion","title":"Questions 7–13","instructionsHtml":"Complete the notes below.<br/>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.<br/>Write your answers in boxes 7–13 on your answer sheet.","placeholder":"Type answer...","lines":[{"text":"Caral as a trading centre","isHeading":true},{"text":"Items discovered at Caral but not naturally occurring in the area","isHeading":true},{"text":"the {{Q7}} of a certain plant","isHeading":false},{"text":"{{Q8}} used to make jewellery","isHeading":false},{"text":"the remains of certain food such as {{Q9}}","isHeading":false},{"text":"Clues to farming around Caral","isHeading":true},{"text":"{{Q10}} still in existence today indicate water diverted from rivers","isHeading":false},{"text":"no evidence that {{Q11}} was grown","isHeading":false},{"text":"Evidence of relationship with fishing communities","isHeading":true},{"text":"the excavation findings and fishing nets found on the coast suggest Caral farmers traded {{Q12}}","isHeading":false},{"text":"dried squash may have been used to aid {{Q13}} of fishing nets","isHeading":false}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s7"],"note":"Caral phát triển thịnh vượng cùng thời điểm các kim tự tháp Ai Cập đang được xây dựng."},"2":{"ans":["TRUE"],"sents":["s10","s11"],"note":"Không tìm thấy đồ gốm gợi ý Caral có thể thuộc thời kỳ tiền gốm (pre-ceramic)."},"3":{"ans":["FALSE"],"sents":["s15"],"note":"Đá xây kim tự tháp được lấy từ một mỏ đá gần đó (nearby quarry), không phải ở xa."},"4":{"ans":["TRUE"],"sents":["s18","s21"],"note":"Công trình đòi hỏi hàng nghìn lao động cùng nhiều kiến trúc sư, thợ thủ công và người quản lý."},"5":{"ans":["NOT GIVEN"],"sents":["s22","s23"],"note":"Bài chỉ nói âm nhạc đóng vai trò quan trọng, không đề cập trình độ kỹ năng âm nhạc của cư dân."},"6":{"ans":["FALSE"],"sents":["s25"],"note":"Cách bố trí nhà ở cho thấy rõ sự phân tầng xã hội giữa giới tinh hoa và công nhân."},"7":{"ans":["seeds"],"sents":["s28"],"note":"Hạt (seeds) của cây ca cao không có nguồn gốc bản địa tại Caral."},"8":{"ans":["shells"],"sents":["s28"],"note":"Vòng cổ làm từ vỏ sò/ốc (shells) cũng được đưa từ nơi khác tới."},"9":{"ans":["fish"],"sents":["s33"],"note":"Xương cá (fish) ăn được có nguồn gốc từ bờ biển Thái Bình Dương."},"10":{"ans":["canals"],"sents":["s35"],"note":"Hệ thống kênh đào (canals) dẫn nước sông vẫn còn băng qua thung lũng Supe ngày nay."},"11":{"ans":["maize"],"sents":["s36"],"note":"Không tìm thấy dấu vết của ngô (maize) tại Caral."},"12":{"ans":["cotton"],"sents":["s38","s40"],"note":"Nông dân Caral trồng bông (cotton) để trao đổi với ngư dân."},"13":{"ans":["flotation"],"sents":["s42"],"note":"Bầu khô có thể được dùng làm phao nổi (flotation devices) cho lưới đánh cá."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p04","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

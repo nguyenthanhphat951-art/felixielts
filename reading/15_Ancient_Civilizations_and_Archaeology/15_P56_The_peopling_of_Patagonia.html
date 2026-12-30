@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeconds":1200,"topPill":"File 15 · Practice 56 · Q27–40","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 56 · Questions 27–40 · Đáp án chờ cập nhật","title":"The peopling of Patagonia","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Anthropologists continue to investigate human migration to Patagonia at the southern tip of South America"}]},{"label":"A","sentences":[{"id":"s2","text":"The human settlement of the southern extremity of the Americas has always fascinated pre-historians."},{"id":"s3","text":"Viewed from a global perspective, this was the last major continental land mass to be reached by human beings."},{"id":"s4","text":"The earliest occupation of Patagonia carries obvious implications for understanding when the North and South American continents were peopled, because it gives a baseline that all calculations regrading the rate of dispersion of humans throughout both continents must take into account."}]},{"label":"B","sentences":[{"id":"s5","text":"For many years the human settlement of North and South America has been conceived of as beginning in the far north and travelling progressively southwards to Patagonia."},{"id":"s6","text":"However, fundamental disagreements developed concerning the length of time involved."},{"id":"s7","text":"Some scholars accepted a human presence in the Americas as early as 20,000 years ago, while others proposed that it could date no earlier than 8,000 years ago, and the debate is still with us today."}]},{"label":"C","sentences":[{"id":"s8","text":"The idea of a relatively 'late' settlement of the Americas (around 8,000 years ago) implies that a rapid process of migration took place."},{"id":"s9","text":"Herein lies a second debate which revolves around the question of how migration is to be understood."},{"id":"s10","text":"The 'late' model demands a hypothetical migration conceived of as a single continually advancing wave of settlement."},{"id":"s11","text":"This has always been difficult to take seriously and many scholars now support the idea of an 'early' model that sees the migration as a less ordered migration, and this is surely the most realistic scenario as migrants slowly adapted to the diverse natural habitats they would have met while travelling through the continent."}]},{"label":"D","sentences":[{"id":"s12","text":"Those who argue for an earlier settlement, however, must contend with the lack of unequivocal evidence for archaeological sites older than around 14,000 years."},{"id":"s13","text":"Nevertheless, evidence for human occupation of the centre of South America is now securely dated to around 12,500 years ago at the Monte Verde site, which casts doubt on the 'late' model."},{"id":"s14","text":"The lack of archaeological evidence further south for this time period may be explained by the obstacle to humans on foot posed by the huge glacial streams that were present at that time."}]},{"label":"E","sentences":[{"id":"s15","text":"We can speculate then that the retreat of the Patagonian glaciers around 14,000 years ago allowed the initial human intrusion into a pristine environment, which was similar to that of early post-glacial Europe."},{"id":"s16","text":"Human settlement of the vast horizontal expanse of treeless high country must have been tenuous at best, and the evidence for this occupation remains relatively scant, most of it coming from rock shelters in Argentina and Chile."},{"id":"s17","text":"There is, however, reliable evidence from these sites to confirm the presence of humans by around 11,000 years ago in different habitats and some hints of an even older occupation."},{"id":"s18","text":"However, some other sites where evidence for even earlier human occupation was initially posited, have recently come under fresh scrutiny."},{"id":"s19","text":"This is because anthropologists have come to recognise that bones or other evidence may be deposited in caves by natural agency, in other words by other forces such as floods or predators, and not necessarily by humans."}]},{"label":"F","sentences":[{"id":"s20","text":"We shall turn now to a more detailed discussion of the archaeological evidence found in various parts of Patagonia."},{"id":"s21","text":"At the site located beside Chinchihuapi Creek, excavations have produced convincing evidence of human occupation, including hut foundations and wooden artefacts."},{"id":"s22","text":"They were buried in layers of peat, which has the property of preserving wood remarkably well, and as a result radiocarbon dating* tests have shown these artefacts to date from around 12,500 years ago."},{"id":"s23","text":"One of the most famous Patagonian sites is a cave known as Los Toldos."},{"id":"s24","text":"However, the evidence from this site has recently been called into question, because dispersed flecks of carbon used in the test process were taken unsystematically from many different places in the site."},{"id":"s25","text":"As a result, the association of this material with the artefacts is not at all clear."},{"id":"s26","text":"About 150 kilometres south is the site called El Ceibo, where a similar collection of artefacts to that found at Los Toldos has been discovered from the lowest levels of the dig, but as yet no radiocarbon dates are available and this sort of analysis of the existing evidence is required before the site's value can be confirmed."}]},{"label":"G","sentences":[{"id":"s27","text":"The Arroyo Feo site is located very close to the high plateau."},{"id":"s28","text":"The artefacts from the earliest occupations were found at the same depth and have the same origins as those from Los Toldos, and have been securely dated to around 9,000 years ago."},{"id":"s29","text":"Another site that is mentioned in the debate is at Las Buitreras, where a number of stone flakes associated with bone remains of various animals have been discovered."},{"id":"s30","text":"However, anthropologists now believe that presumed cut marks on the bones are somewhat dubious, and despite detailed testing there is no way of securely relating any of these remains with human occupation."},{"id":"s31","text":"Finally some 50 kilometres to the south is the site at Cueva Fell, which was the first Patagonian site to be systematically studied by modern archaeological methods."},{"id":"s32","text":"However, it is now recognised that the utility of this site must be restricted to its direct vicinity, given changes to the nearby area caused by flooding, and findings cannot be freely extrapolated further afield."}]},{"label":"H","sentences":[{"id":"s33","text":"In conclusion, based on the evidence from a number of reliable sites, it seems probable that human populations reached Patagonia around 11,000 years ago."}]},{"label":"","sentences":[{"id":"s34","text":"*radiocarbon dating: finding out the age of an organic object by examining carbon it contains"}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–31","instructionsHtml":"Choose the correct answer.","items":[{"q":27,"text":"In the first paragraph, what is the writer's main point about migration to Patagonia?","opts":[{"k":"A","t":"It started earlier than previously thought."},{"k":"B","t":"Historians have overlooked its importance."},{"k":"C","t":"It impacts on research into the wider region."},{"k":"D","t":"Researchers have calculated its effects on the environment."}]},{"q":28,"text":"In the second paragraph, what is the writer's purpose?","opts":[{"k":"A","t":"to challenge previous research"},{"k":"B","t":"to propose new areas to investigate"},{"k":"C","t":"to summarise a scholarly debate"},{"k":"D","t":"to suggest reasons for human migration"}]},{"q":29,"text":"The writer refers to the 'late' model in order to","opts":[{"k":"A","t":"compare it with another theory of migration."},{"k":"B","t":"evaluate the success of American migration."},{"k":"C","t":"criticise the speed of research into migration."},{"k":"D","t":"compare migration in different parts of the world."}]},{"q":30,"text":"What is the writer's main point about the 'early' model?","opts":[{"k":"A","t":"Scholars support the idea of fast migrations."},{"k":"B","t":"It is too random to be convincing theory."},{"k":"C","t":"South America was more habitable at an earlier time."},{"k":"D","t":"It is more consistent with the physical conditions of the land."}]},{"q":31,"text":"What does the writer suggest about the Monte Verde site?","opts":[{"k":"A","t":"It is much younger than researchers once estimated."},{"k":"B","t":"It provides supporting evidence for relatively early settlement"},{"k":"C","t":"Archaeologists believe the site is of questionable value."},{"k":"D","t":"Streams exposed the site, making new research possible."}]}]},{"type":"ynng","title":"Questions 32–35","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":32,"text":"The conditions encountered by the first migrants to Patagonia were unique."},{"q":33,"text":"In the high country the first migrants hunted wild animals for food."},{"q":34,"text":"Archaeologists have failed to draw conclusions from the evidence found at rock shelters in Argentina and Chile."},{"q":35,"text":"Archaeological evidence can be moved from place to place in a variety of ways."}]},{"type":"rich_completion","title":"Questions 36–40","instructionsHtml":"Complete the summary using the list of words, A-J, below.","placeholder":"Type answer...","lines":[{"text":"A fixed date B random collection C similar properties D good condition E scientific valuation F huge quantities G new samples H reliable connection","isHeading":false},{"text":"I skilled preservation J immediate surroundings","isHeading":true},{"text":"The archaeological evidence from Patagonia","isHeading":true},{"text":"Building remains and other evidence have been found in {{Q36}} at the Chinchihuapi Creek site, and because of this it has been possible to date them to around 12,500 years ago. However, the {{Q37}} of the sample taken from Los Toldos means that this site is of doubtful value. EI Ceibo is a more promising dig, where the examination of artefacts would be beneficial in order to confirm the usefulness of discoveries there. The remains found at the Arroyo Feo site show {{Q38}} and date from around 9,000 years ago. Unfortunately, no {{Q39}} can be made between the samples taken from Las Buitreras and human presence. The findings of the work carried out at Cueva Fell cannot provide useful information beyond the {{Q40}} In conclusion, though the evidence is mixed, it is believed that human population of Patagonia began about 11,000 years ago.","isHeading":false}]}],"answerKey":{"27":{"ans":["C"],"sents":["s4"],"note":"Tạo mốc chuẩn cho mọi nghiên cứu tốc độ di cư khắp hai châu Mỹ."},"28":{"ans":["C"],"sents":["s6","s7"],"note":"Tóm tắt cuộc tranh luận học thuật giữa 20.000 và 8.000 năm."},"29":{"ans":["A"],"sents":["s8","s11"],"note":"Nêu mô hình muộn để đối chiếu với mô hình sớm."},"30":{"ans":["D"],"sents":["s11"],"note":"Mô hình sớm thực tế hơn vì hợp với sự thích nghi địa hình tự nhiên."},"31":{"ans":["B"],"sents":["s13"],"note":"Monte Verde có niên đại 12.500 năm, ủng hộ giả thuyết định cư sớm."},"32":{"ans":["NO"],"sents":["s15"],"note":"Môi trường tương tự châu Âu hậu băng hà, không phải duy nhất."},"33":{"ans":["NOT GIVEN"],"sents":["s16","s19"],"note":"Bài không nói di dân săn bắt động vật hoang dã ở vùng cao."},"34":{"ans":["NO"],"sents":["s17"],"note":"Có bằng chứng đáng tin xác nhận con người xuất hiện cách đây 11.000 năm."},"35":{"ans":["YES"],"sents":["s19"],"note":"Lũ lụt hoặc thú săn mồi có thể đưa xương và di vật vào hang."},"36":{"ans":["D"],"sents":["s22"],"note":"Than bùn giúp gỗ được bảo quản trong tình trạng tốt (good condition)."},"37":{"ans":["B"],"sents":["s24"],"note":"Mẫu carbon ở Los Toldos bị lấy ngẫu nhiên thiếu hệ thống (random collection)."},"38":{"ans":["C"],"sents":["s28"],"note":"Hiện vật ở Arroyo Feo có đặc điểm tương đồng (similar properties) với Los Toldos."},"39":{"ans":["H"],"sents":["s30"],"note":"Không thể tạo mối liên hệ đáng tin (reliable connection) với con người."},"40":{"ans":["J"],"sents":["s32"],"note":"Kết quả chỉ giới hạn trong vùng phụ cận trực tiếp (immediate surroundings)."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":false,"timerSeconds":1200,"topPill":"File 15 · Practice 56 · Q27–40","kicker":"15. Ancient Civilizations & Archaeology (Văn minh cổ đại & Khảo cổ học) · Practice 56 · Questions 27–40","title":"The peopling of Patagonia","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Anthropologists continue to investigate human migration to Patagonia at the southern tip of South America"}]},{"label":"A","sentences":[{"id":"s2","text":"The human settlement of the southern extremity of the Americas has always fascinated pre-historians."},{"id":"s3","text":"Viewed from a global perspective, this was the last major continental land mass to be reached by human beings."},{"id":"s4","text":"The earliest occupation of Patagonia carries obvious implications for understanding when the North and South American continents were peopled, because it gives a baseline that all calculations regrading the rate of dispersion of humans throughout both continents must take into account."}]},{"label":"B","sentences":[{"id":"s5","text":"For many years the human settlement of North and South America has been conceived of as beginning in the far north and travelling progressively southwards to Patagonia."},{"id":"s6","text":"However, fundamental disagreements developed concerning the length of time involved."},{"id":"s7","text":"Some scholars accepted a human presence in the Americas as early as 20,000 years ago, while others proposed that it could date no earlier than 8,000 years ago, and the debate is still with us today."}]},{"label":"C","sentences":[{"id":"s8","text":"The idea of a relatively 'late' settlement of the Americas (around 8,000 years ago) implies that a rapid process of migration took place."},{"id":"s9","text":"Herein lies a second debate which revolves around the question of how migration is to be understood."},{"id":"s10","text":"The 'late' model demands a hypothetical migration conceived of as a single continually advancing wave of settlement."},{"id":"s11","text":"This has always been difficult to take seriously and many scholars now support the idea of an 'early' model that sees the migration as a less ordered migration, and this is surely the most realistic scenario as migrants slowly adapted to the diverse natural habitats they would have met while travelling through the continent."}]},{"label":"D","sentences":[{"id":"s12","text":"Those who argue for an earlier settlement, however, must contend with the lack of unequivocal evidence for archaeological sites older than around 14,000 years."},{"id":"s13","text":"Nevertheless, evidence for human occupation of the centre of South America is now securely dated to around 12,500 years ago at the Monte Verde site, which casts doubt on the 'late' model."},{"id":"s14","text":"The lack of archaeological evidence further south for this time period may be explained by the obstacle to humans on foot posed by the huge glacial streams that were present at that time."}]},{"label":"E","sentences":[{"id":"s15","text":"We can speculate then that the retreat of the Patagonian glaciers around 14,000 years ago allowed the initial human intrusion into a pristine environment, which was similar to that of early post-glacial Europe."},{"id":"s16","text":"Human settlement of the vast horizontal expanse of treeless high country must have been tenuous at best, and the evidence for this occupation remains relatively scant, most of it coming from rock shelters in Argentina and Chile."},{"id":"s17","text":"There is, however, reliable evidence from these sites to confirm the presence of humans by around 11,000 years ago in different habitats and some hints of an even older occupation."},{"id":"s18","text":"However, some other sites where evidence for even earlier human occupation was initially posited, have recently come under fresh scrutiny."},{"id":"s19","text":"This is because anthropologists have come to recognise that bones or other evidence may be deposited in caves by natural agency, in other words by other forces such as floods or predators, and not necessarily by humans."}]},{"label":"F","sentences":[{"id":"s20","text":"We shall turn now to a more detailed discussion of the archaeological evidence found in various parts of Patagonia."},{"id":"s21","text":"At the site located beside Chinchihuapi Creek, excavations have produced convincing evidence of human occupation, including hut foundations and wooden artefacts."},{"id":"s22","text":"They were buried in layers of peat, which has the property of preserving wood remarkably well, and as a result radiocarbon dating* tests have shown these artefacts to date from around 12,500 years ago."},{"id":"s23","text":"One of the most famous Patagonian sites is a cave known as Los Toldos."},{"id":"s24","text":"However, the evidence from this site has recently been called into question, because dispersed flecks of carbon used in the test process were taken unsystematically from many different places in the site."},{"id":"s25","text":"As a result, the association of this material with the artefacts is not at all clear."},{"id":"s26","text":"About 150 kilometres south is the site called El Ceibo, where a similar collection of artefacts to that found at Los Toldos has been discovered from the lowest levels of the dig, but as yet no radiocarbon dates are available and this sort of analysis of the existing evidence is required before the site's value can be confirmed."}]},{"label":"G","sentences":[{"id":"s27","text":"The Arroyo Feo site is located very close to the high plateau."},{"id":"s28","text":"The artefacts from the earliest occupations were found at the same depth and have the same origins as those from Los Toldos, and have been securely dated to around 9,000 years ago."},{"id":"s29","text":"Another site that is mentioned in the debate is at Las Buitreras, where a number of stone flakes associated with bone remains of various animals have been discovered."},{"id":"s30","text":"However, anthropologists now believe that presumed cut marks on the bones are somewhat dubious, and despite detailed testing there is no way of securely relating any of these remains with human occupation."},{"id":"s31","text":"Finally some 50 kilometres to the south is the site at Cueva Fell, which was the first Patagonian site to be systematically studied by modern archaeological methods."},{"id":"s32","text":"However, it is now recognised that the utility of this site must be restricted to its direct vicinity, given changes to the nearby area caused by flooding, and findings cannot be freely extrapolated further afield."}]},{"label":"H","sentences":[{"id":"s33","text":"In conclusion, based on the evidence from a number of reliable sites, it seems probable that human populations reached Patagonia around 11,000 years ago."}]},{"label":"","sentences":[{"id":"s34","text":"*radiocarbon dating: finding out the age of an organic object by examining carbon it contains"}]}],"questionNumbers":[27,28,29,30,31,32,33,34,35,36,37,38,39,40],"questionGroups":[{"type":"mcq","title":"Questions 27–31","instructionsHtml":"Choose the correct answer.","items":[{"q":27,"text":"In the first paragraph, what is the writer's main point about migration to Patagonia?","opts":[{"k":"A","t":"It started earlier than previously thought."},{"k":"B","t":"Historians have overlooked its importance."},{"k":"C","t":"It impacts on research into the wider region."},{"k":"D","t":"Researchers have calculated its effects on the environment."}]},{"q":28,"text":"In the second paragraph, what is the writer's purpose?","opts":[{"k":"A","t":"to challenge previous research"},{"k":"B","t":"to propose new areas to investigate"},{"k":"C","t":"to summarise a scholarly debate"},{"k":"D","t":"to suggest reasons for human migration"}]},{"q":29,"text":"The writer refers to the 'late' model in order to","opts":[{"k":"A","t":"compare it with another theory of migration."},{"k":"B","t":"evaluate the success of American migration."},{"k":"C","t":"criticise the speed of research into migration."},{"k":"D","t":"compare migration in different parts of the world."}]},{"q":30,"text":"What is the writer's main point about the 'early' model?","opts":[{"k":"A","t":"Scholars support the idea of fast migrations."},{"k":"B","t":"It is too random to be convincing theory."},{"k":"C","t":"South America was more habitable at an earlier time."},{"k":"D","t":"It is more consistent with the physical conditions of the land."}]},{"q":31,"text":"What does the writer suggest about the Monte Verde site?","opts":[{"k":"A","t":"It is much younger than researchers once estimated."},{"k":"B","t":"It provides supporting evidence for relatively early settlement"},{"k":"C","t":"Archaeologists believe the site is of questionable value."},{"k":"D","t":"Streams exposed the site, making new research possible."}]}]},{"type":"ynng","title":"Questions 32–35","instructionsHtml":"Choose <strong>YES</strong> if the statement agrees with the claims of the writer, choose <strong>NO</strong> if the statement contradicts the claims of the writer, or <strong>NOT GIVEN</strong> if it is impossible to say what the writer thinks about this.","items":[{"q":32,"text":"The conditions encountered by the first migrants to Patagonia were unique."},{"q":33,"text":"In the high country the first migrants hunted wild animals for food."},{"q":34,"text":"Archaeologists have failed to draw conclusions from the evidence found at rock shelters in Argentina and Chile."},{"q":35,"text":"Archaeological evidence can be moved from place to place in a variety of ways."}]},{"type":"rich_completion","title":"Questions 36–40","instructionsHtml":"Complete the summary using the list of words, A-J, below.","placeholder":"Type answer...","lines":[{"text":"A fixed date B random collection C similar properties D good condition E scientific valuation F huge quantities G new samples H reliable connection","isHeading":false},{"text":"I skilled preservation J immediate surroundings","isHeading":true},{"text":"The archaeological evidence from Patagonia","isHeading":true},{"text":"Building remains and other evidence have been found in {{Q36}} at the Chinchihuapi Creek site, and because of this it has been possible to date them to around 12,500 years ago. However, the {{Q37}} of the sample taken from Los Toldos means that this site is of doubtful value. EI Ceibo is a more promising dig, where the examination of artefacts would be beneficial in order to confirm the usefulness of discoveries there. The remains found at the Arroyo Feo site show {{Q38}} and date from around 9,000 years ago. Unfortunately, no {{Q39}} can be made between the samples taken from Las Buitreras and human presence. The findings of the work carried out at Cueva Fell cannot provide useful information beyond the {{Q40}} In conclusion, though the evidence is mixed, it is believed that human population of Patagonia began about 11,000 years ago.","isHeading":false}]}],"answerKey":{"27":{"ans":["C"],"sents":["s4"],"note":"Tạo mốc chuẩn cho mọi nghiên cứu tốc độ di cư khắp hai châu Mỹ."},"28":{"ans":["C"],"sents":["s6","s7"],"note":"Tóm tắt cuộc tranh luận học thuật giữa 20.000 và 8.000 năm."},"29":{"ans":["A"],"sents":["s8","s11"],"note":"Nêu mô hình muộn để đối chiếu với mô hình sớm."},"30":{"ans":["D"],"sents":["s11"],"note":"Mô hình sớm thực tế hơn vì hợp với sự thích nghi địa hình tự nhiên."},"31":{"ans":["B"],"sents":["s13"],"note":"Monte Verde có niên đại 12.500 năm, ủng hộ giả thuyết định cư sớm."},"32":{"ans":["NO"],"sents":["s15"],"note":"Môi trường tương tự châu Âu hậu băng hà, không phải duy nhất."},"33":{"ans":["NOT GIVEN"],"sents":["s16","s19"],"note":"Bài không nói di dân săn bắt động vật hoang dã ở vùng cao."},"34":{"ans":["NO"],"sents":["s17"],"note":"Có bằng chứng đáng tin xác nhận con người xuất hiện cách đây 11.000 năm."},"35":{"ans":["YES"],"sents":["s19"],"note":"Lũ lụt hoặc thú săn mồi có thể đưa xương và di vật vào hang."},"36":{"ans":["D"],"sents":["s22"],"note":"Than bùn giúp gỗ được bảo quản trong tình trạng tốt (good condition)."},"37":{"ans":["B"],"sents":["s24"],"note":"Mẫu carbon ở Los Toldos bị lấy ngẫu nhiên thiếu hệ thống (random collection)."},"38":{"ans":["C"],"sents":["s28"],"note":"Hiện vật ở Arroyo Feo có đặc điểm tương đồng (similar properties) với Los Toldos."},"39":{"ans":["H"],"sents":["s30"],"note":"Không thể tạo mối liên hệ đáng tin (reliable connection) với con người."},"40":{"ans":["J"],"sents":["s32"],"note":"Kết quả chỉ giới hạn trong vùng phụ cận trực tiếp (immediate surroundings)."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_15_p56","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];

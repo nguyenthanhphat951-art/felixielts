@@ -36,7 +36,7 @@
 
   html, body {
     height: 100%;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow: hidden;
@@ -346,7 +346,7 @@
   }
 
   .passage-title {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 21px;
     font-weight: 700;
     color: #0f172a;
@@ -355,7 +355,7 @@
 
   .passage-quote {
     margin-top: 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-style: italic;
     color: var(--text-muted);
@@ -468,7 +468,7 @@
   }
 
   .para-text {
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: var(--font-size-base);
     line-height: 1.85;
     color: #1e293b;
@@ -485,7 +485,7 @@
     border-radius: 6px;
     background: #1e293b;
     color: #fff;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     font-weight: 800;
     margin-right: 8px;
@@ -514,7 +514,7 @@
     border: 1px dashed #94a3b8;
     border-radius: 7px;
     padding: 7px 10px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13px;
     background: #f8fafc;
     color: var(--text);
@@ -796,7 +796,7 @@
     padding: 4px 9px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     color: #0f172a;
@@ -816,7 +816,7 @@
     padding: 5px 10px;
     border: 1.5px solid #94a3b8;
     border-radius: 6px;
-    font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     font-size: 13.5px;
     font-weight: 600;
     background: #fff;
@@ -1144,7 +1144,7 @@
     <button class="icon-btn" id="summaryToggleBtn" type="button" onclick="toggleSummaries()">📝 Summary</button>
     <button class="icon-btn" id="vocabBtn" type="button" onclick="openVocabModal()">📒 Vocab Notes</button>
     <button class="icon-btn" id="fontBtn" type="button" onclick="cycleFontSize()">Aa</button>
-    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Hoàn thành</button>
+    <button class="submit-btn" id="submitBtn" type="button" onclick="submitTest()">Nộp bài</button>
     <button class="icon-btn" id="resetBtn" type="button" onclick="resetTest()" style="display:none">Làm lại</button>
   </div>
 </header>
@@ -1195,11 +1195,11 @@
       <div class="score-metrics">
         <div class="metric-box">
           <div class="metric-val" id="scoreRaw">0 / 0</div>
-          <div class="metric-lbl">Số câu đã làm</div>
+          <div class="metric-lbl">Số câu đúng</div>
         </div>
         <div class="metric-box">
           <div class="metric-val" id="scorePct">0%</div>
-          <div class="metric-lbl">Tỷ lệ hoàn thành</div>
+          <div class="metric-lbl">Tỷ lệ chính xác</div>
         </div>
       </div>
     </div>
@@ -1243,7 +1243,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeconds":1200,"topPill":"File 30 · Practice 1 · Q1–13","kicker":"30. Society, Law, Ethics & Demographics (Xã hội, Luật pháp, Đạo đức & Nhân khẩu học) · Practice 1 · Questions 1–13 · Đáp án chờ cập nhật","title":"CLASSIFYING SOCIETIES","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Although humans have established many types of societies throughout history, sociologists and anthropologists tend to classify different societies according to the degree to which different groups within a society have unequal access to advantages such as resources, prestige or power, and usually refer to four basic types of societies."},{"id":"s2","text":"From least to most socially complex they are clans, tribes, chiefdoms and states."}]},{"label":"","sentences":[{"id":"s3","text":"Clan"}]},{"label":"","sentences":[{"id":"s4","text":"These are small-scale societies of hunters and gatherers, generally of fewer than 100 people, who move seasonally to exploit wild (undomesticated) food resources."},{"id":"s5","text":"Most surviving hunter-gatherer groups are of this kind, such as the Hadza of Tanzania or the San of southern Africa."},{"id":"s6","text":"Clan members are generally kinsfolk, related by descent or marriage."},{"id":"s7","text":"Clans lack formal leaders, so there are no marked economic differences or disparities in status among their members."}]},{"label":"","sentences":[{"id":"s8","text":"Because clans are composed of mobile groups of hunter-gatherers, their sites consist mainly of seasonally occupied camps, and other smaller and more specialised sites."},{"id":"s9","text":"Among the latter are kill or butchery sites—locations where large mammals are killed and sometimes butchered—and work sites, where tools are made or other specific activities carried out."},{"id":"s10","text":"The base camp of such a group may give evidence of rather insubstantial dwellings or temporary shelters, along with the debris of residential occupation."}]},{"label":"","sentences":[{"id":"s11","text":"Tribe"}]},{"label":"","sentences":[{"id":"s12","text":"These are generally larger than mobile hunter-gatherer groups, but rarely number more than a few thousand, and their diet or subsistence is based largely on cultivated plants and domesticated animals."},{"id":"s13","text":"Typically they are settled farmers, but they may be nomadic with a very different, mobile economy based on the intensive exploitation of livestock."},{"id":"s14","text":"These are generally multi-community societies, with the individual communities integrated into the larger society through kinship ties."},{"id":"s15","text":"Although some tribes have officials and even a “capital” or seat of government, such officials lack the economic base necessary for effective use of power."}]},{"label":"","sentences":[{"id":"s16","text":"The typical settlement pattern for tribes is one of settled agricultural homesteads or villages."},{"id":"s17","text":"Characteristically no one settlement dominates any of the others in the region."},{"id":"s18","text":"Instead, the archaeologist finds evidence for isolated, permanently occupied houses or for permanent villages."},{"id":"s19","text":"Such villages may be made up of a collection of free-standing houses, like those of the first farms of the Danube valley in Europe."},{"id":"s20","text":"Or they may be clusters of buildings grouped together, for example, the pueblos of the American Southwest, and the early farming village or small town of Çatalhöyük in modern Turkey."}]},{"label":"","sentences":[{"id":"s21","text":"Chiefdom"}]},{"label":"","sentences":[{"id":"s22","text":"These operate on the principle of ranking—differences in social status between people."},{"id":"s23","text":"Different lineages (a lineage is a group claiming descent from a common ancestor) are graded on a scale of prestige, and the senior lineage, and hence the society as a whole, is governed by a chief."},{"id":"s24","text":"Prestige and rank are determined by how closely related one is to the chief, and there is no true stratification into classes."},{"id":"s25","text":"The role of the chief is crucial."}]},{"label":"","sentences":[{"id":"s26","text":"Often, there is local specialisation in craft products, and surpluses of these and of foodstuffs are periodically paid as obligation to the chief."},{"id":"s27","text":"He uses these to maintain his retainers, and may use them for redistribution to his subjects."},{"id":"s28","text":"The chiefdom generally has a center of power, often with temples, residences of the chief and his retainers, and craft specialists."},{"id":"s29","text":"Chiefdoms vary greatly in size, but the range is generally between about 5,000 and 20,000 persons."}]},{"label":"","sentences":[{"id":"s30","text":"Early State"}]},{"label":"","sentences":[{"id":"s31","text":"These preserve many of the features of chiefdoms, but the ruler (perhaps a king or sometimes a queen) has explicit authority to establish laws and also to enforce them by the use of a standing army."},{"id":"s32","text":"Society no longer depends totally upon kin relationships: it is now stratified into different classes."},{"id":"s33","text":"Agricultural workers and the poorer urban dwellers form the lowest classes, with the craft specialists above, and the priests and kinsfolk of the ruler higher still."},{"id":"s34","text":"The functions of the ruler are often separated from those of the priest: palace is distinguished from temple."},{"id":"s35","text":"The society is viewed as a territory owned by the ruling lineage and populated by tenants who have an obligation to pay taxes."},{"id":"s36","text":"The central capital houses a bureaucratic administration of officials; one of their principal purposes is to collect revenue (often in the form of taxes and tolls) and distribute it to government, army and craft specialists."},{"id":"s37","text":"Many early states developed complex redistribution systems to support these essential services."}]},{"label":"","sentences":[{"id":"s38","text":"This rather simple social typology, set out by Elman Service and elaborated by William Sanders and Joseph Marino, can be criticised, and it should not be used unthinkingly."},{"id":"s39","text":"Nevertheless, if we are seeking to talk about early societies, we must use words and hence concepts to do so."},{"id":"s40","text":"Service’s categories provide a good framework to help organise our thoughts."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–7 on your answer sheet, write:","items":[{"q":1,"text":"There’s little economic difference between members of a clan."},{"q":2,"text":"The farmers of a tribe grow a wide range of plants."},{"q":3,"text":"One settlement is more important than any other settlements in a tribe."},{"q":4,"text":"A member’s status in a chiefdom is determined by how much land he owns."},{"q":5,"text":"There are people who craft goods in chiefdoms."},{"q":6,"text":"The king keeps the order of a state by using an army."},{"q":7,"text":"Bureaucratic officers receive higher salaries than other members."}]},{"type":"short_answer","title":"Questions 8–13","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 8–13 on your answer sheet.","placeholder":"Type answer...","items":[{"q":8,"text":"What are made at the clan work sites?"},{"q":9,"text":"What is the other way of life for tribes besides settled farming?"},{"q":10,"text":"How are Çatalhöyük’s housing units arranged?"},{"q":11,"text":"What does a chief give to his subjects as rewards besides crafted goods?"},{"q":12,"text":"What is the largest possible population of a chiefdom?"},{"q":13,"text":"Which group of people is at the bottom of an early state but higher than the farmers?"}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s7"],"note":"Trong thị tộc không có sự khác biệt kinh tế rõ rệt hay chênh lệch địa vị."},"2":{"ans":["NOT GIVEN"],"sents":["s12"],"note":"Bài chỉ nói dựa vào cây trồng và vật nuôi chứ không nói trồng đa dạng nhiều loại cây."},"3":{"ans":["FALSE"],"sents":["s17"],"note":"Đặc trưng của bộ lạc là không có khu định cư nào thống trị các khu khác."},"4":{"ans":["FALSE"],"sents":["s24"],"note":"Địa vị trong tù trưởng quốc được quyết định bởi mức độ gần gũi họ hàng với tù trưởng."},"5":{"ans":["TRUE"],"sents":["s26","s28"],"note":"Các tù trưởng quốc có những người chuyên chế tác sản phẩm thủ công."},"6":{"ans":["TRUE"],"sents":["s31"],"note":"Người cai trị có quyền lập luật và thực thi bằng quân đội thường trực."},"7":{"ans":["NOT GIVEN"],"sents":["s36"],"note":"Bài không đề cập việc quan chức hành chính nhận lương cao hơn các thành viên khác."},"8":{"ans":["tools"],"sents":["s9"],"note":"Các công cụ được chế tạo tại địa điểm làm việc của thị tộc."},"9":{"ans":["nomadic","nomadic economy"],"sents":["s13"],"note":"Ngoài làm nông định cư, bộ lạc còn có thể sống du mục dựa vào chăn nuôi."},"10":{"ans":["grouped together"],"sents":["s20"],"note":"Các ngôi nhà ở Çatalhöyük được sắp xếp cụm lại với nhau."},"11":{"ans":["foodstuffs"],"sents":["s26","s27"],"note":"Tù trưởng nhận đồ thủ công và lương thực dư thừa để phân phối lại cho thần dân."},"12":{"ans":["20,000","20,000 persons"],"sents":["s29"],"note":"Quy mô của một tù trưởng quốc thường dao động từ 5.000 đến 20.000 người."},"13":{"ans":["craft specialists"],"sents":["s33"],"note":"Đứng ngay trên nông dân và dân nghèo thành thị là tầng lớp thợ thủ công chuyên nghiệp."}}};
+window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":false,"timerSeconds":1200,"topPill":"File 30 · Practice 1 · Q1–13","kicker":"30. Society, Law, Ethics & Demographics (Xã hội, Luật pháp, Đạo đức & Nhân khẩu học) · Practice 1 · Questions 1–13","title":"CLASSIFYING SOCIETIES","note":"","paragraphs":[{"label":"","sentences":[{"id":"s1","text":"Although humans have established many types of societies throughout history, sociologists and anthropologists tend to classify different societies according to the degree to which different groups within a society have unequal access to advantages such as resources, prestige or power, and usually refer to four basic types of societies."},{"id":"s2","text":"From least to most socially complex they are clans, tribes, chiefdoms and states."}]},{"label":"","sentences":[{"id":"s3","text":"Clan"}]},{"label":"","sentences":[{"id":"s4","text":"These are small-scale societies of hunters and gatherers, generally of fewer than 100 people, who move seasonally to exploit wild (undomesticated) food resources."},{"id":"s5","text":"Most surviving hunter-gatherer groups are of this kind, such as the Hadza of Tanzania or the San of southern Africa."},{"id":"s6","text":"Clan members are generally kinsfolk, related by descent or marriage."},{"id":"s7","text":"Clans lack formal leaders, so there are no marked economic differences or disparities in status among their members."}]},{"label":"","sentences":[{"id":"s8","text":"Because clans are composed of mobile groups of hunter-gatherers, their sites consist mainly of seasonally occupied camps, and other smaller and more specialised sites."},{"id":"s9","text":"Among the latter are kill or butchery sites—locations where large mammals are killed and sometimes butchered—and work sites, where tools are made or other specific activities carried out."},{"id":"s10","text":"The base camp of such a group may give evidence of rather insubstantial dwellings or temporary shelters, along with the debris of residential occupation."}]},{"label":"","sentences":[{"id":"s11","text":"Tribe"}]},{"label":"","sentences":[{"id":"s12","text":"These are generally larger than mobile hunter-gatherer groups, but rarely number more than a few thousand, and their diet or subsistence is based largely on cultivated plants and domesticated animals."},{"id":"s13","text":"Typically they are settled farmers, but they may be nomadic with a very different, mobile economy based on the intensive exploitation of livestock."},{"id":"s14","text":"These are generally multi-community societies, with the individual communities integrated into the larger society through kinship ties."},{"id":"s15","text":"Although some tribes have officials and even a “capital” or seat of government, such officials lack the economic base necessary for effective use of power."}]},{"label":"","sentences":[{"id":"s16","text":"The typical settlement pattern for tribes is one of settled agricultural homesteads or villages."},{"id":"s17","text":"Characteristically no one settlement dominates any of the others in the region."},{"id":"s18","text":"Instead, the archaeologist finds evidence for isolated, permanently occupied houses or for permanent villages."},{"id":"s19","text":"Such villages may be made up of a collection of free-standing houses, like those of the first farms of the Danube valley in Europe."},{"id":"s20","text":"Or they may be clusters of buildings grouped together, for example, the pueblos of the American Southwest, and the early farming village or small town of Çatalhöyük in modern Turkey."}]},{"label":"","sentences":[{"id":"s21","text":"Chiefdom"}]},{"label":"","sentences":[{"id":"s22","text":"These operate on the principle of ranking—differences in social status between people."},{"id":"s23","text":"Different lineages (a lineage is a group claiming descent from a common ancestor) are graded on a scale of prestige, and the senior lineage, and hence the society as a whole, is governed by a chief."},{"id":"s24","text":"Prestige and rank are determined by how closely related one is to the chief, and there is no true stratification into classes."},{"id":"s25","text":"The role of the chief is crucial."}]},{"label":"","sentences":[{"id":"s26","text":"Often, there is local specialisation in craft products, and surpluses of these and of foodstuffs are periodically paid as obligation to the chief."},{"id":"s27","text":"He uses these to maintain his retainers, and may use them for redistribution to his subjects."},{"id":"s28","text":"The chiefdom generally has a center of power, often with temples, residences of the chief and his retainers, and craft specialists."},{"id":"s29","text":"Chiefdoms vary greatly in size, but the range is generally between about 5,000 and 20,000 persons."}]},{"label":"","sentences":[{"id":"s30","text":"Early State"}]},{"label":"","sentences":[{"id":"s31","text":"These preserve many of the features of chiefdoms, but the ruler (perhaps a king or sometimes a queen) has explicit authority to establish laws and also to enforce them by the use of a standing army."},{"id":"s32","text":"Society no longer depends totally upon kin relationships: it is now stratified into different classes."},{"id":"s33","text":"Agricultural workers and the poorer urban dwellers form the lowest classes, with the craft specialists above, and the priests and kinsfolk of the ruler higher still."},{"id":"s34","text":"The functions of the ruler are often separated from those of the priest: palace is distinguished from temple."},{"id":"s35","text":"The society is viewed as a territory owned by the ruling lineage and populated by tenants who have an obligation to pay taxes."},{"id":"s36","text":"The central capital houses a bureaucratic administration of officials; one of their principal purposes is to collect revenue (often in the form of taxes and tolls) and distribute it to government, army and craft specialists."},{"id":"s37","text":"Many early states developed complex redistribution systems to support these essential services."}]},{"label":"","sentences":[{"id":"s38","text":"This rather simple social typology, set out by Elman Service and elaborated by William Sanders and Joseph Marino, can be criticised, and it should not be used unthinkingly."},{"id":"s39","text":"Nevertheless, if we are seeking to talk about early societies, we must use words and hence concepts to do so."},{"id":"s40","text":"Service’s categories provide a good framework to help organise our thoughts."}]}],"questionNumbers":[1,2,3,4,5,6,7,8,9,10,11,12,13],"questionGroups":[{"type":"tfng","title":"Questions 1–7","instructionsHtml":"Do the following statements agree with the information given in Reading Passage 1?<br/>In boxes 1–7 on your answer sheet, write:","items":[{"q":1,"text":"There’s little economic difference between members of a clan."},{"q":2,"text":"The farmers of a tribe grow a wide range of plants."},{"q":3,"text":"One settlement is more important than any other settlements in a tribe."},{"q":4,"text":"A member’s status in a chiefdom is determined by how much land he owns."},{"q":5,"text":"There are people who craft goods in chiefdoms."},{"q":6,"text":"The king keeps the order of a state by using an army."},{"q":7,"text":"Bureaucratic officers receive higher salaries than other members."}]},{"type":"short_answer","title":"Questions 8–13","instructionsHtml":"Answer the questions below.<br/>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br/>Write your answers in boxes 8–13 on your answer sheet.","placeholder":"Type answer...","items":[{"q":8,"text":"What are made at the clan work sites?"},{"q":9,"text":"What is the other way of life for tribes besides settled farming?"},{"q":10,"text":"How are Çatalhöyük’s housing units arranged?"},{"q":11,"text":"What does a chief give to his subjects as rewards besides crafted goods?"},{"q":12,"text":"What is the largest possible population of a chiefdom?"},{"q":13,"text":"Which group of people is at the bottom of an early state but higher than the farmers?"}]}],"answerKey":{"1":{"ans":["TRUE"],"sents":["s7"],"note":"Trong thị tộc không có sự khác biệt kinh tế rõ rệt hay chênh lệch địa vị."},"2":{"ans":["NOT GIVEN"],"sents":["s12"],"note":"Bài chỉ nói dựa vào cây trồng và vật nuôi chứ không nói trồng đa dạng nhiều loại cây."},"3":{"ans":["FALSE"],"sents":["s17"],"note":"Đặc trưng của bộ lạc là không có khu định cư nào thống trị các khu khác."},"4":{"ans":["FALSE"],"sents":["s24"],"note":"Địa vị trong tù trưởng quốc được quyết định bởi mức độ gần gũi họ hàng với tù trưởng."},"5":{"ans":["TRUE"],"sents":["s26","s28"],"note":"Các tù trưởng quốc có những người chuyên chế tác sản phẩm thủ công."},"6":{"ans":["TRUE"],"sents":["s31"],"note":"Người cai trị có quyền lập luật và thực thi bằng quân đội thường trực."},"7":{"ans":["NOT GIVEN"],"sents":["s36"],"note":"Bài không đề cập việc quan chức hành chính nhận lương cao hơn các thành viên khác."},"8":{"ans":["tools"],"sents":["s9"],"note":"Các công cụ được chế tạo tại địa điểm làm việc của thị tộc."},"9":{"ans":["nomadic","nomadic economy"],"sents":["s13"],"note":"Ngoài làm nông định cư, bộ lạc còn có thể sống du mục dựa vào chăn nuôi."},"10":{"ans":["grouped together"],"sents":["s20"],"note":"Các ngôi nhà ở Çatalhöyük được sắp xếp cụm lại với nhau."},"11":{"ans":["foodstuffs"],"sents":["s26","s27"],"note":"Tù trưởng nhận đồ thủ công và lương thực dư thừa để phân phối lại cho thần dân."},"12":{"ans":["20,000","20,000 persons"],"sents":["s29"],"note":"Quy mô của một tù trưởng quốc thường dao động từ 5.000 đến 20.000 người."},"13":{"ans":["craft specialists"],"sents":["s33"],"note":"Đứng ngay trên nông dân và dân nghèo thành thị là tầng lớp thợ thủ công chuyên nghiệp."}}};
 </script>
 <script>
 (function() {
@@ -1790,7 +1790,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
         flagged: state.flagged,
         summaries: state.summaries,
         vocabRows: state.vocabRows,
-        secondsLeft: state.secondsLeft
+        secondsLeft: state.secondsLeft,
+        graded: !!state.graded
       }));
     } catch (e) {}
   }
@@ -1804,7 +1805,8 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
       if (parsed.flagged) state.flagged = parsed.flagged;
       if (parsed.summaries) state.summaries = parsed.summaries;
       if (parsed.vocabRows && parsed.vocabRows.length) state.vocabRows = parsed.vocabRows;
-      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft > 0) state.secondsLeft = parsed.secondsLeft;
+      if (typeof parsed.secondsLeft === "number" && parsed.secondsLeft >= 0) state.secondsLeft = parsed.secondsLeft;
+      if (parsed.graded) state.graded = true;
     } catch (e) {}
   }
 
@@ -1852,9 +1854,17 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
 
   function renderBlankControl(qNum, placeholder, wordBank) {
     var cur = state.answers[qNum] || "";
-    if (wordBank && wordBank.length) {
+    var akObj = (DATA.answerKey && (DATA.answerKey[String(qNum)] || DATA.answerKey[qNum])) || {};
+    var isMultiLetKey = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]\s*[,&]\s*[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
+    if (wordBank && wordBank.length && !isMultiLetKey) {
+      var expectsSingleLetter = Array.isArray(akObj.ans) && akObj.ans.length > 0 && /^[A-Z]$/i.test(String(akObj.ans[0] || "").trim());
       var opts = '<option value="">-- Select --</option>' + wordBank.map(function(w) {
-        return '<option value="' + escHtml(w) + '"' + (cur === w ? " selected" : "") + ">" + escHtml(w) + "</option>";
+        var val = String(w);
+        var lm = val.trim().match(/^([A-Z])\s*(?:[—–\-.:]|\s+)\s*(.+)$/i);
+        if (lm) {
+          val = expectsSingleLetter ? lm[1].toUpperCase() : lm[2].trim();
+        }
+        return '<option value="' + escHtml(val) + '"' + (normalizeAns(cur) === normalizeAns(val) ? " selected" : "") + ">" + escHtml(w) + "</option>";
       }).join("");
       return '<span class="blank-wrap" id="q-anchor-' + qNum + '"><span class="blank-num">' + qNum + '</span><select class="blank-select" id="select-q' + qNum + '" data-q="' + qNum + '">' + opts + "</select></span>";
     }
@@ -1923,9 +1933,11 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
           return '<label class="mcq-label' + (isSel ? " selected" : "") + '"><input type="checkbox" class="multi-cb" data-qnums="' + qList.join(",") + '" data-max="' + maxPick + '" value="' + escHtml(o.k) + '"' + (isSel ? " checked" : "") + ' /><span><strong>' + escHtml(o.k) + "</strong> " + escHtml(o.t) + "</span></label>";
         }).join("");
         var badgeRange = qList.length > 1 ? (qList[0] + "–" + qList[qList.length - 1]) : String(qList[0] || "");
+        var extraAnchors = qList.slice(1).map(function(qn) { return '<span class="q-multi-anchor" id="q-anchor-' + qn + '"></span>'; }).join("");
         var fbHtml = qList.map(function(qn) { return '<div class="q-feedback" id="fb-q' + qn + '"></div>'; }).join("");
         html +=
           '<div class="q-item" id="q-anchor-' + (qList[0] || "") + '">' +
+            extraAnchors +
             '<div class="q-head">' +
               '<div class="q-stem"><span class="q-num-badge">' + escHtml(badgeRange) + "</span>" + escHtml(grp.stem || ("Choose " + maxPick + " letters")) + "</div>" +
               '<button type="button" class="flag-btn' + (state.flagged[qList[0]] ? " flagged" : "") + '" data-flag="' + (qList[0] || "") + '">⚑</button>' +
@@ -2063,7 +2075,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
           }
           var rendered = escHtml(raw).replace(/\{\{Q(\d+)\}\}/g, function(_, qStr) {
             var qn = parseInt(qStr, 10);
-            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || null) +
+            return renderBlankControl(qn, grp.placeholder || "Answer...", grp.selectOptions || grp.wordBank || null) +
               ' <span class="inline-fb" id="fb-q' + qn + '"></span>';
           });
           html += '<p style="margin-bottom:8px;line-height:1.95">' + rendered + "</p>";
@@ -2172,71 +2184,14 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
   }
 
   function normalizeAns(s) {
-    return (s || "").trim().toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ");
+    return (s || "").trim().toLowerCase()
+      .replace(/[’‘]/g, "'")
+      .replace(/[“”]/g, '"')
+      .replace(/[–—]/g, "-")
+      .replace(/\s+/g, " ");
   }
 
-  function copyPracticeAnswers() {
-    var lines = [DATA.title + " (" + DATA.topPill + ")"];
-    Q_NUMS.forEach(function(q) {
-      var v = (state.answers[q] || "").trim() || "(chưa điền)";
-      lines.push("Q" + q + ": " + v);
-    });
-    var text = lines.join("\n");
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("Đã sao chép toàn bộ câu trả lời!");
-      });
-    } else {
-      window.prompt("Sao chép câu trả lời:", text);
-    }
-  }
-
-  function submitTest() {
-    if (DATA.practiceMode) {
-      state.graded = true;
-      state.timerRunning = false;
-      byId("timerToggleBtn").textContent = "Resume";
-      document.body.classList.add("graded");
-      byId("submitBtn").style.display = "none";
-      byId("resetBtn").style.display = "inline-block";
-      if (byId("copyAnsBtn")) byId("copyAnsBtn").style.display = "inline-block";
-
-      var answeredCount = 0;
-      var keyMap = DATA.answerKey || {};
-      Q_NUMS.forEach(function(q) {
-        var userRaw = (state.answers[q] || "").trim();
-        var hasAns = userRaw.length > 0;
-        if (hasAns) answeredCount++;
-        var dot = byId("dot-q" + q);
-        if (dot) {
-          dot.classList.remove("dot-ok", "dot-err");
-          if (hasAns) dot.classList.add("answered");
-        }
-        var fb = byId("fb-q" + q);
-        if (fb) {
-          var key = keyMap[String(q)] || keyMap[q] || {};
-          var sentAttr = (key.sents || []).join(",");
-          var isInline = fb.classList.contains("inline-fb");
-          fb.classList.remove("fb-ok", "fb-err");
-          fb.classList.add("fb-ok");
-          var locHtml = sentAttr ? (' <button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Gợi ý vị trí</button>') : "";
-          if (isInline) {
-            fb.innerHTML = (hasAns ? ("Đã điền: " + escHtml(userRaw)) : "Chưa điền") + " · Chờ đáp án" + locHtml;
-          } else {
-            fb.innerHTML =
-              "<span>" + (hasAns ? ("Đã ghi nhận: <strong>" + escHtml(userRaw) + "</strong>") : "Chưa trả lời") +
-              " · <em>Chế độ luyện đọc tự do (đáp án chuẩn đang chờ cập nhật)</em></span>" + locHtml;
-          }
-        }
-      });
-      var pct = TOTAL_Q > 0 ? Math.round((answeredCount / TOTAL_Q) * 100) : 0;
-      byId("scoreRaw").textContent = answeredCount + " / " + TOTAL_Q;
-      byId("scorePct").textContent = pct + "%";
-      byId("rightPane").scrollTop = 0;
-      showToast("Đã lưu bài luyện tập: " + answeredCount + "/" + TOTAL_Q + " câu (" + pct + "%) — Đáp án đang chờ cập nhật");
-      return;
-    }
-
+  function submitTest(silent) {
     state.graded = true;
     state.timerRunning = false;
     byId("timerToggleBtn").textContent = "Resume";
@@ -2246,38 +2201,69 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
 
     var correctCount = 0;
     var keyMap = DATA.answerKey || {};
-    var multiGroupExpected = {};
-    var multiGroupUser = {};
-    (DATA.questionGroups || []).forEach(function(g) {
+    var multiGroupInfo = {};
+    var multiCardStates = {};
+    var groupTypeByQ = {};
+
+    (DATA.questionGroups || []).forEach(function(g, gi) {
       if (g.type === "mcq_multi" && g.qNums && g.qNums.length) {
-        var exp = [];
+        var expSet = [];
         var usr = [];
         g.qNums.forEach(function(qn) {
+          groupTypeByQ[qn] = "mcq_multi";
           var k = keyMap[String(qn)] || keyMap[qn];
-          if (k && k.ans && k.ans.length) exp.push(normalizeAns(k.ans[0]));
+          if (k && Array.isArray(k.ans)) {
+            k.ans.forEach(function(a) {
+              var na = normalizeAns(a);
+              if (na && expSet.indexOf(na) === -1) expSet.push(na);
+            });
+          }
           var u = normalizeAns(state.answers[qn] || "");
           if (u && usr.indexOf(u) === -1) usr.push(u);
         });
-        g.qNums.forEach(function(qn) {
-          multiGroupExpected[qn] = exp;
-          multiGroupUser[qn] = usr;
-        });
+        var gInfo = { id: "g" + gi, cardQ: g.qNums[0], qNums: g.qNums, expSet: expSet, usr: usr, used: {}, missedIdx: 0 };
+        g.qNums.forEach(function(qn) { multiGroupInfo[qn] = gInfo; });
+      } else {
+        (g.items || []).forEach(function(it) { groupTypeByQ[it.q] = g.type; });
       }
     });
-    var multiUsed = {};
+
     Q_NUMS.forEach(function(q) {
       var key = keyMap[String(q)] || keyMap[q];
       if (!key) return;
       var userRaw = (state.answers[q] || "").trim();
+      var normU = normalizeAns(userRaw);
       var isOk = false;
-      if (multiGroupExpected[q]) {
-        var normU = normalizeAns(userRaw);
-        if (normU && multiGroupExpected[q].indexOf(normU) !== -1 && !multiUsed[normU + "_" + multiGroupExpected[q].join(",")]) {
+      var displayExpected = (key.ans && key.ans[0]) ? String(key.ans[0]) : "";
+      var mInfo = multiGroupInfo[q];
+
+      if (mInfo) {
+        if (normU && mInfo.expSet.indexOf(normU) !== -1 && !mInfo.used[normU]) {
           isOk = true;
-          multiUsed[normU + "_" + multiGroupExpected[q].join(",")] = true;
+          mInfo.used[normU] = true;
+        } else {
+          var missed = mInfo.expSet.filter(function(e) { return mInfo.usr.indexOf(e) === -1; });
+          var hint = missed[mInfo.missedIdx] || mInfo.expSet[mInfo.missedIdx] || displayExpected;
+          mInfo.missedIdx++;
+          displayExpected = String(hint).toUpperCase();
         }
+        if (!multiCardStates[mInfo.id]) multiCardStates[mInfo.id] = { cardQ: mInfo.cardQ, allOk: true };
+        if (!isOk) multiCardStates[mInfo.id].allOk = false;
       } else {
-        isOk = key.ans.some(function(a) { return normalizeAns(a) === normalizeAns(userRaw); });
+        isOk = (key.ans || []).some(function(a) {
+          var normA = normalizeAns(a);
+          if (normA === normU) return true;
+          if (/^[a-z]\s*,\s*[a-z]$/i.test(normA) && /^[a-z](?:\s*(?:,|&|\s)\s*[a-z])+$/i.test(normU)) {
+            var sA = normA.replace(/[^a-z]/g, "").split("").sort().join(",");
+            var sU = normU.replace(/[^a-z]/g, "").split("").sort().join(",");
+            if (sA === sU) return true;
+          }
+          if (groupTypeByQ[q] === "matching_matrix") {
+            var mLet = String(a || "").trim().match(/^(?:->\s*)?([A-Z])(?:\s*[-.]|\s*\(|$)/i);
+            if (mLet && mLet[1].toLowerCase() === normU) return true;
+          }
+          return false;
+        });
       }
       if (isOk) correctCount++;
 
@@ -2300,7 +2286,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
         selectEl.classList.remove("is-correct", "is-wrong");
         selectEl.classList.add(isOk ? "is-correct" : "is-wrong");
       }
-      if (anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
+      if (!mInfo && anchor && (anchor.classList.contains("q-item") || anchor.tagName === "TR")) {
         anchor.classList.remove("is-correct", "is-wrong");
         anchor.classList.add(isOk ? "is-correct" : "is-wrong");
       }
@@ -2312,20 +2298,33 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
         fb.classList.add(isOk ? "fb-ok" : "fb-err");
         var locHtml = sentAttr ? ('<button type="button" class="locate-btn" data-locate="' + escHtml(sentAttr) + '">Locate</button>') : "";
         if (isInline) {
-          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(key.ans[0]) + " ") + locHtml;
+          fb.innerHTML = (isOk ? "✓ " : "✕ Đáp án: " + escHtml(displayExpected) + " ") + locHtml;
         } else {
+          var prefix = mInfo ? ("<strong>Q" + q + ":</strong> ") : "";
           fb.innerHTML =
-            "<span>" + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(key.ans[0]) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
+            "<span>" + prefix + (isOk ? "✓ Chính xác! " : "✕ Đáp án đúng: <strong>" + escHtml(displayExpected) + "</strong>. ") + escHtml(key.note || "") + "</span>" +
             locHtml;
         }
+      }
+    });
+
+    Object.keys(multiCardStates).forEach(function(cid) {
+      var st = multiCardStates[cid];
+      var cardAnchor = byId("q-anchor-" + st.cardQ);
+      if (cardAnchor && cardAnchor.classList.contains("q-item")) {
+        cardAnchor.classList.remove("is-correct", "is-wrong");
+        cardAnchor.classList.add(st.allOk ? "is-correct" : "is-wrong");
       }
     });
 
     var pct = TOTAL_Q > 0 ? Math.round((correctCount / TOTAL_Q) * 100) : 0;
     byId("scoreRaw").textContent = correctCount + " / " + TOTAL_Q;
     byId("scorePct").textContent = pct + "%";
-    byId("rightPane").scrollTop = 0;
-    showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    saveState();
+    if (!silent) {
+      byId("rightPane").scrollTop = 0;
+      showToast("Đã chấm xong: " + correctCount + "/" + TOTAL_Q + " câu (" + pct + "%)");
+    }
   }
 
   function resetTest() {
@@ -2517,16 +2516,12 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
    * ========================================================= */
   function handleTokenClick(e, containerEl) {
     if (!state.clickHighlightEnabled) return false;
+    if (e.target && e.target.closest && e.target.closest("label, input, select, textarea, button, a")) return false;
     var tok = e.target.closest(".w-token");
     if (!tok) return false;
 
     var sel = window.getSelection();
     if (sel && !sel.isCollapsed) return false;
-
-    if (tok.closest("label")) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
 
     var hasManual = MANUAL_CLASSES.some(function(c) { return tok.classList.contains(c); });
     if (hasManual) {
@@ -2690,6 +2685,7 @@ window.TEST_DATA = {"storageKey":"ielts_r_30_p01","practiceMode":true,"timerSeco
   renderAllQuestions();
   tokenizeQuestions();
   renderPalette();
+  if (state.graded) submitTest(true);
   syncPOSButtonsUI();
   document.querySelectorAll(".para-summary-input").forEach(function(ta) {
     if (state.summaries[ta.id]) ta.value = state.summaries[ta.id];
